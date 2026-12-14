@@ -13,3 +13,5 @@ Submitting a link does not transfer ownership. Game code and assets are not copi
 - Set `genre` to one catalog type: `platformer`, `exploration`, `racing`, `shooter`, `puzzle`, or `other`.
 - Use `models` for the specific models used to create the game. Include an `evidence_url` to the creator’s README, development log, or original public post naming those models. Omit both when the model has not been disclosed. An editor or coding tool by itself is not a model.
 - The catalog links to your original playable page, including a standalone HTML page served on an HTTPS host. It does not mirror executables or game archives.
+
+You can also use the [public submission form](https://github.com/BiuBiuHu/game-shelf/issues/new?template=submit-game.yml). GitHub sign-in is required to submit; submissions are reviewed before being added. See our [rights and removal page](https://biubiuhu.github.io/game-shelf/rights/).

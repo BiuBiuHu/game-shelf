@@ -1,0 +1,59 @@
+name: Submit a browser game
+description: Recommend a game for the Game Shelf catalog.
+title: "[Game] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a public submission, not an automatic listing. If you prefer a pull request, see [CONTRIBUTING.md](https://github.com/BiuBiuHu/game-shelf/blob/main/CONTRIBUTING.md). Do not post passwords, API keys or other private information.
+  - type: input
+    id: title
+    attributes:
+      label: Game title
+    validations:
+      required: true
+  - type: input
+    id: play-url
+    attributes:
+      label: Official HTTPS play URL
+      description: Link to the creator’s browser game, not a mirror or executable download.
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Creator and credit link
+    validations:
+      required: true
+  - type: dropdown
+    id: genre
+    attributes:
+      label: Game type
+      options:
+        - Platformer
+        - Exploration
+        - Racing
+        - Shooter
+        - Puzzle
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: model
+    attributes:
+      label: Creation model and source
+      description: Name the exact model and link to the creator’s public disclosure. If unknown, write Not disclosed. Do not list an editor as a model.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Description, device support and screenshot (optional)
+      description: Include a short description and the controls you tried. If supplying an image, link to a screenshot you are entitled to share, and state the license or permission.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission check
+      options:
+        - label: This links to the creator’s original release, and I understand that this issue is public.
+          required: true

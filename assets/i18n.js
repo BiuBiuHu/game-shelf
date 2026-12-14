@@ -25,7 +25,7 @@
     "creator": "Created by",
     "guide": "Creator’s guide",
     "footer": "Independent browser game picks.",
-    "rights": "Games belong to their respective creators.",
+    "rights": "Game rights belong to the creators and other rights holders.",
     "platformer": "Platformer",
     "pixel": "Pixel art",
     "keyboardTouch": "Keyboard & touch",
@@ -50,7 +50,9 @@
     "genre_racing": "Racing",
     "genre_shooter": "Shooter",
     "genre_puzzle": "Puzzle",
-    "genre_other": "Other"
+    "genre_other": "Other",
+    "rightsLink": "Rights & removal",
+    "imageSource": "Screenshot source"
   },
   "zh-Hans": {
     "native": "简体中文",
@@ -76,7 +78,7 @@
     "creator": "创作者：",
     "guide": "创作者指南",
     "footer": "独立网页游戏精选。",
-    "rights": "游戏权利归各自创作者所有。",
+    "rights": "游戏权利归创作者或相应权利人所有。",
     "platformer": "平台跳跃",
     "pixel": "像素风",
     "keyboardTouch": "键盘与触屏",
@@ -101,7 +103,9 @@
     "genre_racing": "竞速",
     "genre_shooter": "射击",
     "genre_puzzle": "解谜",
-    "genre_other": "其他"
+    "genre_other": "其他",
+    "rightsLink": "版权与下架",
+    "imageSource": "截图出处"
   },
   "zh-Hant": {
     "native": "繁體中文",
@@ -127,7 +131,7 @@
     "creator": "創作者：",
     "guide": "創作者指南",
     "footer": "獨立網頁遊戲精選。",
-    "rights": "遊戲權利歸各自創作者所有。",
+    "rights": "遊戲權利歸創作者或相應權利人所有。",
     "platformer": "平台跳躍",
     "pixel": "像素風",
     "keyboardTouch": "鍵盤與觸控",
@@ -152,7 +156,9 @@
     "genre_racing": "競速",
     "genre_shooter": "射擊",
     "genre_puzzle": "解謎",
-    "genre_other": "其他"
+    "genre_other": "其他",
+    "rightsLink": "版權與下架",
+    "imageSource": "截圖來源"
   },
   "es": {
     "native": "Español",
@@ -203,7 +209,9 @@
     "genre_racing": "Carreras",
     "genre_shooter": "Disparos",
     "genre_puzzle": "Puzle",
-    "genre_other": "Otros"
+    "genre_other": "Otros",
+    "rightsLink": "Derechos y retirada",
+    "imageSource": "Fuente de la captura"
   },
   "pt": {
     "native": "Português",
@@ -254,7 +262,9 @@
     "genre_racing": "Corrida",
     "genre_shooter": "Tiro",
     "genre_puzzle": "Quebra-cabeça",
-    "genre_other": "Outros"
+    "genre_other": "Outros",
+    "rightsLink": "Direitos e remoção",
+    "imageSource": "Fonte da captura"
   },
   "fr": {
     "native": "Français",
@@ -305,7 +315,9 @@
     "genre_racing": "Course",
     "genre_shooter": "Tir",
     "genre_puzzle": "Puzzle",
-    "genre_other": "Autres"
+    "genre_other": "Autres",
+    "rightsLink": "Droits et retrait",
+    "imageSource": "Source de la capture"
   },
   "de": {
     "native": "Deutsch",
@@ -356,7 +368,9 @@
     "genre_racing": "Rennen",
     "genre_shooter": "Shooter",
     "genre_puzzle": "Rätsel",
-    "genre_other": "Sonstige"
+    "genre_other": "Sonstige",
+    "rightsLink": "Rechte und Entfernung",
+    "imageSource": "Screenshot-Quelle"
   },
   "ja": {
     "native": "日本語",
@@ -407,7 +421,9 @@
     "genre_racing": "レース",
     "genre_shooter": "シューティング",
     "genre_puzzle": "パズル",
-    "genre_other": "その他"
+    "genre_other": "その他",
+    "rightsLink": "権利と掲載削除",
+    "imageSource": "画像の出典"
   },
   "ko": {
     "native": "한국어",
@@ -458,7 +474,9 @@
     "genre_racing": "레이싱",
     "genre_shooter": "슈팅",
     "genre_puzzle": "퍼즐",
-    "genre_other": "기타"
+    "genre_other": "기타",
+    "rightsLink": "권리 및 삭제",
+    "imageSource": "스크린샷 출처"
   },
   "ar": {
     "native": "العربية",
@@ -509,7 +527,9 @@
     "genre_racing": "سباق",
     "genre_shooter": "تصويب",
     "genre_puzzle": "ألغاز",
-    "genre_other": "أخرى"
+    "genre_other": "أخرى",
+    "rightsLink": "الحقوق والإزالة",
+    "imageSource": "مصدر لقطة الشاشة"
   },
   "hi": {
     "native": "हिन्दी",
@@ -560,7 +580,9 @@
     "genre_racing": "रेसिंग",
     "genre_shooter": "शूटर",
     "genre_puzzle": "पहेली",
-    "genre_other": "अन्य"
+    "genre_other": "अन्य",
+    "rightsLink": "अधिकार और हटाना",
+    "imageSource": "स्क्रीनशॉट स्रोत"
   },
   "id": {
     "native": "Bahasa Indonesia",
@@ -611,7 +633,9 @@
     "genre_racing": "Balapan",
     "genre_shooter": "Tembak-menembak",
     "genre_puzzle": "Teka-teki",
-    "genre_other": "Lainnya"
+    "genre_other": "Lainnya",
+    "rightsLink": "Hak dan penghapusan",
+    "imageSource": "Sumber tangkapan layar"
   },
   "ru": {
     "native": "Русский",
@@ -662,7 +686,9 @@
     "genre_racing": "Гонки",
     "genre_shooter": "Шутер",
     "genre_puzzle": "Головоломка",
-    "genre_other": "Другое"
+    "genre_other": "Другое",
+    "rightsLink": "Права и удаление",
+    "imageSource": "Источник снимка"
   },
   "it": {
     "native": "Italiano",
@@ -713,7 +739,9 @@
     "genre_racing": "Corse",
     "genre_shooter": "Sparatutto",
     "genre_puzzle": "Puzzle",
-    "genre_other": "Altro"
+    "genre_other": "Altro",
+    "rightsLink": "Diritti e rimozione",
+    "imageSource": "Fonte dello screenshot"
   },
   "tr": {
     "native": "Türkçe",
@@ -764,7 +792,9 @@
     "genre_racing": "Yarış",
     "genre_shooter": "Nişancı",
     "genre_puzzle": "Bulmaca",
-    "genre_other": "Diğer"
+    "genre_other": "Diğer",
+    "rightsLink": "Haklar ve kaldırma",
+    "imageSource": "Ekran görüntüsü kaynağı"
   }
 };
   const picker = document.querySelector("[data-language-select]");

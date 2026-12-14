@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 BASE = "https://biubiuhu.github.io/game-shelf/"
 REPOSITORY = "https://github.com/BiuBiuHu/game-shelf"
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
-OPTIONAL = {"creator_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url"}
+OPTIONAL = {"creator_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source"}
 
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
           "shooter": "Shooter", "puzzle": "Puzzle", "other": "Other"}
@@ -36,7 +36,7 @@ def verify(entry, filename):
         raise ValueError("Missing required fields or unknown fields")
     if not isinstance(entry["slug"], str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", entry["slug"]) or entry["slug"] != filename or len(filename) > 60:
         raise ValueError("Slug must match JSON filename and contain lowercase letters, digits and single hyphens only")
-    for key in ("url", "creator_url", "guide_url", "evidence_url"):
+    for key in ("url", "creator_url", "guide_url", "evidence_url", "preview_source"):
         if key in entry:
             verify_url(entry[key])
     for key, limit in {"title": 80, "description": 280, "creator": 80, "subtitle": 100, "language_note": 180}.items():
@@ -48,6 +48,8 @@ def verify(entry, filename):
     models = entry.get("models", [])
     if not isinstance(models, list) or len(models) > 6 or any(not isinstance(m, str) or m not in MODELS for m in models) or len(set(models)) != len(models):
         raise ValueError("Use distinct model IDs from MODELS in build.py")
+    if "preview_source" in entry and not (HERE/"assets"/"previews"/f"{filename}.webp").is_file():
+        raise ValueError("A preview source requires a local WebP thumbnail")
     if bool(models) != ("evidence_url" in entry):
         raise ValueError("A named model requires a creator disclosure URL; omit both if not disclosed")
     tags = entry["tags"]
@@ -67,11 +69,14 @@ def verify(entry, filename):
 def render(template, **values):
     return re.sub(r"\{\{([A-Z]+)\}\}", lambda m: values[m[1]], template)
 
-def cover(entry, root):
-    if entry["slug"] == "cloudtail":
-        return f'<img width="640" height="390" src="{root}cover.svg" alt="" decoding="async">'
+def cover(entry, root, *, eager=False):
+    preview = f'{entry["slug"]}.webp'
+    if "preview_source" in entry and (HERE/"assets"/"previews"/preview).is_file():
+        loading = "eager" if eager else "lazy"
+        return f'<img width="480" height="270" src="{root}previews/{preview}" alt="" loading="{loading}" decoding="async">'
     genre = entry["genre"]
-    return f'<div class="game-art art-{genre}" aria-hidden="true"><span>{ICONS[genre]}</span></div>' 
+    return f'<div class="game-art art-{genre}" aria-hidden="true"><span>{ICONS[genre]}</span></div>'
+
 
 def translation(entry, key):
     return f' data-i18n="{key}"' if entry["slug"] == "cloudtail" else ""
@@ -108,10 +113,10 @@ def filters(entries):
 def card(entry):
     path = f'games/{entry["slug"]}/'
     models = " ".join(entry.get("models", []) or ["unknown"])
-    return (f'<article class="catalog-card" data-game-card="{entry["slug"]}" data-genre="{entry["genre"]}" data-models="{models}">{cover(entry, "")}'
-            f'<div class="copy">{facets(entry)}<h3><a href="{path}"{translation(entry, "cloudTitle")}>{escape(entry["title"])}</a></h3>'
-            f'<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p><div class="actions">{play(entry)}'
-            f'<a class="card-detail" href="{path}" data-i18n="details">Controls &amp; details</a></div></div></article>')
+    return (f'<article class="catalog-card" data-game-card="{entry["slug"]}" data-genre="{entry["genre"]}" data-models="{models}">'
+            f'<a class="card-entry" href="{path}">{cover(entry, "", eager=entry["slug"] == "cloudtail")}'
+            f'<h3{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h3></a>'
+            f'<div class="card-meta">{facets(entry)}</div></article>')
 
 
 def detail(entry):
@@ -119,6 +124,8 @@ def detail(entry):
     if "creator_url" in entry:
         creator = f'<a href="{escape(entry["creator_url"])}" rel="external noreferrer">{creator}</a>'
     guide = f' · <a href="{escape(entry["guide_url"])}" rel="external noreferrer"> <span data-i18n="guide">Creator’s guide</span></a>.' if "guide_url" in entry else ""
+    preview_source = entry.get("preview_source", "")
+    preview_credit = f'<p><a href="{escape(preview_source)}" rel="external noreferrer" data-i18n="imageSource">Screenshot source</a></p>' if preview_source else ""
     disclosure = ""
     if "evidence_url" in entry:
         disclosure = f'<p><a href="{escape(entry["evidence_url"])}" rel="external noreferrer" data-i18n="disclosure">Creator’s model disclosure</a></p>'
@@ -127,11 +134,11 @@ def detail(entry):
     instructions = ('<h2 data-i18n="how">How to play</h2><dl>' + "".join(f'<dt{translation(entry, ctrl[label][0]) if label in ctrl else ""}>{escape(label)}</dt><dd{translation(entry, ctrl[label][1]) if label in ctrl else ""}>{escape(note)}</dd>' for label,note in controls) + '</dl>') if controls else ""
     subtitle = f'<p>{escape(entry["subtitle"])}</p>' if "subtitle" in entry and entry["slug"] != "cloudtail" else ""
     note = escape(entry.get("language_note", ""))
-    return (f'<article><div class="feature">{cover(entry, "../../")}<div class="copy"><p class="eyebrow"> <span data-i18n="pick">Game Shelf pick</span></p>'
+    return (f'<article><div class="feature">{cover(entry, "../../", eager=True)}<div class="copy"><p class="eyebrow"> <span data-i18n="pick">Game Shelf pick</span></p>'
             f'<h1 class="game-title" data-game-title{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h1>{subtitle}<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p>{facets(entry)}{tags(entry)}'
             f'<div class="actions">{play(entry)}<button class="btn" type="button" data-share hidden> <span data-i18n="copy">Copy game link</span></button></div>'
             f'<p role="status" class="status"></p><p class="note"><span data-i18n="opens">Opens the creator’s game.</span> <span{translation(entry, "cloudNote")}>{note}</span></p></div></div>'
-            f'<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p>{disclosure}</section></article>')
+            f'<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p>{disclosure}{preview_credit}</section></article>')
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -161,10 +168,16 @@ def main():
     catalog.sort(key=lambda e: (e["slug"] != "cloudtail", e["title"].casefold()))
     out.mkdir(parents=True, exist_ok=True)
     for asset in (HERE/"assets").iterdir():
-        shutil.copyfile(asset,out/asset.name)
-    contribution = REPOSITORY + "/blob/main/CONTRIBUTING.md"
+        if asset.is_dir():
+            shutil.copytree(asset,out/asset.name,dirs_exist_ok=True)
+        else:
+            shutil.copyfile(asset,out/asset.name)
+    contribution = REPOSITORY + "/issues/new?template=submit-game.yml"
     (out/"index.html").write_text(render(home, ROOT="./", CANONICAL=escape(base), CARDS="".join(map(card,catalog)), FILTERS=filters(catalog), CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, **versions))
-    locations = [base]
+    rights = out/"rights"
+    rights.mkdir(parents=True, exist_ok=True)
+    (rights/"index.html").write_text(render((HERE/"templates"/"rights.html").read_text(), ROOT="../", CANONICAL=escape(base+"rights/"), REPOSITORY=REPOSITORY, **versions))
+    locations = [base,base+"rights/"]
     for entry in catalog:
         route = f'games/{entry["slug"]}/'
         location = base + route

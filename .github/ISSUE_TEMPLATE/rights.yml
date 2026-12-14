@@ -1,0 +1,20 @@
+name: Rights or attribution request
+description: Request a correction or the removal of a game listing or screenshot.
+title: "[Rights] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Do not provide private contact details, identity documents, or confidential evidence here."
+  - type: input
+    id: listing
+    attributes:
+      label: Game Shelf listing URL
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: What needs to change?
+      description: Identify the listing, attribution, image, or link at issue and the requested correction or removal.
+    validations:
+      required: true
