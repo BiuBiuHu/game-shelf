@@ -2,7 +2,7 @@
 
 An open, curated directory of browser games. Collect and share the joy people create.
 
-[Play on Game Shelf](https://biubiuhu.github.io/game-shelf/) · First pick: [Cloudtail Courier](https://yxl-lab.github.io/Cloudtail/).
+[Play on Game Shelf](https://gameshelf.top/) · First pick: [Cloudtail Courier](https://yxl-lab.github.io/Cloudtail/).
 
 **Add a game:** send a pull request with one JSON file under `games/`. [Submission guide](CONTRIBUTING.md)
 

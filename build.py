@@ -9,7 +9,7 @@ import shutil
 from urllib.parse import urlsplit
 
 HERE = Path(__file__).resolve().parent
-BASE = "https://biubiuhu.github.io/game-shelf/"
+BASE = "https://gameshelf.top/"
 REPOSITORY = "https://github.com/BiuBiuHu/game-shelf"
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
 OPTIONAL = {"creator_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent"}
@@ -178,6 +178,11 @@ def detail(entry):
             f'<p role="status" class="status"></p><p class="note"><span data-i18n="opens">Opens the creator’s game.</span> <span{translation(entry, "cloudNote")}>{note}</span></p></div></div>'
             f'<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p>{github_credit(entry)}{agent_meta}{disclosure}{preview_credit}</section></article>')
 
+def structured_data(value):
+    data = json.dumps({"@context": "https://schema.org", **value}, ensure_ascii=True).replace("<", "\\u003c")
+    return f'<script type="application/ld+json">{data}</script>'
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-url", default=BASE)
@@ -211,7 +216,11 @@ def main():
         else:
             shutil.copyfile(asset,out/asset.name)
     contribution = REPOSITORY + "/issues/new?template=submit-game.yml"
-    (out/"index.html").write_text(render(home, ROOT="./", CANONICAL=escape(base), CARDS="".join(map(card,catalog)), FILTERS=filters(catalog), TOTAL=str(len(catalog)), CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, **versions))
+    listing = structured_data({"@type":"CollectionPage", "url":base, "name":"Game Shelf",
+        "mainEntity":{"@type":"ItemList", "itemListElement":[
+            {"@type":"ListItem", "position":i, "name":e["title"], "url":base + f'games/{e["slug"]}/'}
+            for i,e in enumerate(catalog,1)]}})
+    (out/"index.html").write_text(render(home, SCHEMA=listing, ROOT="./", CANONICAL=escape(base), CARDS="".join(map(card,catalog)), FILTERS=filters(catalog), TOTAL=str(len(catalog)), CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, **versions))
     rights = out/"rights"
     rights.mkdir(parents=True, exist_ok=True)
     (rights/"index.html").write_text(render((HERE/"templates"/"rights.html").read_text(), ROOT="../", CANONICAL=escape(base+"rights/"), REPOSITORY=REPOSITORY, **versions))
@@ -221,10 +230,17 @@ def main():
         location = base + route
         directory = out/route
         directory.mkdir(parents=True, exist_ok=True)
-        (directory/"index.html").write_text(render(game, ROOT="../../", CANONICAL=escape(location), TITLE=escape(entry["title"]),
+        game_schema = {"@type":"VideoGame", "name":entry["title"], "url":entry["url"],
+                       "description":entry["description"], "genre":GENRES[entry["genre"]],
+                       "gamePlatform":"Web browser", "creator":{"@type":"Thing", "name":entry["creator"]}}
+        if "preview_source" in entry:
+            game_schema["image"] = base + f'previews/{entry["slug"]}.webp'
+        schema = structured_data({"@type":"WebPage", "url":location, "name":entry["title"], "mainEntity":game_schema})
+        (directory/"index.html").write_text(render(game, SCHEMA=schema, ROOT="../../", CANONICAL=escape(location), TITLE=escape(entry["title"]),
             DESCRIPTION=escape(entry["description"]), ARTICLE=detail(entry), CONTRIBUTE=contribution, **versions))
         locations.append(location)
     (out/".nojekyll").touch()
+    (out/"robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
     (out/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         "".join(f"<url><loc>{escape(u)}</loc></url>" for u in locations) + "</urlset>\n")
     print(f"Built {len(catalog)} game(s)")

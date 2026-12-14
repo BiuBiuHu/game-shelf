@@ -66,3 +66,22 @@ test("filter rows wrap their buttons instead of creating horizontal scrollbars",
   assert.ok(groups.every(rule => !/overflow(?:-x)?\s*:\s*(?:auto|scroll)/.test(rule)));
   assert.match(css, /\.filter-tab\{[^}]*max-inline-size:100%[^}]*overflow-wrap:anywhere/);
 });
+
+test("sitemap, robots and structured data use the production host", () => {
+  const base = "https://gameshelf.top/";
+  const html = fs.readFileSync("_site/index.html", "utf8");
+  assert.ok(html.includes(`rel="canonical" href="${base}"`));
+  const data = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
+  const map = fs.readFileSync("_site/sitemap.xml", "utf8");
+  const urls = Array.from(map.matchAll(/<loc>([^<]+)<\/loc>/g), m => m[1]);
+  assert.equal(urls.length, 2 + data.mainEntity.itemListElement.length);
+  assert.ok(urls.every(url => url.startsWith(base)));
+  for (const item of data.mainEntity.itemListElement) {
+    assert.ok(urls.includes(item.url));
+    const detail = fs.readFileSync("_site/" + item.url.slice(base.length) + "index.html", "utf8");
+    const game = JSON.parse(detail.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
+    assert.equal(game.url, item.url);
+    assert.equal(game.mainEntity["@type"], "VideoGame");
+  }
+  assert.ok(fs.readFileSync("_site/robots.txt", "utf8").includes(`Sitemap: ${base}sitemap.xml`));
+});
