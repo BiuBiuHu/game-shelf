@@ -58,3 +58,11 @@ test("built catalog cards and original game buttons leave the directory tab open
     assert.match(detail, /<a class="nav back" href="\.\.\/\.\.\/"/);
   }
 });
+
+test("filter rows wrap their buttons instead of creating horizontal scrollbars", () => {
+  const css = fs.readFileSync("assets/style.css", "utf8");
+  const groups = Array.from(css.matchAll(/\.filter-scroll\s*\{([^}]+)\}/g), m => m[1]);
+  assert.ok(groups.some(rule => /flex-wrap\s*:\s*wrap/.test(rule)));
+  assert.ok(groups.every(rule => !/overflow(?:-x)?\s*:\s*(?:auto|scroll)/.test(rule)));
+  assert.match(css, /\.filter-tab\{[^}]*max-inline-size:100%[^}]*overflow-wrap:anywhere/);
+});
