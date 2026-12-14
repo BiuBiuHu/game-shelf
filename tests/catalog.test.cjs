@@ -74,7 +74,7 @@ test("sitemap, robots and structured data use the production host", () => {
   const data = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
   const map = fs.readFileSync("_site/sitemap.xml", "utf8");
   const urls = Array.from(map.matchAll(/<loc>([^<]+)<\/loc>/g), m => m[1]);
-  assert.equal(urls.length, 2 + data.mainEntity.itemListElement.length);
+  assert.equal(urls.length, 4 + data.mainEntity.itemListElement.length);
   assert.ok(urls.every(url => url.startsWith(base)));
   for (const item of data.mainEntity.itemListElement) {
     assert.ok(urls.includes(item.url));
@@ -84,4 +84,26 @@ test("sitemap, robots and structured data use the production host", () => {
     assert.equal(game.mainEntity["@type"], "VideoGame");
   }
   assert.ok(fs.readFileSync("_site/robots.txt", "utf8").includes(`Sitemap: ${base}sitemap.xml`));
+});
+
+test("GPT-6.3 collection is crawlable in English and Simplified Chinese", () => {
+  const routes = ["gpt-6-3-astra-games/", "zh/gpt-6-3-astra-games/"];
+  const sitemap = fs.readFileSync("_site/sitemap.xml", "utf8");
+  const modelGames = fs.readdirSync("games").filter(s => s.endsWith(".json"))
+    .map(s => JSON.parse(fs.readFileSync("games/" + s, "utf8")))
+    .filter(g => g.models?.includes("gpt-6-3-astra"));
+  assert.ok(modelGames.length >= 5);
+  for (const route of routes) {
+    const html = fs.readFileSync("_site/" + route + "index.html", "utf8");
+    const url = "https://gameshelf.top/" + route;
+    assert.ok(html.includes(`rel="canonical" href="${url}"`));
+    assert.ok(sitemap.includes(`<loc>${url}</loc>`));
+    assert.match(html, /hreflang="en"/);
+    assert.match(html, /hreflang="zh-Hans"/);
+    for (const game of modelGames) {
+      assert.ok(html.includes(`href="${game.url}" target="_blank"`));
+      assert.ok(html.includes(game.evidence_url));
+      assert.ok(html.includes(`games/${game.slug}/`));
+    }
+  }
 });

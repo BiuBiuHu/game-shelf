@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import shutil
 from urllib.parse import urlsplit
+from model_topics import create_topic
 
 HERE = Path(__file__).resolve().parent
 BASE = "https://gameshelf.top/"
@@ -239,6 +240,7 @@ def main():
         (directory/"index.html").write_text(render(game, SCHEMA=schema, ROOT="../../", CANONICAL=escape(location), TITLE=escape(entry["title"]),
             DESCRIPTION=escape(entry["description"]), ARTICLE=detail(entry), CONTRIBUTE=contribution, **versions))
         locations.append(location)
+    locations.extend(create_topic(catalog, base, out, (HERE/"templates"/"model-topic.html").read_text(), render, structured_data, versions["STYLEVER"]))
     (out/".nojekyll").touch()
     (out/"robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
     (out/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
