@@ -52,7 +52,11 @@
     "genre_puzzle": "Puzzle",
     "genre_other": "Other",
     "rightsLink": "Rights & removal",
-    "imageSource": "Screenshot source"
+    "imageSource": "Screenshot source",
+    "devicePC": "PC",
+    "deviceMobile": "Mobile",
+    "deviceBoth": "PC + Mobile",
+    "deviceUnknown": "Support unconfirmed"
   },
   "zh-Hans": {
     "native": "简体中文",
@@ -105,7 +109,11 @@
     "genre_puzzle": "解谜",
     "genre_other": "其他",
     "rightsLink": "版权与下架",
-    "imageSource": "截图出处"
+    "imageSource": "截图出处",
+    "devicePC": "PC",
+    "deviceMobile": "手机",
+    "deviceBoth": "PC + 手机",
+    "deviceUnknown": "设备待验证"
   },
   "zh-Hant": {
     "native": "繁體中文",
@@ -158,7 +166,11 @@
     "genre_puzzle": "解謎",
     "genre_other": "其他",
     "rightsLink": "版權與下架",
-    "imageSource": "截圖來源"
+    "imageSource": "截圖來源",
+    "devicePC": "PC",
+    "deviceMobile": "手機",
+    "deviceBoth": "PC + 手機",
+    "deviceUnknown": "裝置待驗證"
   },
   "es": {
     "native": "Español",
@@ -211,7 +223,11 @@
     "genre_puzzle": "Puzle",
     "genre_other": "Otros",
     "rightsLink": "Derechos y retirada",
-    "imageSource": "Fuente de la captura"
+    "imageSource": "Fuente de la captura",
+    "devicePC": "PC",
+    "deviceMobile": "Móvil",
+    "deviceBoth": "PC + Móvil",
+    "deviceUnknown": "Sin confirmar"
   },
   "pt": {
     "native": "Português",
@@ -264,7 +280,11 @@
     "genre_puzzle": "Quebra-cabeça",
     "genre_other": "Outros",
     "rightsLink": "Direitos e remoção",
-    "imageSource": "Fonte da captura"
+    "imageSource": "Fonte da captura",
+    "devicePC": "PC",
+    "deviceMobile": "Celular",
+    "deviceBoth": "PC + Celular",
+    "deviceUnknown": "Não confirmado"
   },
   "fr": {
     "native": "Français",
@@ -317,7 +337,11 @@
     "genre_puzzle": "Puzzle",
     "genre_other": "Autres",
     "rightsLink": "Droits et retrait",
-    "imageSource": "Source de la capture"
+    "imageSource": "Source de la capture",
+    "devicePC": "PC",
+    "deviceMobile": "Mobile",
+    "deviceBoth": "PC + Mobile",
+    "deviceUnknown": "Non confirmé"
   },
   "de": {
     "native": "Deutsch",
@@ -370,7 +394,11 @@
     "genre_puzzle": "Rätsel",
     "genre_other": "Sonstige",
     "rightsLink": "Rechte und Entfernung",
-    "imageSource": "Screenshot-Quelle"
+    "imageSource": "Screenshot-Quelle",
+    "devicePC": "PC",
+    "deviceMobile": "Mobil",
+    "deviceBoth": "PC + Mobil",
+    "deviceUnknown": "Nicht bestätigt"
   },
   "ja": {
     "native": "日本語",
@@ -423,7 +451,11 @@
     "genre_puzzle": "パズル",
     "genre_other": "その他",
     "rightsLink": "権利と掲載削除",
-    "imageSource": "画像の出典"
+    "imageSource": "画像の出典",
+    "devicePC": "PC",
+    "deviceMobile": "スマホ",
+    "deviceBoth": "PC・スマホ",
+    "deviceUnknown": "対応未確認"
   },
   "ko": {
     "native": "한국어",
@@ -476,7 +508,11 @@
     "genre_puzzle": "퍼즐",
     "genre_other": "기타",
     "rightsLink": "권리 및 삭제",
-    "imageSource": "스크린샷 출처"
+    "imageSource": "스크린샷 출처",
+    "devicePC": "PC",
+    "deviceMobile": "모바일",
+    "deviceBoth": "PC + 모바일",
+    "deviceUnknown": "미확인"
   },
   "ar": {
     "native": "العربية",
@@ -529,7 +565,11 @@
     "genre_puzzle": "ألغاز",
     "genre_other": "أخرى",
     "rightsLink": "الحقوق والإزالة",
-    "imageSource": "مصدر لقطة الشاشة"
+    "imageSource": "مصدر لقطة الشاشة",
+    "devicePC": "كمبيوتر",
+    "deviceMobile": "هاتف",
+    "deviceBoth": "كمبيوتر وهاتف",
+    "deviceUnknown": "الدعم غير مؤكد"
   },
   "hi": {
     "native": "हिन्दी",
@@ -582,7 +622,11 @@
     "genre_puzzle": "पहेली",
     "genre_other": "अन्य",
     "rightsLink": "अधिकार और हटाना",
-    "imageSource": "स्क्रीनशॉट स्रोत"
+    "imageSource": "स्क्रीनशॉट स्रोत",
+    "devicePC": "पीसी",
+    "deviceMobile": "मोबाइल",
+    "deviceBoth": "पीसी और मोबाइल",
+    "deviceUnknown": "पुष्टि नहीं"
   },
   "id": {
     "native": "Bahasa Indonesia",
@@ -635,7 +679,11 @@
     "genre_puzzle": "Teka-teki",
     "genre_other": "Lainnya",
     "rightsLink": "Hak dan penghapusan",
-    "imageSource": "Sumber tangkapan layar"
+    "imageSource": "Sumber tangkapan layar",
+    "devicePC": "PC",
+    "deviceMobile": "Ponsel",
+    "deviceBoth": "PC + Ponsel",
+    "deviceUnknown": "Belum dikonfirmasi"
   },
   "ru": {
     "native": "Русский",
@@ -688,7 +736,11 @@
     "genre_puzzle": "Головоломка",
     "genre_other": "Другое",
     "rightsLink": "Права и удаление",
-    "imageSource": "Источник снимка"
+    "imageSource": "Источник снимка",
+    "devicePC": "ПК",
+    "deviceMobile": "Телефон",
+    "deviceBoth": "ПК + Телефон",
+    "deviceUnknown": "Не подтверждено"
   },
   "it": {
     "native": "Italiano",
@@ -741,7 +793,11 @@
     "genre_puzzle": "Puzzle",
     "genre_other": "Altro",
     "rightsLink": "Diritti e rimozione",
-    "imageSource": "Fonte dello screenshot"
+    "imageSource": "Fonte dello screenshot",
+    "devicePC": "PC",
+    "deviceMobile": "Mobile",
+    "deviceBoth": "PC + Mobile",
+    "deviceUnknown": "Non confermato"
   },
   "tr": {
     "native": "Türkçe",
@@ -794,7 +850,11 @@
     "genre_puzzle": "Bulmaca",
     "genre_other": "Diğer",
     "rightsLink": "Haklar ve kaldırma",
-    "imageSource": "Ekran görüntüsü kaynağı"
+    "imageSource": "Ekran görüntüsü kaynağı",
+    "devicePC": "PC",
+    "deviceMobile": "Mobil",
+    "deviceBoth": "PC + Mobil",
+    "deviceUnknown": "Doğrulanmadı"
   }
 };
   const picker = document.querySelector("[data-language-select]");

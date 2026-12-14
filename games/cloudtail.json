@@ -24,5 +24,9 @@
   ],
   "guide_url": "https://yxl-lab.github.io/Cloudtail/site/en/",
   "genre": "platformer",
-  "preview_source": "https://yxl-lab.github.io/Cloudtail/site/levels/01.png"
+  "preview_source": "https://yxl-lab.github.io/Cloudtail/site/levels/01.png",
+  "devices": [
+    "pc",
+    "mobile"
+  ]
 }

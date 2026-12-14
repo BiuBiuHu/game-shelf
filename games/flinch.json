@@ -14,5 +14,9 @@
     "3D",
     "Flight"
   ],
-  "preview_source": "https://bigal1486.github.io/flinch/"
+  "preview_source": "https://bigal1486.github.io/flinch/",
+  "devices": [
+    "pc",
+    "mobile"
+  ]
 }

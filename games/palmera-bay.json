@@ -14,5 +14,8 @@
     "3D",
     "Free roam"
   ],
-  "preview_source": "https://cahlik.net/palmera-bay/"
+  "preview_source": "https://cahlik.net/palmera-bay/",
+  "devices": [
+    "pc"
+  ]
 }

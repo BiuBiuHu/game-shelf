@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 BASE = "https://biubiuhu.github.io/game-shelf/"
 REPOSITORY = "https://github.com/BiuBiuHu/game-shelf"
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
-OPTIONAL = {"creator_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source"}
+OPTIONAL = {"creator_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices"}
 
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
           "shooter": "Shooter", "puzzle": "Puzzle", "other": "Other"}
@@ -48,6 +48,9 @@ def verify(entry, filename):
     models = entry.get("models", [])
     if not isinstance(models, list) or len(models) > 6 or any(not isinstance(m, str) or m not in MODELS for m in models) or len(set(models)) != len(models):
         raise ValueError("Use distinct model IDs from MODELS in build.py")
+    devices = entry.get("devices", [])
+    if not isinstance(devices, list) or any(d not in ("pc", "mobile") for d in devices) or len(set(devices)) != len(devices):
+        raise ValueError("Device tags must be pc or mobile, without duplicates")
     if "preview_source" in entry and not (HERE/"assets"/"previews"/f"{filename}.webp").is_file():
         raise ValueError("A preview source requires a local WebP thumbnail")
     if bool(models) != ("evidence_url" in entry):
@@ -71,6 +74,9 @@ def render(template, **values):
 
 def cover(entry, root, *, eager=False):
     preview = f'{entry["slug"]}.webp'
+    devices = entry.get("devices", [])
+    if not isinstance(devices, list) or any(d not in ("pc", "mobile") for d in devices) or len(set(devices)) != len(devices):
+        raise ValueError("Device tags must be pc or mobile, without duplicates")
     if "preview_source" in entry and (HERE/"assets"/"previews"/preview).is_file():
         loading = "eager" if eager else "lazy"
         return f'<img width="480" height="270" src="{root}previews/{preview}" alt="" loading="{loading}" decoding="async">'
@@ -97,24 +103,44 @@ def facets(entry):
     return (f'<div class="game-facets"><span class="genre-label" data-i18n="genre_{genre}">{GENRES[genre]}</span>'
             f'<span class="model-label">{labels}</span></div>')
 
+def filter_option(value, label, i18n=None):
+    pressed = "false" if value else "true"
+    trans = f' data-i18n="{i18n}"' if i18n else ""
+    return f'<button type="button" class="filter-tab" data-value="{value}" aria-pressed="{pressed}"{trans}>{escape(label)}</button>'
+
 def filters(entries):
     genres = set(e["genre"] for e in entries)
     used_models = {m for e in entries for m in e.get("models", [])}
-    genre_opts = "".join(f'<option value="{g}" data-i18n="genre_{g}">{label}</option>' for g,label in GENRES.items() if g in genres)
-    model_opts = "".join(f'<option value="{m}">{escape(label)}</option>' for m,label in MODELS.items() if m in used_models)
+    genre_opts = filter_option("", "All types", "allGenres")
+    genre_opts += "".join(filter_option(g,label,f"genre_{g}") for g,label in GENRES.items() if g in genres)
+    model_opts = filter_option("", "All models", "allModels")
+    model_opts += "".join(filter_option(m,label) for m,label in MODELS.items() if m in used_models)
     if any(not e.get("models") for e in entries):
-        model_opts += '<option value="unknown" data-i18n="undisclosed">Not disclosed</option>'
-    return (f'<div class="catalog-filters" data-filters hidden>'
-            f'<label><span data-i18n="filterGenre">Game type</span><select name="genre"><option value="" data-i18n="allGenres">All types</option>{genre_opts}</select></label>'
-            f'<label><span data-i18n="filterModel">Creation model</span><select name="model"><option value="" data-i18n="allModels">All models</option>{model_opts}</select></label>'
-            f'<button class="btn filter-reset" type="button" data-reset data-i18n="reset" hidden>Reset</button>'
-            f'<div class="catalog-count" role="status"><span data-i18n="matches">Matches</span>: <span data-count>{len(entries)}</span></div></div>')
+        model_opts += filter_option("unknown","Not disclosed","undisclosed")
+    return (f'<div class="catalog-filters filter-tabs" data-filters hidden>'
+            f'<div class="filter-row"><span id="genre-label" data-i18n="filterGenre">Game type</span>'
+            f'<div class="filter-scroll" role="group" aria-labelledby="genre-label" data-facet="genre">{genre_opts}</div></div>'
+            f'<div class="filter-row"><span id="model-label" data-i18n="filterModel">Creation model</span>'
+            f'<div class="filter-scroll" role="group" aria-labelledby="model-label" data-facet="model">{model_opts}</div></div>'
+            f'<div class="filter-summary"><div class="catalog-count" role="status"><span data-i18n="matches">Matches</span>: <span data-count>{len(entries)}</span></div>'
+            f'<button class="btn filter-reset" type="button" data-reset data-i18n="reset" hidden>Reset</button></div></div>')
+
+
+def device_badge(entry):
+    devices = set(entry.get("devices", []))
+    name, label = {
+      frozenset({"pc", "mobile"}): ("deviceBoth", "PC + Mobile"),
+      frozenset({"pc"}): ("devicePC", "PC"),
+      frozenset({"mobile"}): ("deviceMobile", "Mobile"),
+      frozenset(): ("deviceUnknown", "Support unconfirmed"),
+    }[frozenset(devices)]
+    return f'<span class="device-badge" data-i18n="{name}">{label}</span>'
 
 def card(entry):
     path = f'games/{entry["slug"]}/'
     models = " ".join(entry.get("models", []) or ["unknown"])
     return (f'<article class="catalog-card" data-game-card="{entry["slug"]}" data-genre="{entry["genre"]}" data-models="{models}">'
-            f'<a class="card-entry" href="{path}">{cover(entry, "", eager=entry["slug"] == "cloudtail")}'
+            f'<a class="card-entry" href="{path}"><div class="card-image">{cover(entry, "", eager=entry["slug"] == "cloudtail")}{device_badge(entry)}</div>'
             f'<h3{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h3></a>'
             f'<div class="card-meta">{facets(entry)}</div></article>')
 
@@ -135,7 +161,7 @@ def detail(entry):
     subtitle = f'<p>{escape(entry["subtitle"])}</p>' if "subtitle" in entry and entry["slug"] != "cloudtail" else ""
     note = escape(entry.get("language_note", ""))
     return (f'<article><div class="feature">{cover(entry, "../../", eager=True)}<div class="copy"><p class="eyebrow"> <span data-i18n="pick">Game Shelf pick</span></p>'
-            f'<h1 class="game-title" data-game-title{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h1>{subtitle}<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p>{facets(entry)}{tags(entry)}'
+            f'<h1 class="game-title" data-game-title{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h1>{subtitle}<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p>{facets(entry)}<div class="detail-device">{device_badge(entry)}</div>{tags(entry)}'
             f'<div class="actions">{play(entry)}<button class="btn" type="button" data-share hidden> <span data-i18n="copy">Copy game link</span></button></div>'
             f'<p role="status" class="status"></p><p class="note"><span data-i18n="opens">Opens the creator’s game.</span> <span{translation(entry, "cloudNote")}>{note}</span></p></div></div>'
             f'<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p>{disclosure}{preview_credit}</section></article>')

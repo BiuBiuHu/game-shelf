@@ -15,3 +15,5 @@ Submitting a link does not transfer ownership. Game code and assets are not copi
 - The catalog links to your original playable page, including a standalone HTML page served on an HTTPS host. It does not mirror executables or game archives.
 
 You can also use the [public submission form](https://github.com/BiuBiuHu/game-shelf/issues/new?template=submit-game.yml). GitHub sign-in is required to submit; submissions are reviewed before being added. See our [rights and removal page](https://biubiuhu.github.io/game-shelf/rights/).
+
+For the card’s device badge, set `devices` to `["pc"]`, `["mobile"]`, or `["pc", "mobile"]`. Record only platforms supported by the creator’s documentation or verified play controls. A game loading on a phone does not establish touch support.

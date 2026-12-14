@@ -14,5 +14,9 @@
     "2D",
     "Arcade"
   ],
-  "preview_source": "https://github.com/caiguanhao/tetris/blob/master/gameplay.png"
+  "preview_source": "https://github.com/caiguanhao/tetris/blob/master/gameplay.png",
+  "devices": [
+    "pc",
+    "mobile"
+  ]
 }

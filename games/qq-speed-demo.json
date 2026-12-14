@@ -1,0 +1,22 @@
+{
+  "slug": "qq-speed-demo",
+  "title": "飞车 3D · QQ 飞车同人版",
+  "description": "An unofficial browser drifting demo inspired by QQ Speed.",
+  "url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/qqfeiche3d/index.html",
+  "creator": "riba2534",
+  "creator_url": "https://github.com/riba2534/claude-opus-5-5-demo",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "evidence_url": "https://github.com/riba2534/claude-opus-5-5-demo",
+  "tags": [
+    "3D",
+    "Unofficial fan demo"
+  ],
+  "devices": [
+    "pc"
+  ],
+  "preview_source": "https://www.aisky.tech/student-arcade/assets/qq-speed.jpg",
+  "language_note": "In-game menus are in Simplified Chinese."
+}

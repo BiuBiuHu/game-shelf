@@ -14,5 +14,9 @@
     "3D",
     "Single-file HTML"
   ],
-  "preview_source": "https://github.com/az9713/opus-5.5-open-world-game/blob/main/screenshots/bird-town.jpg"
+  "preview_source": "https://github.com/az9713/opus-5.5-open-world-game/blob/main/screenshots/bird-town.jpg",
+  "devices": [
+    "pc",
+    "mobile"
+  ]
 }

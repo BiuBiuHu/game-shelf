@@ -14,5 +14,8 @@
     "2D",
     "Roguelike"
   ],
-  "preview_source": "https://casmo.itch.io/spaceshooter-3"
+  "preview_source": "https://casmo.itch.io/spaceshooter-3",
+  "devices": [
+    "pc"
+  ]
 }
