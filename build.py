@@ -96,7 +96,7 @@ def tags(entry):
     return '<div class="tags">' + "".join(f'<span class="tag"{translation(entry, keys[t]) if t in keys else ""}>{escape(t)}</span>' for t in entry["tags"]) + '</div>'
 
 def play(entry):
-    return f'<a class="btn primary" href="{escape(entry["url"])}" rel="external noreferrer"> <span data-i18n="play">Play on original site</span></a>'
+    return f'<a class="btn primary" href="{escape(entry["url"])}" target="_blank" rel="external noopener noreferrer"> <span data-i18n="play">Play on original site</span></a>'
 
 def facets(entry):
     genre = entry["genre"]
@@ -143,14 +143,14 @@ def github_credit(entry):
     handle = entry.get("creator_github")
     if not handle:
         return ""
-    return (f'<a class="creator-github" href="https://github.com/{handle}" rel="external noreferrer">'
+    return (f'<a class="creator-github" href="https://github.com/{handle}" target="_blank" rel="external noopener noreferrer">'
             f'<bdi>@{handle}</bdi><span class="github-credit-mark">GitHub</span></a>')
 
 def card(entry):
     path = f'games/{entry["slug"]}/'
     models = " ".join(entry.get("models", []) or ["unknown"])
     return (f'<article class="catalog-card" data-game-card="{entry["slug"]}" data-genre="{entry["genre"]}" data-models="{models}">'
-            f'<a class="card-entry" href="{path}"><div class="card-image">{cover(entry, "", eager=entry["slug"] == "cloudtail")}{device_badge(entry)}</div>'
+            f'<a class="card-entry" href="{path}" target="_blank" rel="noopener"><div class="card-image">{cover(entry, "", eager=entry["slug"] == "cloudtail")}{device_badge(entry)}</div>'
             f'<h3{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h3></a>'
             f'<div class="card-meta">{facets(entry)}{github_credit(entry)}</div></article>')
 
@@ -158,15 +158,15 @@ def card(entry):
 def detail(entry):
     creator = escape(entry["creator"])
     if "creator_url" in entry:
-        creator = f'<a href="{escape(entry["creator_url"])}" rel="external noreferrer">{creator}</a>'
-    guide = f' · <a href="{escape(entry["guide_url"])}" rel="external noreferrer"> <span data-i18n="guide">Creator’s guide</span></a>.' if "guide_url" in entry else ""
+        creator = f'<a href="{escape(entry["creator_url"])}" target="_blank" rel="external noopener noreferrer">{creator}</a>'
+    guide = f' · <a href="{escape(entry["guide_url"])}" target="_blank" rel="external noopener noreferrer"> <span data-i18n="guide">Creator’s guide</span></a>.' if "guide_url" in entry else ""
     preview_source = entry.get("preview_source", "")
-    preview_credit = f'<p><a href="{escape(preview_source)}" rel="external noreferrer" data-i18n="imageSource">Screenshot source</a></p>' if preview_source else ""
+    preview_credit = f'<p><a href="{escape(preview_source)}" target="_blank" rel="external noopener noreferrer" data-i18n="imageSource">Screenshot source</a></p>' if preview_source else ""
     disclosure = ""
     coding_agent = entry.get("coding_agent")
     agent_meta = (f'<p class="agent-meta"><span data-i18n="codingAgent">Coding agent</span>: <bdi>{escape(coding_agent)}</bdi></p>' if coding_agent else "")
     if "evidence_url" in entry:
-        disclosure = f'<p><a href="{escape(entry["evidence_url"])}" rel="external noreferrer" data-i18n="disclosure">Creator’s model disclosure</a></p>'
+        disclosure = f'<p><a href="{escape(entry["evidence_url"])}" target="_blank" rel="external noopener noreferrer" data-i18n="disclosure">Creator’s model disclosure</a></p>'
     controls = entry.get("controls", [])
     ctrl = {"Keyboard": ("keyboard", "movement"), "Touch": ("touch", "touchControls")}
     instructions = ('<h2 data-i18n="how">How to play</h2><dl>' + "".join(f'<dt{translation(entry, ctrl[label][0]) if label in ctrl else ""}>{escape(label)}</dt><dd{translation(entry, ctrl[label][1]) if label in ctrl else ""}>{escape(note)}</dd>' for label,note in controls) + '</dl>') if controls else ""

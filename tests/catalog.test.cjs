@@ -41,3 +41,20 @@ test("horizontal filters intersect, show empty state, reset, and restore query",
   assert.equal(genre[0]["aria-pressed"],"true");
   assert.deepEqual(cards.map(x=>x.hidden),[true,false,false,true]);
 });
+
+test("built catalog cards and original game buttons leave the directory tab open", () => {
+  const cards = fs.readFileSync("_site/index.html", "utf8");
+  const entries = fs.readdirSync("games").filter(file => file.endsWith(".json"));
+  const cardLinks = Array.from(cards.matchAll(/<a class="card-entry"[^>]+>/g), match => match[0]);
+  assert.equal(cardLinks.length, entries.length);
+  for (const link of cardLinks) {
+    assert.match(link, /href="games\/[^"]+\//);
+    assert.match(link, /target="_blank" rel="noopener"/);
+  }
+  for (const file of entries) {
+    const slug = file.slice(0, -5);
+    const detail = fs.readFileSync(`_site/games/${slug}/index.html`, "utf8");
+    assert.match(detail, /<a class="btn primary" href="https:\/\/[^"]+" target="_blank" rel="external noopener noreferrer">/);
+    assert.match(detail, /<a class="nav back" href="\.\.\/\.\.\/"/);
+  }
+});
