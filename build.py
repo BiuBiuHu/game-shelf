@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 BASE = "https://biubiuhu.github.io/game-shelf/"
 REPOSITORY = "https://github.com/BiuBiuHu/game-shelf"
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
-OPTIONAL = {"creator_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices"}
+OPTIONAL = {"creator_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github"}
 
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
           "shooter": "Shooter", "puzzle": "Puzzle", "other": "Other"}
@@ -42,6 +42,9 @@ def verify(entry, filename):
     for key, limit in {"title": 80, "description": 280, "creator": 80, "subtitle": 100, "language_note": 180}.items():
         if key in entry:
             verify_text(entry[key], limit)
+    handle = entry.get("creator_github")
+    if "creator_github" in entry and (not isinstance(handle, str) or not re.fullmatch(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?",handle)):
+        raise ValueError("creator_github must be the author's GitHub handle, without @")
     genre = entry["genre"]
     if not isinstance(genre, str) or genre not in GENRES:
         raise ValueError("Use a game genre from GENRES in build.py")
@@ -136,13 +139,20 @@ def device_badge(entry):
     }[frozenset(devices)]
     return f'<span class="device-badge" data-i18n="{name}">{label}</span>'
 
+def github_credit(entry):
+    handle = entry.get("creator_github")
+    if not handle:
+        return ""
+    return (f'<a class="creator-github" href="https://github.com/{handle}" rel="external noreferrer">'
+            f'<bdi>@{handle}</bdi><span class="github-credit-mark">GitHub</span></a>')
+
 def card(entry):
     path = f'games/{entry["slug"]}/'
     models = " ".join(entry.get("models", []) or ["unknown"])
     return (f'<article class="catalog-card" data-game-card="{entry["slug"]}" data-genre="{entry["genre"]}" data-models="{models}">'
             f'<a class="card-entry" href="{path}"><div class="card-image">{cover(entry, "", eager=entry["slug"] == "cloudtail")}{device_badge(entry)}</div>'
             f'<h3{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h3></a>'
-            f'<div class="card-meta">{facets(entry)}</div></article>')
+            f'<div class="card-meta">{facets(entry)}{github_credit(entry)}</div></article>')
 
 
 def detail(entry):
@@ -164,7 +174,7 @@ def detail(entry):
             f'<h1 class="game-title" data-game-title{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h1>{subtitle}<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p>{facets(entry)}<div class="detail-device">{device_badge(entry)}</div>{tags(entry)}'
             f'<div class="actions">{play(entry)}<button class="btn" type="button" data-share hidden> <span data-i18n="copy">Copy game link</span></button></div>'
             f'<p role="status" class="status"></p><p class="note"><span data-i18n="opens">Opens the creator’s game.</span> <span{translation(entry, "cloudNote")}>{note}</span></p></div></div>'
-            f'<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p>{disclosure}{preview_credit}</section></article>')
+            f'<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p>{github_credit(entry)}{disclosure}{preview_credit}</section></article>')
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

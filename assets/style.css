@@ -28,3 +28,5 @@
 @media(max-width:620px){.filter-tabs{padding:.35rem .48rem}.filter-row{grid-template-columns:1fr;gap:0}.filter-row>span{padding:.12rem .28rem 0}.filter-scroll{gap:.32rem}.filter-tab{padding-inline:.59rem}}
 
 .card-image{position:relative}.card-image>img,.card-image>.game-art{width:100%;aspect-ratio:16/9;object-fit:cover;min-height:0}.device-badge{display:inline-flex;color:#fff;background:#13101bef;border:1px solid #ffffff4d;border-radius:99px;padding:.12rem .45rem;font-size:.82rem;line-height:1.35;font-weight:750;white-space:nowrap}.card-image .device-badge{position:absolute;inset-block-start:.42rem;inset-inline-end:.42rem}.detail-device{margin:.6rem 0}
+
+.creator-github{display:inline-flex;align-items:center;gap:.35rem;max-inline-size:100%;color:var(--muted);min-block-size:24px;font-size:.83rem;text-underline-offset:.18em;overflow-wrap:anywhere}.creator-github:hover{color:var(--ink)}.github-credit-mark{opacity:.8;font-size:.76rem;font-weight:600}.card-meta .creator-github{margin-block-start:.2rem}.info .creator-github{margin-block-end:.55rem}

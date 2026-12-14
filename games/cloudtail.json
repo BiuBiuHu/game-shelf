@@ -28,5 +28,6 @@
   "devices": [
     "pc",
     "mobile"
-  ]
+  ],
+  "creator_github": "yxl-lab"
 }
