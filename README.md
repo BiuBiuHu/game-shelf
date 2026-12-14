@@ -1,16 +1,55 @@
-# Game Shelf
+<div align="center">
+  <a href="https://gameshelf.top/"><img src="assets/game-shelf-mark.svg" width="76" height="76" alt="Game Shelf logo"></a>
 
-An open, curated directory of browser games. Collect and share the joy people create.
+  <h1>Game Shelf</h1>
+  <p><strong>Collect and share the joy people create.</strong></p>
+  <p>A community-curated arcade for browser games made with AI.</p>
+  <p>
+    <a href="https://gameshelf.top/"><strong>▶ Browse &amp; play</strong></a> ·
+    <a href="https://github.com/BiuBiuHu/game-shelf/issues/new?template=submit-game.yml">Submit a game</a> ·
+    <a href="https://gameshelf.top/zh/">中文站</a>
+  </p>
+</div>
 
-[Play on Game Shelf](https://gameshelf.top/) · First pick: [Cloudtail Courier](https://yxl-lab.github.io/Cloudtail/).
+## A couple of games to try
 
-**Add a game:** send a pull request with one JSON file under `games/`. [Submission guide](CONTRIBUTING.md)
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://gameshelf.top/games/storm-run/"><img src="assets/previews/storm-run.webp" width="480" alt="Storm Run: a fishing boat approaching a lighthouse in a storm"></a><br>
+      <strong><a href="https://gameshelf.top/games/storm-run/">Storm Run</a></strong> · <a href="https://github.com/StarKnightt/storm-run">Prasenjit</a><br>
+      Steer a fishing boat into harbour at night.
+    </td>
+    <td width="50%">
+      <a href="https://gameshelf.top/games/slopwater/"><img src="assets/previews/slopwater.webp" width="480" alt="Slopwater: glowing jellyfish in an underwater world"></a><br>
+      <strong><a href="https://gameshelf.top/games/slopwater/">Slopwater</a></strong> · <a href="https://x.com/theo/status/2131472985521607127">Theo</a><br>
+      Pilot a tiny submarine through glowing waters.
+    </td>
+  </tr>
+</table>
+
+Browse by genre, model, or device. Curious what different models make from the same brief? Try the [racing comparison](https://gameshelf.top/ai-racing-game-comparison/) or the [tower defense comparison](https://gameshelf.top/ai-tower-defense-comparison/).
+
+## Put a game on the shelf
+
+Made a game or found one worth sharing? [Submit a link with GitHub](https://github.com/BiuBiuHu/game-shelf/issues/new?template=submit-game.yml), or [open a PR with a catalog entry](CONTRIBUTING.md). Include the original playable URL, creator credit, and a public source if you name a model. Submissions are reviewed before listing.
+
+If you found a game you enjoyed, a ★ on this repository helps others discover the shelf.
+
+<details>
+<summary><strong>Run locally or deploy a fork</strong></summary>
 
 ```sh
 python3 build.py
 python3 -m http.server 8000 --directory _site
 ```
 
-Deploy with **Settings → Pages → Source → GitHub Actions**. Pull requests validate the catalog; pushes to `main` deploy. For another domain or repository, update `BASE` and `REPOSITORY` in `build.py` first.
+Open <http://localhost:8000>. To check your changes, run `node --test tests/*.test.cjs` after building.
 
-MIT for this directory’s code and original assets. Listed games are not included and remain subject to their creators’ rights and terms.
+For a fork, set **Settings → Pages → Source → GitHub Actions**. Update `BASE` and `REPOSITORY` in `build.py` for your domain and repository. Pull requests validate the catalog; pushes to `main` deploy.
+
+</details>
+
+---
+
+[MIT License](LICENSE) covers this repository’s code and original assets. Listed games remain with their respective creators and rights holders; Game Shelf links to the original releases rather than bundling the games. See [Rights &amp; removal](https://gameshelf.top/rights/).
