@@ -14,6 +14,11 @@ from racing_comparison import RACE_COPY, RACE_LABEL, ROUTE as RACE_ROUTE
 
 HERE = Path(__file__).resolve().parent
 BASE = "https://gameshelf.top/"
+# This is a public beacon site identifier, not a Cloudflare API credential.
+WEB_ANALYTICS = (
+    '<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" '
+    """data-cf-beacon='{"token":"d1a7111c22454660acf62279c9e83248","spa":false}'></script>"""
+)
 REPOSITORY = "https://github.com/BiuBiuHu/game-shelf"
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
 OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent"}
@@ -197,10 +202,14 @@ def structured_data(value):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-url", default=BASE)
+    parser.add_argument("--web-analytics", action="store_true",
+                        help="Include the Cloudflare page-view beacon (production only)")
     parser.add_argument("--out", default="_site", type=Path)
     args = parser.parse_args()
     base = args.base_url.rstrip("/") + "/"
     verify_url(base)
+    if args.web_analytics and base != BASE:
+        parser.error("--web-analytics requires the production base URL")
     out = args.out
     versions = {key: sha256((HERE/"assets"/name).read_bytes()).hexdigest()[:10]
                 for key,name in {"STYLEVER":"style.css", "SCRIPTVER":"i18n.js", "CATALOGVER":"catalog.js"}.items()}
@@ -267,6 +276,16 @@ def main():
                  ROOT="../../", ASSETS=assets, SCHEMA=schema, ARTICLE=detail(entry,assets,lang), CONTRIBUTE=contribution)
     locations.extend(add_topics(catalog, MODELS, GENRES, base, out, (HERE/"templates"/"model-topic.html").read_text(),
                                 render, structured_data, versions))
+    if args.web_analytics:
+        # Only generated catalog pages, not copied assets or creator games.
+        for location in locations:
+            route = location.removeprefix(base)
+            page = out / route / "index.html"
+            html = page.read_text()
+            before, closing, after = html.rpartition("</body>")
+            if not closing or "data-cf-beacon" in html:
+                raise ValueError(f"Unexpected analytics markup for {route}")
+            page.write_text(before + WEB_ANALYTICS + closing + after)
     (out/".nojekyll").touch()
     (out/"robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
     (out/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
