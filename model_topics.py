@@ -3,6 +3,7 @@ from html import escape
 from localization import LOCALES, MESSAGES, TEXT, PICKER, apply_static, meta
 from game_translations import DESCRIPTIONS
 from gpt_topic_copy import COPY as GPT_COPY
+from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY
 
 FAMILIES = {
     "gemini-4-games/": ("Google Gemini 4", ("gemini-4-neon","gemini-4-carbon","gemini-4-hydrogen"), "https://deepmind.google/models/gemini/"),
@@ -74,6 +75,8 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
             related=[(r,models[k]) for k in keys if (r:=model_route(k))!=route and r in exact]
             if any(key.startswith(("gemini-4-", "gpt-6-3-")) for key in keys):
                 related.append((COMPARISON,COMPARE[lang]))
+            if any(e["slug"] in RACE_SLUGS for e in games):
+                related.append((RACE_ROUTE,RACE_COPY[lang][0]))
             pages.append(write_topic(base,out,prefix,lang,route,heading,desc,opener,extra,games,related,
                                      models,genres,template,render,structured,versions))
         compare=[parts[s] for s in COMPARED if s in parts]
@@ -81,7 +84,15 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
             pages.append(write_topic(base,out,prefix,lang,COMPARISON,COMPARE[lang],COMPARISON_NOTES[lang],COMPARISON_NOTES[lang],
                          "",compare,[("gemini-4-games/","Google Gemini 4"),("gpt-6-3-astra-games/","GPT-6.3 Astra")],
                          models,genres,template,render,structured,versions))
+        racers=[parts[s] for s in RACE_SLUGS if s in parts]
+        if len(racers)==len(RACE_SLUGS):
+            raceheading,raceintro,requirements=RACE_COPY[lang]
+            origin=f'<p>{escape(requirements)} · <a href="{RACE_SOURCE}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: ViktorKav</a></p>'
+            pages.append(write_topic(base,out,prefix,lang,RACE_ROUTE,raceheading,raceintro,raceintro,origin,racers,
+                [(COMPARISON,COMPARE[lang]),("models/",tx["label"])],models,genres,template,render,structured,versions))
         links=[(r,n+" · "+str(len(g))) for r,n,g in directory_links]+[(COMPARISON,COMPARE[lang])]
+        if len(racers)==len(RACE_SLUGS):
+            links.append((RACE_ROUTE,RACE_COPY[lang][0]))
         pages.append(write_topic(base,out,prefix,lang,"models/",tx["label"],tx["intro"],tx["intro"],"",[],links,
                                  models,genres,template,render,structured,versions))
     return pages
@@ -99,9 +110,10 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
         support=d[{frozenset({"pc"}):"devicePC",frozenset({"mobile"}):"deviceMobile",frozenset({"pc","mobile"}):"deviceBoth"}.get(frozenset(devices),"deviceUnknown")]
         typ=d.get("genre_"+e["genre"],genres[e["genre"]])
         img=f'<img src="{assets}previews/{slug}.webp" width="480" height="270" loading="lazy" alt="">' if e.get("preview_source") else ""
+        mobile = f'<a class="btn" href="{escape(e["mobile_url"])}" target="_blank" rel="noopener noreferrer">{escape(d["deviceMobile"])}</a>' if e.get("mobile_url") else ""
         cards.append(f'<article class="topic-card">{img}<div class="topic-copy"><h3><a href="{detail}" target="_blank" rel="noopener">{name}</a></h3><p>{escape(desc)}</p>'
                      f'<p class="topic-credit"><bdi>{escape(model)}</bdi> · {escape(typ)} · {escape(support)} · <bdi>{escape(e["creator"])}</bdi></p>'
-                     f'<div class="topic-links"><a class="btn primary" href="{escape(e["url"])}" target="_blank" rel="noopener noreferrer">{escape(d["play"])}</a>'
+                     f'<div class="topic-links"><a class="btn primary" href="{escape(e["url"])}" target="_blank" rel="noopener noreferrer">{escape(d["play"])}</a>{mobile}'
                      f'<a href="{escape(e["evidence_url"])}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}</a></div></div></article>')
         items.append({"@type":"ListItem","position":i,"name":e["title"],"url":base+prefix+f"games/{slug}/"})
     if not cards:

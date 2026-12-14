@@ -1,0 +1,23 @@
+{
+  "slug": "uno-serra-da-mata",
+  "title": "Uno com Escada · Serra da Mata",
+  "description": "Race a ladder-topped Fiat Uno through Serra da Mata. Supports keyboard and gamepad.",
+  "url": "https://viktorkav.com.br/apoio/uno-com-escada/fable/",
+  "creator": "Victor Cavalcante (ViktorKav)",
+  "creator_url": "https://viktorkav.com.br/apoio/uno-com-escada/",
+  "creator_github": "viktorkav",
+  "genre": "racing",
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "evidence_url": "https://viktorkav.com.br/apoio/uno-com-escada/",
+  "preview_source": "https://viktorkav.com.br/apoio/assets/uno-com-escada/fable-largada.webp",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "WebGPU",
+    "Circuit racing"
+  ],
+  "language_note": "Original menus are in Portuguese. A WebGPU-capable browser is required."
+}

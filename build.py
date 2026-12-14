@@ -10,16 +10,17 @@ from urllib.parse import urlsplit
 from model_topics import add_topics, model_route
 from localization import CONTROL, LOCALES, MESSAGES, TEXT, RIGHTS_TEXT, PICKER, apply_static, meta
 from game_translations import DESCRIPTIONS
+from racing_comparison import RACE_COPY, RACE_LABEL, ROUTE as RACE_ROUTE
 
 HERE = Path(__file__).resolve().parent
 BASE = "https://gameshelf.top/"
 REPOSITORY = "https://github.com/BiuBiuHu/game-shelf"
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
-OPTIONAL = {"creator_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent"}
+OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent"}
 
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
           "shooter": "Shooter", "puzzle": "Puzzle", "strategy": "Strategy", "simulation": "Simulation", "other": "Other"}
-MODELS = {"gpt-6-3-astra": "GPT-6.3 Astra", "claude-opus-5-5": "Claude Opus 5.5",
+MODELS = {"gpt-6-3-astra": "GPT-6.3 Astra", "gpt-6-2-astra": "GPT-6.2 Astra", "claude-opus-5-5": "Claude Opus 5.5",
           "gemini-4-neon": "Gemini 4 Neon", "gemini-4-carbon": "Gemini 4 Carbon", "gemini-4-hydrogen": "Gemini 4 Hydrogen", "kimi-k3-1-pro": "Kimi K3.1 Pro",
           "claude-fable-5-2": "Claude Fable 5.2", "claude-opus-4-8": "Claude Opus 4.8", "claude-opus-4-6": "Claude Opus 4.6"}
 ICONS = {"platformer": "✦", "exploration": "◇", "racing": "»", "shooter": "⌾", "puzzle": "▦", "strategy": "♟", "simulation": "◉", "other": "◆"}
@@ -40,7 +41,7 @@ def verify(entry, filename):
         raise ValueError("Missing required fields or unknown fields")
     if not isinstance(entry["slug"], str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", entry["slug"]) or entry["slug"] != filename or len(filename) > 60:
         raise ValueError("Slug must match JSON filename and contain lowercase letters, digits and single hyphens only")
-    for key in ("url", "creator_url", "guide_url", "evidence_url", "preview_source"):
+    for key in ("url", "creator_url", "guide_url", "evidence_url", "preview_source", "mobile_url"):
         if key in entry:
             verify_url(entry[key])
     for key, limit in {"title": 80, "description": 280, "creator": 80, "subtitle": 100, "language_note": 180, "coding_agent": 60}.items():
@@ -175,12 +176,16 @@ def detail(entry, assets="../../", lang="en"):
     ctrl = {"Keyboard": ("keyboard", "movement"), "Touch": ("touch", "touchControls")}
     instructions = ('<h2 data-i18n="how">How to play</h2><dl>' + "".join(f'<dt{translation(entry, ctrl[label][0]) if label in ctrl else ""}>{escape(control["labels"].get(label,label))}</dt><dd{translation(entry, ctrl[label][1]) if label in ctrl else ""}>{escape(control["notes"].get(note,note))}</dd>' for label,note in controls) + '</dl>') if controls else ""
     subtitle = f'<p>{escape(entry["subtitle"])}</p>' if "subtitle" in entry and entry["slug"] != "cloudtail" else ""
-    note = escape(MESSAGES[lang]["cloudNote"] if entry.get("language_note")=="In-game menus are in Simplified Chinese." else entry.get("language_note", ""))
+    if entry.get("mobile_url"):
+        touch = f'<a class="btn" href="{escape(entry["mobile_url"])}" target="_blank" rel="noopener noreferrer"><span data-i18n="deviceMobile">Mobile</span></a>'
+    else:
+        touch = ""
+    note = escape(MESSAGES[lang]["cloudNote"] if entry.get("language_note")=="In-game menus are in Simplified Chinese." else RACE_COPY[lang][2] if entry["slug"].startswith("uno-") else entry.get("language_note", ""))
     model_links = "".join(f'<a class="btn" href="../../{model_route(m)}"><bdi>{escape(MODELS[m])}</bdi></a>' for m in entry.get("models",[]))
     linked = f'<div class="detail-model-links">{model_links}</div>' if model_links else ""
     return (f'<article><div class="feature">{cover(entry, assets, eager=True)}<div class="copy"><p class="eyebrow"> <span data-i18n="pick">Game Shelf pick</span></p>'
             f'<h1 class="game-title" data-game-title{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h1>{subtitle}<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p>{facets(entry)}<div class="detail-device">{device_badge(entry)}</div>{tags(entry)}{linked}'
-            f'<div class="actions">{play(entry)}<button class="btn" type="button" data-share hidden> <span data-i18n="copy">Copy game link</span></button></div>'
+            f'<div class="actions">{play(entry)}{touch}<button class="btn" type="button" data-share hidden> <span data-i18n="copy">Copy game link</span></button></div>'
             f'<p role="status" class="status"></p><p class="note"><span data-i18n="opens">Opens the creator’s game.</span> <span{translation(entry, "cloudNote")}>{note}</span></p></div></div>'
             f'<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p>{github_credit(entry)}{agent_meta}{disclosure}{preview_credit}</section></article>')
 
@@ -243,7 +248,8 @@ def main():
             locations.append(loc)
         emit("",home, **meta(base,"",lang,home_heading,tx["intro"]), SCHEMA=listing, ROOT="./", ASSETS=preview_path,
              CARDS="".join(card(e,preview_path) for e in catalog), FILTERS=filters(catalog), TOTAL=str(len(catalog)),
-             CONTRIBUTE=contribution, REPOSITORY=REPOSITORY)
+             CONTRIBUTE=contribution, REPOSITORY=REPOSITORY,
+             RACES=escape(RACE_LABEL.get(lang,["AI racing comparison"])[0]), RACEURL=RACE_ROUTE)
         emit("rights/",rights_template, **meta(base,"rights/",lang,d["rightsLink"]+" | Game Shelf",RIGHTS_TEXT[lang]),
              ROOT="../", ASSETS="../"+preview_path, REPOSITORY=REPOSITORY, PICKER=PICKER, RIGHTS=escape(RIGHTS_TEXT[lang]))
         for raw in catalog:

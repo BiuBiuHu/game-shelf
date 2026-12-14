@@ -27,3 +27,9 @@ for row in ROWS.strip().splitlines():
     slug,*values=row.split("|")
     assert len(values)==len(LANGS),slug
     DESCRIPTIONS[slug]=dict(zip(LANGS,values))
+
+from racing_comparison import RACE_LABEL, SLUGS
+for lang, labels in RACE_LABEL.items():
+    descriptions=(labels[1]+" · "+labels[2], labels[3]+" · "+labels[2], labels[4], labels[5])
+    for slug, desc in zip(SLUGS,descriptions):
+        DESCRIPTIONS.setdefault(slug,{})[lang]=desc

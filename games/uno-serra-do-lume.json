@@ -1,0 +1,23 @@
+{
+  "slug": "uno-serra-do-lume",
+  "title": "Serra do Lume · Mille EP",
+  "description": "Start on the track in this 860 m circuit, with a handbrake and three camera views.",
+  "url": "https://viktorkav.com.br/apoio/uno-com-escada/astra/",
+  "creator": "Victor Cavalcante (ViktorKav)",
+  "creator_url": "https://viktorkav.com.br/apoio/uno-com-escada/",
+  "creator_github": "viktorkav",
+  "genre": "racing",
+  "models": [
+    "gpt-6-2-astra"
+  ],
+  "evidence_url": "https://viktorkav.com.br/apoio/uno-com-escada/",
+  "preview_source": "https://viktorkav.com.br/apoio/assets/uno-com-escada/astra-largada.webp",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "WebGPU",
+    "Circuit racing"
+  ],
+  "language_note": "Original menus are in Portuguese. A WebGPU-capable browser is required."
+}

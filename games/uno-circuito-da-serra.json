@@ -1,0 +1,23 @@
+{
+  "slug": "uno-circuito-da-serra",
+  "title": "Mille EP · Circuito da Serra",
+  "description": "Drive the same hatchback around Circuito da Serra with keyboard or gamepad.",
+  "url": "https://viktorkav.com.br/apoio/uno-com-escada/opus/",
+  "creator": "Victor Cavalcante (ViktorKav)",
+  "creator_url": "https://viktorkav.com.br/apoio/uno-com-escada/",
+  "creator_github": "viktorkav",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "evidence_url": "https://viktorkav.com.br/apoio/uno-com-escada/",
+  "preview_source": "https://viktorkav.com.br/apoio/assets/uno-com-escada/opus-largada.webp",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "WebGPU",
+    "Circuit racing"
+  ],
+  "language_note": "Original menus are in Portuguese. A WebGPU-capable browser is required."
+}

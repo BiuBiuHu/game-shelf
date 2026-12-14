@@ -1,0 +1,25 @@
+{
+  "slug": "uno-serra-do-sol",
+  "title": "Serra do Sol · Uno Mille EP",
+  "description": "Drive the 1.3 km Serra do Sol circuit, with a separate touch edition for phones.",
+  "url": "https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/",
+  "creator": "Victor Cavalcante (ViktorKav)",
+  "creator_url": "https://viktorkav.com.br/apoio/uno-com-escada/",
+  "creator_github": "viktorkav",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://viktorkav.com.br/apoio/uno-com-escada/",
+  "preview_source": "https://viktorkav.com.br/apoio/assets/uno-com-escada/astra63-painel.webp",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "WebGPU",
+    "Circuit racing"
+  ],
+  "language_note": "Original menus are in Portuguese. A WebGPU-capable browser is required.",
+  "mobile_url": "https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/mobile/?v=2"
+}

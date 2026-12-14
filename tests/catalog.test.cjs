@@ -137,3 +137,17 @@ test("every sitemap page serves a canonical URL and reciprocal alternates across
   assert.match(discover,/Gemini 4 Carbon/);
   assert.match(discover,/ゲーム/);
 });
+
+test("racing comparison includes four original variants and the distinct touch build", () => {
+  const urls = ["fable/","opus/","astra/","astra-6-3/"].map(path => "https://viktorkav.com.br/apoio/uno-com-escada/" + path);
+  for (const prefix of ["","zh/","pt/","ar/"]) {
+    const html = fs.readFileSync("_site/"+prefix+"ai-racing-game-comparison/index.html","utf8");
+    assert.equal((html.match(/class="topic-card"/g)||[]).length,4);
+    for (const url of urls) assert.ok(html.includes(`href="${url}" target="_blank"`),url);
+    assert.ok(html.includes('astra-6-3/mobile/?v=2" target="_blank"'));
+    assert.ok(html.includes("GPT-6.2 Astra"));
+  }
+  const detail = fs.readFileSync("_site/zh/games/uno-serra-do-sol/index.html","utf8");
+  assert.ok(detail.includes("astra-6-3/mobile/?v=2"));
+  assert.match(detail,/需要支持 WebGPU/);
+});
