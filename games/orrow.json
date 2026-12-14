@@ -1,0 +1,21 @@
+{
+  "slug": "orrow",
+  "title": "Orrow",
+  "description": "Explore an alien landscape on horseback under a dark sun.",
+  "url": "https://www.spawn.co/@j/orrow",
+  "creator": "Jacob (@j on Spawn)",
+  "creator_url": "https://www.spawn.co/@j",
+  "genre": "exploration",
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "evidence_url": "https://www.spawn.co/@j/orrow",
+  "tags": [
+    "Open world",
+    "Horseback",
+    "Multiplayer"
+  ],
+  "devices": [
+    "pc"
+  ]
+}

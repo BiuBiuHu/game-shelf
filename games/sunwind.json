@@ -1,0 +1,20 @@
+{
+  "slug": "sunwind",
+  "title": "Sunwind",
+  "description": "Cycle through Aurelia Valley at your own pace, with a cruise mode and multiple camera views.",
+  "url": "https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/",
+  "creator": "Token Gremlin",
+  "creator_url": "https://x.com/TokenGremlin",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://x.com/TokenGremlin/status/2131553197080576035",
+  "tags": [
+    "Cycling",
+    "3D"
+  ],
+  "devices": [
+    "pc"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "frog-ferry",
+  "title": "Frog Ferry",
+  "description": "Row around a pond and ferry frogs back to their matching lily pads.",
+  "url": "https://frogferry.chirostudio.xyz/",
+  "creator": "Chiro Visuals",
+  "creator_url": "https://x.com/chirovisuals",
+  "genre": "simulation",
+  "models": [
+    "gemini-4-neon"
+  ],
+  "evidence_url": "https://x.com/chirovisuals/status/2125938305430688004",
+  "tags": [
+    "Cozy",
+    "Boating",
+    "WebGPU"
+  ],
+  "devices": [
+    "pc"
+  ]
+}

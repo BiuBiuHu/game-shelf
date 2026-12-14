@@ -36,7 +36,18 @@ def meta(base, route, lang, title, description):
                 ALTERNATES=alternates(base,route), CANONICAL=escape(base+LOCALES[lang]+route),
                 AUTOMATIC="true" if lang=="en" and not route else "false")
 
+CONTACT_EMAIL = "biubiu_skyline@163.com"
+CONTACT = {
+    "en": "Contact", "zh-Hans": "联系我们", "zh-Hant": "聯絡我們",
+    "es": "Contacto", "pt": "Contato", "fr": "Contact", "de": "Kontakt",
+    "ja": "お問い合わせ", "ko": "문의", "ar": "تواصل معنا", "hi": "संपर्क",
+    "id": "Kontak", "ru": "Связаться с нами", "it": "Contatti", "tr": "İletişim",
+}
+
 def apply_static(html, lang):
+    contact = (f'<p class="site-contact">{escape(CONTACT[lang])}: '
+               f'<a href="mailto:{CONTACT_EMAIL}"><bdi>{CONTACT_EMAIL}</bdi></a></p>')
+    html=html.replace("<!-- site-contact -->", contact)
     d={**MESSAGES[lang],"models":TEXT[lang]["label"]}
     html=re.sub(r'(<([a-z0-9]+)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>)([^<]*)(</\2>)',
                 lambda m: m[1]+escape(d[m[3]])+m[5] if m[3] in d else m[0],html)

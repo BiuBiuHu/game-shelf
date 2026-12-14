@@ -1,0 +1,23 @@
+{
+  "slug": "storm-run",
+  "title": "Storm Run",
+  "description": "Steer a wooden fishing boat past a lighthouse and into harbour during a night storm.",
+  "url": "https://starknightt.github.io/storm-run/",
+  "creator": "Prasenjit",
+  "creator_url": "https://github.com/StarKnightt/storm-run",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/StarKnightt/storm-run",
+  "tags": [
+    "Boating",
+    "WebGL",
+    "Keyboard"
+  ],
+  "devices": [
+    "pc"
+  ],
+  "creator_github": "StarKnightt",
+  "coding_agent": "Codex"
+}
