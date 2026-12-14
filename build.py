@@ -57,32 +57,37 @@ def cover(entry, root):
         return f'<img width="640" height="390" src="{root}cover.svg" alt="" decoding="async">'
     return '<div class="game-art" aria-hidden="true">◆</div>'
 
+def translation(entry, key):
+    return f' data-i18n="{key}"' if entry["slug"] == "cloudtail" else ""
+
 def tags(entry):
-    return '<div class="tags">' + "".join(f'<span class="tag">{escape(t)}</span>' for t in entry["tags"]) + '</div>'
+    keys = {"Platformer": "platformer", "Pixel art": "pixel", "Keyboard & touch": "keyboardTouch"}
+    return '<div class="tags">' + "".join(f'<span class="tag"{translation(entry, keys[t]) if t in keys else ""}>{escape(t)}</span>' for t in entry["tags"]) + '</div>'
 
 def play(entry):
-    return f'<a class="btn primary" href="{escape(entry["url"])}" rel="external noreferrer">Play on original site</a>'
+    return f'<a class="btn primary" href="{escape(entry["url"])}" rel="external noreferrer"> <span data-i18n="play">Play on original site</span></a>'
 
 def card(entry):
     path = f'games/{entry["slug"]}/'
-    return (f'<article class="feature">{cover(entry, "")}<div class="copy"><h3><a href="{path}">{escape(entry["title"])}</a></h3>'
-            f'<p>{escape(entry["description"])}</p>{tags(entry)}<div class="actions">{play(entry)}'
-            f'<a class="btn" href="{path}">Controls &amp; details</a></div></div></article>')
+    return (f'<article class="feature">{cover(entry, "")}<div class="copy"><h3><a href="{path}"{translation(entry, "cloudTitle")}>{escape(entry["title"])}</a></h3>'
+            f'<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p>{tags(entry)}<div class="actions">{play(entry)}'
+            f'<a class="btn" href="{path}"> <span data-i18n="details">Controls &amp; details</span></a></div></div></article>')
 
 def detail(entry):
     creator = escape(entry["creator"])
     if "creator_url" in entry:
         creator = f'<a href="{escape(entry["creator_url"])}" rel="external noreferrer">{creator}</a>'
-    guide = f' See the <a href="{escape(entry["guide_url"])}" rel="external noreferrer">creator’s guide</a>.' if "guide_url" in entry else ""
+    guide = f' · <a href="{escape(entry["guide_url"])}" rel="external noreferrer"> <span data-i18n="guide">Creator’s guide</span></a>.' if "guide_url" in entry else ""
     controls = entry.get("controls", [])
-    instructions = ('<h2>How to play</h2><dl>' + "".join(f'<dt>{escape(label)}</dt><dd>{escape(note)}</dd>' for label,note in controls) + '</dl>') if controls else ""
-    subtitle = f'<p>{escape(entry["subtitle"])}</p>' if "subtitle" in entry else ""
+    ctrl = {"Keyboard": ("keyboard", "movement"), "Touch": ("touch", "touchControls")}
+    instructions = ('<h2 data-i18n="how">How to play</h2><dl>' + "".join(f'<dt{translation(entry, ctrl[label][0]) if label in ctrl else ""}>{escape(label)}</dt><dd{translation(entry, ctrl[label][1]) if label in ctrl else ""}>{escape(note)}</dd>' for label,note in controls) + '</dl>') if controls else ""
+    subtitle = f'<p>{escape(entry["subtitle"])}</p>' if "subtitle" in entry and entry["slug"] != "cloudtail" else ""
     note = escape(entry.get("language_note", ""))
-    return (f'<article><div class="feature">{cover(entry, "../../")}<div class="copy"><p class="eyebrow">Game Shelf pick</p>'
-            f'<h1 class="game-title">{escape(entry["title"])}</h1>{subtitle}<p>{escape(entry["description"])}</p>{tags(entry)}'
-            f'<div class="actions">{play(entry)}<button class="btn" type="button" data-share hidden>Copy game link</button></div>'
-            f'<p role="status" class="status"></p><p class="note">Opens the creator’s game. {note}</p></div></div>'
-            f'<section class="info">{instructions}<p>Created by {creator}.{guide}</p></section></article>')
+    return (f'<article><div class="feature">{cover(entry, "../../")}<div class="copy"><p class="eyebrow"> <span data-i18n="pick">Game Shelf pick</span></p>'
+            f'<h1 class="game-title" data-game-title{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h1>{subtitle}<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p>{tags(entry)}'
+            f'<div class="actions">{play(entry)}<button class="btn" type="button" data-share hidden> <span data-i18n="copy">Copy game link</span></button></div>'
+            f'<p role="status" class="status"></p><p class="note"><span data-i18n="opens">Opens the creator’s game.</span> <span{translation(entry, "cloudNote")}>{note}</span></p></div></div>'
+            f'<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p></section></article>')
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -111,7 +116,7 @@ def main():
     for asset in (HERE/"assets").iterdir():
         shutil.copyfile(asset,out/asset.name)
     contribution = REPOSITORY + "/blob/main/CONTRIBUTING.md"
-    (out/"index.html").write_text(render(home, ROOT="./", CANONICAL=escape(base), CARDS="".join(map(card,catalog)), CONTRIBUTE=contribution))
+    (out/"index.html").write_text(render(home, ROOT="./", CANONICAL=escape(base), CARDS="".join(map(card,catalog)), CONTRIBUTE=contribution, REPOSITORY=REPOSITORY))
     locations = [base]
     for entry in catalog:
         route = f'games/{entry["slug"]}/'

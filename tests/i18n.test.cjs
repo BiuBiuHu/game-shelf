@@ -1,0 +1,65 @@
+const { test } = require("node:test");
+const assert = require("node:assert/strict");
+const vm = require("node:vm");
+const fs = require("node:fs");
+const source = fs.readFileSync("assets/i18n.js", "utf8");
+
+function start(languages, store = new Map(), options = {}) {
+  const listeners = {};
+  const events = {};
+  const makeNode = () => ({ dataset: {}, children: [], append(item) { this.children.push(item); },
+    addEventListener(name, handler) { this[name] = handler; }, setAttribute(name, value) { this[name] = value; }
+  });
+  const control = makeNode(), picker = makeNode(), root = {};
+  const label = { dataset: { i18n: "browse" } }, game = { dataset: { i18n: "cloudTitle" } };
+  const status = makeNode(), share = makeNode();
+  const document = { documentElement: root, createElement: makeNode,
+    querySelector: (selector) => ({ "[data-language-select]": picker, "[data-language-control]": control,
+      "[data-game-title]": game, "[role=status]": status, "[data-share]": share,
+      'link[rel="canonical"]': { href: "https://example.test/games/cloudtail/" } }[selector]),
+    querySelectorAll: (selector) => selector === "[data-i18n]" ? [label, game] : []
+  };
+  const navigator = { languages, language: languages[0],
+    clipboard: { async writeText(url) { events.clipboard = url; } }
+  };
+  const localStorage = {
+    getItem(k) { if(options.noStorage) throw new Error("blocked"); return store.get(k) ?? null; },
+    setItem(k,v) { if(options.noStorage) throw new Error("blocked"); store.set(k,v); },
+    removeItem(k) { store.delete(k); }
+  };
+  vm.runInNewContext(source, { document, navigator, localStorage, window: { addEventListener: (key, h) => { listeners[key] = h; } } });
+  return { root, picker, game, label, status, share, events, document, navigator, listeners,
+    choose(value) { picker.value = value; picker.change(); } };
+}
+test("uses the first supported device language with region and script handling", () => {
+  for (const [given, want] of [[["nl-NL","es-MX"],"es"],[["zh-CN"],"zh-Hans"],[["zh-HK"],"zh-Hant"],
+    [["zh-Hans-TW"],"zh-Hans"],[["zh-Hant-CN"],"zh-Hant"],[["pt-BR"],"pt"],[["ja-JP"],"ja"],
+    [["ar-SA"],"ar"],[["en-US","ja"],"en"],[["unknown"],"en"],[["constructor"],"en"]]) {
+    const {root,picker} = start(given);
+    assert.equal(root.lang,want);
+    assert.equal(root.dir,want==="ar"?"rtl":"ltr");
+    assert.equal(picker.children.length,15);
+  }
+});
+test("manual preference survives another page load, and Auto resumes detection", () => {
+  const store = new Map();
+  const first = start(["es-MX"], store);
+  first.choose("zh-Hans");
+  assert.equal(first.game.textContent,"云尾快递");
+  const next = start(["fr-CA"], store);
+  assert.equal(next.root.lang,"zh-Hans");
+  next.choose("auto");
+  assert.equal(next.root.lang,"fr");
+  next.navigator.languages = ["ar"];
+  next.listeners.languagechange();
+  assert.equal(next.root.dir,"rtl");
+  assert.equal(start(["ja"], store).root.lang,"ja");
+});
+test("unavailable storage does not disable picker or localized clipboard feedback", async () => {
+  const view = start(["en-US"],new Map(),{noStorage:true});
+  view.choose("zh-Hant");
+  assert.equal(view.label.textContent,"瀏覽遊戲");
+  await view.share.click();
+  assert.equal(view.events.clipboard,"https://example.test/games/cloudtail/");
+  assert.equal(view.status.textContent,"已複製遊戲連結。");
+});
