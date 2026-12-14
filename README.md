@@ -3,7 +3,8 @@
 
   <h1>Game Shelf</h1>
   <p><strong>Collect and share the joy people create.</strong></p>
-  <p>A community-curated arcade for browser games made with AI.</p>
+  <p>Game Shelf is a community-curated directory. We did not make the games listed here.<br>We credit the people who made them and link to their original releases.</p>
+  <p>游戏由各自的创作者制作。Game Shelf 只做收录和展示，注明作者与出处，并链接到原版。</p>
   <p>
     <a href="https://gameshelf.top/"><strong>▶ Browse &amp; play</strong></a> ·
     <a href="https://github.com/BiuBiuHu/game-shelf/issues/new?template=submit-game.yml">Submit a game</a> ·
