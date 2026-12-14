@@ -1,0 +1,31 @@
+{
+  "slug": "prism-keep",
+  "title": "Prism Keep",
+  "description": "Choose a construct and advance with two AI allies through a three-lane porcelain battlefield.",
+  "url": "https://ybwsgp3mj42bu.ok.kimi.link/",
+  "creator": "Moonshot AI",
+  "genre": "strategy",
+  "models": [
+    "kimi-k3-1-pro"
+  ],
+  "evidence_url": "https://www.kimi.ai/showcases/3dmake/make3d-prism-keep",
+  "creator_url": "https://www.kimi.ai/showcases/3dmake/make3d-prism-keep",
+  "preview_source": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/5ac1e488319f4c8a1166dd26b409a961.webp",
+  "tags": [
+    "Lane strategy",
+    "3D"
+  ],
+  "devices": [
+    "pc"
+  ],
+  "controls": [
+    [
+      "Move",
+      "Click to move."
+    ],
+    [
+      "Abilities",
+      "Use Q, W, E and R."
+    ]
+  ]
+}

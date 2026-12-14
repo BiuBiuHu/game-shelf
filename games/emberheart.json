@@ -1,0 +1,36 @@
+{
+  "slug": "emberheart",
+  "title": "Emberheart",
+  "description": "Build a valley town by day, then defend your towers and dash through the night as the Lantern Warden.",
+  "url": "https://adam.holter.com/tests/runs/2026-11-18-gemini-4-neon-e211e44b-dfc1-4a8d-8725-b06d1d474d8a/three-genre-browser-game/index.html",
+  "creator": "Adam Holter",
+  "genre": "strategy",
+  "models": [
+    "gemini-4-neon"
+  ],
+  "evidence_url": "https://adam.holter.com/tests/three-genre-browser-game/",
+  "creator_url": "https://adam.holter.com/tests/three-genre-browser-game/",
+  "preview_source": "https://adam.holter.com/tests/runs/2026-11-18-gemini-4-neon-e211e44b-dfc1-4a8d-8725-b06d1d474d8a/three-genre-browser-game/gameplay.png",
+  "tags": [
+    "Tower defense",
+    "Town builder"
+  ],
+  "devices": [
+    "pc"
+  ],
+  "controls": [
+    [
+      "Move",
+      "WASD or arrow keys."
+    ],
+    [
+      "Build",
+      "Keys 1–8, then click to place."
+    ],
+    [
+      "Dash",
+      "Space."
+    ]
+  ],
+  "coding_agent": "Antigravity CLI"
+}

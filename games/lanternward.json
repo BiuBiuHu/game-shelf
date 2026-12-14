@@ -1,0 +1,36 @@
+{
+  "slug": "lanternward",
+  "title": "Lanternward",
+  "description": "Raise a town at dawn and fortify its roads against 12 waves of enemies after dark.",
+  "url": "https://adam.holter.com/tests/runs/2026-11-10-gemini-4-carbon-high-0a042104-3341-4756-993d-85e0a2174ad8/three-genre-browser-game/index.html",
+  "creator": "Adam Holter",
+  "genre": "strategy",
+  "models": [
+    "gemini-4-carbon"
+  ],
+  "evidence_url": "https://adam.holter.com/tests/three-genre-browser-game/",
+  "creator_url": "https://adam.holter.com/tests/three-genre-browser-game/",
+  "preview_source": "https://adam.holter.com/tests/runs/2026-11-10-gemini-4-carbon-high-0a042104-3341-4756-993d-85e0a2174ad8/three-genre-browser-game/result.png",
+  "tags": [
+    "Tower defense",
+    "Town builder"
+  ],
+  "devices": [
+    "pc"
+  ],
+  "controls": [
+    [
+      "Move",
+      "WASD or arrow keys."
+    ],
+    [
+      "Build",
+      "Select a building and click lit ground."
+    ],
+    [
+      "Dash",
+      "Space."
+    ]
+  ],
+  "coding_agent": "Antigravity"
+}

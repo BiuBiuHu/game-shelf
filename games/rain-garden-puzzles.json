@@ -1,0 +1,21 @@
+{
+  "slug": "rain-garden-puzzles",
+  "title": "Rain Garden Puzzles",
+  "description": "Open gates to carry the right amount of water to the flowerbeds across six gardens.",
+  "url": "https://vw7ihqekplugk.ok.kimi.link/",
+  "creator": "Moonshot AI",
+  "genre": "puzzle",
+  "models": [
+    "kimi-k3-1-pro"
+  ],
+  "evidence_url": "https://www.kimi.ai/showcases/3dmake/make3d-rain-garden-puzzles",
+  "creator_url": "https://www.kimi.ai/showcases/3dmake/make3d-rain-garden-puzzles",
+  "preview_source": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/c3cc7b1b22308b47884420db45496dc6.webp",
+  "tags": [
+    "Water routing",
+    "3D"
+  ],
+  "devices": [
+    "pc"
+  ]
+}

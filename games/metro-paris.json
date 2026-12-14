@@ -1,0 +1,22 @@
+{
+  "slug": "metro-paris",
+  "title": "Métro Paris",
+  "description": "Drive a train or ride as a passenger on a simulation of the 16 Paris Métro lines, with a live transit map.",
+  "url": "https://metro-paris-simulator.openai.chatgpt.site/",
+  "creator": "Thomas Ricouard · OpenAI",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://developers.openai.com/showcase/metro-paris",
+  "creator_url": "https://developers.openai.com/showcase/metro-paris",
+  "preview_source": "https://cdn.openai.com/devhub/showcase/metro-paris/finished-a70d19406b38.webp",
+  "tags": [
+    "Train simulator",
+    "3D"
+  ],
+  "devices": [
+    "pc"
+  ],
+  "coding_agent": "Codex"
+}

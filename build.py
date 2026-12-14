@@ -15,10 +15,11 @@ REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
 OPTIONAL = {"creator_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent"}
 
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
-          "shooter": "Shooter", "puzzle": "Puzzle", "other": "Other"}
+          "shooter": "Shooter", "puzzle": "Puzzle", "strategy": "Strategy", "simulation": "Simulation", "other": "Other"}
 MODELS = {"gpt-6-3-astra": "GPT-6.3 Astra", "claude-opus-5-5": "Claude Opus 5.5",
+          "gemini-4-neon": "Gemini 4 Neon", "gemini-4-carbon": "Gemini 4 Carbon", "kimi-k3-1-pro": "Kimi K3.1 Pro",
           "claude-fable-5-2": "Claude Fable 5.2", "claude-opus-4-8": "Claude Opus 4.8", "claude-opus-4-6": "Claude Opus 4.6"}
-ICONS = {"platformer": "✦", "exploration": "◇", "racing": "»", "shooter": "⌾", "puzzle": "▦", "other": "◆"}
+ICONS = {"platformer": "✦", "exploration": "◇", "racing": "»", "shooter": "⌾", "puzzle": "▦", "strategy": "♟", "simulation": "◉", "other": "◆"}
 
 def verify_url(value):
     if not isinstance(value, str) or len(value) > 1200 or re.search(r"[\s\\\x00-\x1f\x7f]", value):

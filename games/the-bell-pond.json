@@ -1,0 +1,29 @@
+{
+  "slug": "the-bell-pond",
+  "title": "The Bell Pond · Solstice",
+  "description": "Turn the mirrors in a sunlit pond so the light reaches every lotus.",
+  "url": "https://sun-garden-solstice-remix.openai.chatgpt.site/",
+  "creator": "Thomas Guilcher-Trouche · OpenAI",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://developers.openai.com/showcase/the-bell-pond",
+  "creator_url": "https://developers.openai.com/showcase/the-bell-pond",
+  "preview_source": "https://developers.openai.com/showcase/the-bell-pond/cover.webp",
+  "tags": [
+    "Light puzzles",
+    "3D"
+  ],
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "controls": [
+    [
+      "Mirror",
+      "Drag with the mouse or a finger to redirect the light."
+    ]
+  ],
+  "coding_agent": "Codex"
+}
