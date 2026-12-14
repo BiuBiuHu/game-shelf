@@ -1,0 +1,17 @@
+{
+  "slug": "breakwater",
+  "title": "BREAKWATER",
+  "description": "A first-person action game set on a stormbound relay station, with four operations.",
+  "url": "https://rezait00.github.io/breakwater/",
+  "creator": "RezAIT00",
+  "creator_url": "https://github.com/RezAIT00/breakwater",
+  "genre": "shooter",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://x.com/RezAIT00/status/2131537596882825381",
+  "tags": [
+    "3D",
+    "Survival"
+  ]
+}

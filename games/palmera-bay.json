@@ -1,0 +1,17 @@
+{
+  "slug": "palmera-bay",
+  "title": "Palmera Bay",
+  "description": "Cruise and drift around the streets of a sunny coastal city.",
+  "url": "https://cahlik.net/palmera-bay/",
+  "creator": "vcahlik",
+  "creator_url": "https://github.com/vcahlik/palmera-bay",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "evidence_url": "https://github.com/vcahlik/palmera-bay",
+  "tags": [
+    "3D",
+    "Free roam"
+  ]
+}

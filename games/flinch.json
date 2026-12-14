@@ -1,0 +1,17 @@
+{
+  "slug": "flinch",
+  "title": "FLINCH · Rift Racer",
+  "description": "Fly through gates across six worlds in a 3D time-trial racer.",
+  "url": "https://bigal1486.github.io/flinch/",
+  "creator": "BigAL1486",
+  "creator_url": "https://github.com/BigAL1486/flinch",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://x.com/BigAL1486/status/2131614016518639811",
+  "tags": [
+    "3D",
+    "Flight"
+  ]
+}

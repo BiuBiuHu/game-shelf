@@ -14,7 +14,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 build.py
-      - run: node --test tests/i18n.test.cjs
+      - run: node --test tests/*.test.cjs
       - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:

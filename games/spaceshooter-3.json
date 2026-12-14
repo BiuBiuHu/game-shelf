@@ -1,0 +1,17 @@
+{
+  "slug": "spaceshooter-3",
+  "title": "Spaceshooter 3",
+  "description": "Survive escalating waves in an endless space shooter and combine upgrades on each run.",
+  "url": "https://casmo.itch.io/spaceshooter-3",
+  "creator": "Casmo",
+  "creator_url": "https://github.com/casmo/spaceshooter-3",
+  "genre": "shooter",
+  "models": [
+    "claude-opus-4-8"
+  ],
+  "evidence_url": "https://casmo.itch.io/spaceshooter-3/devlog/1572443/spaceshooter-3-a-dev-log-v10",
+  "tags": [
+    "2D",
+    "Roguelike"
+  ]
+}

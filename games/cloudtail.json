@@ -6,11 +6,22 @@
   "url": "https://yxl-lab.github.io/Cloudtail/",
   "creator": "yxl-lab",
   "creator_url": "https://github.com/yxl-lab/Cloudtail",
-  "tags": ["Platformer", "Pixel art", "Keyboard & touch"],
+  "tags": [
+    "Platformer",
+    "Pixel art",
+    "Keyboard & touch"
+  ],
   "language_note": "In-game menus are in Simplified Chinese.",
   "controls": [
-    ["Keyboard", "Move with the left/right arrows or A/D. Jump with Space, W, or the up arrow."],
-    ["Touch", "Use the on-screen direction and jump buttons."]
+    [
+      "Keyboard",
+      "Move with the left/right arrows or A/D. Jump with Space, W, or the up arrow."
+    ],
+    [
+      "Touch",
+      "Use the on-screen direction and jump buttons."
+    ]
   ],
-  "guide_url": "https://yxl-lab.github.io/Cloudtail/site/en/"
+  "guide_url": "https://yxl-lab.github.io/Cloudtail/site/en/",
+  "genre": "platformer"
 }

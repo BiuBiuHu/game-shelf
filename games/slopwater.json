@@ -1,0 +1,17 @@
+{
+  "slug": "slopwater",
+  "title": "Slopwater",
+  "description": "Pilot a small submarine through a glowing underwater world.",
+  "url": "https://games.tslop.org/slopwater/",
+  "creator": "Theo",
+  "creator_url": "https://x.com/theo",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://x.com/theo/status/2131472985521607127",
+  "tags": [
+    "3D",
+    "Underwater"
+  ]
+}

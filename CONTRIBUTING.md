@@ -7,3 +7,9 @@
 Submit links to playable games, not game ZIP files, scripts, or third-party assets. Links should work without an install, undisclosed account requirement or a paywall. Give accurate creator credit. Do not submit deceptive pages, unauthorized mirrors, or copied assets. Anyone may propose a link; maintainers decide what to list and can remove broken or disputed links.
 
 Submitting a link does not transfer ownership. Game code and assets are not copied to this repository.
+
+## Genre and model attribution
+
+- Set `genre` to one catalog type: `platformer`, `exploration`, `racing`, `shooter`, `puzzle`, or `other`.
+- Use `models` for the specific models used to create the game. Include an `evidence_url` to the creator’s README, development log, or original public post naming those models. Omit both when the model has not been disclosed. An editor or coding tool by itself is not a model.
+- The catalog links to your original playable page, including a standalone HTML page served on an HTTPS host. It does not mirror executables or game archives.

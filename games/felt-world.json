@@ -1,0 +1,17 @@
+{
+  "slug": "felt-world",
+  "title": "Felt World",
+  "description": "Explore knitted towns and diving spots as a driver, a felt bird, or a sea turtle.",
+  "url": "https://az9713.github.io/opus-5.5-open-world-game/feltworld/",
+  "creator": "az9713",
+  "creator_url": "https://github.com/az9713/opus-5.5-open-world-game",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "evidence_url": "https://github.com/az9713/opus-5.5-open-world-game#felt-world",
+  "tags": [
+    "3D",
+    "Single-file HTML"
+  ]
+}

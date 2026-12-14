@@ -1,0 +1,17 @@
+{
+  "slug": "tetris-agent-team",
+  "title": "Tetris · Agent Team",
+  "description": "A browser version of the falling-block puzzle, with a documented multi-agent build.",
+  "url": "https://caiguanhao.github.io/tetris/",
+  "creator": "caiguanhao",
+  "creator_url": "https://github.com/caiguanhao/tetris",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-4-6"
+  ],
+  "evidence_url": "https://github.com/caiguanhao/tetris",
+  "tags": [
+    "2D",
+    "Arcade"
+  ]
+}
