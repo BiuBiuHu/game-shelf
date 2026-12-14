@@ -576,6 +576,7 @@
   }
   const translated = document.querySelectorAll("[data-i18n]");
   const attributes = document.querySelectorAll("[data-i18n-aria]");
+  const languageDisplay = document.querySelector("[data-language-display]");
   const officialTitle = document.querySelector("[data-game-title]");
   const status = document.querySelector("[role=status]");
   let dictionary = messages.en;
@@ -589,6 +590,10 @@
     if (officialTitle) document.title = officialTitle.textContent + " | Game Shelf";
     else document.title = "Game Shelf | " + dictionary.eyebrow;
     picker.value = preference;
+    if (languageDisplay) {
+      languageDisplay.textContent = dictionary.native;
+      languageDisplay.title = dictionary.native;
+    }
     if (status?.dataset.result) status.textContent = dictionary[status.dataset.result];
   }
   picker.addEventListener("change", () => {

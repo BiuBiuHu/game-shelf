@@ -1,6 +1,7 @@
 """Validate catalog entries and generate GitHub Pages-ready static HTML."""
 import argparse
 from html import escape
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
@@ -97,6 +98,8 @@ def main():
     base = args.base_url.rstrip("/") + "/"
     verify_url(base)
     out = args.out
+    versions = {key: sha256((HERE/"assets"/name).read_bytes()).hexdigest()[:10]
+                for key,name in {"STYLEVER":"style.css", "SCRIPTVER":"i18n.js"}.items()}
     home, game = [(HERE/"templates"/f"{n}.html").read_text() for n in ("index", "game")]
     catalog, urls = [], set()
     for path in sorted((HERE/"games").glob("*.json")):
@@ -116,7 +119,7 @@ def main():
     for asset in (HERE/"assets").iterdir():
         shutil.copyfile(asset,out/asset.name)
     contribution = REPOSITORY + "/blob/main/CONTRIBUTING.md"
-    (out/"index.html").write_text(render(home, ROOT="./", CANONICAL=escape(base), CARDS="".join(map(card,catalog)), CONTRIBUTE=contribution, REPOSITORY=REPOSITORY))
+    (out/"index.html").write_text(render(home, ROOT="./", CANONICAL=escape(base), CARDS="".join(map(card,catalog)), CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, **versions))
     locations = [base]
     for entry in catalog:
         route = f'games/{entry["slug"]}/'
@@ -124,7 +127,7 @@ def main():
         directory = out/route
         directory.mkdir(parents=True, exist_ok=True)
         (directory/"index.html").write_text(render(game, ROOT="../../", CANONICAL=escape(location), TITLE=escape(entry["title"]),
-            DESCRIPTION=escape(entry["description"]), ARTICLE=detail(entry), CONTRIBUTE=contribution))
+            DESCRIPTION=escape(entry["description"]), ARTICLE=detail(entry), CONTRIBUTE=contribution, **versions))
         locations.append(location)
     (out/".nojekyll").touch()
     (out/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
