@@ -939,17 +939,33 @@
   const languageDisplay = document.querySelector("[data-language-display]");
   const officialTitle = document.querySelector("[data-game-title]");
   const status = document.querySelector("[role=status]");
+  const pageLocale = document.documentElement.dataset?.localized;
+  const variantLinks = document.querySelectorAll('link[rel="alternate"][hreflang]');
+  function visit(locale) {
+    if (!pageLocale || locale === pageLocale) return false;
+    const destination = Array.from(variantLinks).find(link => link.hreflang === locale);
+    if (!destination) return false;
+    const next = new URL(destination.href);
+    const current = new URL(window.location.href);
+    next.search = current.search;
+    next.hash = current.hash;
+    window.location.assign(next.href);
+    return true;
+  }
   let dictionary = messages.en;
   function apply() {
-    const locale = preference === "auto" ? deviceLocale() : preference;
+    const preferred = preference === "auto" ? deviceLocale() : preference;
+    const locale = pageLocale || preferred;
     dictionary = messages[locale];
     document.documentElement.lang = locale;
     document.documentElement.dir = locale === "ar" ? "rtl" : "ltr";
     for (const node of translated) node.textContent = dictionary[node.dataset.i18n] ?? messages.en[node.dataset.i18n] ?? node.textContent;
-    for (const node of attributes) node.setAttribute("aria-label", dictionary[node.dataset.i18nAria]);
-    if (officialTitle) document.title = officialTitle.textContent + " | Game Shelf";
-    else document.title = "Game Shelf | " + dictionary.eyebrow;
-    picker.value = preference;
+    for (const node of attributes) node.setAttribute("aria-label", (dictionary[node.dataset.i18nAria] ?? node.getAttribute("aria-label")));
+    if (!pageLocale) {
+      if (officialTitle) document.title = officialTitle.textContent + " | Game Shelf";
+      else document.title = "Game Shelf | " + dictionary.eyebrow;
+    }
+    picker.value = pageLocale && preferred !== pageLocale ? pageLocale : preference;
     if (languageDisplay) {
       languageDisplay.textContent = dictionary.native;
       languageDisplay.title = dictionary.native;
@@ -962,9 +978,9 @@
       if (preference === "auto") localStorage.removeItem(storageKey);
       else localStorage.setItem(storageKey, preference);
     } catch { /* Still switch for the current page. */ }
-    apply();
+    if (!visit(preference === "auto" ? deviceLocale() : preference)) apply();
   });
-  window.addEventListener("languagechange", () => { if (preference === "auto") apply(); });
+  window.addEventListener("languagechange", () => { if (preference === "auto" && !visit(deviceLocale())) apply(); });
   const share = document.querySelector("[data-share]");
   if (share && status && navigator.clipboard?.writeText) {
     share.hidden = false;
@@ -975,6 +991,10 @@
       } catch { status.dataset.result = "copyFail"; }
       status.textContent = dictionary[status.dataset.result];
     });
+  }
+  if (pageLocale && document.documentElement.dataset.autoLocale === "true") {
+    const selected = preference === "auto" ? deviceLocale() : preference;
+    if (visit(selected)) return;
   }
   apply();
   document.querySelector("[data-language-control]").hidden = false;

@@ -10,14 +10,14 @@ function start(languages, store = new Map(), options = {}) {
   const makeNode = () => ({ dataset: {}, children: [], append(item) { this.children.push(item); },
     addEventListener(name, handler) { this[name] = handler; }, setAttribute(name, value) { this[name] = value; }
   });
-  const control = makeNode(), picker = makeNode(), root = {};
+  const control = makeNode(), picker = makeNode(), root = {dataset: options.page || {}};
   const label = { dataset: { i18n: "browse" } }, game = { dataset: { i18n: "cloudTitle" } };
   const status = makeNode(), share = makeNode();
   const document = { documentElement: root, createElement: makeNode,
     querySelector: (selector) => ({ "[data-language-select]": picker, "[data-language-control]": control,
       "[data-game-title]": game, "[role=status]": status, "[data-share]": share,
       'link[rel="canonical"]': { href: "https://example.test/games/cloudtail/" } }[selector]),
-    querySelectorAll: (selector) => selector === "[data-i18n]" ? [label, game] : []
+    querySelectorAll: (selector) => selector === "[data-i18n]" ? [label, game] : selector.includes("alternate") ? (options.versions || []) : []
   };
   const navigator = { languages, language: languages[0],
     clipboard: { async writeText(url) { events.clipboard = url; } }
@@ -27,7 +27,7 @@ function start(languages, store = new Map(), options = {}) {
     setItem(k,v) { if(options.noStorage) throw new Error("blocked"); store.set(k,v); },
     removeItem(k) { store.delete(k); }
   };
-  vm.runInNewContext(source, { document, navigator, localStorage, window: { addEventListener: (key, h) => { listeners[key] = h; } } });
+  vm.runInNewContext(source, { document, navigator, localStorage, URL, window: { location: { href: options.url || "https://example.test/", assign(url) { events.navigation = url; } }, addEventListener: (key, h) => { listeners[key] = h; } } });
   return { root, picker, game, label, status, share, events, document, navigator, listeners,
     choose(value) { picker.value = value; picker.change(); } };
 }
@@ -62,4 +62,16 @@ test("unavailable storage does not disable picker or localized clipboard feedbac
   await view.share.click();
   assert.equal(view.events.clipboard,"https://example.test/games/cloudtail/");
   assert.equal(view.status.textContent,"已複製遊戲連結。");
+});
+
+test("static variants honor intentional deep links, auto-detect on home, and keep filters when switching", () => {
+  const versions = [{hreflang:"es", href:"https://example.test/es/"}, {hreflang:"ja",href:"https://example.test/ja/"}];
+  const v = start(["es-MX"],new Map(),{page:{localized:"en",autoLocale:"true"},versions,url:"https://example.test/?model=gemini-4-neon#games"});
+  assert.equal(v.events.navigation,"https://example.test/es/?model=gemini-4-neon#games");
+  const direct = start(["en-US"],new Map(),{page:{localized:"ar",autoLocale:"false"},versions,url:"https://example.test/ar/?genre=puzzle"});
+  assert.equal(direct.root.lang,"ar");
+  assert.equal(direct.root.dir,"rtl");
+  assert.equal(direct.events.navigation,undefined);
+  direct.choose("ja");
+  assert.equal(direct.events.navigation,"https://example.test/ja/?genre=puzzle");
 });

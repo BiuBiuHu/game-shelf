@@ -74,7 +74,8 @@ test("sitemap, robots and structured data use the production host", () => {
   const data = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
   const map = fs.readFileSync("_site/sitemap.xml", "utf8");
   const urls = Array.from(map.matchAll(/<loc>([^<]+)<\/loc>/g), m => m[1]);
-  assert.equal(urls.length, 4 + data.mainEntity.itemListElement.length);
+  assert.ok(urls.length >= 15 * (2 + data.mainEntity.itemListElement.length));
+  assert.equal(new Set(urls).size,urls.length);
   assert.ok(urls.every(url => url.startsWith(base)));
   for (const item of data.mainEntity.itemListElement) {
     assert.ok(urls.includes(item.url));
@@ -106,4 +107,33 @@ test("GPT-6.3 collection is crawlable in English and Simplified Chinese", () => 
       assert.ok(html.includes(`games/${game.slug}/`));
     }
   }
+});
+
+test("every sitemap page serves a canonical URL and reciprocal alternates across all 15 languages", () => {
+  const base = "https://gameshelf.top/";
+  const locations = Array.from(fs.readFileSync("_site/sitemap.xml","utf8").matchAll(/<loc>([^<]+)<\/loc>/g), m => m[1]);
+  const seen = new Set(locations);
+  for (const url of locations) {
+    const html = fs.readFileSync("_site/" + url.slice(base.length) + "index.html", "utf8");
+    assert.ok(html.includes(`rel="canonical" href="${url}"`), url);
+    const alt = Array.from(html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g), m => [m[1],m[2]]);
+    assert.equal(alt.length,16,url);
+    assert.ok(alt.every(([,href]) => seen.has(href)),url);
+    const lang = html.match(/<html lang="([^"]+)"/)[1];
+    const rtl = lang === "ar" ? "rtl" : "ltr";
+    assert.ok(html.includes(`dir="${rtl}"`));
+    assert.ok(alt.some(([k,href]) => k===lang&&href===url),"self alternate "+url);
+    assert.ok(!/\{\{[A-Z]+\}\}/.test(html),url);
+    const style = html.match(/href="([^"]*style\.css\?v=[^"]+)"/)[1];
+    const asset = new URL(style,url).pathname;
+    assert.ok(fs.existsSync("_site"+asset),"shared stylesheet "+url);
+  }
+  const game = fs.readFileSync("_site/ar/games/lanternward/index.html","utf8");
+  assert.match(game,/ابنِ بلدة/);
+  assert.match(game,/\.\.\/\.\.\/gemini-4-carbon-games\//);
+  const discover=fs.readFileSync("_site/ja/gemini-4-games/index.html","utf8");
+  assert.match(discover,/Gemini 4 Hydrogen/);
+  assert.match(discover,/Gemini 4 Neon/);
+  assert.match(discover,/Gemini 4 Carbon/);
+  assert.match(discover,/ゲーム/);
 });

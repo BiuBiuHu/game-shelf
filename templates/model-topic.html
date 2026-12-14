@@ -1,23 +1,16 @@
 <!doctype html>
-<html lang="{{LANG}}">
+<html lang="{{LANG}}" dir="{{DIR}}" data-localized="{{LANG}}" data-auto-locale="{{AUTOMATIC}}">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{TITLE}}</title><meta name="description" content="{{DESCRIPTION}}">
-<link rel="canonical" href="{{CANONICAL}}">
-<link rel="alternate" hreflang="en" href="{{EN}}"><link rel="alternate" hreflang="zh-Hans" href="{{ZH}}"><link rel="alternate" hreflang="x-default" href="{{EN}}">
+<link rel="canonical" href="{{CANONICAL}}">{{ALTERNATES}}
 <meta property="og:type" content="website"><meta property="og:title" content="{{TITLE}}"><meta property="og:description" content="{{DESCRIPTION}}"><meta property="og:url" content="{{CANONICAL}}">
-<link rel="stylesheet" href="{{ROOT}}style.css?v={{STYLEVER}}">{{SCHEMA}}
-</head>
-<body>
-<header><div class="wrap"><a class="brand" href="{{ROOT}}">◆ Game Shelf</a><nav class="header-nav" aria-label="{{NAVLABEL}}"><a href="{{ROOT}}#games">{{BROWSE}}</a><a href="{{ALT}}" lang="{{ALTLANG}}">{{LANGUAGE}}</a></nav></div></header>
-<main class="wrap model-topic">
-<article>
-<h1>{{HEADING}}</h1><p class="topic-intro">{{INTRO}}</p>
-<h2>{{PICKTITLE}}</h2><p>{{PICKS}}</p>
-<h2>{{LISTTITLE}}</h2><div class="topic-grid">{{CARDS}}</div>
-<h2>{{SOURCETITLE}}</h2><p>{{SOURCE}}</p>
-</article>
-</main>
-<footer><div class="wrap"><p>Game Shelf · {{FOOTER}}</p><a href="{{ROOT}}rights/">{{RIGHTS}}</a></div></footer>
-</body>
-</html>
+<link rel="stylesheet" href="{{ASSETS}}style.css?v={{STYLEVER}}"><script src="{{ASSETS}}i18n.js?v={{SCRIPTVER}}" defer></script>{{SCHEMA}}
+</head><body>
+<header><div class="wrap"><a class="brand" href="{{ROOT}}">◆ Game Shelf</a><nav class="header-nav" aria-label="Navigation" data-i18n-aria="nav"><a href="{{ROOT}}#games" data-i18n="browse">Browse games</a><a href="{{ROOT}}models/" data-i18n="models">AI models</a></nav>{{PICKER}}</div></header>
+<main class="wrap model-topic"><article>
+<h1>{{HEADING}}</h1><p class="topic-intro">{{INTRO}}</p>{{EXTRA}}
+<div class="topic-links model-index">{{TOPICLINKS}}</div><div class="topic-grid">{{CARDS}}</div>
+</article></main>
+<footer><div class="wrap"><p>Game Shelf · <span data-i18n="rights">Game rights stay with their creators.</span></p><a href="{{ROOT}}rights/" data-i18n="rightsLink">Rights &amp; removal</a></div></footer>
+</body></html>

@@ -1,71 +1,119 @@
-"""Hand-written bilingual landing page for the GPT-6.3 Astra game collection."""
+"""Editorial collection hub and discoverable exact-model pages."""
 from html import escape
+from localization import LOCALES, MESSAGES, TEXT, PICKER, apply_static, meta
+from game_translations import DESCRIPTIONS
+from gpt_topic_copy import COPY as GPT_COPY
 
-MODEL = "gpt-6-3-astra"
-ROUTES = {"en": "gpt-6-3-astra-games/", "zh-Hans": "zh/gpt-6-3-astra-games/"}
-COPY = {
-    "en": dict(TITLE="GPT-6.3 Astra Games You Can Play Online | Game Shelf",
-               DESCRIPTION="Play browser games made with GPT-6.3 Astra, including Métro Paris, The Bell Pond and FLINCH. See device support and original model credits.",
-               HEADING="GPT-6.3 Astra games you can play in your browser",
-               INTRO="Explore official OpenAI demos and independent games credited to GPT-6.3 Astra. Each entry links to the original playable release and a source naming the model. No game files are hosted here.",
-               PICKTITLE="What should I try first?",
-               PICKS="On a phone, try The Bell Pond and drag mirrors to light the lotuses. For a quick 3D time trial, fly through the gates in FLINCH. On a computer, try Métro Paris for a train simulator, or explore the underwater world in Slopwater.",
-               LISTTITLE="Playable games", SOURCETITLE="How we verify the model",
-               SOURCE="We use the creator’s disclosure or the official showcase, not the coding tool as a proxy. A model credit does not mean a game was made in one prompt or without human edits. Device labels describe supported controls, not performance guarantees.",
-               FOOTER="Game rights stay with their creators and rights holders.", RIGHTS="Rights & removal",
-               NAVLABEL="Topic navigation", BROWSE="Browse all games", LANGUAGE="简体中文", ALTLANG="zh-Hans",
-               PLAY="Play original", DETAILS="Game details", EVIDENCE="Model source", MOBILE="PC + mobile", PC="PC"),
-    "zh-Hans": dict(TITLE="GPT-6.3 Astra 做的游戏：在线试玩合集 | Game Shelf",
-                    DESCRIPTION="在线试玩 GPT-6.3 Astra 制作的浏览器游戏：巴黎地铁模拟、荷塘镜面解谜、3D 飞行竞速等。附作者、支持设备与模型出处。",
-                    HEADING="GPT-6.3 Astra 做的游戏，打开浏览器就能玩",
-                    INTRO="这里收录 OpenAI 官方示例和独立创作者公开发布的作品。每款都提供原版试玩入口，并附上注明模型的出处。Game Shelf 不托管游戏本体。",
-                    PICKTITLE="哪款值得先试？",
-                    PICKS="手机上先试《The Bell Pond》，用手指转动镜子，把光送到荷花上。想玩飞行竞速就选《FLINCH》，飞过六个世界里的计时门。用电脑可以试《Métro Paris》开巴黎地铁，或者在《Slopwater》里驾驶小潜艇。",
-                    LISTTITLE="在线试玩列表", SOURCETITLE="模型归属怎么核实？",
-                    SOURCE="我们以创作者公开说明或官方展示页为准，不把 Codex 等编程工具当成模型。标注模型不代表作品只用了一次提示词，也不代表没有人工修改。设备标识反映已知操作方式，不保证所有机型的性能。",
-                    FOOTER="游戏版权归创作者及相关权利人所有。", RIGHTS="版权与下架",
-                    NAVLABEL="专题导航", BROWSE="浏览全部游戏", LANGUAGE="English", ALTLANG="en",
-                    PLAY="打开原版", DETAILS="游戏详情", EVIDENCE="模型出处", MOBILE="电脑 + 手机", PC="电脑"),
+FAMILIES = {
+    "gemini-4-games/": ("Google Gemini 4", ("gemini-4-neon","gemini-4-carbon","gemini-4-hydrogen"), "https://deepmind.google/models/gemini/"),
+    "claude-games/": ("Claude", ("claude-opus-5-5","claude-fable-5-2","claude-opus-4-8","claude-opus-4-6"), None),
 }
-ZH = {
-    "breakwater": "在暴风雨中的中继站执行四项任务，第一人称动作玩法。",
-    "flinch": "驾驶飞行器穿过六个世界的计时门，挑战自己的纪录。",
-    "metro-paris": "驾驶列车或当乘客，探索巴黎地铁的 16 条线路，查看实时交通地图。",
-    "slopwater": "驾驶小潜艇，探索发光的水下世界。",
-    "the-bell-pond": "旋转荷塘里的镜子，让阳光照到每一朵荷花。",
+COMPARISON = "ai-tower-defense-comparison/"
+COMPARED = ("emberwatch","emberheart","emberhold","lanternward")
+COMPARE = {
+ "en":"Same brief, different games: GPT‑6.3 Astra vs Gemini 4",
+ "zh-Hans":"同一提示词，不同游戏：GPT‑6.3 Astra 对比 Gemini 4",
+ "zh-Hant":"同一提示詞，不同遊戲：GPT‑6.3 Astra 與 Gemini 4",
+ "es":"Un mismo encargo: GPT‑6.3 Astra frente a Gemini 4",
+ "pt":"Mesmo desafio: GPT‑6.3 Astra e Gemini 4",
+ "fr":"Même défi : GPT‑6.3 Astra et Gemini 4",
+ "de":"Gleiche Aufgabe: GPT‑6.3 Astra und Gemini 4",
+ "ja":"同じ課題で比較：GPT‑6.3 Astra と Gemini 4",
+ "ko":"같은 과제 비교: GPT‑6.3 Astra와 Gemini 4",
+ "ar":"مهمة واحدة: مقارنة GPT‑6.3 Astra وGemini 4",
+ "hi":"एक ही चुनौती: GPT‑6.3 Astra और Gemini 4 की तुलना",
+ "id":"Brief yang sama: GPT‑6.3 Astra vs Gemini 4",
+ "ru":"Одно задание: сравнение GPT‑6.3 Astra и Gemini 4",
+ "it":"Stesso compito: GPT‑6.3 Astra e Gemini 4",
+ "tr":"Aynı görev: GPT‑6.3 Astra ve Gemini 4",
+}
+COMPARISON_NOTES = {
+ "en":"Adam Holter asked each model for a town builder, tower defense game and survivor-style action game in one browser project. Try the four original builds. The tools and reasoning settings differ; this is a design comparison, not a controlled ranking.",
+ "zh-Hans":"Adam Holter 用同一个游戏题目测试模型：把城镇建造、塔防和幸存者式动作合成一个浏览器游戏。下面四款都能试玩。工具和推理设置不同，适合对比玩法，不是公平跑分。",
+ "zh-Hant":"Adam Holter 用同一道題測試模型：把城鎮建造、塔防和倖存者式動作合在一款瀏覽器遊戲。四款都可試玩；工具與推理設定不同，不代表公平排名。",
+ "es":"Adam Holter pidió un juego de construcción, defensa de torres y supervivencia en el navegador. Prueba cuatro resultados; las herramientas y configuraciones difieren.",
+ "pt":"Adam Holter pediu um jogo de construção, defesa de torres e sobrevivência para navegador. Experimente quatro versões; as ferramentas e configurações variam.",
+ "fr":"Adam Holter a demandé un jeu de construction, de défense et de survie dans le navigateur. Essayez les quatre versions ; les outils et réglages diffèrent.",
+ "de":"Adam Holter bat um Aufbau, Tower Defense und Survival in einem Browserspiel. Probiere vier Ergebnisse aus; Werkzeuge und Einstellungen unterscheiden sich.",
+ "ja":"Adam Holter が同じ課題で街づくり・タワーディフェンス・サバイバルを依頼した4作品。ツールや設定は同一ではありません。",
+ "ko":"Adam Holter가 같은 건설·타워 디펜스·생존 과제로 만든 네 작품입니다. 도구와 설정은 달랐습니다.",
+ "ar":"طلب آدم هولتر لعبة تجمع بناء المدن والدفاع عن الأبراج والبقاء. جرّب أربع نسخ؛ الأدوات والإعدادات مختلفة.",
+ "hi":"ऐडम हॉल्टर ने नगर-निर्माण, टावर रक्षा और सर्वाइवल वाला एक ब्राउज़र गेम माँगा। चार संस्करण आज़माएँ; टूल और सेटिंग अलग थे।",
+ "id":"Adam Holter meminta satu game browser yang memadukan pembangunan kota, pertahanan menara, dan survival. Coba empat versi dengan alat dan setelan berbeda.",
+ "ru":"Адам Холтер запросил строительство города, защиту башен и выживание в одной игре. Попробуйте четыре версии; инструменты и настройки отличались.",
+ "it":"Adam Holter ha chiesto un gioco di costruzione, difesa e sopravvivenza. Prova quattro versioni: strumenti e impostazioni erano diversi.",
+ "tr":"Adam Holter tek bir tarayıcı oyununda kasaba kurma, kule savunması ve hayatta kalma istedi. Dört sürümü dene; araçlar ve ayarlar farklı.",
 }
 
-def create_topic(catalog, base, out, template, render, schema_html, stylever):
-    entries = [entry for entry in catalog if MODEL in entry.get("models", [])]
-    if not entries:
-        return []
-    pages = {lang:base + route for lang, route in ROUTES.items()}
-    out_urls = []
-    for lang, route in ROUTES.items():
-        root = "../" * route.count("/")
-        labels = COPY[lang]
-        cards = []
-        items = []
-        for idx, game in enumerate(entries, 1):
-            slug = game["slug"]
-            name = escape(game["title"])
-            detail = f"{root}games/{slug}/"
-            cover = (f'<img src="{root}previews/{slug}.webp" width="480" height="270" alt="" loading="lazy">'
-                     if game.get("preview_source") else "")
-            text = ZH.get(slug,game["description"]) if lang == "zh-Hans" else game["description"]
-            support = labels["MOBILE"] if set(game.get("devices", [])) == {"pc", "mobile"} else labels["PC"] if game.get("devices") == ["pc"] else ""
-            cards.append(f'<article class="topic-card">{cover}<div class="topic-copy"><h3><a href="{detail}">{name}</a></h3><p>{escape(text)}</p>'
-                         f'<p class="topic-credit">{escape(game["creator"])}{(" · " + support) if support else ""}</p>'
-                         f'<div class="topic-links"><a class="btn primary" href="{escape(game["url"])}" target="_blank" rel="noopener noreferrer">{labels["PLAY"]}</a>'
-                         f'<a href="{detail}">{labels["DETAILS"]}</a><a href="{escape(game["evidence_url"])}" target="_blank" rel="noopener noreferrer">{labels["EVIDENCE"]}</a></div></div></article>')
-            items.append({"@type":"ListItem","position":idx,"name":game["title"],"url":base + f"games/{slug}/"})
-        meta = {k:escape(v) for k,v in labels.items()}
-        schema = schema_html({"@type":"CollectionPage","url":pages[lang],"name":labels["HEADING"],"inLanguage":lang,
-                              "mainEntity":{"@type":"ItemList","itemListElement":items}})
-        destination = out / route
-        destination.mkdir(parents=True,exist_ok=True)
-        (destination/"index.html").write_text(render(template, LANG=lang, ROOT=root, CANONICAL=escape(pages[lang]),
-            EN=escape(pages["en"]), ZH=escape(pages["zh-Hans"]), ALT=escape(pages[labels["ALTLANG"]]),
-            CARDS="".join(cards), SCHEMA=schema, STYLEVER=stylever, **meta))
-        out_urls.append(pages[lang])
-    return out_urls
+def model_route(key):
+    return key + "-games/"
+
+def add_topics(catalog, models, genres, base, out, template, render, structured, versions):
+    exact={model_route(k):(name,(k,),None) for k,name in models.items() if any(k in e.get("models",[]) for e in catalog)}
+    parts={e["slug"]:e for e in catalog}
+    groupings={**exact, **FAMILIES}
+    pages=[]
+    for lang,prefix in LOCALES.items():
+        d=MESSAGES[lang]; tx=TEXT[lang]
+        directory_links=[]
+        for route, (name, keys, origin) in groupings.items():
+            games=[e for e in catalog if any(m in e.get("models",[]) for m in keys)]
+            if not games:
+                continue
+            directory_links.append((route,name,games))
+            titles=", ".join(e["title"] for e in games)
+            heading=tx["model"].format(model=name)
+            desc=f'{heading}: {titles}. {tx["play"]}.'
+            opener=f'{titles}. {tx["intro"]}'
+            extra=""
+            if keys==("gpt-6-3-astra",) and lang in GPT_COPY:
+                copy=GPT_COPY[lang]
+                heading,desc,opener=copy["HEADING"],copy["DESCRIPTION"],copy["INTRO"]
+                extra=f'<h2>{escape(copy["PICKTITLE"])}</h2><p>{escape(copy["PICKS"])}</p><p>{escape(copy["SOURCE"])}</p>'
+            if origin: extra+=f'<p><a href="{escape(origin)}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: {escape(name)}</a></p>'
+            related=[(r,models[k]) for k in keys if (r:=model_route(k))!=route and r in exact]
+            if any(key.startswith(("gemini-4-", "gpt-6-3-")) for key in keys):
+                related.append((COMPARISON,COMPARE[lang]))
+            pages.append(write_topic(base,out,prefix,lang,route,heading,desc,opener,extra,games,related,
+                                     models,genres,template,render,structured,versions))
+        compare=[parts[s] for s in COMPARED if s in parts]
+        if len(compare)==len(COMPARED):
+            pages.append(write_topic(base,out,prefix,lang,COMPARISON,COMPARE[lang],COMPARISON_NOTES[lang],COMPARISON_NOTES[lang],
+                         "",compare,[("gemini-4-games/","Google Gemini 4"),("gpt-6-3-astra-games/","GPT-6.3 Astra")],
+                         models,genres,template,render,structured,versions))
+        links=[(r,n+" · "+str(len(g))) for r,n,g in directory_links]+[(COMPARISON,COMPARE[lang])]
+        pages.append(write_topic(base,out,prefix,lang,"models/",tx["label"],tx["intro"],tx["intro"],"",[],links,
+                                 models,genres,template,render,structured,versions))
+    return pages
+
+def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entries,related,models,genres,template,render,structured,versions):
+    d=MESSAGES[lang]; tx=TEXT[lang]
+    root="../"*route.count("/")
+    assets="../"*(prefix+route).count("/")
+    cards=[]; items=[]
+    for i,e in enumerate(entries,1):
+        name=escape(e["title"]); slug=e["slug"]; detail=f"{root}games/{slug}/"
+        desc=DESCRIPTIONS.get(slug,{}).get(lang,e["description"])
+        model=" · ".join(models[m] for m in e["models"])
+        devices=set(e.get("devices",[]))
+        support=d[{frozenset({"pc"}):"devicePC",frozenset({"mobile"}):"deviceMobile",frozenset({"pc","mobile"}):"deviceBoth"}.get(frozenset(devices),"deviceUnknown")]
+        typ=d.get("genre_"+e["genre"],genres[e["genre"]])
+        img=f'<img src="{assets}previews/{slug}.webp" width="480" height="270" loading="lazy" alt="">' if e.get("preview_source") else ""
+        cards.append(f'<article class="topic-card">{img}<div class="topic-copy"><h3><a href="{detail}" target="_blank" rel="noopener">{name}</a></h3><p>{escape(desc)}</p>'
+                     f'<p class="topic-credit"><bdi>{escape(model)}</bdi> · {escape(typ)} · {escape(support)} · <bdi>{escape(e["creator"])}</bdi></p>'
+                     f'<div class="topic-links"><a class="btn primary" href="{escape(e["url"])}" target="_blank" rel="noopener noreferrer">{escape(d["play"])}</a>'
+                     f'<a href="{escape(e["evidence_url"])}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}</a></div></div></article>')
+        items.append({"@type":"ListItem","position":i,"name":e["title"],"url":base+prefix+f"games/{slug}/"})
+    if not cards:
+        items=[{"@type":"ListItem","position":i,"name":n,"url":base+prefix+r} for i,(r,n) in enumerate(related,1)]
+    mark=''.join(f'<a class="btn" href="{escape(root+r)}">{escape(n)}</a>' for r,n in related)
+    schema=structured({"@type":"CollectionPage","url":base+prefix+route,"inLanguage":lang,"name":heading,
+                       "mainEntity":{"@type":"ItemList","itemListElement":items}})
+    loc=base+prefix+route
+    page=render(template,**meta(base,route,lang,heading+" | Game Shelf",description),
+                ASSETS=assets, ROOT=root, HEADING=escape(heading), INTRO=escape(intro), EXTRA=extra,
+                TOPICLINKS=mark, CARDS="".join(cards), SCHEMA=schema, PICKER=PICKER,**versions)
+    dest=out/prefix/route
+    dest.mkdir(parents=True,exist_ok=True)
+    (dest/"index.html").write_text(apply_static(page,lang))
+    return loc

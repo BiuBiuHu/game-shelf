@@ -1,0 +1,22 @@
+{
+  "slug": "emberwatch",
+  "title": "Emberwatch",
+  "description": "Build and defend a small illustrated kingdom with a hero and towers in Adam Holter’s three-genre game challenge.",
+  "url": "https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/three-genre-browser-game/index.html",
+  "creator": "Adam Holter",
+  "creator_url": "https://adam.holter.com/tests/three-genre-browser-game/",
+  "genre": "strategy",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://adam.holter.com/tests/three-genre-browser-game/",
+  "preview_source": "https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/three-genre-browser-game/gameplay.png",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Tower defense",
+    "Town builder"
+  ],
+  "coding_agent": "Codex"
+}

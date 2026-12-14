@@ -1,0 +1,22 @@
+{
+  "slug": "emberhold",
+  "title": "Emberhold",
+  "description": "Use resource adjacency to build a town, cover four approaches with towers and survive ten waves.",
+  "url": "https://adam.holter.com/tests/runs/2026-11-12-gemini-4-hydrogen-xhigh-87daf097-f7f0-482b-bc1c-92dc27b527a8/three-genre-browser-game/index.html",
+  "creator": "Adam Holter",
+  "creator_url": "https://adam.holter.com/tests/three-genre-browser-game/",
+  "genre": "strategy",
+  "models": [
+    "gemini-4-hydrogen"
+  ],
+  "evidence_url": "https://adam.holter.com/tests/three-genre-browser-game/",
+  "preview_source": "https://adam.holter.com/tests/runs/2026-11-12-gemini-4-hydrogen-xhigh-87daf097-f7f0-482b-bc1c-92dc27b527a8/three-genre-browser-game/result.png",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Tower defense",
+    "Town builder"
+  ],
+  "coding_agent": "Antigravity CLI"
+}
