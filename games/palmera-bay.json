@@ -18,5 +18,6 @@
   "devices": [
     "pc"
   ],
-  "creator_github": "vcahlik"
+  "creator_github": "vcahlik",
+  "coding_agent": "Claude Code"
 }

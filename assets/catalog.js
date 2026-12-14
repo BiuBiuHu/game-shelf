@@ -5,8 +5,9 @@
   const groups = Object.fromEntries(["genre", "model"].map(name => [
     name, [...filters.querySelectorAll(`[data-facet="${name}"] [data-value]`)]
   ]));
-  const reset = filters.querySelector("[data-reset]");
-  const count = filters.querySelector("[data-count]");
+  const summary = document.querySelector("[data-summary]");
+  const reset = summary.querySelector("[data-reset]");
+  const count = summary.querySelector("[data-count]");
   const empty = document.querySelector("[data-empty]");
   const cards = [...document.querySelectorAll("[data-game-card]")].map(card => ({
     card, genre: card.dataset.genre, models: card.dataset.models.split(" ")
@@ -58,4 +59,5 @@
   window.addEventListener("popstate", readUrl);
   readUrl();
   filters.hidden = false;
+  summary.hidden = false;
 })();

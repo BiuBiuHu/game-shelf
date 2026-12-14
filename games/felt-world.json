@@ -19,5 +19,6 @@
     "pc",
     "mobile"
   ],
-  "creator_github": "az9713"
+  "creator_github": "az9713",
+  "coding_agent": "Claude Code"
 }

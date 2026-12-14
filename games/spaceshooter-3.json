@@ -18,5 +18,6 @@
   "devices": [
     "pc"
   ],
-  "creator_github": "casmo"
+  "creator_github": "casmo",
+  "coding_agent": "Claude Code"
 }

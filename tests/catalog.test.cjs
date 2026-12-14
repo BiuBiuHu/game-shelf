@@ -19,7 +19,7 @@ test("horizontal filters intersect, show empty state, reset, and restore query",
     {dataset:{genre:"exploration",models:"gpt-6-3-astra claude-opus-5-5"}},
     {dataset:{genre:"puzzle",models:"unknown"}}
   ];
-  const document = {querySelector:key=>key==="[data-filters]"?filters:empty,querySelectorAll:()=>cards};
+  const document = {querySelector:key=>key==="[data-filters]"||key==="[data-summary]"?filters:empty,querySelectorAll:()=>cards};
   const window = {location:{href:"https://example.test/?model=gpt-6-3-astra&genre=racing&keep=1#games"},
     history:{replaceState(_, __, url){window.location.href=url.href;}},addEventListener(key, fn){this[key]=fn;}};
   vm.runInNewContext(fs.readFileSync("assets/catalog.js","utf8"),{document,window,URL});

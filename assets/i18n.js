@@ -12,7 +12,7 @@
     "find": "Find your",
     "next": "next game.",
     "welcome": "Handpicked browser games. No download, no Game Shelf account. Pick one and get playing.",
-    "shelf": "On the shelf",
+    "shelf": "Browse games",
     "play": "Play on original site",
     "details": "Controls & details",
     "back": "Back to the shelf",
@@ -56,7 +56,8 @@
     "devicePC": "PC",
     "deviceMobile": "Mobile",
     "deviceBoth": "PC + Mobile",
-    "deviceUnknown": "Support unconfirmed"
+    "deviceUnknown": "Support unconfirmed",
+    "codingAgent": "Coding agent"
   },
   "zh-Hans": {
     "native": "简体中文",
@@ -69,7 +70,7 @@
     "find": "发现你的",
     "next": "下一款游戏。",
     "welcome": "精选网页游戏，不用下载，也不用注册。选一款，直接开玩。",
-    "shelf": "游戏精选",
+    "shelf": "游戏目录",
     "play": "去原站玩",
     "details": "玩法与详情",
     "back": "返回游戏目录",
@@ -113,7 +114,8 @@
     "devicePC": "PC",
     "deviceMobile": "手机",
     "deviceBoth": "PC + 手机",
-    "deviceUnknown": "设备待验证"
+    "deviceUnknown": "设备待验证",
+    "codingAgent": "编码智能体"
   },
   "zh-Hant": {
     "native": "繁體中文",
@@ -126,7 +128,7 @@
     "find": "發現你的",
     "next": "下一款遊戲。",
     "welcome": "精選網頁遊戲，免下載、免註冊。選一款，馬上開玩。",
-    "shelf": "遊戲精選",
+    "shelf": "遊戲目錄",
     "play": "前往原站遊玩",
     "details": "玩法與詳情",
     "back": "返回遊戲目錄",
@@ -170,7 +172,8 @@
     "devicePC": "PC",
     "deviceMobile": "手機",
     "deviceBoth": "PC + 手機",
-    "deviceUnknown": "裝置待驗證"
+    "deviceUnknown": "裝置待驗證",
+    "codingAgent": "程式開發助理"
   },
   "es": {
     "native": "Español",
@@ -227,7 +230,8 @@
     "devicePC": "PC",
     "deviceMobile": "Móvil",
     "deviceBoth": "PC + Móvil",
-    "deviceUnknown": "Sin confirmar"
+    "deviceUnknown": "Sin confirmar",
+    "codingAgent": "Agente de código"
   },
   "pt": {
     "native": "Português",
@@ -284,7 +288,8 @@
     "devicePC": "PC",
     "deviceMobile": "Celular",
     "deviceBoth": "PC + Celular",
-    "deviceUnknown": "Não confirmado"
+    "deviceUnknown": "Não confirmado",
+    "codingAgent": "Agente de código"
   },
   "fr": {
     "native": "Français",
@@ -341,7 +346,8 @@
     "devicePC": "PC",
     "deviceMobile": "Mobile",
     "deviceBoth": "PC + Mobile",
-    "deviceUnknown": "Non confirmé"
+    "deviceUnknown": "Non confirmé",
+    "codingAgent": "Agent de code"
   },
   "de": {
     "native": "Deutsch",
@@ -398,7 +404,8 @@
     "devicePC": "PC",
     "deviceMobile": "Mobil",
     "deviceBoth": "PC + Mobil",
-    "deviceUnknown": "Nicht bestätigt"
+    "deviceUnknown": "Nicht bestätigt",
+    "codingAgent": "Coding-Agent"
   },
   "ja": {
     "native": "日本語",
@@ -455,7 +462,8 @@
     "devicePC": "PC",
     "deviceMobile": "スマホ",
     "deviceBoth": "PC・スマホ",
-    "deviceUnknown": "対応未確認"
+    "deviceUnknown": "対応未確認",
+    "codingAgent": "コーディングエージェント"
   },
   "ko": {
     "native": "한국어",
@@ -512,7 +520,8 @@
     "devicePC": "PC",
     "deviceMobile": "모바일",
     "deviceBoth": "PC + 모바일",
-    "deviceUnknown": "미확인"
+    "deviceUnknown": "미확인",
+    "codingAgent": "코딩 에이전트"
   },
   "ar": {
     "native": "العربية",
@@ -569,7 +578,8 @@
     "devicePC": "كمبيوتر",
     "deviceMobile": "هاتف",
     "deviceBoth": "كمبيوتر وهاتف",
-    "deviceUnknown": "الدعم غير مؤكد"
+    "deviceUnknown": "الدعم غير مؤكد",
+    "codingAgent": "وكيل البرمجة"
   },
   "hi": {
     "native": "हिन्दी",
@@ -626,7 +636,8 @@
     "devicePC": "पीसी",
     "deviceMobile": "मोबाइल",
     "deviceBoth": "पीसी और मोबाइल",
-    "deviceUnknown": "पुष्टि नहीं"
+    "deviceUnknown": "पुष्टि नहीं",
+    "codingAgent": "कोडिंग एजेंट"
   },
   "id": {
     "native": "Bahasa Indonesia",
@@ -683,7 +694,8 @@
     "devicePC": "PC",
     "deviceMobile": "Ponsel",
     "deviceBoth": "PC + Ponsel",
-    "deviceUnknown": "Belum dikonfirmasi"
+    "deviceUnknown": "Belum dikonfirmasi",
+    "codingAgent": "Agen pemrograman"
   },
   "ru": {
     "native": "Русский",
@@ -740,7 +752,8 @@
     "devicePC": "ПК",
     "deviceMobile": "Телефон",
     "deviceBoth": "ПК + Телефон",
-    "deviceUnknown": "Не подтверждено"
+    "deviceUnknown": "Не подтверждено",
+    "codingAgent": "Агент для кода"
   },
   "it": {
     "native": "Italiano",
@@ -797,7 +810,8 @@
     "devicePC": "PC",
     "deviceMobile": "Mobile",
     "deviceBoth": "PC + Mobile",
-    "deviceUnknown": "Non confermato"
+    "deviceUnknown": "Non confermato",
+    "codingAgent": "Agente di coding"
   },
   "tr": {
     "native": "Türkçe",
@@ -854,7 +868,8 @@
     "devicePC": "PC",
     "deviceMobile": "Mobil",
     "deviceBoth": "PC + Mobil",
-    "deviceUnknown": "Doğrulanmadı"
+    "deviceUnknown": "Doğrulanmadı",
+    "codingAgent": "Kodlama ajanı"
   }
 };
   const picker = document.querySelector("[data-language-select]");

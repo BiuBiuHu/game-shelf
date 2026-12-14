@@ -12,12 +12,12 @@ HERE = Path(__file__).resolve().parent
 BASE = "https://biubiuhu.github.io/game-shelf/"
 REPOSITORY = "https://github.com/BiuBiuHu/game-shelf"
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
-OPTIONAL = {"creator_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github"}
+OPTIONAL = {"creator_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent"}
 
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
           "shooter": "Shooter", "puzzle": "Puzzle", "other": "Other"}
 MODELS = {"gpt-6-3-astra": "GPT-6.3 Astra", "claude-opus-5-5": "Claude Opus 5.5",
-          "claude-opus-4-8": "Claude Opus 4.8", "claude-opus-4-6": "Claude Opus 4.6"}
+          "claude-fable-5-2": "Claude Fable 5.2", "claude-opus-4-8": "Claude Opus 4.8", "claude-opus-4-6": "Claude Opus 4.6"}
 ICONS = {"platformer": "✦", "exploration": "◇", "racing": "»", "shooter": "⌾", "puzzle": "▦", "other": "◆"}
 
 def verify_url(value):
@@ -39,7 +39,7 @@ def verify(entry, filename):
     for key in ("url", "creator_url", "guide_url", "evidence_url", "preview_source"):
         if key in entry:
             verify_url(entry[key])
-    for key, limit in {"title": 80, "description": 280, "creator": 80, "subtitle": 100, "language_note": 180}.items():
+    for key, limit in {"title": 80, "description": 280, "creator": 80, "subtitle": 100, "language_note": 180, "coding_agent": 60}.items():
         if key in entry:
             verify_text(entry[key], limit)
     handle = entry.get("creator_github")
@@ -125,8 +125,7 @@ def filters(entries):
             f'<div class="filter-scroll" role="group" aria-labelledby="genre-label" data-facet="genre">{genre_opts}</div></div>'
             f'<div class="filter-row"><span id="model-label" data-i18n="filterModel">Creation model</span>'
             f'<div class="filter-scroll" role="group" aria-labelledby="model-label" data-facet="model">{model_opts}</div></div>'
-            f'<div class="filter-summary"><div class="catalog-count" role="status"><span data-i18n="matches">Matches</span>: <span data-count>{len(entries)}</span></div>'
-            f'<button class="btn filter-reset" type="button" data-reset data-i18n="reset" hidden>Reset</button></div></div>')
+            '</div>')
 
 
 def device_badge(entry):
@@ -163,6 +162,8 @@ def detail(entry):
     preview_source = entry.get("preview_source", "")
     preview_credit = f'<p><a href="{escape(preview_source)}" rel="external noreferrer" data-i18n="imageSource">Screenshot source</a></p>' if preview_source else ""
     disclosure = ""
+    coding_agent = entry.get("coding_agent")
+    agent_meta = (f'<p class="agent-meta"><span data-i18n="codingAgent">Coding agent</span>: <bdi>{escape(coding_agent)}</bdi></p>' if coding_agent else "")
     if "evidence_url" in entry:
         disclosure = f'<p><a href="{escape(entry["evidence_url"])}" rel="external noreferrer" data-i18n="disclosure">Creator’s model disclosure</a></p>'
     controls = entry.get("controls", [])
@@ -174,7 +175,7 @@ def detail(entry):
             f'<h1 class="game-title" data-game-title{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h1>{subtitle}<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p>{facets(entry)}<div class="detail-device">{device_badge(entry)}</div>{tags(entry)}'
             f'<div class="actions">{play(entry)}<button class="btn" type="button" data-share hidden> <span data-i18n="copy">Copy game link</span></button></div>'
             f'<p role="status" class="status"></p><p class="note"><span data-i18n="opens">Opens the creator’s game.</span> <span{translation(entry, "cloudNote")}>{note}</span></p></div></div>'
-            f'<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p>{github_credit(entry)}{disclosure}{preview_credit}</section></article>')
+            f'<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p>{github_credit(entry)}{agent_meta}{disclosure}{preview_credit}</section></article>')
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -209,7 +210,7 @@ def main():
         else:
             shutil.copyfile(asset,out/asset.name)
     contribution = REPOSITORY + "/issues/new?template=submit-game.yml"
-    (out/"index.html").write_text(render(home, ROOT="./", CANONICAL=escape(base), CARDS="".join(map(card,catalog)), FILTERS=filters(catalog), CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, **versions))
+    (out/"index.html").write_text(render(home, ROOT="./", CANONICAL=escape(base), CARDS="".join(map(card,catalog)), FILTERS=filters(catalog), TOTAL=str(len(catalog)), CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, **versions))
     rights = out/"rights"
     rights.mkdir(parents=True, exist_ok=True)
     (rights/"index.html").write_text(render((HERE/"templates"/"rights.html").read_text(), ROOT="../", CANONICAL=escape(base+"rights/"), REPOSITORY=REPOSITORY, **versions))

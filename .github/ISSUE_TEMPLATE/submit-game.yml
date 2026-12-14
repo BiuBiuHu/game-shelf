@@ -45,6 +45,11 @@ body:
       description: Name the exact model and link to the creator’s public disclosure. If unknown, write Not disclosed. Do not list an editor as a model.
     validations:
       required: true
+  - type: input
+    id: coding-agent
+    attributes:
+      label: Coding agent (optional)
+      description: For example, Claude Code or Codex. Leave blank if not disclosed.
   - type: textarea
     id: notes
     attributes:

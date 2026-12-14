@@ -1,0 +1,23 @@
+{
+  "slug": "saltline",
+  "title": "Saltline",
+  "description": "A first-person action demo in a rain-soaked container port. This links to Felix Rieseberg’s public release, not the circulated Chinese HTML edit.",
+  "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+  "creator": "Felix Rieseberg",
+  "creator_url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+  "creator_github": "felixrieseberg",
+  "tags": [
+    "3D",
+    "Browser FPS"
+  ],
+  "genre": "shooter",
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "evidence_url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+  "preview_source": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+  "devices": [
+    "pc",
+    "mobile"
+  ]
+}
