@@ -6,7 +6,7 @@
 
 Submit links to playable games, not game ZIP files, scripts, or third-party assets. Links should work without an install, undisclosed account requirement or a paywall. Give accurate creator credit. Do not submit deceptive pages, unauthorized mirrors, or copied assets. Anyone may propose a link; maintainers decide what to list and can remove broken or disputed links.
 
-Submitting a link does not transfer ownership. Game code and assets are not copied to this repository.
+Submitting a link does not transfer ownership. We do not copy or host game code or playable assets. Each new listing needs a representative gameplay screenshot with its original source and a clear basis for display. Prefer a creator-provided screenshot. Upload a small WebP in `assets/previews/<slug>.webp` and set `preview_source` to the original source page. Do not submit title screens, generated lookalikes, or screenshots you are not permitted to share. Third-party screenshots are not covered by the repository’s MIT license.
 
 ## Genre and model attribution
 

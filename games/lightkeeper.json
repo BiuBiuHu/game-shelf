@@ -16,7 +16,8 @@
     "Navigation"
   ],
   "devices": [
-    "pc"
+    "pc",
+    "mobile"
   ],
   "coding_agent": "Claude Code"
 }

@@ -17,7 +17,9 @@
     "Timing"
   ],
   "devices": [
-    "pc"
+    "pc",
+    "mobile"
   ],
-  "coding_agent": "Claude Code"
+  "coding_agent": "Claude Code",
+  "guide_url": "https://erathul.itch.io/torched/devlog/1765762/devlog-6-a-torch-for-your-thumb"
 }
