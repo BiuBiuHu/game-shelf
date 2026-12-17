@@ -1,0 +1,22 @@
+{
+  "slug": "lightkeeper",
+  "title": "Lightkeeper",
+  "description": "Sweep your lighthouse beam over ships to guide them safely through a storm.",
+  "url": "https://thedannos.itch.io/lightkeeper",
+  "creator": "TheDannos",
+  "creator_url": "https://thedannos.itch.io/",
+  "genre": "strategy",
+  "models": [
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "evidence_url": "https://itch.io/jam/ai-jam-5/rate/5265063",
+  "tags": [
+    "Lighthouse",
+    "Navigation"
+  ],
+  "devices": [
+    "pc"
+  ],
+  "coding_agent": "Claude Code"
+}

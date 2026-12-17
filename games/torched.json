@@ -1,0 +1,23 @@
+{
+  "slug": "torched",
+  "title": "Torched!",
+  "description": "Caramelize crème brûlée to order and ring the bell to serve in a busy Paris bistro.",
+  "url": "https://erathul.itch.io/torched",
+  "creator": "Erathul",
+  "creator_url": "https://erathul.itch.io/",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "claude-fable-5-2"
+  ],
+  "evidence_url": "https://erathul.itch.io/torched",
+  "tags": [
+    "Cooking",
+    "Timing"
+  ],
+  "devices": [
+    "pc"
+  ],
+  "coding_agent": "Claude Code"
+}
