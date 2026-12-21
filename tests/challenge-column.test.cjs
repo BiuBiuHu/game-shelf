@@ -4,7 +4,7 @@ const { test } = require("node:test");
 const locales = ["","zh/","zh-hant/","es/","pt/","fr/","de/","ja/","ko/","ar/","hi/","id/","ru/","it/","tr/"];
 const titles = new Set();
 const route = "same-brief-challenges/";
-const rounds = ["ai-tower-defense-comparison/","ai-racing-game-comparison/","nightshift-model-comparison/"];
+const rounds = ["nightshift-model-comparison/","ai-tower-defense-comparison/","ai-racing-game-comparison/"];
 const read = path => readFileSync(`_site/${path}index.html`, "utf8");
 const schema = body => JSON.parse(body.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
 test("the header and model index link to a localized challenge column, not a temporary model", () => {
@@ -44,7 +44,7 @@ test("all three original rounds are linked from the column and remain independen
 
 
 test("all rounds show their builds and original play buttons without another navigation step", () => {
-  const sections = ["tower-defense", "racing", "nightshift"];
+  const sections = ["nightshift", "tower-defense", "racing"];
   for (const lang of locales) {
     const page = read(lang+route);
     const cards = [...page.matchAll(/data-challenge-play="([^"]+)" href="([^"]+)" target="_blank" rel="noopener noreferrer"/g)];
@@ -52,6 +52,7 @@ test("all rounds show their builds and original play buttons without another nav
     for (const [,slug,url] of cards) {
       assert.equal(url,JSON.parse(readFileSync(`games/${slug}.json`,"utf8")).url);
     }
+    assert.deepEqual([...page.matchAll(/class="challenge-group" id="round-([^"]+)"/g)].map(x=>x[1]),sections,lang);
     for(const section of sections) {
       assert.ok(page.includes(`href="#round-${section}"`),lang);
       assert.ok(page.includes(`id="round-${section}"`),lang);
