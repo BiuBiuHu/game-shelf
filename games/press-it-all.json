@@ -1,0 +1,27 @@
+{
+  "slug": "press-it-all",
+  "title": "Press It All",
+  "description": "Hold a 3D hydraulic press to crush objects, then orbit the scene and replay the deformation in slow motion.",
+  "url": "https://pressitall.pages.dev/",
+  "creator": "saturndec",
+  "creator_url": "https://github.com/saturndec/press-it-all",
+  "creator_github": "saturndec",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://github.com/saturndec/press-it-all/blob/0222730d7a5d45782456402f1bf8065ee546bfa5/README.md",
+  "preview_source": "https://pressitall.pages.dev/",
+  "video_url": "https://github.com/user-attachments/assets/d3edbf70-22d8-4063-9ab7-de0227696082",
+  "guide_url": "https://github.com/saturndec/press-it-all/blob/0222730d7a5d45782456402f1bf8065ee546bfa5/orbit/PLAYER.md",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Physics sandbox",
+    "WebGL 2",
+    "Slow motion"
+  ]
+}
