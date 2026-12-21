@@ -30,3 +30,22 @@ ROUND_DETAILS = {
     "ar": "تفاصيل الجولة", "hi": "इस राउंड की जानकारी", "id": "Detail tantangan",
     "ru": "Подробнее о раунде", "it": "Dettagli della sfida", "tr": "Turun ayrıntıları",
 }
+
+# Search titles clarify that the column contains playable games, not an AI leaderboard.
+SEARCH_TITLES = {
+    "en": "Same-Brief AI Game Challenges: Play and Compare",
+    "zh-Hans": "AI 游戏同题比赛：在线试玩与模型对比",
+    "zh-Hant": "AI 遊戲同題比賽：線上試玩與模型比較",
+    "es": "Juegos de IA con el mismo encargo: juega y compara",
+    "pt": "Jogos de IA com o mesmo desafio: jogue e compare",
+    "fr": "Jeux créés par IA sur un même sujet : jouer et comparer",
+    "de": "KI-Spiele zur gleichen Aufgabe: spielen und vergleichen",
+    "ja": "AIゲーム同題対決：ブラウザーで遊んで比較",
+    "ko": "AI 게임 같은 주제 대결: 플레이하고 비교하기",
+    "ar": "ألعاب ذكاء اصطناعي بالمهمة نفسها: العب وقارن",
+    "hi": "एक ही विषय पर एआई गेम: खेलें और तुलना करें",
+    "id": "Game AI dengan brief yang sama: mainkan dan bandingkan",
+    "ru": "ИИ-игры по одному заданию: играйте и сравнивайте",
+    "it": "Giochi IA sullo stesso tema: gioca e confronta",
+    "tr": "Aynı görevle yapılan yapay zekâ oyunları: oyna ve karşılaştır",
+}

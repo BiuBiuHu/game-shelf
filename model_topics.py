@@ -4,7 +4,7 @@ from localization import LOCALES, MESSAGES, TEXT, apply_static, meta
 from game_translations import DESCRIPTIONS
 from game_titles import display_title
 from discovery import LABELS, prompt_section
-from challenge_column import COPY as CHALLENGES, ROUTE as CHALLENGE_ROUTE, ROUND_DETAILS
+from challenge_column import COPY as CHALLENGES, ROUTE as CHALLENGE_ROUTE, ROUND_DETAILS, SEARCH_TITLES
 from quick_art import has_gameplay_preview
 from site_header import site_header
 from gpt_topic_copy import COPY as GPT_COPY
@@ -52,6 +52,22 @@ COMPARISON_NOTES = {
  "it":"Adam Holter ha chiesto un gioco di costruzione, difesa e sopravvivenza. Prova quattro versioni: strumenti e impostazioni erano diversi.",
  "tr":"Adam Holter tek bir tarayıcı oyununda kasaba kurma, kule savunması ve hayatta kalma istedi. Dört sürümü dene; araçlar ve ayarlar farklı.",
 }
+
+def challenge_links(catalog):
+    """Build reverse links only for rounds whose pages are actually generated."""
+    available = {game["slug"] for game in catalog}
+    groups = ((0, COMPARISON, COMPARED), (1, RACE_ROUTE, RACE_SLUGS), (2, NIGHT_ROUTE, NIGHT_SLUGS))
+    by_slug = {}
+    for index, route, slugs in groups:
+        if set(slugs).issubset(available):
+            for slug in slugs:
+                by_slug.setdefault(slug, []).append((route, index))
+    return by_slug
+
+
+def localized_challenge_link(route, index, lang):
+    return CHALLENGES[lang][0] + " · " + CHALLENGES[lang][3][index]
+
 
 def model_route(key):
     return key + "-games/"
@@ -188,7 +204,8 @@ def write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,re
     location=base+prefix+CHALLENGE_ROUTE
     schema=structured({"@type":"CollectionPage","url":location,"inLanguage":lang,"name":title,
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
-    html=render(template,**meta(base,CHALLENGE_ROUTE,lang,title+" | Game Shelf",intro),
+    search_description = intro + (" " + " · ".join(item["name"] for item in items) if items else "")
+    html=render(template,**meta(base,CHALLENGE_ROUTE,lang,SEARCH_TITLES[lang]+" | Game Shelf",search_description),
                 HEADER=site_header(root,assets,versions["MARKVER"],"challenges"),
                 ASSETS=assets,ROOT=root,HEADING=escape(title),INTRO=escape(intro),
                 EXTRA=f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS="".join(jumps),

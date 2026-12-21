@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 import shutil
 from urllib.parse import urlsplit
-from model_topics import add_topics, model_route
+from model_topics import add_topics, model_route, challenge_links, localized_challenge_link
 from localization import CONTROL, LOCALES, MESSAGES, TEXT, RIGHTS_TEXT, apply_static, meta
 from game_translations import DESCRIPTIONS
 from game_titles import display_title
@@ -20,7 +20,6 @@ from site_header import REPOSITORY, site_header
 from quick_art import quick_bg, responsive_preview, CATALOG_SIZES, has_gameplay_preview
 from racing_comparison import RACE_COPY, RACE_LABEL, ROUTE as RACE_ROUTE
 
-from nightshift_comparison import COPY as NIGHT_COPY, ROUTE as NIGHT_ROUTE, SLUGS as NIGHT_SLUGS
 
 HERE = Path(__file__).resolve().parent
 BASE = "https://gameshelf.top/"
@@ -234,7 +233,7 @@ def detail_cover(entry, root):
             ' alt="" decoding="async" fetchpriority="high"></div>')
 
 
-def detail(entry, assets="../../", lang="en", show_night=False):
+def detail(entry, assets="../../", lang="en", compare_links=()):
     creator = escape(entry["creator"])
     if "creator_url" in entry:
         creator = f'<a href="{escape(entry["creator_url"])}" target="_blank" rel="external noopener noreferrer">{creator}</a>'
@@ -257,8 +256,9 @@ def detail(entry, assets="../../", lang="en", show_night=False):
         touch = ""
     note = escape(MESSAGES[lang]["cloudNote"] if entry.get("language_note")=="In-game menus are in Simplified Chinese." else RACE_COPY[lang][2] if entry["slug"].startswith("uno-") else entry.get("language_note", ""))
     model_links = "".join(f'<a class="btn" href="../../{model_route(m)}"><bdi>{escape(MODELS[m])}</bdi></a>' for m in entry.get("models",[]))
-    if show_night and entry["slug"] in NIGHT_SLUGS:
-        model_links+=f'<a class="btn" href="../../{NIGHT_ROUTE}">{escape(NIGHT_COPY[lang][0])}</a>'
+    for route, index in compare_links:
+        label = localized_challenge_link(route, index, lang)
+        model_links += f'<a class="btn" data-game-round href="../../{route}">{escape(label)}</a>'
     linked = f'<div class="detail-model-links">{model_links}</div>' if model_links else ""
     shown_title = display_title(entry, lang)
     original = (f'<p class="original-title"><bdi>{escape(entry["title"])}</bdi></p>'
@@ -316,7 +316,7 @@ def main():
     for slug in PIXEL_ART:
         if slug not in {entry["slug"] for entry in catalog} or not (HERE/"assets"/"previews"/"detail"/f"{slug}.webp").is_file():
             raise SystemExit(f"Missing game or detail screenshot: {slug}")
-    show_night = set(NIGHT_SLUGS).issubset(entry["slug"] for entry in catalog)
+    comparisons_by_game = challenge_links(catalog)
     catalog.sort(key=lambda e: (not has_gameplay_preview(e), e["slug"] != "cloudtail", e["title"].casefold()))
     out.mkdir(parents=True, exist_ok=True)
     for asset in (HERE/"assets").iterdir():
@@ -384,7 +384,7 @@ def main():
             schema=structured_data({"@type":"WebPage","url":location,"name":name,"inLanguage":lang,"mainEntity":item})
             assets="../../"+preview_path
             emit(route,game,**meta(base,route,lang,name+" | Game Shelf",entry["description"]),
-                 ROOT="../../", ASSETS=assets, SCHEMA=schema, ARTICLE=detail(entry,assets,lang,show_night))
+                 ROOT="../../", ASSETS=assets, SCHEMA=schema, ARTICLE=detail(entry,assets,lang,comparisons_by_game.get(entry["slug"], ())))
     locations.extend(add_topics(catalog, MODELS, GENRES, base, out, (HERE/"templates"/"model-topic.html").read_text(),
                                 render, structured_data, versions))
     if tracking:
