@@ -126,3 +126,8 @@
 /* Keep the screenshot and game summary balanced without cropping the game. */
 .detail .feature .copy{padding:clamp(1.1rem,2.4vw,1.9rem)}
 .detail .feature .game-title{font-size:clamp(2rem,4.3vw,3.05rem)}
+
+.catalog-pagination{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.35rem;padding-block:1rem}
+.catalog-pagination .btn{min-inline-size:2.75rem;min-block-size:2.75rem;justify-content:center}
+.catalog-pagination a[aria-current="page"]{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:700}
+.catalog-pagination[hidden],.catalog-pagination [hidden]{display:none!important}

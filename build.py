@@ -13,6 +13,7 @@ from game_translations import DESCRIPTIONS
 from discovery import newest
 from creator_resources import creator_resources
 from catalog_copy import COPY as CATALOG_COPY
+from pagination import PAGE_SIZE, page_label, page_route, pagination
 from editor_picks import editor_picks
 from quick_art import quick_bg, responsive_preview, CATALOG_SIZES
 from racing_comparison import RACE_COPY, RACE_LABEL, ROUTE as RACE_ROUTE
@@ -167,12 +168,12 @@ def github_credit(entry):
     return (f'<a class="creator-github" href="https://github.com/{handle}" target="_blank" rel="external noopener noreferrer">'
             f'<bdi>@{handle}</bdi><span class="github-credit-mark">GitHub</span></a>')
 
-def card(entry, assets="./", *, eager=False):
-    path = f'games/{entry["slug"]}/'
+def card(entry, assets="./", *, eager=False, root="", order=0):
+    path = f'{root}games/{entry["slug"]}/'
     models = " ".join(entry.get("models", []) or ["unknown"])
     devices = " ".join(entry.get("devices", []))
     bg = quick_bg(entry["slug"]) if eager and "preview_source" in entry else ""
-    return (f'<article class="catalog-card" data-game-card="{entry["slug"]}" data-genre="{entry["genre"]}" data-models="{models}" data-devices="{devices}" data-creator="{escape(entry["creator"])}">'
+    return (f'<article class="catalog-card" data-game-card="{entry["slug"]}" data-catalog-index="{order}" data-genre="{entry["genre"]}" data-models="{models}" data-devices="{devices}" data-creator="{escape(entry["creator"])}">'
             f'<a class="card-entry" href="{path}" target="_blank" rel="noopener"><div class="card-image"{bg}>{cover(entry, assets, eager=eager, responsive=True)}{device_badge(entry)}</div>'
             f'<h3{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h3></a>'
             f'<div class="card-meta">{facets(entry)}{github_credit(entry)}</div></article>')
@@ -291,9 +292,6 @@ def main():
         tx = TEXT[lang]
         preview_path = "../"*prefix.count("/") or "./"
         local_base=base+prefix
-        listing=structured_data({"@type":"CollectionPage","url":local_base,"name":"Game Shelf","inLanguage":lang,
-            "mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i,"name":e["title"],
-            "url":local_base+f'games/{e["slug"]}/'} for i,e in enumerate(catalog,1)]}})
         home_heading = "Game Shelf | " + tx["play"]
         if lang == "en":
             home_heading = "Game Shelf | Discover and play AI-made browser games"
@@ -303,12 +301,29 @@ def main():
             loc=base+prefix+route
             (folder/"index.html").write_text(apply_static(render(template, **kwargs, **versions),lang))
             locations.append(loc)
-        emit("",home, **meta(base,"",lang,home_heading,tx["intro"]), SCHEMA=listing, ROOT="./", ASSETS=preview_path,
-             CARDS="".join(card(e,preview_path,eager=i<4) for i,e in enumerate(catalog)), FILTERS=filters(catalog,lang), TOTAL=str(len(catalog)),
-             FILTERTITLE=escape(CATALOG_COPY[lang][0]), SEARCHLABEL=escape(CATALOG_COPY[lang][1]),
-             EDITOR=editor_picks(catalog,lang,preview_path,d,MODELS),
-             CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, NEWEST=newest(catalog,lang),
-             RACES=escape(RACE_LABEL.get(lang,["AI racing comparison"])[0]), RACEURL=RACE_ROUTE)
+        total_pages = (len(catalog) + PAGE_SIZE - 1) // PAGE_SIZE
+        for page in range(1, total_pages + 1):
+            route = page_route(page)
+            offset = (page - 1) * PAGE_SIZE
+            end = offset + PAGE_SIZE
+            relative_root = "../" * route.count("/")
+            catalog_assets = relative_root + preview_path if relative_root else preview_path
+            heading = home_heading if page == 1 else home_heading + " · " + page_label(lang, page)
+            listing = structured_data({"@type":"CollectionPage","url":local_base+route,"name":heading,"inLanguage":lang,
+                "mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i,"name":e["title"],
+                "url":local_base+f'games/{e["slug"]}/'} for i,e in enumerate(catalog[offset:end],offset+1)]}})
+            visible = "".join(card(e,catalog_assets,eager=i<4,root=relative_root,order=offset+i) for i,e in enumerate(catalog[offset:end]))
+            parked = [(i,e) for i,e in enumerate(catalog) if i<offset or i>=end]
+            inactive = ('<template data-catalog-reserve>' +
+                "".join(card(e,catalog_assets,root=relative_root,order=i) for i,e in parked) + '</template>') if parked else ""
+            emit(route,home, **meta(base,route,lang,heading,tx["intro"]), SCHEMA=listing,
+                 ROOT=relative_root or "./", ASSETS=catalog_assets, PAGE=str(page), PAGESIZE=str(PAGE_SIZE),
+                 CARDS=visible, RESERVE=inactive, PAGER=pagination(lang,page,total_pages,relative_root),
+                 FILTERS=filters(catalog,lang), TOTAL=str(len(catalog)),
+                 FILTERTITLE=escape(CATALOG_COPY[lang][0]), SEARCHLABEL=escape(CATALOG_COPY[lang][1]),
+                 EDITOR=editor_picks(catalog,lang,catalog_assets,d,MODELS) if page==1 else "",
+                 CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, NEWEST=newest(catalog,lang) if page==1 else "",
+                 RACES=escape(RACE_LABEL.get(lang,["AI racing comparison"])[0]), RACEURL=RACE_ROUTE)
         emit("rights/",rights_template, **meta(base,"rights/",lang,d["rightsLink"]+" | Game Shelf",RIGHTS_TEXT[lang]),
              ROOT="../", ASSETS="../"+preview_path, REPOSITORY=REPOSITORY, PICKER=PICKER, RIGHTS=escape(RIGHTS_TEXT[lang]))
         for raw in catalog:

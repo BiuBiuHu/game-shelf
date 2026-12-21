@@ -14,7 +14,9 @@
 </aside>
 <div class="catalog-results">
 <div class="catalog-recent" data-catalog-recent>{{NEWEST}}</div>
-<div class="catalog-grid" data-catalog-grid>{{CARDS}}</div>
+<div class="catalog-grid" data-page="{{PAGE}}" data-page-size="{{PAGESIZE}}" data-home="{{ROOT}}" data-catalog-grid>{{CARDS}}</div>
+{{RESERVE}}
+{{PAGER}}
 <p class="catalog-empty" data-empty data-i18n="noMatches" hidden>No games match these filters.</p>
 </div>
 </div></section></main><footer><div class="wrap"><p><a href="{{ROOT}}{{RACEURL}}">{{RACES}}</a> · Game Shelf · <span data-i18n="footer">Independent browser game picks.</span></p><p><span data-i18n="rights">Games belong to their respective creators and rights holders.</span> · <a href="{{ROOT}}rights/" data-i18n="rightsLink">Rights &amp; removal</a></p><!-- site-contact --></div></footer></body></html>

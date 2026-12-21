@@ -245,3 +245,25 @@ test("directory reserves filter and search space in static HTML, before enhancem
   assert.match(js,/toggle.disabled = filters.disabled = search.disabled = false/);
   assert.doesNotMatch(js,/sidebar.hidden|searchWrap.hidden/);
 });
+
+test("large catalog has distinct, localized and directly crawlable pages", () => {
+  const games = fs.readdirSync("games").filter(f=>f.endsWith(".json")).length;
+  if (games <= 24) return;
+  for (const prefix of ["","zh/","ar/"]) {
+    const home = fs.readFileSync("_site/"+prefix+"index.html","utf8");
+    const later = fs.readFileSync("_site/"+prefix+"page/2/index.html","utf8");
+    const grid = html => html.split("data-catalog-grid>")[1].split("<template data-catalog-reserve>")[0];
+    const slugs = html => [...grid(html).matchAll(/data-game-card="([^"]+)"/g)].map(m=>m[1]);
+    const first = slugs(home), second = slugs(later);
+    assert.equal(first.length,24);
+    assert.equal(second.length,Math.min(24,games-24));
+    assert.ok(second.every(slug=>!first.includes(slug)));
+    assert.match(home,/href="\.\/page\/2\/#games" rel="next"/);
+    assert.match(later,/href="\.\.\/\.\.\/#games" rel="prev"/);
+    assert.ok(later.includes('rel="canonical" href="https://gameshelf.top/'+prefix+'page/2/"'));
+    assert.ok(later.includes('hreflang="zh-Hans" href="https://gameshelf.top/zh/page/2/"'));
+    assert.ok(later.includes('href="../../games/'+second[0]+'/"'));
+    assert.ok(later.includes('data-catalog-page="2" href="../../page/2/#games"'));
+  }
+  assert.match(fs.readFileSync("_site/sitemap.xml","utf8"),/https:\/\/gameshelf\.top\/zh\/page\/2\//);
+});
