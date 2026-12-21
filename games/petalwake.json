@@ -1,0 +1,25 @@
+{
+  "slug": "petalwake",
+  "title": "Petalwake",
+  "description": "Fly a broom low over flower meadows and sea cliffs. Land on towers and terraces to deliver parcels. The first load is about 95 MB.",
+  "url": "https://petalwake.non.io/v2/",
+  "creator": "Jacob Miller (jjcm)",
+  "creator_url": "https://github.com/jjcm/petalwake",
+  "creator_github": "jjcm",
+  "genre": "exploration",
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/jjcm/petalwake/blob/25443cef0eba802052d9ef24c94ba3c4157b6f2e/README.md#how-it-was-made",
+  "preview_source": "https://github.com/jjcm/petalwake/blob/25443cef0eba802052d9ef24c94ba3c4157b6f2e/screenshots/meadow_wake.jpg",
+  "guide_url": "https://github.com/jjcm/petalwake/blob/25443cef0eba802052d9ef24c94ba3c4157b6f2e/README.md",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Flying",
+    "Delivery",
+    "WebGL 2"
+  ]
+}
