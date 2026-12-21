@@ -1,0 +1,28 @@
+{
+  "slug": "papertrails",
+  "title": "Papertrails",
+  "description": "Follow a tiny traveller through an endless pop-up book world. Walk past paper forests and villages as the scenery unfolds around you.",
+  "url": "https://xikhar.github.io/papertrails/",
+  "creator": "Shikhar",
+  "creator_url": "https://github.com/xikhar/papertrails",
+  "creator_github": "xikhar",
+  "genre": "exploration",
+  "models": [
+    "claude-fable-5-2",
+    "claude-opus-5-5"
+  ],
+  "evidence_url": "https://x.com/xikhar/status/2122682962647122403",
+  "preview_source": "https://github.com/xikhar/papertrails/blob/5a284f71164ea3bd54ee788553e21f7f21a1b7b7/screenshots/hero.png",
+  "guide_url": "https://github.com/xikhar/papertrails",
+  "video_url": "https://x.com/xikhar/status/2122682962647122403",
+  "prompt_url": "https://x.com/xikhar/status/2122682962647122403",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Papercraft",
+    "Cozy",
+    "Procedural"
+  ],
+  "language_note": "Use a WebGL-capable desktop browser. In our cloud-browser test, movement worked but some ground surfaces did not render."
+}
