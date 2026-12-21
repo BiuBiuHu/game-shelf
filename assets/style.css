@@ -114,3 +114,5 @@
   .deck-tile div{padding:.28rem .35rem}.deck-tile small{font-size:.64rem}.deck-tile strong{font-size:.83rem}
   .deck-lead strong{font-size:1rem}
 }
+/* Tiny previews are immediately available while the sharp images transfer. */
+.deck-tile,.catalog-layout .card-image{background-position:center;background-size:cover;background-repeat:no-repeat}

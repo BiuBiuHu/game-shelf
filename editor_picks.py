@@ -1,5 +1,6 @@
 """Homepage editorial picks. Entries must have a credited gameplay preview."""
 from html import escape
+from quick_art import quick_bg, responsive_preview, FEATURED_SIZES
 
 PICKS = ("embervale", "the-bell-pond", "storm-run")
 COPY = {
@@ -37,10 +38,11 @@ def editor_picks(entries, lang, assets, messages, models):
         model = " · ".join(models[key] for key in entry.get("models", []))
         label = " · ".join(part for part in (messages[device_key], model) if part)
         lead = " deck-lead" if not i else ""
-        priority = 'fetchpriority="high"' if not i else 'loading="lazy" fetchpriority="low"'
+        priority = 'fetchpriority="high"' if not i else 'fetchpriority="low"'
+        sources = responsive_preview(slug, assets, FEATURED_SIZES) if i else ""
         cards.append(
-            f'<a class="deck-tile{lead}" href="games/{slug}/" target="_blank" rel="noopener">'
-            f'<img src="{assets}previews/{slug}.webp" alt="" width="480" height="270" decoding="async" {priority}>'
+            f'<a class="deck-tile{lead}" href="games/{slug}/" target="_blank" rel="noopener"{quick_bg(slug)}>'
+            f'<img src="{assets}previews/{slug}.webp"{sources} alt="" width="480" height="270" loading="eager" decoding="async" {priority}>'
             f'<div><small><bdi>{escape(label)}</bdi></small><strong><bdi>{escape(name)}</bdi></strong></div></a>'
         )
     return (
