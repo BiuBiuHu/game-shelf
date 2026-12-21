@@ -31,7 +31,7 @@ OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls"
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
           "shooter": "Shooter", "puzzle": "Puzzle", "strategy": "Strategy", "simulation": "Simulation", "other": "Other"}
 MODELS = {"gpt-6-3-astra": "GPT-6.3 Astra", "gpt-6": "GPT-6", "gpt-6-2-astra": "GPT-6.2 Astra", "claude-opus-5-5": "Claude Opus 5.5", "claude-sonnet-5-5": "Claude Sonnet 5.5",
-          "gemini-4-neon": "Gemini 4 Neon", "gemini-4-carbon": "Gemini 4 Carbon", "gemini-4-hydrogen": "Gemini 4 Hydrogen", "kimi-k3": "Kimi K3", "kimi-k3-1-pro": "Kimi K3.1 Pro",
+          "gemini-4-neon": "Gemini 4 Neon", "gemini-4-carbon": "Gemini 4 Carbon", "gemini-4-hydrogen": "Gemini 4 Hydrogen", "deepseek-v4-1-flash-1214": "DeepSeek V4.1 Flash (1214)", "kimi-k3": "Kimi K3", "kimi-k3-1-pro": "Kimi K3.1 Pro",
           "claude-fable-5-2": "Claude Fable 5.2", "claude-opus-4-8": "Claude Opus 4.8", "claude-opus-4-6": "Claude Opus 4.6"}
 ICONS = {"platformer": "✦", "exploration": "◇", "racing": "»", "shooter": "⌾", "puzzle": "▦", "strategy": "♟", "simulation": "◉", "other": "◆"}
 
