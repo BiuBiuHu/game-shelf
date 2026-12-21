@@ -180,6 +180,7 @@ def card(entry, assets="./", *, eager=False):
 
 # Native dimensions of source-backed, detail-only screenshot variants.
 DETAIL_ART = {
+    "starlight-sleigh": (1280, 720, False),
     "aurelia-isle-of-light": (1280, 720, False),
     "youyuan": (1280, 720, False),
     "wickfall": (640, 360, True),
