@@ -187,7 +187,8 @@ test("editorial homepage serves localised picks in static HTML without heavy med
     assert.match(deck, /class="deck-browse" href="#games"/);
     assert.match(html, /class="catalog-head" id="games" tabindex="-1"/);
     assert.equal((deck.match(/fetchpriority="high"/g)||[]).length, 1);
-    assert.equal((deck.match(/loading="lazy"/g)||[]).length, 2);
+    assert.equal((deck.match(/loading="eager"/g)||[]).length, 3);
+    assert.equal((deck.match(/data:image\/webp;base64,/g)||[]).length, 3);
     assert.doesNotMatch(deck, /<video|<iframe|<script/);
     for(const slug of expected) {
       assert.ok(deck.includes('href="games/'+slug+'/" target="_blank"'));
@@ -197,4 +198,16 @@ test("editorial homepage serves localised picks in static HTML without heavy med
   }
   assert.match(fs.readFileSync("_site/zh/index.html","utf8"),/编辑精选/);
   assert.match(fs.readFileSync("_site/ar/index.html","utf8"),/اختيارات المحررين/);
+});
+
+test("initial image fetches are bounded while the rest of the grid stays lazy", () => {
+  const html = fs.readFileSync("_site/zh/index.html", "utf8");
+  const grid=html.split('data-catalog-grid>')[1].split('</div>\n<p class="catalog-empty"')[0];
+  const images=[...grid.matchAll(/<img\b[^>]*>/g)].map(m=>m[0]);
+  assert.equal(images.filter(img=>img.includes('loading="eager"')).length,4);
+  assert.equal(images.filter(img=>img.includes('loading="lazy"')).length,images.length-4);
+  assert.ok(images.some(img=>img.includes('srcset=')&&img.includes('360w')));
+  for (const f of fs.readdirSync("_site/previews/small")) {
+    assert.ok(fs.statSync("_site/previews/small/"+f).size < .85 * fs.statSync("_site/previews/"+f).size, f);
+  }
 });

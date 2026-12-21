@@ -13,6 +13,7 @@ from game_translations import DESCRIPTIONS
 from discovery import newest
 from catalog_copy import COPY as CATALOG_COPY
 from editor_picks import editor_picks
+from quick_art import quick_bg, responsive_preview, CATALOG_SIZES
 from racing_comparison import RACE_COPY, RACE_LABEL, ROUTE as RACE_ROUTE
 
 HERE = Path(__file__).resolve().parent
@@ -88,14 +89,16 @@ def verify(entry, filename):
 def render(template, **values):
     return re.sub(r"\{\{([A-Z]+)\}\}", lambda m: values[m[1]], template)
 
-def cover(entry, root, *, eager=False):
+def cover(entry, root, *, eager=False, responsive=False):
     preview = f'{entry["slug"]}.webp'
     devices = entry.get("devices", [])
     if not isinstance(devices, list) or any(d not in ("pc", "mobile") for d in devices) or len(set(devices)) != len(devices):
         raise ValueError("Device tags must be pc or mobile, without duplicates")
     if "preview_source" in entry and (HERE/"assets"/"previews"/preview).is_file():
         loading = "eager" if eager else "lazy"
-        return f'<img width="480" height="270" src="{root}previews/{preview}" alt="" loading="{loading}" decoding="async">'
+        opts = responsive_preview(entry["slug"], root, CATALOG_SIZES) if responsive else ""
+        priority = ' fetchpriority="low"' if responsive and eager else ""
+        return f'<img width="480" height="270" src="{root}previews/{preview}"{opts} alt="" loading="{loading}"{priority} decoding="async">'
     genre = entry["genre"]
     return f'<div class="game-art art-{genre}" aria-hidden="true"><span>{ICONS[genre]}</span></div>'
 
@@ -163,12 +166,13 @@ def github_credit(entry):
     return (f'<a class="creator-github" href="https://github.com/{handle}" target="_blank" rel="external noopener noreferrer">'
             f'<bdi>@{handle}</bdi><span class="github-credit-mark">GitHub</span></a>')
 
-def card(entry, assets="./"):
+def card(entry, assets="./", *, eager=False):
     path = f'games/{entry["slug"]}/'
     models = " ".join(entry.get("models", []) or ["unknown"])
     devices = " ".join(entry.get("devices", []))
+    bg = quick_bg(entry["slug"]) if eager and "preview_source" in entry else ""
     return (f'<article class="catalog-card" data-game-card="{entry["slug"]}" data-genre="{entry["genre"]}" data-models="{models}" data-devices="{devices}" data-creator="{escape(entry["creator"])}">'
-            f'<a class="card-entry" href="{path}" target="_blank" rel="noopener"><div class="card-image">{cover(entry, assets)}{device_badge(entry)}</div>'
+            f'<a class="card-entry" href="{path}" target="_blank" rel="noopener"><div class="card-image"{bg}>{cover(entry, assets, eager=eager, responsive=True)}{device_badge(entry)}</div>'
             f'<h3{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h3></a>'
             f'<div class="card-meta">{facets(entry)}{github_credit(entry)}</div></article>')
 
@@ -266,7 +270,7 @@ def main():
             (folder/"index.html").write_text(apply_static(render(template, **kwargs, **versions),lang))
             locations.append(loc)
         emit("",home, **meta(base,"",lang,home_heading,tx["intro"]), SCHEMA=listing, ROOT="./", ASSETS=preview_path,
-             CARDS="".join(card(e,preview_path) for e in catalog), FILTERS=filters(catalog,lang), TOTAL=str(len(catalog)),
+             CARDS="".join(card(e,preview_path,eager=i<4) for i,e in enumerate(catalog)), FILTERS=filters(catalog,lang), TOTAL=str(len(catalog)),
              FILTERTITLE=escape(CATALOG_COPY[lang][0]), SEARCHLABEL=escape(CATALOG_COPY[lang][1]),
              EDITOR=editor_picks(catalog,lang,preview_path,d,MODELS),
              CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, NEWEST=newest(catalog,lang),
