@@ -1,0 +1,23 @@
+{
+  "slug": "embervale",
+  "title": "Embervale: The Ember Road",
+  "description": "Lead a party of three heroes through an isometric valley, taking on quests and bosses in this browser RPG.",
+  "url": "https://dafioram.github.io/embervale/",
+  "creator": "Dafioram",
+  "creator_url": "https://github.com/dafioram/embervale",
+  "creator_github": "dafioram",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeCode/comments/1wwsfbj/built_a_full_browser_rpg_with_opus_55_high_in_60/",
+  "tags": [
+    "RPG",
+    "Party",
+    "Fantasy"
+  ],
+  "devices": [
+    "pc"
+  ],
+  "preview_source": "https://github.com/dafioram/embervale/blob/ecb35818924dc0ed4a40052b0b8a81e697b3900b/screenshots/cinder-warden.jpg"
+}
