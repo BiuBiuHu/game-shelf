@@ -15,10 +15,15 @@ jobs:
           persist-credentials: false
       - name: Build static site
         env:
+          FEATURED_TELEMETRY_ENDPOINT: ${{ vars.FEATURED_TELEMETRY_ENDPOINT }}
           PUBLISH_PRODUCTION: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
         run: |
           if [ "$PUBLISH_PRODUCTION" = "true" ]; then
-            python3 build.py --web-analytics
+            if [ -n "$FEATURED_TELEMETRY_ENDPOINT" ]; then
+              python3 build.py --web-analytics --featured-telemetry-endpoint "$FEATURED_TELEMETRY_ENDPOINT"
+            else
+              python3 build.py --web-analytics
+            fi
           else
             python3 build.py
           fi

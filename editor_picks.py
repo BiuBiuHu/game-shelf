@@ -47,7 +47,7 @@ def editor_picks(entries, lang, assets, messages, models):
         sizes = FEATURED_SIZES if i else MARKET_LEAD_SIZES
         sources = responsive_preview(slug, assets, sizes) if i or lang in MARKET_PICKS else ""
         cards.append(
-            f'<a class="deck-tile{lead}" href="games/{slug}/" target="_blank" rel="noopener"{quick_bg(slug)}>'
+            f'<a class="deck-tile{lead}" data-feature-pick="{slug}" data-feature-slot="{i+1}" href="games/{slug}/" target="_blank" rel="noopener"{quick_bg(slug)}>'
             f'<img src="{assets}previews/{slug}.webp"{sources} alt="" width="480" height="270" loading="eager" decoding="async" {priority}>'
             f'<div><small><bdi>{escape(label)}</bdi></small><strong><bdi>{escape(name)}</bdi></strong></div></a>'
         )
