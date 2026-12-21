@@ -1,0 +1,26 @@
+{
+  "slug": "tiny-planet",
+  "title": "Tiny Planet",
+  "description": "Walk or fly around a little planet, from turquoise shores and a windmill village to a lighthouse that lights up at dusk.",
+  "url": "https://starknightt.github.io/tiny-planet/",
+  "creator": "StarKnightt",
+  "creator_url": "https://github.com/StarKnightt/tiny-planet",
+  "creator_github": "StarKnightt",
+  "genre": "exploration",
+  "models": [
+    "claude-fable-5-2",
+    "claude-opus-5-5"
+  ],
+  "evidence_url": "https://github.com/StarKnightt/tiny-planet/blob/060f57cff5f93cd7d27e32322f9fc1194854dc7e/README.md#how-it-was-built",
+  "preview_source": "https://github.com/StarKnightt/tiny-planet/blob/060f57cff5f93cd7d27e32322f9fc1194854dc7e/media/village-dusk.jpg",
+  "guide_url": "https://github.com/StarKnightt/tiny-planet/blob/060f57cff5f93cd7d27e32322f9fc1194854dc7e/README.md#controls",
+  "prompt_url": "https://github.com/StarKnightt/tiny-planet/blob/060f57cff5f93cd7d27e32322f9fc1194854dc7e/PROMPT.md",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Flying",
+    "Cozy",
+    "WebGL 2"
+  ]
+}
