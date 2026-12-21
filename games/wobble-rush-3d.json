@@ -1,0 +1,27 @@
+{
+  "slug": "wobble-rush-3d",
+  "title": "Wobble Rush 3D",
+  "description": "Race a toy-like 3D obstacle course. Dodge sweepers, jump moving platforms and race computer-controlled runners in solo mode.",
+  "url": "https://wobble-rush.mengmota.com/",
+  "creator": "YeonGyu Kim",
+  "creator_url": "https://github.com/code-yeongyu/wobble-rush-3d",
+  "creator_github": "code-yeongyu",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5",
+    "kimi-k3"
+  ],
+  "coding_agent": "oh-my-openagent",
+  "evidence_url": "https://github.com/code-yeongyu/wobble-rush-3d/blob/b395e4a91ebdfb829533b1ae6beda244371658a3/README.md#credits",
+  "preview_source": "https://github.com/code-yeongyu/wobble-rush-3d/blob/b395e4a91ebdfb829533b1ae6beda244371658a3/docs/media/sweepers.png",
+  "guide_url": "https://github.com/code-yeongyu/wobble-rush-3d/blob/b395e4a91ebdfb829533b1ae6beda244371658a3/README.md#controls",
+  "video_url": "https://github.com/code-yeongyu/wobble-rush-3d/blob/b395e4a91ebdfb829533b1ae6beda244371658a3/docs/media/demo-solo.mp4",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Obstacle course",
+    "3D",
+    "Solo"
+  ]
+}
