@@ -108,9 +108,9 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
             pages.append(write_topic(base,out,prefix,lang,NIGHT_ROUTE,nightheading,nightintro,nightintro,origin,nights,
                 [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",tx["label"])],models,genres,template,render,structured,versions))
         rounds = [
+            (2, "nightshift", NIGHT_ROUTE, nights, NIGHT_SLUGS, "Ediz Ege Mercan", NIGHT_COPY[lang][1]),
             (0, "tower-defense", COMPARISON, compare, COMPARED, "Adam Holter", COMPARISON_NOTES[lang]),
             (1, "racing", RACE_ROUTE, racers, RACE_SLUGS, "ViktorKav", RACE_COPY[lang][1]+" "+RACE_COPY[lang][2]),
-            (2, "nightshift", NIGHT_ROUTE, nights, NIGHT_SLUGS, "Ediz Ege Mercan", NIGHT_COPY[lang][1]),
         ]
         pages.append(write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,render,structured,versions))
         pages.append(write_topic(base,out,prefix,lang,"models/",tx["label"],tx["intro"],tx["intro"],"",[],links,
