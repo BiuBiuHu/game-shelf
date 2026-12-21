@@ -3,7 +3,7 @@
 
   <h1>Game Shelf</h1>
   <p><strong>Collect and share the joy people create.</strong></p>
-  <p>Game Shelf is a community-curated directory. We did not make the games listed here.<br>We credit the people who made them and link to their original releases.</p>
+  <p>Game Shelf is a community-curated directory of AI-made browser games, including GPT-6.3 Astra and Gemini 4. We did not make the games listed here.<br>We credit the people who made them and link to their original releases.</p>
   <p>游戏由各自的创作者制作。Game Shelf 只做收录和展示，注明作者与出处，并链接到原版。</p>
   <p>
     <a href="https://gameshelf.top/"><strong>▶ Browse &amp; play</strong></a> ·
@@ -11,6 +11,13 @@
     <a href="https://gameshelf.top/zh/">中文站</a>
   </p>
 </div>
+
+## GPT-6.3 Astra games you can play
+
+Start with **[the GPT-6.3 Astra browser games collection](https://gameshelf.top/gpt-6-3-astra-games/)** ([中文](https://gameshelf.top/zh/gpt-6-3-astra-games/)). Every listing names the creator, points to the original release, and links to the source for its model attribution.
+
+- **[Read the creators’ original prompts](https://gameshelf.top/gpt-6-3-astra-games/#creator-prompts):** see the actual briefs for Storm Run and Sunwind.
+- **[Try four AI racers built from the same brief](https://gameshelf.top/ai-racing-game-comparison/):** compare the games by playing them, not by watching demos.
 
 ## A couple of games to try
 
