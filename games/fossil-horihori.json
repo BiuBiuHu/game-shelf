@@ -1,0 +1,27 @@
+{
+  "slug": "fossil-horihori",
+  "title": "Fossil Horihori · 化石ほりほり",
+  "description": "Help Horibo the robot uncover an ammonite and other fossils. Charge a careful strike, switch to a brush near the bone, and extract it without breaking it.",
+  "url": "https://tanuu5.github.io/fossil-horihori/?lang=en",
+  "creator": "たぬ (tanuu5)",
+  "creator_url": "https://github.com/tanuu5/fossil-horihori",
+  "creator_github": "tanuu5",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/tanuu5/fossil-horihori/blob/337120a4d683a8ce7de080167a78c60797744c54/README.md#L13-L16",
+  "preview_source": "https://github.com/tanuu5/fossil-horihori/blob/337120a4d683a8ce7de080167a78c60797744c54/docs/screenshots/reveal.jpg",
+  "guide_url": "https://github.com/tanuu5/fossil-horihori/blob/337120a4d683a8ce7de080167a78c60797744c54/README.md#english",
+  "video_url": "https://github.com/tanuu5/fossil-horihori/blob/337120a4d683a8ce7de080167a78c60797744c54/docs/screenshots/gameplay.webp",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Fossils",
+    "Excavation",
+    "Timing"
+  ]
+}
