@@ -283,3 +283,16 @@ test("NIGHTSHIFT same-brief comparison is canonical, localized, and links origin
   }
   assert.ok(fs.readFileSync("_site/sitemap.xml","utf8").includes("https://gameshelf.top/zh/"+route));
 });
+
+test("new gameplay detail shots select the high-resolution image when needed", () => {
+  for (const [slug, width, height] of [
+    ["water-ring-toss",1280,720],["klarbase",1280,800],
+    ["hearthlight",960,540],["cinderwatch",1280,720],
+  ]) {
+    const detail = fs.readFileSync("_site/ja/games/"+slug+"/index.html","utf8");
+    assert.ok(detail.includes("previews/detail/"+slug+".webp"),slug);
+    assert.ok(detail.includes(`width="${width}" height="${height}"`),slug);
+  }
+  const home = fs.readFileSync("_site/ja/index.html","utf8");
+  assert.doesNotMatch(home,/previews\/detail\//);
+});
