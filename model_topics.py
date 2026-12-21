@@ -4,6 +4,8 @@ from localization import LOCALES, MESSAGES, TEXT, PICKER, apply_static, meta
 from game_translations import DESCRIPTIONS
 from game_titles import display_title
 from discovery import LABELS, prompt_section
+from challenge_column import COPY as CHALLENGES, ROUTE as CHALLENGE_ROUTE
+from quick_art import has_gameplay_preview
 from gpt_topic_copy import COPY as GPT_COPY
 from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY
 
@@ -90,23 +92,26 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
         compare=[parts[s] for s in COMPARED if s in parts]
         if len(compare)==len(COMPARED):
             pages.append(write_topic(base,out,prefix,lang,COMPARISON,COMPARE[lang],COMPARISON_NOTES[lang],COMPARISON_NOTES[lang],
-                         "",compare,[("gemini-4-games/","Google Gemini 4"),("gpt-6-3-astra-games/","GPT-6.3 Astra")],
+                         "",compare,[(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("gemini-4-games/","Google Gemini 4"),("gpt-6-3-astra-games/","GPT-6.3 Astra")],
                          models,genres,template,render,structured,versions))
         racers=[parts[s] for s in RACE_SLUGS if s in parts]
         if len(racers)==len(RACE_SLUGS):
             raceheading,raceintro,requirements=RACE_COPY[lang]
             origin=f'<p>{escape(requirements)} · <a href="{RACE_SOURCE}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: ViktorKav</a></p>'
             pages.append(write_topic(base,out,prefix,lang,RACE_ROUTE,raceheading,raceintro,raceintro,origin,racers,
-                [(COMPARISON,COMPARE[lang]),("models/",tx["label"])],models,genres,template,render,structured,versions))
-        links=[(r,n+" · "+str(len(g))) for r,n,g in directory_links]+[(COMPARISON,COMPARE[lang])]
-        if len(racers)==len(RACE_SLUGS):
-            links.append((RACE_ROUTE,RACE_COPY[lang][0]))
+                [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",tx["label"])],models,genres,template,render,structured,versions))
+        links=[(CHALLENGE_ROUTE,CHALLENGES[lang][0])]+[(r,n+" · "+str(len(g))) for r,n,g in directory_links]
         if has_night:
             nightheading,nightintro=NIGHT_COPY[lang]
             origin=f'<p><a href="{NIGHT_SOURCE}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: Ediz Ege Mercan</a></p>'
             pages.append(write_topic(base,out,prefix,lang,NIGHT_ROUTE,nightheading,nightintro,nightintro,origin,nights,
-                [(RACE_ROUTE,RACE_COPY[lang][0]),("models/",tx["label"])],models,genres,template,render,structured,versions))
-            links.append((NIGHT_ROUTE,nightheading))
+                [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",tx["label"])],models,genres,template,render,structured,versions))
+        rounds = [
+            (0, COMPARISON, compare, COMPARED, "emberhold", "Adam Holter"),
+            (1, RACE_ROUTE, racers, RACE_SLUGS, "uno-serra-do-sol", "ViktorKav"),
+            (2, NIGHT_ROUTE, nights, NIGHT_SLUGS, "nightshift-fable", "Ediz Ege Mercan"),
+        ]
+        pages.append(write_challenge_column(base,out,prefix,lang,rounds,parts,template,render,structured,versions))
         pages.append(write_topic(base,out,prefix,lang,"models/",tx["label"],tx["intro"],tx["intro"],"",[],links,
                                  models,genres,template,render,structured,versions))
     return pages
@@ -141,8 +146,41 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     loc=base+prefix+route
     page=render(template,**meta(base,route,lang,heading+" | Game Shelf",description),
                 ASSETS=assets, ROOT=root, HEADING=escape(heading), INTRO=escape(intro), EXTRA=extra,
-                TOPICLINKS=mark, CARDS="".join(cards), PROMPTSSECTION=prompts, SCHEMA=schema, PICKER=PICKER,**versions)
+                TOPICLINKS=mark, CARDS="".join(cards), PROMPTSSECTION=prompts, SCHEMA=schema, PICKER=PICKER, CHALLENGECURRENT="", **versions)
     dest=out/prefix/route
     dest.mkdir(parents=True,exist_ok=True)
     (dest/"index.html").write_text(apply_static(page,lang))
     return loc
+
+
+def write_challenge_column(base,out,prefix,lang,rounds,parts,template,render,structured,versions):
+    title,intro,disclosure,names,builds = CHALLENGES[lang]
+    root = "../"
+    assets = "../" * (prefix+CHALLENGE_ROUTE).count("/")
+    cards,items = [],[]
+    for index,route,games,required,cover,creator in rounds:
+        if not games or len(games)!=len(required):
+            continue
+        image = ""
+        if has_gameplay_preview(parts[cover]):
+            loading = "eager" if not cards else "lazy"
+            image = (f'<img src="{assets}previews/{cover}.webp" width="480" height="270" '
+                     f'alt="" decoding="async" loading="{loading}">')
+        name = names[index]
+        cards.append(
+            f'<article class="topic-card challenge-round"><a href="{root}{route}">{image}<div class="topic-copy">'
+            f'<h2>{escape(name)}</h2><p><bdi>{escape(creator)}</bdi> · {escape(builds.format(n=len(games)))}</p>'
+            '</div></a></article>')
+        items.append({"@type":"ListItem","position":len(items)+1,"name":name,"url":base+prefix+route})
+    location=base+prefix+CHALLENGE_ROUTE
+    schema=structured({"@type":"CollectionPage","url":location,"inLanguage":lang,"name":title,
+                       "mainEntity":{"@type":"ItemList","itemListElement":items}})
+    html=render(template,**meta(base,CHALLENGE_ROUTE,lang,title+" | Game Shelf",intro),
+                ASSETS=assets,ROOT=root,HEADING=escape(title),INTRO=escape(intro),
+                EXTRA=f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS="",
+                CARDS="".join(cards),PROMPTSSECTION="",SCHEMA=schema,PICKER=PICKER,
+                CHALLENGECURRENT=' aria-current="page"',**versions)
+    dest=out/prefix/CHALLENGE_ROUTE
+    dest.mkdir(parents=True,exist_ok=True)
+    (dest/"index.html").write_text(apply_static(html,lang))
+    return location
