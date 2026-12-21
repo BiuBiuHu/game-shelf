@@ -2,6 +2,7 @@
 from html import escape
 from localization import LOCALES, MESSAGES, TEXT, PICKER, apply_static, meta
 from game_translations import DESCRIPTIONS
+from discovery import LABELS, PROMPTS, prompt_section
 from gpt_topic_copy import COPY as GPT_COPY
 from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY
 
@@ -119,12 +120,15 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     if not cards:
         items=[{"@type":"ListItem","position":i,"name":n,"url":base+prefix+r} for i,(r,n) in enumerate(related,1)]
     mark=''.join(f'<a class="btn" href="{escape(root+r)}">{escape(n)}</a>' for r,n in related)
+    prompts=prompt_section(entries,lang,root)
+    if prompts:
+        mark+=f'<a class="btn" href="#creator-prompts">{escape(LABELS[lang][1])} ({sum(e["slug"] in PROMPTS for e in entries)})</a>'
     schema=structured({"@type":"CollectionPage","url":base+prefix+route,"inLanguage":lang,"name":heading,
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
     loc=base+prefix+route
     page=render(template,**meta(base,route,lang,heading+" | Game Shelf",description),
                 ASSETS=assets, ROOT=root, HEADING=escape(heading), INTRO=escape(intro), EXTRA=extra,
-                TOPICLINKS=mark, CARDS="".join(cards), SCHEMA=schema, PICKER=PICKER,**versions)
+                TOPICLINKS=mark, CARDS="".join(cards), PROMPTSSECTION=prompts, SCHEMA=schema, PICKER=PICKER,**versions)
     dest=out/prefix/route
     dest.mkdir(parents=True,exist_ok=True)
     (dest/"index.html").write_text(apply_static(page,lang))
