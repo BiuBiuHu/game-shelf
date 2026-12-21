@@ -1,0 +1,25 @@
+{
+  "slug": "starlight-sleigh",
+  "title": "Starlight Sleigh",
+  "description": "Fly a holiday sleigh through candy arches, collect bells and race for the podium.",
+  "url": "https://starlight-sleigh.tomas.tech/",
+  "creator": "Tomas (tomastech)",
+  "creator_url": "https://github.com/tomastech/starlight-sleigh",
+  "creator_github": "tomastech",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/tomastech/starlight-sleigh",
+  "preview_source": "https://starlight-sleigh.tomas.tech/",
+  "video_url": "https://starlight-sleigh.tomas.tech/teaser.html",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Flying",
+    "Holiday",
+    "One-button"
+  ]
+}
