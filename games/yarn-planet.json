@@ -1,0 +1,29 @@
+{
+  "slug": "yarn-planet",
+  "title": "Yarn Planet · 毛线星球",
+  "description": "Walk across a tiny pencil-drawn planet with a spool of yarn. Connect a generator, lighthouse and waterwheel to bring color back to the town.",
+  "url": "https://yarn.ynot.games/",
+  "creator": "Maker Jackie",
+  "creator_url": "https://github.com/makerjackie/yarn-planet",
+  "creator_github": "makerjackie",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/makerjackie/yarn-planet/blob/9ba74bf4df5473fbef01018f34e070c17e9c056f/README.md#L66-L71",
+  "preview_source": "https://github.com/makerjackie/yarn-planet/blob/9ba74bf4df5473fbef01018f34e070c17e9c056f/docs/media/lay-thread.jpg",
+  "guide_url": "https://github.com/makerjackie/yarn-planet/blob/9ba74bf4df5473fbef01018f34e070c17e9c056f/README.md#L41-L55",
+  "video_url": "https://www.youtube.com/watch?v=EATwc16lWoM",
+  "prompt_url": "https://github.com/makerjackie/yarn-planet/blob/9ba74bf4df5473fbef01018f34e070c17e9c056f/docs/making-of.en.md#L64-L100",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Cozy",
+    "Connection puzzles",
+    "Watercolor"
+  ]
+}
