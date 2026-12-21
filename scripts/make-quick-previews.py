@@ -10,7 +10,7 @@ root = Path(__file__).resolve().parents[1]
 previews = root / "assets/previews"
 small = previews / "small"
 small.mkdir(exist_ok=True)
-chosen = ("embervale", "the-bell-pond", "storm-run", "cloudtail", "breakwater", "emberheart", "emberhold")
+chosen = ("embervale", "the-bell-pond", "storm-run", "cloudtail", "breakwater", "emberheart", "emberhold", "uno-serra-do-sol")
 out = {}
 for slug in chosen:
     original = previews / f"{slug}.webp"
