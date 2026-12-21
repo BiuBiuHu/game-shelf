@@ -140,14 +140,14 @@ def filters(entries, lang):
     _, _, device_title, device_any = CATALOG_COPY[lang]
     device_opts = filter_option("", device_any)
     device_opts += filter_option("pc", "PC", "devicePC") + filter_option("mobile", "Mobile", "deviceMobile")
-    return (f'<div class="catalog-filters filter-tabs" data-filters hidden>'
+    return (f'<fieldset class="catalog-filters filter-tabs" id="catalog-facets" aria-label="{escape(CATALOG_COPY[lang][0])}" data-filters disabled>'
             f'<div class="filter-row"><span id="device-label">{escape(device_title)}</span>'
             f'<div class="filter-scroll" role="group" aria-labelledby="device-label" data-facet="device">{device_opts}</div></div>'
             f'<div class="filter-row"><span id="genre-label" data-i18n="filterGenre">Game type</span>'
             f'<div class="filter-scroll" role="group" aria-labelledby="genre-label" data-facet="genre">{genre_opts}</div></div>'
             f'<div class="filter-row"><span id="model-label" data-i18n="filterModel">Creation model</span>'
             f'<div class="filter-scroll" role="group" aria-labelledby="model-label" data-facet="model">{model_opts}</div></div>'
-            '</div>')
+            '</fieldset>')
 
 
 def device_badge(entry):

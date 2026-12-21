@@ -14,10 +14,8 @@
   const search = $("search");
   const recent = $("catalog-recent");
   const picks = $("editor-picks");
-  const panel = $("panel");
+  const toggle = $("panel-toggle");
   const badge = $("active-count");
-  const sidebar = $("sidebar");
-  const searchWrap = $("search-wrap");
   const normalize = value => value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
   const cards = [...document.querySelectorAll("[data-game-card]")].map(card => ({
     card, genre: card.dataset.genre, models: card.dataset.models.split(" "), devices: card.dataset.devices.split(" "),
@@ -74,7 +72,8 @@
     });
   }
   reset.addEventListener("click", () => {
-    const focus = search.value.trim() ? search : (panel.open ? groups[names.find(name => active[name])]?.[0] : panel.querySelector("summary"));
+    const isOpen = !toggle.getClientRects().length || toggle.getAttribute("aria-expanded") === "true";
+    const focus = search.value.trim() ? search : (isOpen ? groups[names.find(name => active[name])]?.[0] : toggle);
     for (const name of names) active[name] = "";
     search.value = "";
     apply(true);
@@ -84,11 +83,11 @@
     if (!event.isComposing) apply(true);
   });
   search.addEventListener("compositionend", () => apply(true));
-  const desktop = window.matchMedia("(min-width: 960px)");
-  const resizePanel = () => { panel.open = desktop.matches; };
-  desktop.addEventListener("change", resizePanel);
-  resizePanel();
+  toggle.addEventListener("click", () => {
+    const expanded = toggle.getAttribute("aria-expanded") === "true";
+    toggle.setAttribute("aria-expanded", String(!expanded));
+  });
   window.addEventListener("popstate", readUrl);
   readUrl();
-  sidebar.hidden = filters.hidden = summary.hidden = searchWrap.hidden = false;
+  toggle.disabled = filters.disabled = search.disabled = false;
 })();
