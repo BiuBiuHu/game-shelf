@@ -1,0 +1,27 @@
+{
+  "slug": "hearthlight",
+  "title": "Hearthlight",
+  "description": "Settle into a seaside village, grow a garden and follow a pixel-art adventure through dungeons and boss encounters. Play solo or with friends on the creator’s site.",
+  "url": "https://hearthlight.github.io/",
+  "creator": "Hearthlight team (poookee)",
+  "creator_url": "https://github.com/Hearthlight/hearthlight.github.io",
+  "creator_github": "Hearthlight",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.reddit.com/r/ClaudeAI/comments/1wtcs7k/i_opensourced_the_cozy_pixelart_game_opus_55_made/",
+  "preview_source": "https://github.com/Hearthlight/hearthlight.github.io/blob/fa1192ceebb3bfd7e8033b6e7d5625a1a9e6a69b/docs/screenshots/worldboss_kraken.png",
+  "guide_url": "https://github.com/Hearthlight/hearthlight.github.io#play",
+  "video_url": "https://www.reddit.com/r/ClaudeAI/comments/1wtcs7k/i_opensourced_the_cozy_pixelart_game_opus_55_made/",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Pixel art",
+    "Cozy",
+    "RPG"
+  ]
+}
