@@ -1,7 +1,7 @@
 """Editor-verified dates and links to prompts published by the creators."""
 from html import escape
 
-ADDED = {"starlight-sleigh": "2026-12-21", "wickfall": "2026-12-21", "youyuan": "2026-12-21", "aurelia-isle-of-light": "2026-12-21", "embervale": "2026-12-21", "lightkeeper": "2026-12-17", "torched": "2026-12-17"}
+ADDED = {"find-the-usb": "2026-12-21", "starlight-sleigh": "2026-12-21", "wickfall": "2026-12-21", "youyuan": "2026-12-21", "aurelia-isle-of-light": "2026-12-21", "embervale": "2026-12-21", "lightkeeper": "2026-12-17", "torched": "2026-12-17"}
 LABELS = {
     "en": ("Recently added", "Creator-shared prompts", "Read original prompt"),
     "zh-Hans": ("最近上架", "作者公开的提示词", "查看原始提示词"),

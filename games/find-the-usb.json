@@ -1,0 +1,26 @@
+{
+  "slug": "find-the-usb",
+  "title": "Find the USB Before the Demo",
+  "description": "Follow receipts and delivery clues through a two-storey Almaty coworking space to recover a missing USB drive.",
+  "url": "https://nuromirzak.github.io/find-the-usb/",
+  "creator": "nuromirzak",
+  "creator_url": "https://github.com/nuromirzak/find-the-usb",
+  "creator_github": "nuromirzak",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://github.com/nuromirzak/find-the-usb/blob/f6b6e6a5e4b6b462acc0137f41f00a44844ba2cd/README.md",
+  "preview_source": "https://github.com/nuromirzak/find-the-usb/blob/f6b6e6a5e4b6b462acc0137f41f00a44844ba2cd/docs/media/screenshots/roast.webp",
+  "video_url": "https://nuromirzak.github.io/find-the-usb/docs/story.html#trailer",
+  "guide_url": "https://github.com/nuromirzak/find-the-usb/blob/f6b6e6a5e4b6b462acc0137f41f00a44844ba2cd/docs/player-guide.en.md",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Mystery",
+    "First person",
+    "WebGL 2"
+  ]
+}
