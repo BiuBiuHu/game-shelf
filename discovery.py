@@ -1,5 +1,6 @@
 """Editor-verified dates and links to prompts published by the creators."""
 from html import escape
+from game_titles import display_title
 
 ADDED = {"find-the-usb": "2026-12-21", "starlight-sleigh": "2026-12-21", "wickfall": "2026-12-21", "youyuan": "2026-12-21", "aurelia-isle-of-light": "2026-12-21", "embervale": "2026-12-21", "lightkeeper": "2026-12-17", "torched": "2026-12-17"}
 LABELS = {
@@ -28,7 +29,7 @@ def newest(entries, lang):
                  key=lambda e: (ADDED[e["slug"]], e["title"]), reverse=True)[:3]
     if not picks:
         return ""
-    links="".join(f'<a class="btn" href="games/{e["slug"]}/" target="_blank" rel="noopener"><bdi>{escape(e["title"])}</bdi></a>' for e in picks)
+    links="".join(f'<a class="btn" href="games/{e["slug"]}/" target="_blank" rel="noopener"><bdi>{escape(display_title(e,lang))}</bdi></a>' for e in picks)
     return f'<section class="topic-links" aria-label="{escape(LABELS[lang][0])}"><strong>{escape(LABELS[lang][0])}</strong>{links}</section>'
 
 def prompt_section(entries, lang, root):
@@ -36,5 +37,5 @@ def prompt_section(entries, lang, root):
     if not picks:
         return ""
     _, heading, label=LABELS[lang]
-    rows="".join(f'<li><a href="{root}games/{e["slug"]}/" target="_blank" rel="noopener"><bdi>{escape(e["title"])}</bdi></a> · {prompt_link(e["prompt_url"],label)}</li>' for e in picks)
+    rows="".join(f'<li><a href="{root}games/{e["slug"]}/" target="_blank" rel="noopener"><bdi>{escape(display_title(e,lang))}</bdi></a> · {prompt_link(e["prompt_url"],label)}</li>' for e in picks)
     return f'<section id="creator-prompts" aria-labelledby="creator-prompts-title"><h2 id="creator-prompts-title">{escape(heading)} <small>({len(picks)})</small></h2><ul>{rows}</ul></section>'

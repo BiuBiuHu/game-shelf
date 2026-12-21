@@ -4,6 +4,7 @@ const { test } = require('node:test');
 
 const gallery = ['sunwind', 'slopwater', 'frog-ferry', 'storm-run', 'orrow'];
 const captured = new Set(['storm-run', 'slopwater', 'sunwind']);
+const authorShots = new Set(['orrow', 'lightkeeper', 'torched']);
 const email = 'biubiu_skyline@163.com';
 const sitemap = readFileSync('_site/sitemap.xml', 'utf8');
 
@@ -12,8 +13,9 @@ test('curated links credit the makers without embedding or redistributing the ga
     const game = JSON.parse(readFileSync(`games/${slug}.json`, 'utf8'));
     assert.ok(game.creator && game.evidence_url && game.models.length);
     assert.ok(!game.devices?.includes('mobile'));
-    assert.equal(game.preview_source, captured.has(slug) ? game.url : undefined);
-    assert.equal(existsSync(`_site/previews/${slug}.webp`), captured.has(slug));
+    if (captured.has(slug)) assert.equal(game.preview_source, game.url);
+    else if (!authorShots.has(slug)) assert.equal(game.preview_source, undefined);
+    assert.equal(existsSync(`_site/previews/${slug}.webp`), captured.has(slug) || authorShots.has(slug));
     const page = readFileSync(`_site/zh/games/${slug}/index.html`, 'utf8');
     assert.ok(page.includes(`href="${game.evidence_url}"`));
     assert.ok(page.includes(`href="${game.url}"`));
@@ -32,4 +34,15 @@ test('every localized public page offers direct email contact', () => {
   const rights = readFileSync('_site/zh/rights/index.html', 'utf8');
   assert.ok(rights.includes('联系我们'));
   assert.ok(rights.includes('template=rights.yml'));
+});
+
+test('new gameplay screenshots keep first-party source credit and separate lightweight catalog and detail assets', () => {
+  for (const [slug, host] of [['orrow', 'spawnfile.io'],['lightkeeper', 'img.itch.zone'],['torched', 'img.itch.zone']]) {
+    const game = JSON.parse(readFileSync(`games/${slug}.json`, 'utf8'));
+    assert.equal(new URL(game.preview_source).hostname,host);
+    const page = readFileSync(`_site/zh/games/${slug}/index.html`, 'utf8');
+    assert.ok(page.includes(`href="${game.preview_source}"`));
+    assert.ok(page.includes(`previews/detail/${slug}.webp`));
+    assert.ok(readFileSync(`_site/previews/${slug}.webp`).length < 50000);
+  }
 });

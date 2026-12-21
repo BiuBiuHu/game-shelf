@@ -318,3 +318,24 @@ test("new gameplay detail shots select the high-resolution image when needed", (
   const home = fs.readFileSync("_site/ja/index.html","utf8");
   assert.doesNotMatch(home,/previews\/detail\//);
 });
+
+test("localized cards show a concise gameplay description, with the original title available for search", () => {
+  const slash = (route) => fs.readFileSync(`_site/${route}index.html`, "utf8");
+  for (const [locale, title] of [["zh/", "青蛙渡船"], ["zh-hant/", "青蛙渡船"], ["", "Frog Ferry"]]) {
+    const home = slash(locale);
+    const card = home.match(/<article class="catalog-card" data-game-card="frog-ferry"[^]*?<\/article>/)[0];
+    assert.ok(card.includes(`<h3>${title}</h3>`), locale);
+    assert.match(card, /data-original-title="Frog Ferry"/);
+    assert.match(card, /class="card-description">[^<]{8,}/);
+    const detail = slash(locale + "games/frog-ferry/");
+    assert.match(detail, new RegExp(`data-game-title>${title}</h1>`));
+    if (locale) assert.match(detail, /class="original-title"><bdi>Frog Ferry<\/bdi>/);
+    assert.ok(detail.includes(`<title>${title} | Game Shelf</title>`));
+    const schema = JSON.parse(detail.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
+    assert.equal(schema.mainEntity.name,title);
+    if(locale) assert.equal(schema.mainEntity.alternateName,"Frog Ferry");
+  }
+  const es = slash("es/").match(/<article class="catalog-card" data-game-card="frog-ferry"[^]*?<\/article>/)[0];
+  assert.match(es,/Rema por el estanque/);
+  assert.match(fs.readFileSync("assets/catalog.js","utf8"), /card\.dataset\.originalTitle/);
+});

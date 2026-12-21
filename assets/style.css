@@ -131,3 +131,8 @@
 .catalog-pagination .btn{min-inline-size:2.75rem;min-block-size:2.75rem;justify-content:center}
 .catalog-pagination a[aria-current="page"]{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:700}
 .catalog-pagination[hidden],.catalog-pagination [hidden]{display:none!important}
+
+/* A short gameplay summary without letting a longer translation stretch the grid. */
+.catalog-layout .card-description{font-size:.79rem;line-height:1.35;color:var(--muted);margin:.32rem .68rem .4rem;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow-wrap:anywhere}
+.feature .original-title{margin-block:-.12rem .55rem;font-size:.9rem;color:var(--muted);overflow-wrap:anywhere}
+@media(max-width:620px){.catalog-layout .card-description{margin-inline:.53rem}}

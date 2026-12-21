@@ -1,0 +1,70 @@
+"""Editorial Chinese display names. Creator titles are kept for attribution and search."""
+ROWS = """
+astral-orrery|天枢浑仪|天樞渾儀
+aurelia-isle-of-light|奥雷莉亚：光之岛|奧雷莉亞：光之島
+boba-soda|啵啵汽水厂|啵啵汽水廠
+breakwater|风暴中继站|風暴中繼站
+cinderwatch|余烬守望|餘燼守望
+cloudtail|云尾快递|雲尾快遞
+ding-dong-tower|叮咚大厦|叮咚大廈
+emberheart|余烬之心|餘燼之心
+emberhold|余烬堡垒|餘燼堡壘
+embervale|余烬谷：余火之路|餘燼谷：餘火之路
+emberwatch|烽火王国|烽火王國
+felt-world|毛毡世界|毛氈世界
+find-the-usb|演示前找到 U 盘|簡報前找到隨身碟
+flinch|裂隙竞速|裂隙競速
+fossil-horihori|机器人挖化石|機器人挖化石
+frog-ferry|青蛙渡船|青蛙渡船
+hearthlight|海边炉火|海邊爐火
+hollow-reach|小行星深处|小行星深處
+jian-feng|剪风|剪風
+klarbase|小芽的浮岛谜题|小芽的浮島謎題
+lanternward|灯火之城|燈火之城
+last-return|最后一次返回|最後一次返回
+lightkeeper|守灯人|守燈人
+metro-paris|巴黎地铁|巴黎地鐵
+mistlight-voyage|雾海折光|霧海折光
+neon-shear|霓虹切割|霓虹切割
+nightshift-fable|夜行高速 · Claude Fable 5.2|夜行高速 · Claude Fable 5.2
+nightshift-gemini|夜行高速 · Gemini 4 Carbon|夜行高速 · Gemini 4 Carbon
+orrow|奥罗：黑日之下|奧羅：黑日之下
+palmera-bay|棕榈湾|棕櫚灣
+papertrails|纸上旅人|紙上旅人
+pelican-bike|鹈鹕骑自行车|鵜鶘騎自行車
+petalwake|花径飞邮|花徑飛郵
+press-it-all|万物液压机|萬物液壓機
+prism-keep|棱镜要塞|稜鏡要塞
+qq-speed-demo|QQ 飞车 3D（同人版）|QQ 飛車 3D（同人版）
+rain-garden-puzzles|雨水花园|雨水花園
+ropebound|绳界|繩界
+saltline|雨港行动|雨港行動
+sky-isles|天空群岛|天空群島
+slopwater|潜入发光海域|潛入發光海域
+snow-rush|飞跃雪线|飛躍雪線
+spaceshooter-3|太空射击 3|太空射擊 3
+starlight-sleigh|星光雪橇|星光雪橇
+storm-run|驶过风暴|駛過風暴
+sunskip|星带竞速|星帶競速
+sunwind|追风骑行|追風騎行
+tetris-agent-team|方块拼图 · Agent 团队版|方塊拼圖 · Agent 團隊版
+the-bell-pond|铃音池塘：至日|鈴音池塘：至日
+tiny-planet|小小星球|小小星球
+torched|巴黎焦糖厨房|巴黎焦糖廚房
+transport-ship-demo|运输船（穿越火线同人版）|運輸船（穿越火線同人版）
+uno-circuito-da-serra|Mille EP · 山岭赛道|Mille EP · 山嶺賽道
+uno-serra-da-mata|Fiat Uno · 森林山道|Fiat Uno · 森林山道
+uno-serra-do-lume|Mille EP · 卢梅山道|Mille EP · 盧梅山道
+uno-serra-do-sol|Fiat Uno · 阳光山道|Fiat Uno · 陽光山道
+water-ring-toss|水中套圈 3D|水中套圈 3D
+wickfall|灯火坠落：空寂钟楼|燈火墜落：空寂鐘樓
+wobble-rush-3d|摇摆障碍赛 3D|搖擺障礙賽 3D
+yarn-planet|毛线星球|毛線星球
+youyuan|游园：提灯夜游苏州|遊園：提燈夜遊蘇州
+"""
+
+TITLES = {slug: {"zh-Hans": hans, "zh-Hant": hant} for slug,hans,hant in
+          (row.split("|") for row in ROWS.strip().splitlines())}
+
+def display_title(entry, lang):
+    return TITLES.get(entry["slug"], {}).get(lang, entry["title"])

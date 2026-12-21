@@ -1,5 +1,6 @@
 """Homepage editorial picks. Entries must have a credited gameplay preview."""
 from html import escape
+from game_titles import display_title
 from quick_art import quick_bg, responsive_preview, FEATURED_SIZES, has_gameplay_preview
 
 PICKS = ("embervale", "aurelia-isle-of-light", "storm-run")
@@ -34,7 +35,7 @@ def editor_picks(entries, lang, assets, messages, models):
     kicker, title, description, browse = COPY[lang]
     cards = []
     for i, entry in enumerate(picks):
-        slug, name = entry["slug"], entry["title"]
+        slug, name = entry["slug"], display_title(entry, lang)
         devices = frozenset(entry.get("devices", []))
         device_key = {
             frozenset({"pc"}): "devicePC", frozenset({"mobile"}): "deviceMobile",
