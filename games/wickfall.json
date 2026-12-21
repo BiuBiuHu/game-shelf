@@ -1,0 +1,24 @@
+{
+  "slug": "wickfall",
+  "title": "Wickfall · The Hollow Belfry",
+  "description": "Leap through a pixel-art belfry and sandstone canyon, freeing fireflies and reaching each shrine.",
+  "url": "https://acatovic.github.io/wickfall/",
+  "creator": "Armin Catovic",
+  "creator_url": "https://github.com/acatovic/wickfall",
+  "creator_github": "acatovic",
+  "genre": "platformer",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://news.ycombinator.com/item?id=50864361",
+  "preview_source": "https://acatovic.github.io/wickfall/",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Pixel art",
+    "WebGL 2",
+    "Fireflies"
+  ]
+}
