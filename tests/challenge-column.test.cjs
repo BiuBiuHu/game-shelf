@@ -86,3 +86,23 @@ test("switching sections preserves the home header, locale selector and GitHub c
     }
   }
 });
+
+test("search titles identify playable AI game comparisons and challenge participants link to their own round", () => {
+  const members = [
+    [rounds[0], ["nightshift-fable","nightshift-gemini"]],
+    [rounds[1], ["emberwatch","emberheart","emberhold","lanternward"]],
+    [rounds[2], ["uno-serra-da-mata","uno-circuito-da-serra","uno-serra-do-lume","uno-serra-do-sol"]],
+  ];
+  for (const lang of locales) {
+    const column = read(lang + route);
+    assert.ok(column.includes("NIGHTSHIFT"),lang);
+    for (const [round, slugs] of members) {
+      for (const slug of slugs) {
+        assert.ok(read(lang+"games/"+slug+"/").includes(`data-game-round href="../../${round}"`),lang+slug);
+      }
+    }
+    assert.doesNotMatch(read(lang+"games/frog-ferry/"),/data-game-round/);
+  }
+  assert.match(read("zh/"+route),/<title>AI 游戏同题比赛：在线试玩与模型对比 \| Game Shelf<\/title>/);
+  assert.match(read(route),/<title>Same-Brief AI Game Challenges: Play and Compare/);
+});
