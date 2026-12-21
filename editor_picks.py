@@ -1,15 +1,15 @@
 """Homepage editorial picks. Entries must have a credited gameplay preview."""
 from html import escape
-from quick_art import quick_bg, responsive_preview, FEATURED_SIZES
+from quick_art import quick_bg, responsive_preview, FEATURED_SIZES, has_gameplay_preview
 
-PICKS = ("embervale", "the-bell-pond", "storm-run")
-MARKET_PICKS = {"es": ("uno-serra-do-sol", "the-bell-pond", "storm-run")}
+PICKS = ("embervale", "aurelia-isle-of-light", "storm-run")
+MARKET_PICKS = {"es": ("uno-serra-do-sol", "aurelia-isle-of-light", "storm-run")}
 MARKET_LEAD_SIZES = "(min-width: 1480px) 470px, (min-width: 701px) 38vw, 54vw"
 COPY = {
     "en": ("Editor’s picks", "Play something new today.", "From desktop adventures to mobile puzzles. No account needed.", "Browse all games"),
     "zh-Hans": ("编辑精选", "今天玩点没见过的。", "从桌面冒险到手机解谜。试玩跳转作者原站，不用登录。", "浏览全部游戏"),
     "zh-Hant": ("編輯精選", "今天玩點沒見過的。", "從桌面冒險到手機解謎。試玩跳轉作者原站，不用登入。", "瀏覽全部遊戲"),
-    "es": ("Selección editorial", "Del circuito al rompecabezas.", "Prueba la carrera de GPT‑6.3 Astra, con una versión táctil aparte, o resuelve un puzle de luz. Sin cuenta.", "Ver todos los juegos"),
+    "es": ("Selección editorial", "Del circuito al rompecabezas.", "Prueba la carrera de GPT‑6.3 Astra, con una versión táctil aparte, o planea hacia un faro. Sin cuenta.", "Ver todos los juegos"),
     "pt": ("Seleção editorial", "Jogue algo novo hoje.", "De aventuras no PC a puzzles no celular. Não é preciso criar conta.", "Ver todos os jogos"),
     "fr": ("La sélection", "Jouez à quelque chose de nouveau.", "Des aventures sur PC aux puzzles sur mobile. Aucun compte requis.", "Voir tous les jeux"),
     "de": ("Redaktionstipps", "Spiel heute mal etwas Neues.", "Von PC-Abenteuern bis zu Handy-Rätseln. Kein Konto nötig.", "Alle Spiele ansehen"),
@@ -24,12 +24,12 @@ COPY = {
 }
 
 def editor_picks(entries, lang, assets, messages, models):
-    by_slug = {entry["slug"]: entry for entry in entries if entry.get("preview_source")}
+    by_slug = {entry["slug"]: entry for entry in entries if has_gameplay_preview(entry)}
     slugs = MARKET_PICKS.get(lang, PICKS)
-    if not all(slug in by_slug for slug in slugs):
-        slugs = PICKS
-    picks = [by_slug[slug] for slug in slugs if slug in by_slug]
-    if len(picks) != len(slugs):
+    # Keep eligible local picks, then fill empty slots using eligible defaults and the catalog.
+    ranked = dict.fromkeys((*slugs, *PICKS, *by_slug))
+    picks = [by_slug[slug] for slug in ranked if slug in by_slug][:3]
+    if not picks:
         return ""
     kicker, title, description, browse = COPY[lang]
     cards = []

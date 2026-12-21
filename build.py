@@ -15,7 +15,7 @@ from creator_resources import creator_resources
 from catalog_copy import COPY as CATALOG_COPY
 from pagination import PAGE_SIZE, page_label, page_route, pagination
 from editor_picks import editor_picks
-from quick_art import quick_bg, responsive_preview, CATALOG_SIZES
+from quick_art import quick_bg, responsive_preview, CATALOG_SIZES, has_gameplay_preview
 from racing_comparison import RACE_COPY, RACE_LABEL, ROUTE as RACE_ROUTE
 
 from nightshift_comparison import COPY as NIGHT_COPY, ROUTE as NIGHT_ROUTE, SLUGS as NIGHT_SLUGS
@@ -29,7 +29,7 @@ WEB_ANALYTICS = (
 )
 REPOSITORY = "https://github.com/BiuBiuHu/game-shelf"
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
-OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent", "video_url", "prompt_url"}
+OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent", "video_url", "prompt_url", "preview_kind"}
 
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
           "shooter": "Shooter", "puzzle": "Puzzle", "strategy": "Strategy", "simulation": "Simulation", "other": "Other"}
@@ -72,6 +72,8 @@ def verify(entry, filename):
     devices = entry.get("devices", [])
     if not isinstance(devices, list) or any(d not in ("pc", "mobile") for d in devices) or len(set(devices)) != len(devices):
         raise ValueError("Device tags must be pc or mobile, without duplicates")
+    if "preview_kind" in entry and (entry["preview_kind"] not in ("gameplay", "cover") or not entry.get("preview_source")):
+        raise ValueError("preview_kind must be gameplay or cover and requires preview_source")
     if "preview_source" in entry and not (HERE/"assets"/"previews"/f"{filename}.webp").is_file():
         raise ValueError("A preview source requires a local WebP thumbnail")
     if bool(models) != ("evidence_url" in entry):
@@ -309,7 +311,7 @@ def main():
         if slug not in {entry["slug"] for entry in catalog} or not (HERE/"assets"/"previews"/"detail"/f"{slug}.webp").is_file():
             raise SystemExit(f"Missing game or detail screenshot: {slug}")
     show_night = set(NIGHT_SLUGS).issubset(entry["slug"] for entry in catalog)
-    catalog.sort(key=lambda e: (e["slug"] != "cloudtail", e["title"].casefold()))
+    catalog.sort(key=lambda e: (not has_gameplay_preview(e), e["slug"] != "cloudtail", e["title"].casefold()))
     out.mkdir(parents=True, exist_ok=True)
     for asset in (HERE/"assets").iterdir():
         if asset.is_dir():
@@ -356,7 +358,7 @@ def main():
                  FILTERS=filters(catalog,lang), TOTAL=str(len(catalog)),
                  FILTERTITLE=escape(CATALOG_COPY[lang][0]), SEARCHLABEL=escape(CATALOG_COPY[lang][1]),
                  EDITOR=editor_picks(catalog,lang,catalog_assets,d,MODELS) if page==1 else "",
-                 CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, NEWEST=newest(catalog,lang) if page==1 else "",
+                 CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, NEWEST=newest([e for e in catalog if has_gameplay_preview(e)],lang) if page==1 else "",
                  RACES=escape(RACE_LABEL.get(lang,["AI racing comparison"])[0]), RACEURL=RACE_ROUTE)
         emit("rights/",rights_template, **meta(base,"rights/",lang,d["rightsLink"]+" | Game Shelf",RIGHTS_TEXT[lang]),
              ROOT="../", ASSETS="../"+preview_path, REPOSITORY=REPOSITORY, PICKER=PICKER, RIGHTS=escape(RIGHTS_TEXT[lang]))

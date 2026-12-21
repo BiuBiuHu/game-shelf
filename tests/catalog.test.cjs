@@ -185,7 +185,7 @@ test("racing comparison includes four original variants and the distinct touch b
 });
 
 test("editorial homepage serves localised picks in static HTML without heavy media", () => {
-  const expected = ["embervale","the-bell-pond","storm-run"];
+  const expected = ["embervale","aurelia-isle-of-light","storm-run"];
   for (const locale of ["", "zh/", "es/", "ar/"]) {
     const html = fs.readFileSync("_site/"+locale+"index.html","utf8");
     const deck = html.match(/<section class="feature-deck"[^]*?<\/section>/)[0];
@@ -205,6 +205,28 @@ test("editorial homepage serves localised picks in static HTML without heavy med
   }
   assert.match(fs.readFileSync("_site/zh/index.html","utf8"),/编辑精选/);
   assert.match(fs.readFileSync("_site/ar/index.html","utf8"),/اختيارات المحررين/);
+});
+
+test("all language homepages prioritize sourced gameplay previews, keeping other games searchable", () => {
+  const slugs = fs.readdirSync("games").filter(name => name.endsWith(".json")).map(name => name.slice(0,-5));
+  const entries = new Map(slugs.map(slug => [slug, JSON.parse(fs.readFileSync(`games/${slug}.json`, "utf8"))]));
+  const eligible = slug => {
+    const entry = entries.get(slug);
+    return Boolean(entry?.preview_source && entry.preview_kind !== "cover" && fs.existsSync(`_site/previews/${slug}.webp`));
+  };
+  for (const prefix of ["","zh/","zh-hant/","es/","pt/","fr/","de/","ja/","ko/","ar/","hi/","id/","ru/","it/","tr/"]) {
+    const html = fs.readFileSync(`_site/${prefix}index.html`,"utf8");
+    const picks = [...html.matchAll(/data-feature-pick="([^"]+)"/g)].map(match => match[1]);
+    assert.equal(picks.length,3,prefix);
+    assert.ok(picks.every(eligible),prefix);
+    const top = html.split("<template data-catalog-reserve>")[0];
+    const active = [...top.matchAll(/data-game-card="([^"]+)"/g)].map(match => match[1]);
+    assert.equal(active.length,24,prefix);
+    assert.ok(active.every(eligible),prefix);
+    const ordered = [...html.matchAll(/data-game-card="([^"]+)" data-catalog-index="([0-9]+)"/g)].map(match => match[1]);
+    assert.equal(ordered.length,entries.size,prefix);
+    assert.deepEqual(ordered.map(eligible), [...entries.keys()].map(eligible).sort((a,b)=>Number(b)-Number(a)),prefix);
+  }
 });
 
 test("initial image fetches are bounded while the rest of the grid stays lazy", () => {
