@@ -1,0 +1,44 @@
+"""Editor-verified dates and links to prompts published by the creators."""
+from html import escape
+
+ADDED = {"embervale": "2026-12-21", "lightkeeper": "2026-12-17", "torched": "2026-12-17"}
+PROMPTS = {
+    "storm-run": "https://github.com/StarKnightt/storm-run/blob/master/PROMPT.md",
+    "sunwind": "https://x.com/TokenGremlin/status/2131657235101045177",
+}
+LABELS = {
+    "en": ("Recently added", "Creator-shared prompts", "Read original prompt"),
+    "zh-Hans": ("最近上架", "作者公开的提示词", "查看原始提示词"),
+    "zh-Hant": ("最近上架", "作者公開的提示詞", "查看原始提示詞"),
+    "es": ("Añadidos recientemente", "Prompts de los creadores", "Ver prompt original"),
+    "pt": ("Adicionados recentemente", "Prompts dos criadores", "Ver prompt original"),
+    "fr": ("Ajouts récents", "Prompts des créateurs", "Voir le prompt d’origine"),
+    "de": ("Neu hinzugefügt", "Prompts der Urheber", "Original-Prompt ansehen"),
+    "ja": ("新着ゲーム", "作者公開のプロンプト", "元のプロンプトを見る"),
+    "ko": ("최근 추가", "제작자가 공개한 프롬프트", "원본 프롬프트 보기"),
+    "ar": ("أضيفت مؤخرًا", "مطالبات نشرها المبدعون", "عرض المطالبة الأصلية"),
+    "hi": ("हाल में जोड़े गए", "रचनाकारों के प्रकाशित प्रॉम्प्ट", "मूल प्रॉम्प्ट देखें"),
+    "id": ("Baru ditambahkan", "Prompt dari kreator", "Lihat prompt asli"),
+    "ru": ("Недавно добавлены", "Промпты от авторов", "Смотреть исходный промпт"),
+    "it": ("Aggiunti di recente", "Prompt degli autori", "Vedi il prompt originale"),
+    "tr": ("Son eklenenler", "Yapımcıların paylaştığı komutlar", "Orijinal komutu gör"),
+}
+
+def prompt_link(url, label):
+    return f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer">{escape(label)}</a>'
+
+def newest(entries, lang):
+    picks=sorted((e for e in entries if e["slug"] in ADDED),
+                 key=lambda e: (ADDED[e["slug"]], e["title"]), reverse=True)[:3]
+    if not picks:
+        return ""
+    links="".join(f'<a class="btn" href="games/{e["slug"]}/" target="_blank" rel="noopener"><bdi>{escape(e["title"])}</bdi></a>' for e in picks)
+    return f'<section class="topic-links" aria-label="{escape(LABELS[lang][0])}"><strong>{escape(LABELS[lang][0])}</strong>{links}</section>'
+
+def prompt_section(entries, lang, root):
+    picks=[e for e in entries if e["slug"] in PROMPTS]
+    if not picks:
+        return ""
+    _, heading, label=LABELS[lang]
+    rows="".join(f'<li><a href="{root}games/{e["slug"]}/" target="_blank" rel="noopener"><bdi>{escape(e["title"])}</bdi></a> · {prompt_link(PROMPTS[e["slug"]],label)}</li>' for e in picks)
+    return f'<section id="creator-prompts" aria-labelledby="creator-prompts-title"><h2 id="creator-prompts-title">{escape(heading)} <small>({len(picks)})</small></h2><ul>{rows}</ul></section>'

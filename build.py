@@ -10,6 +10,7 @@ from urllib.parse import urlsplit
 from model_topics import add_topics, model_route
 from localization import CONTROL, LOCALES, MESSAGES, TEXT, RIGHTS_TEXT, PICKER, apply_static, meta
 from game_translations import DESCRIPTIONS
+from discovery import newest
 from racing_comparison import RACE_COPY, RACE_LABEL, ROUTE as RACE_ROUTE
 
 HERE = Path(__file__).resolve().parent
@@ -258,7 +259,7 @@ def main():
             locations.append(loc)
         emit("",home, **meta(base,"",lang,home_heading,tx["intro"]), SCHEMA=listing, ROOT="./", ASSETS=preview_path,
              CARDS="".join(card(e,preview_path) for e in catalog), FILTERS=filters(catalog), TOTAL=str(len(catalog)),
-             CONTRIBUTE=contribution, REPOSITORY=REPOSITORY,
+             CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, NEWEST=newest(catalog,lang),
              RACES=escape(RACE_LABEL.get(lang,["AI racing comparison"])[0]), RACEURL=RACE_ROUTE)
         emit("rights/",rights_template, **meta(base,"rights/",lang,d["rightsLink"]+" | Game Shelf",RIGHTS_TEXT[lang]),
              ROOT="../", ASSETS="../"+preview_path, REPOSITORY=REPOSITORY, PICKER=PICKER, RIGHTS=escape(RIGHTS_TEXT[lang]))
