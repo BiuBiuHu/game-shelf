@@ -75,3 +75,31 @@ test("static variants honor intentional deep links, auto-detect on home, and kee
   direct.choose("ja");
   assert.equal(direct.events.navigation,"https://example.test/ja/?genre=puzzle");
 });
+
+test("manual language changes keep catalog filters without replaying the Browse games jump", () => {
+  const search = "?q=cloud&genre=exploration&model=gemini-4-neon&device=pc&p=2";
+  const view = start(["en-US"],new Map(),{
+    page:{localized:"es",autoLocale:"false"},
+    versions:[{hreflang:"tr",href:"https://example.test/tr/page/2/"}],
+    url:"https://example.test/es/page/2/"+search+"#games",
+  });
+  view.choose("tr");
+  assert.equal(view.events.navigation,"https://example.test/tr/page/2/"+search);
+});
+test("language picker keeps real deep links and Auto does not replay the catalog jump", () => {
+  const model = start(["en-US"],new Map(),{
+    page:{localized:"tr",autoLocale:"false"},
+    versions:[{hreflang:"ja",href:"https://example.test/ja/claude-games/"}],
+    url:"https://example.test/tr/claude-games/#creator-prompts",
+  });
+  model.choose("ja");
+  assert.equal(model.events.navigation,"https://example.test/ja/claude-games/#creator-prompts");
+
+  const catalog = start(["ja-JP"],new Map(),{
+    page:{localized:"tr",autoLocale:"false"},
+    versions:[{hreflang:"ja",href:"https://example.test/ja/"}],
+    url:"https://example.test/tr/?device=mobile#games",
+  });
+  catalog.choose("auto");
+  assert.equal(catalog.events.navigation,"https://example.test/ja/?device=mobile");
+});

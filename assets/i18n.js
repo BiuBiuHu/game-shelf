@@ -941,14 +941,15 @@
   const status = document.querySelector("[role=status]");
   const pageLocale = document.documentElement.dataset?.localized;
   const variantLinks = document.querySelectorAll('link[rel="alternate"][hreflang]');
-  function visit(locale) {
+  function visit(locale, { fromPicker = false } = {}) {
     if (!pageLocale || locale === pageLocale) return false;
     const destination = Array.from(variantLinks).find(link => link.hreflang === locale);
     if (!destination) return false;
     const next = new URL(destination.href);
     const current = new URL(window.location.href);
     next.search = current.search;
-    next.hash = current.hash;
+    // The catalog jump belongs to the Browse/pagination action, not the picker.
+    next.hash = fromPicker && current.hash === "#games" ? "" : current.hash;
     window.location.assign(next.href);
     return true;
   }
@@ -978,7 +979,7 @@
       if (preference === "auto") localStorage.removeItem(storageKey);
       else localStorage.setItem(storageKey, preference);
     } catch { /* Still switch for the current page. */ }
-    if (!visit(preference === "auto" ? deviceLocale() : preference)) apply();
+    if (!visit(preference === "auto" ? deviceLocale() : preference, { fromPicker: true })) apply();
   });
   window.addEventListener("languagechange", () => { if (preference === "auto" && !visit(deviceLocale())) apply(); });
   const share = document.querySelector("[data-share]");
