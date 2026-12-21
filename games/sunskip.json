@@ -1,0 +1,26 @@
+{
+  "slug": "sunskip",
+  "title": "Sunskip",
+  "description": "Thread rings through a glittering asteroid belt in a timed three-heat space race, then try to beat your own racing ghost.",
+  "url": "https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/codex/gpt-6-sunskip/index.html",
+  "creator": "Josh English",
+  "creator_url": "https://github.com/josh-english-2k18/webgl-games",
+  "creator_github": "josh-english-2k18",
+  "genre": "racing",
+  "models": [
+    "gpt-6"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://github.com/josh-english-2k18/webgl-games/blob/26588d67e8410aa7c712fd41a93ce2eb2c1b99d0/data/catalog.json#L1724-L1797",
+  "preview_source": "https://github.com/josh-english-2k18/webgl-games/blob/26588d67e8410aa7c712fd41a93ce2eb2c1b99d0/experiments/games/space-combat/asteroids/codex/gpt-6-sunskip/index.html",
+  "guide_url": "https://github.com/josh-english-2k18/webgl-games/blob/26588d67e8410aa7c712fd41a93ce2eb2c1b99d0/docs/experiments/asteroids/sunskip.md",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Space",
+    "Asteroid racing",
+    "WebGL 2"
+  ]
+}
