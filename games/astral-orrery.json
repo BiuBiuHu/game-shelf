@@ -1,0 +1,25 @@
+{
+  "slug": "astral-orrery",
+  "title": "天枢浑仪 · Astral Orrery",
+  "description": "Wind up a 3D clockwork orrery, adjust planetary gears and collect starlight to unlock new mechanisms.",
+  "url": "https://jerryliu369.github.io/43gg/?app=astral-orrery",
+  "creator": "JerryLiu369",
+  "creator_url": "https://github.com/jerryliu369/43gg",
+  "creator_github": "JerryLiu369",
+  "genre": "simulation",
+  "models": [
+    "gemini-4-carbon"
+  ],
+  "evidence_url": "https://github.com/jerryliu369/43gg/blob/25b51b3a63fc002ee828614e7424805a0a89c79c/README.md#L18",
+  "preview_source": "https://jerryliu369.github.io/43gg/?app=astral-orrery",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Space",
+    "Incremental",
+    "Clockwork"
+  ],
+  "language_note": "Game interface: Simplified Chinese."
+}

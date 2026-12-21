@@ -1,0 +1,25 @@
+{
+  "slug": "jian-feng",
+  "title": "剪风 · Jian Feng",
+  "description": "Fly a paper kite, catch gusts and outmaneuver rival kites in four wind contests.",
+  "url": "https://jerryliu369.github.io/43gg/?app=jian-feng",
+  "creator": "JerryLiu369",
+  "creator_url": "https://github.com/jerryliu369/43gg",
+  "creator_github": "JerryLiu369",
+  "genre": "other",
+  "models": [
+    "deepseek-v4-1-flash-1214"
+  ],
+  "evidence_url": "https://github.com/jerryliu369/43gg/blob/25b51b3a63fc002ee828614e7424805a0a89c79c/README.md#L34",
+  "preview_source": "https://jerryliu369.github.io/43gg/?app=jian-feng",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Kites",
+    "Wind",
+    "Arcade"
+  ],
+  "language_note": "Game interface: Simplified Chinese."
+}
