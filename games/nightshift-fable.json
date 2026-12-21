@@ -1,0 +1,27 @@
+{
+  "slug": "nightshift-fable",
+  "title": "NIGHTSHIFT · Claude Fable 5.2",
+  "description": "Thread through traffic, use nitro and see how far you can drive on a rain-soaked highway. One of two games made from the same brief by the same creator.",
+  "url": "https://lab.edizegemercan.com/play/fable/",
+  "creator": "Ediz Ege Mercan",
+  "creator_url": "https://github.com/EddizEge/nightshift-fable",
+  "creator_github": "EddizEge",
+  "genre": "racing",
+  "models": [
+    "claude-fable-5-2",
+    "claude-opus-5-5"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://lab.edizegemercan.com/posts/nightshift-gemini-4-carbon-vs-claude-fable-5-2/",
+  "guide_url": "https://lab.edizegemercan.com/posts/nightshift-gemini-4-carbon-vs-claude-fable-5-2/",
+  "preview_source": "https://github.com/EddizEge/nightshift-fable/blob/3c7a5b24d064a0b4ab8a230f620cd2b6d9e111f1/screenshots/final/flow-02-drive.jpg",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Same prompt",
+    "Night racing",
+    "WebGL 2"
+  ],
+  "language_note": "Desktop WebGL 2 required. If the original game takes a while to warm up, use the Low quality preset."
+}

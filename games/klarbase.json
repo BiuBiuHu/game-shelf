@@ -1,0 +1,26 @@
+{
+  "slug": "klarbase",
+  "title": "Klarbase",
+  "description": "Guide a tiny sprout across floating islands. Push crates into bridges, slide across ice and work out the shortest route to the star.",
+  "url": "https://klarbase.dev/",
+  "creator": "TanmoyP",
+  "creator_url": "https://github.com/TanmoyP/klarbase",
+  "creator_github": "TanmoyP",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/TanmoyP/klarbase/commit/e7d0c2815dcc21912d9ac316fa41569d910cb993",
+  "preview_source": "https://github.com/TanmoyP/klarbase/blob/cb6da3cb96fbf1d3204d045243b39a1761809c74/docs/screenshots/jungle.png",
+  "guide_url": "https://www.reddit.com/r/ClaudeAI/comments/1x9r4kc/i_built_a_cozy_puzzle_game_with_claude_code_and_a/",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Cozy",
+    "Isometric",
+    "Crate puzzles"
+  ]
+}
