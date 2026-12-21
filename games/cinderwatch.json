@@ -1,0 +1,26 @@
+{
+  "slug": "cinderwatch",
+  "title": "Cinderwatch",
+  "description": "Defend a beacon across five 3D battlefields. Watch the game’s commander defend it automatically, or select a tower pad to take over.",
+  "url": "https://kevintngo.github.io/cinderwatch/",
+  "creator": "Kevin Ngo",
+  "creator_url": "https://github.com/kevintngo/cinderwatch",
+  "creator_github": "kevintngo",
+  "genre": "strategy",
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "evidence_url": "https://github.com/kevintngo/cinderwatch/commit/6640b81286df8b1fd2e5a745b48211c4a9323f83",
+  "preview_source": "https://github.com/kevintngo/cinderwatch/blob/6640b81286df8b1fd2e5a745b48211c4a9323f83/media/screenshot.jpg",
+  "guide_url": "https://github.com/kevintngo/cinderwatch#controls",
+  "video_url": "https://kevintngo.github.io/cinderwatch/media/gameplay-20s.mp4",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Tower defense",
+    "Isometric",
+    "Procedural"
+  ]
+}
