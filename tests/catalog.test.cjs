@@ -339,3 +339,13 @@ test("localized cards show a concise gameplay description, with the original tit
   assert.match(es,/Rema por el estanque/);
   assert.match(fs.readFileSync("assets/catalog.js","utf8"), /card\.dataset\.originalTitle/);
 });
+
+test("paging scrolls to the catalog without outlining its non-interactive fragment target", () => {
+  const home = fs.readFileSync("_site/zh/page/2/index.html","utf8");
+  const css = fs.readFileSync("assets/style.css","utf8");
+  assert.match(home, /class="catalog-head" id="games" tabindex="-1"/);
+  assert.match(home, /href="[^"]*page\/3\/#games"/);
+  assert.match(home, /aria-current="page"/);
+  assert.match(css, /\.catalog-head#games:focus\{outline:none\}/);
+  assert.match(css, /\.catalog-search:focus-within\{outline:2px solid/);
+});
