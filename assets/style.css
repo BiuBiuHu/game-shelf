@@ -143,10 +143,22 @@
 .header-nav{flex-wrap:wrap}
 .header-nav a{white-space:normal}
 .header-nav a[aria-current="page"]{color:var(--accent);background:var(--panel)}
-.challenge-round>a{display:block;height:100%;color:inherit;text-decoration:none}
-.challenge-round img{display:block;aspect-ratio:16/9;object-fit:cover}
-.challenge-round h2{margin:0 0 .35rem;font-size:1.12rem}
-.challenge-round>a:hover h2,.challenge-round>a:focus-visible h2{text-decoration:underline}
-.challenge-round>a:focus-visible{outline-offset:-3px}
+/* Short pages fill the viewport; long pages scroll naturally past the content to the footer. */
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+body>main{width:100%;margin-block:0}
+body>footer{margin-block-start:auto}
+
 .challenge-note{font-size:.9rem;color:var(--muted)}
-.challenge-note+.model-index:empty+.topic-grid{margin-block-start:1.15rem}
+.challenge-group{grid-column:1/-1;min-inline-size:0;scroll-margin-block-start:1rem}
+.challenge-group+.challenge-group{margin-block-start:.6rem;border-block-start:1px solid var(--line);padding-block-start:.35rem}
+.challenge-group-title{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:.75rem}
+.challenge-group-title h2{margin-block:1rem .35rem}
+.challenge-group-title p{margin:0;font-size:.86rem}
+.challenge-summary{margin-block:.45rem .8rem;max-inline-size:75ch;font-size:.93rem}
+.challenge-game-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12.5rem),1fr));gap:.8rem}
+.challenge-game-grid .topic-card{display:flex;flex-direction:column}
+.challenge-game-grid img{aspect-ratio:16/9;object-fit:cover}
+.challenge-game-grid .topic-copy{display:flex;flex:1;min-width:0;flex-direction:column}
+.challenge-game-grid .topic-copy h3{overflow-wrap:anywhere}
+.challenge-game-grid .topic-links{margin-block-start:auto}
+.challenge-details{margin-block:.65rem .1rem;font-size:.88rem}

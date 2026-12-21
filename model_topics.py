@@ -4,7 +4,7 @@ from localization import LOCALES, MESSAGES, TEXT, PICKER, apply_static, meta
 from game_translations import DESCRIPTIONS
 from game_titles import display_title
 from discovery import LABELS, prompt_section
-from challenge_column import COPY as CHALLENGES, ROUTE as CHALLENGE_ROUTE
+from challenge_column import COPY as CHALLENGES, ROUTE as CHALLENGE_ROUTE, ROUND_DETAILS
 from quick_art import has_gameplay_preview
 from gpt_topic_copy import COPY as GPT_COPY
 from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY
@@ -107,14 +107,32 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
             pages.append(write_topic(base,out,prefix,lang,NIGHT_ROUTE,nightheading,nightintro,nightintro,origin,nights,
                 [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",tx["label"])],models,genres,template,render,structured,versions))
         rounds = [
-            (0, COMPARISON, compare, COMPARED, "emberhold", "Adam Holter"),
-            (1, RACE_ROUTE, racers, RACE_SLUGS, "uno-serra-do-sol", "ViktorKav"),
-            (2, NIGHT_ROUTE, nights, NIGHT_SLUGS, "nightshift-fable", "Ediz Ege Mercan"),
+            (0, "tower-defense", COMPARISON, compare, COMPARED, "Adam Holter", COMPARISON_NOTES[lang]),
+            (1, "racing", RACE_ROUTE, racers, RACE_SLUGS, "ViktorKav", RACE_COPY[lang][1]+" "+RACE_COPY[lang][2]),
+            (2, "nightshift", NIGHT_ROUTE, nights, NIGHT_SLUGS, "Ediz Ege Mercan", NIGHT_COPY[lang][1]),
         ]
-        pages.append(write_challenge_column(base,out,prefix,lang,rounds,parts,template,render,structured,versions))
+        pages.append(write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,render,structured,versions))
         pages.append(write_topic(base,out,prefix,lang,"models/",tx["label"],tx["intro"],tx["intro"],"",[],links,
                                  models,genres,template,render,structured,versions))
     return pages
+
+
+def topic_game_card(e, lang, root, assets, models, genres, *, challenge=False):
+    d=MESSAGES[lang]; tx=TEXT[lang]
+    title=display_title(e, lang); name=escape(title); slug=e["slug"]; detail=f"{root}games/{slug}/"
+    desc=DESCRIPTIONS.get(slug,{}).get(lang,e["description"])
+    model=" · ".join(models[m] for m in e["models"])
+    devices=set(e.get("devices",[]))
+    support=d[{frozenset({"pc"}):"devicePC",frozenset({"mobile"}):"deviceMobile",frozenset({"pc","mobile"}):"deviceBoth"}.get(frozenset(devices),"deviceUnknown")]
+    typ=d.get("genre_"+e["genre"],genres[e["genre"]])
+    image_ok = has_gameplay_preview(e) if challenge else e.get("preview_source")
+    img=f'<img src="{assets}previews/{slug}.webp" width="480" height="270" loading="lazy" alt="">' if image_ok else ""
+    mobile = f'<a class="btn" href="{escape(e["mobile_url"])}" target="_blank" rel="noopener noreferrer">{escape(d["deviceMobile"])}</a>' if e.get("mobile_url") else ""
+    play_marker = f' data-challenge-play="{slug}"' if challenge else ""
+    return (f'<article class="topic-card">{img}<div class="topic-copy"><h3><a href="{detail}" target="_blank" rel="noopener">{name}</a></h3><p>{escape(desc)}</p>'
+                 f'<p class="topic-credit"><bdi>{escape(model)}</bdi> · {escape(typ)} · {escape(support)} · <bdi>{escape(e["creator"])}</bdi></p>'
+                 f'<div class="topic-links"><a class="btn primary"{play_marker} href="{escape(e["url"])}" target="_blank" rel="noopener noreferrer">{escape(d["play"])}</a>{mobile}'
+                 f'<a href="{escape(e["evidence_url"])}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}</a></div></div></article>')
 
 def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entries,related,models,genres,template,render,structured,versions):
     d=MESSAGES[lang]; tx=TEXT[lang]
@@ -122,19 +140,8 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     assets="../"*(prefix+route).count("/")
     cards=[]; items=[]
     for i,e in enumerate(entries,1):
-        title=display_title(e, lang); name=escape(title); slug=e["slug"]; detail=f"{root}games/{slug}/"
-        desc=DESCRIPTIONS.get(slug,{}).get(lang,e["description"])
-        model=" · ".join(models[m] for m in e["models"])
-        devices=set(e.get("devices",[]))
-        support=d[{frozenset({"pc"}):"devicePC",frozenset({"mobile"}):"deviceMobile",frozenset({"pc","mobile"}):"deviceBoth"}.get(frozenset(devices),"deviceUnknown")]
-        typ=d.get("genre_"+e["genre"],genres[e["genre"]])
-        img=f'<img src="{assets}previews/{slug}.webp" width="480" height="270" loading="lazy" alt="">' if e.get("preview_source") else ""
-        mobile = f'<a class="btn" href="{escape(e["mobile_url"])}" target="_blank" rel="noopener noreferrer">{escape(d["deviceMobile"])}</a>' if e.get("mobile_url") else ""
-        cards.append(f'<article class="topic-card">{img}<div class="topic-copy"><h3><a href="{detail}" target="_blank" rel="noopener">{name}</a></h3><p>{escape(desc)}</p>'
-                     f'<p class="topic-credit"><bdi>{escape(model)}</bdi> · {escape(typ)} · {escape(support)} · <bdi>{escape(e["creator"])}</bdi></p>'
-                     f'<div class="topic-links"><a class="btn primary" href="{escape(e["url"])}" target="_blank" rel="noopener noreferrer">{escape(d["play"])}</a>{mobile}'
-                     f'<a href="{escape(e["evidence_url"])}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}</a></div></div></article>')
-        items.append({"@type":"ListItem","position":i,"name":title,"url":base+prefix+f"games/{slug}/"})
+        cards.append(topic_game_card(e,lang,root,assets,models,genres))
+        items.append({"@type":"ListItem","position":i,"name":display_title(e,lang),"url":base+prefix+f'games/{e["slug"]}/'})
     if not cards:
         items=[{"@type":"ListItem","position":i,"name":n,"url":base+prefix+r} for i,(r,n) in enumerate(related,1)]
     mark=''.join(f'<a class="btn" href="{escape(root+r)}">{escape(n)}</a>' for r,n in related)
@@ -153,32 +160,34 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     return loc
 
 
-def write_challenge_column(base,out,prefix,lang,rounds,parts,template,render,structured,versions):
+def write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,render,structured,versions):
     title,intro,disclosure,names,builds = CHALLENGES[lang]
     root = "../"
     assets = "../" * (prefix+CHALLENGE_ROUTE).count("/")
-    cards,items = [],[]
-    for index,route,games,required,cover,creator in rounds:
+    sections,items,jumps = [],[],[]
+    for index,anchor,route,games,required,creator,summary in rounds:
         if not games or len(games)!=len(required):
             continue
-        image = ""
-        if has_gameplay_preview(parts[cover]):
-            loading = "eager" if not cards else "lazy"
-            image = (f'<img src="{assets}previews/{cover}.webp" width="480" height="270" '
-                     f'alt="" decoding="async" loading="{loading}">')
         name = names[index]
-        cards.append(
-            f'<article class="topic-card challenge-round"><a href="{root}{route}">{image}<div class="topic-copy">'
-            f'<h2>{escape(name)}</h2><p><bdi>{escape(creator)}</bdi> · {escape(builds.format(n=len(games)))}</p>'
-            '</div></a></article>')
+        section_id = f"round-{anchor}"
+        jumps.append(f'<a class="btn" href="#{section_id}">{escape(name)}</a>')
+        games_html = "".join(topic_game_card(e,lang,root,assets,models,genres,challenge=True) for e in games)
+        details_title = ROUND_DETAILS[lang]
+        sections.append(
+            f'<section class="challenge-group" id="{section_id}" aria-labelledby="{section_id}-title">'
+            f'<div class="challenge-group-title"><h2 id="{section_id}-title">{escape(name)}</h2>'
+            f'<p><bdi>{escape(creator)}</bdi> · {escape(builds.format(n=len(games)))}</p></div>'
+            f'<p class="challenge-summary">{escape(summary)}</p>'
+            f'<div class="challenge-game-grid">{games_html}</div>'
+            f'<p class="challenge-details"><a href="{root}{route}">{escape(details_title)}</a></p></section>')
         items.append({"@type":"ListItem","position":len(items)+1,"name":name,"url":base+prefix+route})
     location=base+prefix+CHALLENGE_ROUTE
     schema=structured({"@type":"CollectionPage","url":location,"inLanguage":lang,"name":title,
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
     html=render(template,**meta(base,CHALLENGE_ROUTE,lang,title+" | Game Shelf",intro),
                 ASSETS=assets,ROOT=root,HEADING=escape(title),INTRO=escape(intro),
-                EXTRA=f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS="",
-                CARDS="".join(cards),PROMPTSSECTION="",SCHEMA=schema,PICKER=PICKER,
+                EXTRA=f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS="".join(jumps),
+                CARDS="".join(sections),PROMPTSSECTION="",SCHEMA=schema,PICKER=PICKER,
                 CHALLENGECURRENT=' aria-current="page"',**versions)
     dest=out/prefix/CHALLENGE_ROUTE
     dest.mkdir(parents=True,exist_ok=True)

@@ -36,8 +36,35 @@ test("all three original rounds are linked from the column and remain independen
       assert.match(read(lang+round), /href="\.\.\/same-brief-challenges\//);
     }
     const pictures = [...page.matchAll(/<img src="([^"]*previews\/[^"]+)"[^>]+>/g)];
-    assert.equal(pictures.length,3);
+    assert.equal(pictures.length,10);
     assert.ok(pictures.every(m=>existsSync("_site/"+m[1].replace(/^(?:\.\.\/)+/,""))));
     assert.doesNotMatch(page, /<iframe|<video/);
   }
+});
+
+
+test("all rounds show their builds and original play buttons without another navigation step", () => {
+  const sections = ["tower-defense", "racing", "nightshift"];
+  for (const lang of locales) {
+    const page = read(lang+route);
+    const cards = [...page.matchAll(/data-challenge-play="([^"]+)" href="([^"]+)" target="_blank" rel="noopener noreferrer"/g)];
+    assert.equal(cards.length,10,lang);
+    for (const [,slug,url] of cards) {
+      assert.equal(url,JSON.parse(readFileSync(`games/${slug}.json`,"utf8")).url);
+    }
+    for(const section of sections) {
+      assert.ok(page.includes(`href="#round-${section}"`),lang);
+      assert.ok(page.includes(`id="round-${section}"`),lang);
+    }
+    const touch = JSON.parse(readFileSync("games/uno-serra-do-sol.json","utf8")).mobile_url;
+    assert.ok(page.includes(`href="${touch}" target="_blank"`));
+    assert.doesNotMatch(page, /<details|role="tablist"/);
+  }
+});
+
+test("the short-page footer sits at the viewport bottom in normal document flow", () => {
+  const css = readFileSync("assets/style.css","utf8");
+  assert.match(css,/body\{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column\}/);
+  assert.match(css,/body>footer\{margin-block-start:auto\}/);
+  assert.doesNotMatch(css,/footer[^{}]*\{[^{}]*position:(?:fixed|sticky)/);
 });
