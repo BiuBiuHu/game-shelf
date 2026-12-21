@@ -1,0 +1,9 @@
+name = "gameshelf-featured-metrics"
+main = "worker.mjs"
+compatibility_date = "2026-12-14"
+workers_dev = false
+preview_urls = false
+
+[[analytics_engine_datasets]]
+binding = "FEATURED"
+dataset = "gameshelf_featured_v1"

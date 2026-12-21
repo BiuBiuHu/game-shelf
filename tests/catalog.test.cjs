@@ -86,7 +86,7 @@ test("built catalog cards and original game buttons leave the directory tab open
   for (const file of entries) {
     const slug = file.slice(0, -5);
     const detail = fs.readFileSync(`_site/games/${slug}/index.html`, "utf8");
-    assert.match(detail, /<a class="btn primary" href="https:\/\/[^"]+" target="_blank" rel="external noopener noreferrer">/);
+    assert.match(detail, /<a class="btn primary" data-original-play="[a-z0-9-]+" href="https:\/\/[^"]+" target="_blank" rel="external noopener noreferrer">/);
     assert.match(detail, /<a class="nav back" href="\.\.\/\.\.\/"/);
   }
 });

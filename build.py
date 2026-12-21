@@ -115,7 +115,7 @@ def tags(entry):
     return '<div class="tags">' + "".join(f'<span class="tag"{translation(entry, keys[t]) if t in keys else ""}>{escape(t)}</span>' for t in entry["tags"]) + '</div>'
 
 def play(entry):
-    return f'<a class="btn primary" href="{escape(entry["url"])}" target="_blank" rel="external noopener noreferrer"> <span data-i18n="play">Play on original site</span></a>'
+    return f'<a class="btn primary" data-original-play="{entry["slug"]}" href="{escape(entry["url"])}" target="_blank" rel="external noopener noreferrer"> <span data-i18n="play">Play on original site</span></a>'
 
 def facets(entry):
     genre = entry["genre"]
@@ -247,7 +247,7 @@ def detail(entry, assets="../../", lang="en", show_night=False):
     instructions = ('<h2 data-i18n="how">How to play</h2><dl>' + "".join(f'<dt{translation(entry, ctrl[label][0]) if label in ctrl else ""}>{escape(control["labels"].get(label,label))}</dt><dd{translation(entry, ctrl[label][1]) if label in ctrl else ""}>{escape(control["notes"].get(note,note))}</dd>' for label,note in controls) + '</dl>') if controls else ""
     subtitle = f'<p>{escape(entry["subtitle"])}</p>' if "subtitle" in entry and entry["slug"] != "cloudtail" else ""
     if entry.get("mobile_url"):
-        touch = f'<a class="btn" href="{escape(entry["mobile_url"])}" target="_blank" rel="noopener noreferrer"><span data-i18n="deviceMobile">Mobile</span></a>'
+        touch = f'<a class="btn" data-original-play="{entry["slug"]}" href="{escape(entry["mobile_url"])}" target="_blank" rel="noopener noreferrer"><span data-i18n="deviceMobile">Mobile</span></a>'
     else:
         touch = ""
     note = escape(MESSAGES[lang]["cloudNote"] if entry.get("language_note")=="In-game menus are in Simplified Chinese." else RACE_COPY[lang][2] if entry["slug"].startswith("uno-") else entry.get("language_note", ""))
@@ -272,11 +272,20 @@ def main():
     parser.add_argument("--web-analytics", action="store_true",
                         help="Include the Cloudflare page-view beacon (production only)")
     parser.add_argument("--out", default="_site", type=Path)
+    parser.add_argument("--featured-telemetry-endpoint", default="")
     args = parser.parse_args()
     base = args.base_url.rstrip("/") + "/"
     verify_url(base)
     if args.web_analytics and base != BASE:
         parser.error("--web-analytics requires the production base URL")
+    tracking = args.featured_telemetry_endpoint
+    if tracking:
+        verify_url(tracking)
+        endpoint = urlsplit(tracking)
+        owner_host = endpoint.hostname or ""
+        if base != BASE or not (owner_host == "gameshelf.top" or owner_host.endswith(".gameshelf.top")) or endpoint.path != "/featured-event" or endpoint.query or endpoint.fragment:
+            parser.error("Telemetry requires the production domain and an owned /featured-event endpoint")
+    tracker_pages = []
     out = args.out
     versions = {key: sha256((HERE/"assets"/name).read_bytes()).hexdigest()[:10]
                 for key,name in {"STYLEVER":"style.css", "SCRIPTVER":"i18n.js", "CATALOGVER":"catalog.js",
@@ -324,6 +333,8 @@ def main():
             loc=base+prefix+route
             (folder/"index.html").write_text(apply_static(render(template, **kwargs, **versions),lang))
             locations.append(loc)
+            if tracking and (route.startswith("games/") or not route):
+                tracker_pages.append((folder / "index.html", "../" * (prefix+route).count("/")))
         total_pages = (len(catalog) + PAGE_SIZE - 1) // PAGE_SIZE
         for page in range(1, total_pages + 1):
             route = page_route(page)
@@ -364,6 +375,14 @@ def main():
                  ROOT="../../", ASSETS=assets, SCHEMA=schema, ARTICLE=detail(entry,assets,lang,show_night), CONTRIBUTE=contribution)
     locations.extend(add_topics(catalog, MODELS, GENRES, base, out, (HERE/"templates"/"model-topic.html").read_text(),
                                 render, structured_data, versions))
+    if tracking:
+        tracker_version = sha256((HERE/"assets/featured-metrics.js").read_bytes()).hexdigest()[:10]
+        for page, prefix_path in tracker_pages:
+            before, closing, after = page.read_text().rpartition("</body>")
+            if not closing:
+                raise ValueError(f"Missing body in {page}")
+            code = f'<script defer src="{prefix_path}featured-metrics.js?v={tracker_version}" data-endpoint="{escape(tracking, quote=True)}"></script>'
+            page.write_text(before + code + closing + after)
     if args.web_analytics:
         # Only generated catalog pages, not copied assets or creator games.
         for location in locations:
