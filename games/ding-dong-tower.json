@@ -1,0 +1,26 @@
+{
+  "slug": "ding-dong-tower",
+  "title": "叮咚大厦 · Ding Dong Tower",
+  "description": "Dispatch a tower’s elevators, keep impatient passengers moving, and survive seven busy days.",
+  "url": "https://jerryliu369.github.io/43gg/?app=ding-dong-tower",
+  "creator": "JerryLiu369",
+  "creator_url": "https://github.com/jerryliu369/43gg",
+  "creator_github": "jerryliu369",
+  "genre": "simulation",
+  "models": [
+    "minimax-m4"
+  ],
+  "evidence_url": "https://github.com/jerryliu369/43gg/blob/25b51b3a63fc002ee828614e7424805a0a89c79c/README.md#L27",
+  "preview_source": "https://jerryliu369.github.io/43gg/?app=ding-dong-tower",
+  "guide_url": "https://github.com/jerryliu369/43gg/blob/25b51b3a63fc002ee828614e7424805a0a89c79c/docs/ding-dong-tower.md",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Management",
+    "Elevators",
+    "Simulation"
+  ],
+  "language_note": "Game interface: Simplified Chinese."
+}
