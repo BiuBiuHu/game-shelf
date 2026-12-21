@@ -11,6 +11,7 @@
   "evidence_url": "https://developers.openai.com/showcase/the-bell-pond",
   "creator_url": "https://developers.openai.com/showcase/the-bell-pond",
   "preview_source": "https://developers.openai.com/showcase/the-bell-pond/cover.webp",
+  "preview_kind": "cover",
   "tags": [
     "Light puzzles",
     "3D"
