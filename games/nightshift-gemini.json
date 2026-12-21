@@ -1,0 +1,25 @@
+{
+  "slug": "nightshift-gemini",
+  "title": "NIGHTSHIFT · Gemini 4 Carbon",
+  "description": "Thread through traffic, use nitro and see how far you can drive on a rain-soaked highway. One of two games made from the same brief by the same creator.",
+  "url": "https://lab.edizegemercan.com/play/gemini/",
+  "creator": "Ediz Ege Mercan",
+  "creator_url": "https://github.com/EddizEge/nightshift",
+  "creator_github": "EddizEge",
+  "genre": "racing",
+  "models": [
+    "gemini-4-carbon"
+  ],
+  "coding_agent": "Google Antigravity",
+  "evidence_url": "https://lab.edizegemercan.com/posts/nightshift-gemini-4-carbon-vs-claude-fable-5-2/",
+  "guide_url": "https://lab.edizegemercan.com/posts/nightshift-gemini-4-carbon-vs-claude-fable-5-2/",
+  "preview_source": "https://github.com/EddizEge/nightshift/blob/497d99f3b828bd534fdfe73f78f58f4e44817ea9/screenshots/03_gameplay_chase_wet_road.png",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Same prompt",
+    "Night racing",
+    "WebGL 2"
+  ]
+}
