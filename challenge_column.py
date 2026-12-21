@@ -22,3 +22,11 @@ COPY = {}
 for row in ROWS.strip().splitlines():
     locale, label, intro, disclosure, towers, racing, nights, builds = row.split("|")
     COPY[locale] = (label, intro, disclosure, (towers, racing, nights), builds)
+
+ROUND_DETAILS = {
+    "en": "Round details", "zh-Hans": "本期详情", "zh-Hant": "本期詳情",
+    "es": "Detalles del reto", "pt": "Detalhes do desafio", "fr": "Détails du défi",
+    "de": "Details zur Runde", "ja": "対決の詳細", "ko": "라운드 자세히",
+    "ar": "تفاصيل الجولة", "hi": "इस राउंड की जानकारी", "id": "Detail tantangan",
+    "ru": "Подробнее о раунде", "it": "Dettagli della sfida", "tr": "Turun ayrıntıları",
+}

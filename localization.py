@@ -55,10 +55,6 @@ def apply_static(html, lang):
     return re.sub(r'aria-label="[^"]*"(?=[^>]*\bdata-i18n-aria="([^"]+)")',
                 lambda m:'aria-label="'+escape(d.get(m[1],m[1]))+'"',html)
 
-PICKER = '''<label class="locale-switch" data-language-control hidden><span aria-hidden="true">◎</span>
-<span class="locale-current" data-language-display aria-hidden="true">English</span>
-<select data-language-select aria-label="Language" data-i18n-aria="language"><option value="auto" data-i18n="auto">Use device language</option></select></label>'''
-
 RIGHTS_TEXT={}
 for line in """en|Games and images belong to their creators or rights holders. We link to original releases, do not distribute game files, and do not license screenshots as part of this site. Use the public GitHub form to correct credits or remove a link or screenshot. Do not include private information or documents.
 zh-Hans|游戏及图片的权利归创作者或权利人所有。本平台只链接原版，不分发游戏文件；缩略图不属于本站开源许可。若要更正署名、移除链接或截图，请通过公开的 GitHub 表单提交，不要上传私人信息或证明文件。
