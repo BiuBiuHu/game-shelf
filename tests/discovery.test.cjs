@@ -31,3 +31,18 @@ test('featured creator sources are optional, localized links without media auto-
   assert.match(read('gpt-6-3-astra-games/index.html'), /games\/aurelia-isle-of-light\//);
   assert.match(read('index.html'), /games\/youyuan\//);
 });
+
+test('detail screenshots retain gameplay framing and keep the catalog lightweight', () => {
+  const wickfall = read('zh/games/wickfall/index.html');
+  assert.match(wickfall, /detail-shot-pixel"><img src="\.\.\/\.\.\/\.\.\/previews\/detail\/wickfall\.webp" width="640" height="360"/);
+  for (const slug of ['youyuan','aurelia-isle-of-light']) {
+    const detail = read('es/games/'+slug+'/index.html');
+    assert.ok(detail.includes('previews/'+slug+'.webp 480w'));
+    assert.ok(detail.includes('previews/detail/'+slug+'.webp 1280w'));
+    assert.match(detail, /width="1280" height="720"/);
+  }
+  const home = read('zh/index.html');
+  assert.doesNotMatch(home, /previews\/detail\//);
+  assert.match(home, /previews\/wickfall\.webp/);
+  assert.match(read('style.css'), /\.detail-shot img\{[^}]*object-fit:contain/);
+});
