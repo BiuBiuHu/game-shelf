@@ -142,7 +142,7 @@
 /* The column is an ordinary nav destination, including on narrow/RTL layouts. */
 .header-nav{flex-wrap:wrap}
 .header-nav a{white-space:normal}
-.header-nav a[aria-current="page"]{color:var(--accent);background:var(--panel)}
+.header-nav a[aria-current]{color:var(--accent);background:var(--panel)}
 /* Short pages fill the viewport; long pages scroll naturally past the content to the footer. */
 body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
 body>main{width:100%;margin-block:0}

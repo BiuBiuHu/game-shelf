@@ -8,7 +8,7 @@ import re
 import shutil
 from urllib.parse import urlsplit
 from model_topics import add_topics, model_route
-from localization import CONTROL, LOCALES, MESSAGES, TEXT, RIGHTS_TEXT, PICKER, apply_static, meta
+from localization import CONTROL, LOCALES, MESSAGES, TEXT, RIGHTS_TEXT, apply_static, meta
 from game_translations import DESCRIPTIONS
 from game_titles import display_title
 from discovery import newest
@@ -16,6 +16,7 @@ from creator_resources import creator_resources
 from catalog_copy import COPY as CATALOG_COPY
 from pagination import PAGE_SIZE, page_label, page_route, pagination
 from editor_picks import editor_picks
+from site_header import REPOSITORY, site_header
 from quick_art import quick_bg, responsive_preview, CATALOG_SIZES, has_gameplay_preview
 from racing_comparison import RACE_COPY, RACE_LABEL, ROUTE as RACE_ROUTE
 
@@ -28,7 +29,7 @@ WEB_ANALYTICS = (
     '<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" '
     """data-cf-beacon='{"token":"d1a7111c22454660acf62279c9e83248","spa":false}'></script>"""
 )
-REPOSITORY = "https://github.com/BiuBiuHu/game-shelf"
+
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
 OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent", "video_url", "prompt_url", "preview_kind"}
 
@@ -323,7 +324,6 @@ def main():
             shutil.copytree(asset,out/asset.name,dirs_exist_ok=True)
         else:
             shutil.copyfile(asset,out/asset.name)
-    contribution = REPOSITORY + "/issues/new?template=submit-game.yml"
     rights_template = (HERE/"templates"/"rights.html").read_text()
     locations = []
     for lang,prefix in LOCALES.items():
@@ -338,7 +338,9 @@ def main():
             folder=out/prefix/route
             folder.mkdir(parents=True,exist_ok=True)
             loc=base+prefix+route
-            (folder/"index.html").write_text(apply_static(render(template, **kwargs, **versions),lang))
+            section = "browse" if not route or route.startswith("page/") else ""
+            header = site_header(kwargs["ROOT"],kwargs["ASSETS"],versions["MARKVER"],section)
+            (folder/"index.html").write_text(apply_static(render(template, HEADER=header, **kwargs, **versions),lang))
             locations.append(loc)
             if tracking and (route.startswith("games/") or not route):
                 tracker_pages.append((folder / "index.html", "../" * (prefix+route).count("/")))
@@ -363,10 +365,10 @@ def main():
                  FILTERS=filters(catalog,lang), TOTAL=str(len(catalog)),
                  FILTERTITLE=escape(CATALOG_COPY[lang][0]), SEARCHLABEL=escape(CATALOG_COPY[lang][1]),
                  EDITOR=editor_picks(catalog,lang,catalog_assets,d,MODELS) if page==1 else "",
-                 CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, NEWEST=newest([e for e in catalog if has_gameplay_preview(e)],lang) if page==1 else "",
+                 NEWEST=newest([e for e in catalog if has_gameplay_preview(e)],lang) if page==1 else "",
                  RACES=escape(RACE_LABEL.get(lang,["AI racing comparison"])[0]), RACEURL=RACE_ROUTE)
         emit("rights/",rights_template, **meta(base,"rights/",lang,d["rightsLink"]+" | Game Shelf",RIGHTS_TEXT[lang]),
-             ROOT="../", ASSETS="../"+preview_path, REPOSITORY=REPOSITORY, PICKER=PICKER, RIGHTS=escape(RIGHTS_TEXT[lang]))
+             ROOT="../", ASSETS="../"+preview_path, REPOSITORY=REPOSITORY, RIGHTS=escape(RIGHTS_TEXT[lang]))
         for raw in catalog:
             entry = {**raw, "description":DESCRIPTIONS.get(raw["slug"],{}).get(lang,raw["description"])}
             route=f'games/{entry["slug"]}/'
@@ -382,7 +384,7 @@ def main():
             schema=structured_data({"@type":"WebPage","url":location,"name":name,"inLanguage":lang,"mainEntity":item})
             assets="../../"+preview_path
             emit(route,game,**meta(base,route,lang,name+" | Game Shelf",entry["description"]),
-                 ROOT="../../", ASSETS=assets, SCHEMA=schema, ARTICLE=detail(entry,assets,lang,show_night), CONTRIBUTE=contribution)
+                 ROOT="../../", ASSETS=assets, SCHEMA=schema, ARTICLE=detail(entry,assets,lang,show_night))
     locations.extend(add_topics(catalog, MODELS, GENRES, base, out, (HERE/"templates"/"model-topic.html").read_text(),
                                 render, structured_data, versions))
     if tracking:

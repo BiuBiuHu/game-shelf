@@ -68,3 +68,20 @@ test("the short-page footer sits at the viewport bottom in normal document flow"
   assert.match(css,/body>footer\{margin-block-start:auto\}/);
   assert.doesNotMatch(css,/footer[^{}]*\{[^{}]*position:(?:fixed|sticky)/);
 });
+
+test("switching sections preserves the home header, locale selector and GitHub control", () => {
+  const shared = page => page.match(/<header class="site-header"[^]*?<\/header>/)[0];
+  for (const lang of locales) {
+    const paths = ["","page/2/","games/frog-ferry/","models/","gpt-6-3-astra-games/",route,"nightshift-model-comparison/","rights/"];
+    const base = "https://gameshelf.top/"+lang;
+    const neutral = (header,path) => header.replace(/ aria-current="(?:page|location)"/g,"")
+      .replace(/ (href|src)="([^"]+)"/g,(_,attr,value)=>` ${attr}="${new URL(value,base+path).href}"`);
+    const homeHeader = neutral(shared(read(lang)),"");
+    for (const path of paths) {
+      const header = shared(read(lang+path));
+      assert.equal(neutral(header,path),homeHeader,lang+path);
+      if (path === route) assert.match(header,/aria-current="page" data-i18n="challenges"/);
+      if (path === "models/") assert.match(header,/aria-current="page" data-i18n="models"/);
+    }
+  }
+});

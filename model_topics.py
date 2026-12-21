@@ -1,11 +1,12 @@
 """Editorial collection hub and discoverable exact-model pages."""
 from html import escape
-from localization import LOCALES, MESSAGES, TEXT, PICKER, apply_static, meta
+from localization import LOCALES, MESSAGES, TEXT, apply_static, meta
 from game_translations import DESCRIPTIONS
 from game_titles import display_title
 from discovery import LABELS, prompt_section
 from challenge_column import COPY as CHALLENGES, ROUTE as CHALLENGE_ROUTE, ROUND_DETAILS
 from quick_art import has_gameplay_preview
+from site_header import site_header
 from gpt_topic_copy import COPY as GPT_COPY
 from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY
 
@@ -151,9 +152,12 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     schema=structured({"@type":"CollectionPage","url":base+prefix+route,"inLanguage":lang,"name":heading,
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
     loc=base+prefix+route
+    section = "challenges" if route in (COMPARISON,RACE_ROUTE,NIGHT_ROUTE) else "models"
+    current = "page" if route=="models/" else "location"
     page=render(template,**meta(base,route,lang,heading+" | Game Shelf",description),
+                HEADER=site_header(root,assets,versions["MARKVER"],section,current),
                 ASSETS=assets, ROOT=root, HEADING=escape(heading), INTRO=escape(intro), EXTRA=extra,
-                TOPICLINKS=mark, CARDS="".join(cards), PROMPTSSECTION=prompts, SCHEMA=schema, PICKER=PICKER, CHALLENGECURRENT="", **versions)
+                TOPICLINKS=mark, CARDS="".join(cards), PROMPTSSECTION=prompts, SCHEMA=schema, **versions)
     dest=out/prefix/route
     dest.mkdir(parents=True,exist_ok=True)
     (dest/"index.html").write_text(apply_static(page,lang))
@@ -185,10 +189,10 @@ def write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,re
     schema=structured({"@type":"CollectionPage","url":location,"inLanguage":lang,"name":title,
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
     html=render(template,**meta(base,CHALLENGE_ROUTE,lang,title+" | Game Shelf",intro),
+                HEADER=site_header(root,assets,versions["MARKVER"],"challenges"),
                 ASSETS=assets,ROOT=root,HEADING=escape(title),INTRO=escape(intro),
                 EXTRA=f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS="".join(jumps),
-                CARDS="".join(sections),PROMPTSSECTION="",SCHEMA=schema,PICKER=PICKER,
-                CHALLENGECURRENT=' aria-current="page"',**versions)
+                CARDS="".join(sections),PROMPTSSECTION="",SCHEMA=schema,**versions)
     dest=out/prefix/CHALLENGE_ROUTE
     dest.mkdir(parents=True,exist_ok=True)
     (dest/"index.html").write_text(apply_static(html,lang))
