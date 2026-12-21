@@ -10,6 +10,7 @@ from urllib.parse import urlsplit
 from model_topics import add_topics, model_route
 from localization import CONTROL, LOCALES, MESSAGES, TEXT, RIGHTS_TEXT, PICKER, apply_static, meta
 from game_translations import DESCRIPTIONS
+from game_titles import display_title
 from discovery import newest
 from creator_resources import creator_resources
 from catalog_copy import COPY as CATALOG_COPY
@@ -172,14 +173,15 @@ def github_credit(entry):
     return (f'<a class="creator-github" href="https://github.com/{handle}" target="_blank" rel="external noopener noreferrer">'
             f'<bdi>@{handle}</bdi><span class="github-credit-mark">GitHub</span></a>')
 
-def card(entry, assets="./", *, eager=False, root="", order=0):
+def card(entry, assets="./", *, eager=False, root="", order=0, lang="en"):
     path = f'{root}games/{entry["slug"]}/'
     models = " ".join(entry.get("models", []) or ["unknown"])
     devices = " ".join(entry.get("devices", []))
     bg = quick_bg(entry["slug"]) if eager and "preview_source" in entry else ""
-    return (f'<article class="catalog-card" data-game-card="{entry["slug"]}" data-catalog-index="{order}" data-genre="{entry["genre"]}" data-models="{models}" data-devices="{devices}" data-creator="{escape(entry["creator"])}">'
+    summary = DESCRIPTIONS.get(entry["slug"], {}).get(lang, entry["description"])
+    return (f'<article class="catalog-card" data-game-card="{entry["slug"]}" data-catalog-index="{order}" data-genre="{entry["genre"]}" data-models="{models}" data-devices="{devices}" data-creator="{escape(entry["creator"])}" data-original-title="{escape(entry["title"])}">'
             f'<a class="card-entry" href="{path}" target="_blank" rel="noopener"><div class="card-image"{bg}>{cover(entry, assets, eager=eager, responsive=True)}{device_badge(entry)}</div>'
-            f'<h3{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h3></a>'
+            f'<h3>{escape(display_title(entry,lang))}</h3><p class="card-description">{escape(summary)}</p></a>'
             f'<div class="card-meta">{facets(entry)}{github_credit(entry)}</div></article>')
 
 
@@ -257,8 +259,11 @@ def detail(entry, assets="../../", lang="en", show_night=False):
     if show_night and entry["slug"] in NIGHT_SLUGS:
         model_links+=f'<a class="btn" href="../../{NIGHT_ROUTE}">{escape(NIGHT_COPY[lang][0])}</a>'
     linked = f'<div class="detail-model-links">{model_links}</div>' if model_links else ""
+    shown_title = display_title(entry, lang)
+    original = (f'<p class="original-title"><bdi>{escape(entry["title"])}</bdi></p>'
+                if shown_title != entry["title"] else "")
     return (f'<article><div class="feature">{detail_cover(entry, assets)}<div class="copy"><p class="eyebrow"> <span data-i18n="pick">Game Shelf pick</span></p>'
-            f'<h1 class="game-title" data-game-title{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h1>{subtitle}<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p>{facets(entry)}<div class="detail-device">{device_badge(entry)}</div>{tags(entry)}{linked}'
+            f'<h1 class="game-title" data-game-title>{escape(shown_title)}</h1>{original}{subtitle}<p>{escape(entry["description"])}</p>{facets(entry)}<div class="detail-device">{device_badge(entry)}</div>{tags(entry)}{linked}'
             f'<div class="actions">{play(entry)}{touch}<button class="btn" type="button" data-share hidden> <span data-i18n="copy">Copy game link</span></button></div>'
             f'<p role="status" class="status"></p><p class="note"><span data-i18n="opens">Opens the creator’s game.</span> <span{translation(entry, "cloudNote")}>{note}</span></p></div></div>'
             f'{creator_resources(entry, lang)}<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p>{github_credit(entry)}{agent_meta}{disclosure}{preview_credit}</section></article>')
@@ -346,12 +351,12 @@ def main():
             catalog_assets = relative_root + preview_path if relative_root else preview_path
             heading = home_heading if page == 1 else home_heading + " · " + page_label(lang, page)
             listing = structured_data({"@type":"CollectionPage","url":local_base+route,"name":heading,"inLanguage":lang,
-                "mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i,"name":e["title"],
+                "mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i,"name":display_title(e,lang),
                 "url":local_base+f'games/{e["slug"]}/'} for i,e in enumerate(catalog[offset:end],offset+1)]}})
-            visible = "".join(card(e,catalog_assets,eager=i<4,root=relative_root,order=offset+i) for i,e in enumerate(catalog[offset:end]))
+            visible = "".join(card(e,catalog_assets,eager=i<4,root=relative_root,order=offset+i,lang=lang) for i,e in enumerate(catalog[offset:end]))
             parked = [(i,e) for i,e in enumerate(catalog) if i<offset or i>=end]
             inactive = ('<template data-catalog-reserve>' +
-                "".join(card(e,catalog_assets,root=relative_root,order=i) for i,e in parked) + '</template>') if parked else ""
+                "".join(card(e,catalog_assets,root=relative_root,order=i,lang=lang) for i,e in parked) + '</template>') if parked else ""
             emit(route,home, **meta(base,route,lang,heading,tx["intro"]), SCHEMA=listing,
                  ROOT=relative_root or "./", ASSETS=catalog_assets, PAGE=str(page), PAGESIZE=str(PAGE_SIZE),
                  CARDS=visible, RESERVE=inactive, PAGER=pagination(lang,page,total_pages,relative_root),
@@ -366,14 +371,17 @@ def main():
             entry = {**raw, "description":DESCRIPTIONS.get(raw["slug"],{}).get(lang,raw["description"])}
             route=f'games/{entry["slug"]}/'
             location=local_base + route
-            item={"@type":"VideoGame","name":entry["title"],"url":entry["url"],"description":entry["description"],
+            name = display_title(entry, lang)
+            item={"@type":"VideoGame","name":name,"url":entry["url"],"description":entry["description"],
                   "genre":d.get("genre_"+entry["genre"],GENRES[entry["genre"]]),"gamePlatform":"Web browser",
                   "creator":{"@type":"Thing","name":entry["creator"]}}
+            if name != entry["title"]:
+                item["alternateName"] = entry["title"]
             if "preview_source" in entry:
                 item["image"]=base+f'previews/{entry["slug"]}.webp'
-            schema=structured_data({"@type":"WebPage","url":location,"name":entry["title"],"inLanguage":lang,"mainEntity":item})
+            schema=structured_data({"@type":"WebPage","url":location,"name":name,"inLanguage":lang,"mainEntity":item})
             assets="../../"+preview_path
-            emit(route,game,**meta(base,route,lang,entry["title"]+" | Game Shelf",entry["description"]),
+            emit(route,game,**meta(base,route,lang,name+" | Game Shelf",entry["description"]),
                  ROOT="../../", ASSETS=assets, SCHEMA=schema, ARTICLE=detail(entry,assets,lang,show_night), CONTRIBUTE=contribution)
     locations.extend(add_topics(catalog, MODELS, GENRES, base, out, (HERE/"templates"/"model-topic.html").read_text(),
                                 render, structured_data, versions))

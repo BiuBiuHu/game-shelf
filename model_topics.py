@@ -2,6 +2,7 @@
 from html import escape
 from localization import LOCALES, MESSAGES, TEXT, PICKER, apply_static, meta
 from game_translations import DESCRIPTIONS
+from game_titles import display_title
 from discovery import LABELS, prompt_section
 from gpt_topic_copy import COPY as GPT_COPY
 from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY
@@ -67,7 +68,7 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
             if not games:
                 continue
             directory_links.append((route,name,games))
-            titles=", ".join(e["title"] for e in games)
+            titles=", ".join(display_title(e,lang) for e in games)
             heading=tx["model"].format(model=name)
             desc=f'{heading}: {titles}. {tx["play"]}.'
             opener=f'{titles}. {tx["intro"]}'
@@ -116,7 +117,7 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     assets="../"*(prefix+route).count("/")
     cards=[]; items=[]
     for i,e in enumerate(entries,1):
-        name=escape(e["title"]); slug=e["slug"]; detail=f"{root}games/{slug}/"
+        title=display_title(e, lang); name=escape(title); slug=e["slug"]; detail=f"{root}games/{slug}/"
         desc=DESCRIPTIONS.get(slug,{}).get(lang,e["description"])
         model=" · ".join(models[m] for m in e["models"])
         devices=set(e.get("devices",[]))
@@ -128,7 +129,7 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
                      f'<p class="topic-credit"><bdi>{escape(model)}</bdi> · {escape(typ)} · {escape(support)} · <bdi>{escape(e["creator"])}</bdi></p>'
                      f'<div class="topic-links"><a class="btn primary" href="{escape(e["url"])}" target="_blank" rel="noopener noreferrer">{escape(d["play"])}</a>{mobile}'
                      f'<a href="{escape(e["evidence_url"])}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}</a></div></div></article>')
-        items.append({"@type":"ListItem","position":i,"name":e["title"],"url":base+prefix+f"games/{slug}/"})
+        items.append({"@type":"ListItem","position":i,"name":title,"url":base+prefix+f"games/{slug}/"})
     if not cards:
         items=[{"@type":"ListItem","position":i,"name":n,"url":base+prefix+r} for i,(r,n) in enumerate(related,1)]
     mark=''.join(f'<a class="btn" href="{escape(root+r)}">{escape(n)}</a>' for r,n in related)

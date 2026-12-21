@@ -31,7 +31,7 @@
   let page = initialPage;
   const cards = regular.concat(archive).sort((a,b) => Number(a.dataset.catalogIndex || 0)-Number(b.dataset.catalogIndex || 0)).map(card => ({
     card, genre: card.dataset.genre, models: card.dataset.models.split(" "), devices: card.dataset.devices.split(" "),
-    haystack: normalize(card.textContent + " " + card.dataset.creator + " " + card.dataset.gameCard.replaceAll("-", " "))
+    haystack: normalize(card.textContent + " " + (card.dataset.originalTitle || "") + " " + card.dataset.creator + " " + card.dataset.gameCard.replaceAll("-", " "))
   }));
   const active = { genre: "", model: "", device: "" };
 
