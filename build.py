@@ -182,29 +182,47 @@ def card(entry, assets="./", *, eager=False, root="", order=0):
 
 
 # Native dimensions of source-backed, detail-only screenshot variants.
-DETAIL_ART = {
-    "find-the-usb": (1280, 720, False),
-    "starlight-sleigh": (1280, 720, False),
-    "aurelia-isle-of-light": (1280, 720, False),
-    "youyuan": (1280, 720, False),
-    "wickfall": (640, 360, True),
-}
+# Keep pixel art at native resolution rather than selecting a smoothed thumbnail.
+PIXEL_ART = {"wickfall"}
+
+def webp_size(file):
+    """Return dimensions from the first WebP RIFF chunk without an image dependency."""
+    with file.open('rb') as src:
+        head = src.read(30)
+    if len(head) < 25 or head[:4] != b"RIFF" or head[8:12] != b"WEBP":
+        raise ValueError(f"Invalid WebP: {file}")
+    kind = head[12:16]
+    le = lambda raw: int.from_bytes(raw, "little")
+    if kind == b"VP8X" and len(head) >= 30:
+        return 1 + le(head[24:27]), 1 + le(head[27:30])
+    if kind == b"VP8L" and head[20] == 0x2f:
+        bits = le(head[21:25])
+        return 1 + (bits & 0x3fff), 1 + ((bits >> 14) & 0x3fff)
+    if kind == b"VP8 " and len(head) >= 30 and head[23:26] == b"\x9d\x01\x2a":
+        return le(head[26:28]) & 0x3fff, le(head[28:30]) & 0x3fff
+    raise ValueError(f"Unsupported or damaged WebP header: {file}")
+
 
 def detail_cover(entry, root):
     slug = entry["slug"]
     if not entry.get("preview_source"):
         return cover(entry, root, eager=True)
-    native = DETAIL_ART.get(slug)
-    pixel = bool(native and native[2])
-    small = f"{root}previews/{slug}.webp"
-    url, width, height, sources = small, 480, 270, ""
-    if native:
-        large = f"{root}previews/detail/{slug}.webp"
-        width, height, _ = native
-        if pixel:
+    pixel = slug in PIXEL_ART
+    folder = HERE / "assets" / "previews"
+    image = f"{slug}.webp"
+    small = f"{root}previews/{image}"
+    small_width, small_height = webp_size(folder / image)
+    url, width, height, sources = small, small_width, small_height, ""
+    detail_file = folder / "detail" / image
+    if detail_file.is_file():
+        large = f"{root}previews/detail/{image}"
+        width, height = webp_size(detail_file)
+        # Do not swap differently framed images or give a misleading srcset width.
+        similar = abs(small_width / small_height - width / height) < 0.02
+        if pixel or not similar or small_width >= width:
             url = large
         else:
-            sources = (f' srcset="{small} 480w, {large} {width}w"'
+            sources = (f' srcset="{small} {small_width}w, {large} {width}w"'
                        ' sizes="(max-width: 780px) 92vw, (max-width: 1160px) 51vw, 570px"')
     cls = "detail-shot detail-shot-pixel" if pixel else "detail-shot"
     return (f'<div class="{cls}"><img src="{url}"{sources} width="{width}" height="{height}"'
@@ -278,7 +296,7 @@ def main():
         catalog.append(entry)
     if not catalog:
         raise SystemExit("Catalog must contain at least one game")
-    for slug in DETAIL_ART:
+    for slug in PIXEL_ART:
         if slug not in {entry["slug"] for entry in catalog} or not (HERE/"assets"/"previews"/"detail"/f"{slug}.webp").is_file():
             raise SystemExit(f"Missing game or detail screenshot: {slug}")
     show_night = set(NIGHT_SLUGS).issubset(entry["slug"] for entry in catalog)
