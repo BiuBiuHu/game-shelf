@@ -190,7 +190,9 @@ test("editorial homepage serves localised picks in static HTML without heavy med
     assert.equal((deck.match(/loading="eager"/g)||[]).length, 3);
     assert.equal((deck.match(/data:image\/webp;base64,/g)||[]).length, 3);
     assert.doesNotMatch(deck, /<video|<iframe|<script/);
-    for(const slug of expected) {
+    const local = locale === "es/" ? ["uno-serra-do-sol", ...expected.slice(1)] : expected;
+    assert.deepEqual([...deck.matchAll(/href="games\/([^/]+)\/" target="_blank"/g)].map(match => match[1]), local);
+    for(const slug of local) {
       assert.ok(deck.includes('href="games/'+slug+'/" target="_blank"'));
       assert.ok(deck.includes("previews/"+slug+".webp"));
       assert.ok(fs.statSync("_site/previews/"+slug+".webp").size < 50 * 1024);
@@ -210,4 +212,16 @@ test("initial image fetches are bounded while the rest of the grid stays lazy", 
   for (const f of fs.readdirSync("_site/previews/small")) {
     assert.ok(fs.statSync("_site/previews/small/"+f).size < .85 * fs.statSync("_site/previews/"+f).size, f);
   }
+});
+
+test("Spanish editorial pilot keeps the original catalogue and a dedicated touch link", () => {
+  const html = fs.readFileSync("_site/es/index.html","utf8");
+  const deck = html.match(/<section class="feature-deck"[^]*?<\/section>/)[0];
+  assert.match(deck, /Del circuito al rompecabezas/);
+  assert.match(deck, /versión táctil aparte/);
+  assert.match(deck, /previews\/small\/uno-serra-do-sol.webp 360w/);
+  assert.match(html, /rel="canonical" href="https:\/\/gameshelf\.top\/es\/"/);
+  assert.match(html.split("data-catalog-grid>")[1], /href="games\/embervale\/"/);
+  const detail = fs.readFileSync("_site/es/games/uno-serra-do-sol/index.html","utf8");
+  assert.ok(detail.includes('astra-6-3/mobile/?v=2" target="_blank"'));
 });
