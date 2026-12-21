@@ -1,0 +1,25 @@
+{
+  "slug": "last-return",
+  "title": "Last Return",
+  "description": "Explore a dark pumping station with a handheld LiDAR scanner and recover three survey spools. A first-person horror game.",
+  "url": "https://last-return.sknol.com/",
+  "creator": "Stefan Knol",
+  "creator_url": "https://github.com/StefanKnol/Last-Return",
+  "creator_github": "StefanKnol",
+  "genre": "exploration",
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "evidence_url": "https://github.com/StefanKnol/Last-Return",
+  "preview_source": "https://github.com/StefanKnol/Last-Return/blob/81229d10f4acaa50a9366cf3aca8694cdbedddef/docs/screenshots/pump-hall.jpg",
+  "guide_url": "https://github.com/StefanKnol/Last-Return/blob/81229d10f4acaa50a9366cf3aca8694cdbedddef/README.md#play",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Horror",
+    "First person",
+    "LiDAR"
+  ]
+}
