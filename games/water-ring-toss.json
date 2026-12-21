@@ -1,0 +1,26 @@
+{
+  "slug": "water-ring-toss",
+  "title": "Water Ring Toss 3D · ウォーターゲーム",
+  "description": "Pump jets of water to float rings onto pegs. Tilt or shake the little toy to free a stuck ring, and change its colours or pieces in settings.",
+  "url": "https://tanuu5.github.io/water-game/",
+  "creator": "たぬ (tanuu5)",
+  "creator_url": "https://github.com/tanuu5/water-game",
+  "creator_github": "tanuu5",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "coding_agent": "Claude Code",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Water physics",
+    "Ring toss",
+    "Cozy"
+  ],
+  "evidence_url": "https://github.com/tanuu5/water-game/blob/f65f77c5fde76dd2571ed44236d9876f33a46d80/README.md#L13-L17",
+  "guide_url": "https://github.com/tanuu5/water-game",
+  "preview_source": "https://tanuu5.github.io/water-game/"
+}
