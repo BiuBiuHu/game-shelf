@@ -1,0 +1,26 @@
+{
+  "slug": "mistlight-voyage",
+  "title": "雾海折光 · Mistlight Voyage",
+  "description": "Rotate mirror towers, work with tides and blend beams to relight lighthouses across twelve miniature seas.",
+  "url": "https://jerryliu369.github.io/43gg/?app=mistlight-voyage",
+  "creator": "JerryLiu369",
+  "creator_url": "https://github.com/jerryliu369/43gg",
+  "creator_github": "jerryliu369",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-astra"
+  ],
+  "evidence_url": "https://github.com/jerryliu369/43gg/blob/25b51b3a63fc002ee828614e7424805a0a89c79c/README.md#L15",
+  "preview_source": "https://github.com/jerryliu369/43gg/blob/25b51b3a63fc002ee828614e7424805a0a89c79c/docs/images/mistlight-play.png",
+  "guide_url": "https://github.com/jerryliu369/43gg/blob/25b51b3a63fc002ee828614e7424805a0a89c79c/docs/mistlight-voyage.md",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Light puzzles",
+    "Islands",
+    "Lighthouses"
+  ],
+  "language_note": "Game interface: Simplified Chinese."
+}
