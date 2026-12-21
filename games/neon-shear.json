@@ -1,0 +1,24 @@
+{
+  "slug": "neon-shear",
+  "title": "NEON // SHEAR",
+  "description": "Fly through a glowing nova remnant, bank your ship to line up with asteroid seams and split the rocks in two.",
+  "url": "https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/gemini-4-neon/index.html",
+  "creator": "Josh English",
+  "creator_url": "https://github.com/josh-english-2k18/webgl-games",
+  "creator_github": "josh-english-2k18",
+  "genre": "shooter",
+  "models": [
+    "gemini-4-neon"
+  ],
+  "evidence_url": "https://github.com/josh-english-2k18/webgl-games/blob/26588d67e8410aa7c712fd41a93ce2eb2c1b99d0/docs/experiments/asteroids/neon-shear.md#model-attribution",
+  "preview_source": "https://github.com/josh-english-2k18/webgl-games/blob/26588d67e8410aa7c712fd41a93ce2eb2c1b99d0/experiments/games/space-combat/asteroids/gemini-4-neon/index.html",
+  "guide_url": "https://github.com/josh-english-2k18/webgl-games/blob/26588d67e8410aa7c712fd41a93ce2eb2c1b99d0/docs/experiments/asteroids/neon-shear.md#intent-and-interaction",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Space",
+    "Asteroids",
+    "WebGL 2"
+  ]
+}
