@@ -1,0 +1,25 @@
+{
+  "slug": "snow-rush",
+  "title": "飞跃雪线 · Snow Rush",
+  "description": "Hold to build speed, release to jump, and dive into the downhill across three pixel-art ski courses.",
+  "url": "https://jerryliu369.github.io/43gg/?app=snow-rush",
+  "creator": "JerryLiu369",
+  "creator_url": "https://github.com/jerryliu369/43gg",
+  "creator_github": "JerryLiu369",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/jerryliu369/43gg/blob/25b51b3a63fc002ee828614e7424805a0a89c79c/README.md#L30-L32",
+  "preview_source": "https://jerryliu369.github.io/43gg/?app=snow-rush",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Skiing",
+    "Pixel art",
+    "One-button"
+  ],
+  "language_note": "Game interface: Simplified Chinese."
+}
