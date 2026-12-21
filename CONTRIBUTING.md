@@ -8,6 +8,8 @@ Submit links to playable games, not game ZIP files, scripts, or third-party asse
 
 Submitting a link does not transfer ownership. We do not copy or host game code or playable assets. Each new listing needs a representative gameplay screenshot with its original source and a clear basis for display. Prefer a creator-provided screenshot. Upload a small WebP in `assets/previews/<slug>.webp` and set `preview_source` to the original source page. Do not submit title screens, generated lookalikes, or screenshots you are not permitted to share. Third-party screenshots are not covered by the repository’s MIT license.
 
+For large detail views, preserve the original 16:9 gameplay framing and use a separate 1280px-wide WebP derived from a source of at least that width when available. Do not upscale thumbnails as a substitute. For pixel art, retain the game's native capture dimensions and use lossless encoding. List or editorial sources remain small; the large file is limited to the detail page. Preserve the source and applicable notices for both sizes.
+
 ## Genre and model attribution
 
 - Set `genre` to one catalog type: `platformer`, `exploration`, `racing`, `shooter`, `puzzle`, or `other`.

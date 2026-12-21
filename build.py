@@ -178,6 +178,34 @@ def card(entry, assets="./", *, eager=False):
             f'<div class="card-meta">{facets(entry)}{github_credit(entry)}</div></article>')
 
 
+# Native dimensions of source-backed, detail-only screenshot variants.
+DETAIL_ART = {
+    "aurelia-isle-of-light": (1280, 720, False),
+    "youyuan": (1280, 720, False),
+    "wickfall": (640, 360, True),
+}
+
+def detail_cover(entry, root):
+    slug = entry["slug"]
+    if not entry.get("preview_source"):
+        return cover(entry, root, eager=True)
+    native = DETAIL_ART.get(slug)
+    pixel = bool(native and native[2])
+    small = f"{root}previews/{slug}.webp"
+    url, width, height, sources = small, 480, 270, ""
+    if native:
+        large = f"{root}previews/detail/{slug}.webp"
+        width, height, _ = native
+        if pixel:
+            url = large
+        else:
+            sources = (f' srcset="{small} 480w, {large} {width}w"'
+                       ' sizes="(max-width: 780px) 92vw, (max-width: 1160px) 51vw, 570px"')
+    cls = "detail-shot detail-shot-pixel" if pixel else "detail-shot"
+    return (f'<div class="{cls}"><img src="{url}"{sources} width="{width}" height="{height}"'
+            ' alt="" decoding="async" fetchpriority="high"></div>')
+
+
 def detail(entry, assets="../../", lang="en"):
     creator = escape(entry["creator"])
     if "creator_url" in entry:
@@ -202,7 +230,7 @@ def detail(entry, assets="../../", lang="en"):
     note = escape(MESSAGES[lang]["cloudNote"] if entry.get("language_note")=="In-game menus are in Simplified Chinese." else RACE_COPY[lang][2] if entry["slug"].startswith("uno-") else entry.get("language_note", ""))
     model_links = "".join(f'<a class="btn" href="../../{model_route(m)}"><bdi>{escape(MODELS[m])}</bdi></a>' for m in entry.get("models",[]))
     linked = f'<div class="detail-model-links">{model_links}</div>' if model_links else ""
-    return (f'<article><div class="feature">{cover(entry, assets, eager=True)}<div class="copy"><p class="eyebrow"> <span data-i18n="pick">Game Shelf pick</span></p>'
+    return (f'<article><div class="feature">{detail_cover(entry, assets)}<div class="copy"><p class="eyebrow"> <span data-i18n="pick">Game Shelf pick</span></p>'
             f'<h1 class="game-title" data-game-title{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h1>{subtitle}<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p>{facets(entry)}<div class="detail-device">{device_badge(entry)}</div>{tags(entry)}{linked}'
             f'<div class="actions">{play(entry)}{touch}<button class="btn" type="button" data-share hidden> <span data-i18n="copy">Copy game link</span></button></div>'
             f'<p role="status" class="status"></p><p class="note"><span data-i18n="opens">Opens the creator’s game.</span> <span{translation(entry, "cloudNote")}>{note}</span></p></div></div>'
@@ -243,6 +271,9 @@ def main():
         catalog.append(entry)
     if not catalog:
         raise SystemExit("Catalog must contain at least one game")
+    for slug in DETAIL_ART:
+        if slug not in {entry["slug"] for entry in catalog} or not (HERE/"assets"/"previews"/"detail"/f"{slug}.webp").is_file():
+            raise SystemExit(f"Missing game or detail screenshot: {slug}")
     catalog.sort(key=lambda e: (e["slug"] != "cloudtail", e["title"].casefold()))
     out.mkdir(parents=True, exist_ok=True)
     for asset in (HERE/"assets").iterdir():
