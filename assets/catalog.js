@@ -17,7 +17,19 @@
   const toggle = $("panel-toggle");
   const badge = $("active-count");
   const normalize = value => value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
-  const cards = [...document.querySelectorAll("[data-game-card]")].map(card => ({
+  const grid = $("catalog-grid");
+  const pager = $("catalog-pager");
+  const reserve = $("catalog-reserve");
+  const regular = [...document.querySelectorAll("[data-game-card]")];
+  const archive = reserve ? [...reserve.content.querySelectorAll("[data-game-card]")] : [];
+  const initialPage = Number(grid?.dataset.page) || 1;
+  const size = Number(grid?.dataset.pageSize) || regular.length;
+  const home = pager ? new URL(grid.dataset.home,window.location.href) : null;
+  const pageLinks = pager ? [...pager.querySelectorAll("[data-catalog-page]")] : [];
+  const prev = pager?.querySelector('[data-page-step="prev"]');
+  const nextPage = pager?.querySelector('[data-page-step="next"]');
+  let page = initialPage;
+  const cards = regular.concat(archive).sort((a,b) => Number(a.dataset.catalogIndex || 0)-Number(b.dataset.catalogIndex || 0)).map(card => ({
     card, genre: card.dataset.genre, models: card.dataset.models.split(" "), devices: card.dataset.devices.split(" "),
     haystack: normalize(card.textContent + " " + card.dataset.creator + " " + card.dataset.gameCard.replaceAll("-", " "))
   }));
@@ -26,14 +38,51 @@
   function apply(updateUrl) {
     const term = search.value.trim().slice(0,100);
     const words = normalize(term).split(/\s+/).filter(Boolean);
-    let shown = 0;
-    for (const entry of cards) {
-      const matches = (!active.genre || entry.genre === active.genre)
+    const matches = entry => (!active.genre || entry.genre === active.genre)
         && (!active.model || entry.models.includes(active.model))
         && (!active.device || entry.devices.includes(active.device))
         && words.every(word => entry.haystack.includes(word));
-      entry.card.hidden = !matches;
-      if (matches) shown++;
+    let shown;
+    if (pager) {
+      const filtered = cards.filter(matches);
+      shown = filtered.length;
+      const maxPage = Math.max(1,Math.ceil(shown/size));
+      page = Math.min(page,maxPage);
+      const selected = filtered.slice((page-1)*size,page*size).map(entry => entry.card);
+      if (selected.length !== grid.children.length || selected.some((node,i)=>grid.children[i]!==node)) {
+        grid.replaceChildren(...selected);
+      }
+      const href = n => {
+        const url = new URL(n === 1 ? "./" : `page/${n}/`,home);
+        const current = new URL(window.location.href);
+        url.search = current.search;
+        url.searchParams.delete("p");
+        for (const name of names) {
+          if (active[name]) url.searchParams.set(name,active[name]);
+          else url.searchParams.delete(name);
+        }
+        if (term) url.searchParams.set("q",term);
+        else url.searchParams.delete("q");
+        url.hash = "games";
+        return url.href;
+      };
+      pager.hidden = maxPage < 2;
+      pageLinks.forEach((link,i)=>{
+        link.hidden = i >= maxPage;
+        link.href = href(i+1);
+        if (i+1===page) link.setAttribute("aria-current","page");
+        else link.removeAttribute("aria-current");
+      });
+      prev.hidden = page===1;
+      prev.href = href(Math.max(1,page-1));
+      nextPage.hidden = page>=maxPage;
+      nextPage.href = href(Math.min(maxPage,page+1));
+    } else {
+      shown=0;
+      for (const entry of cards) {
+        entry.card.hidden = !matches(entry);
+        if (!entry.card.hidden) shown++;
+      }
     }
     for (const name of names) {
       for (const chip of groups[name]) chip.setAttribute("aria-pressed", String(chip.dataset.value === active[name]));
@@ -54,10 +103,14 @@
     }
     if (term) next.searchParams.set("q", term);
     else next.searchParams.delete("q");
+    if (pager && page!==initialPage) next.searchParams.set("p", String(page));
+    else if (pager) next.searchParams.delete("p");
     if (next.href !== window.location.href) window.history.replaceState(null, "", next);
   }
   function readUrl() {
     const params = new URL(window.location.href).searchParams;
+    const override = Number(params.get("p"));
+    page = Number.isSafeInteger(override)&&override>0 ? override : initialPage;
     for (const name of names) {
       const value = params.get(name);
       active[name] = groups[name].some(chip => chip.dataset.value === value) ? value : "";
@@ -68,6 +121,7 @@
   for (const name of names) {
     for (const chip of groups[name]) chip.addEventListener("click", () => {
       active[name] = chip.dataset.value;
+      page=1;
       apply(true);
     });
   }
@@ -76,13 +130,14 @@
     const focus = search.value.trim() ? search : (isOpen ? groups[names.find(name => active[name])]?.[0] : toggle);
     for (const name of names) active[name] = "";
     search.value = "";
+    page=1;
     apply(true);
     (focus || search).focus();
   });
   search.addEventListener("input", event => {
-    if (!event.isComposing) apply(true);
+    if (!event.isComposing) { page=1; apply(true); }
   });
-  search.addEventListener("compositionend", () => apply(true));
+  search.addEventListener("compositionend", () => { page=1; apply(true); });
   toggle.addEventListener("click", () => {
     const expanded = toggle.getAttribute("aria-expanded") === "true";
     toggle.setAttribute("aria-expanded", String(!expanded));
