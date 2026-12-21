@@ -1,0 +1,26 @@
+{
+  "slug": "sky-isles",
+  "title": "Sky Isles",
+  "description": "Leap and glide among nine pastel floating islands, follow the chimes, and unlock a hidden temple.",
+  "url": "https://sky-isles.bles-software.com/",
+  "creator": "Bles Software (stas4000)",
+  "creator_url": "https://github.com/stas4000/sky-isles",
+  "creator_github": "stas4000",
+  "genre": "platformer",
+  "models": [
+    "kimi-k3"
+  ],
+  "coding_agent": "Teleclaudious",
+  "evidence_url": "https://github.com/stas4000/sky-isles/blob/efdc8a8bc1b76a36222a22f5a211fee859fc84f7/README.md",
+  "preview_source": "https://github.com/stas4000/sky-isles/blob/efdc8a8bc1b76a36222a22f5a211fee859fc84f7/shots/desktop-koi-waterfall.png",
+  "guide_url": "https://github.com/stas4000/sky-isles/blob/efdc8a8bc1b76a36222a22f5a211fee859fc84f7/README.md#controls",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Floating islands",
+    "Gliding",
+    "Chimes"
+  ]
+}
