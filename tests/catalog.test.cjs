@@ -11,9 +11,13 @@ test("sidebar intersects filters and search, supports composition, reset and sha
   const genre = ["","racing","puzzle","exploration"].map(button);
   const model = ["","gpt-6-3-astra","claude-opus-5-5","unknown"].map(button);
   const device = ["","pc","mobile"].map(button);
-  const reset = button(), empty={}, count={}, badge={}, recent={}, sidebar={}, searchWrap={};
+  const reset = button(), empty={}, count={}, badge={}, recent={};
   const search=button();
-  const panel={querySelector:()=>({focus(){}})};
+  const toggle=button();
+  toggle["aria-expanded"]="false";
+  toggle.disabled=true;
+  toggle.getAttribute=function(name){return this[name];};
+  toggle.getClientRects=()=>[{}];
   const groups = {'[data-facet="genre"] [data-value]':genre,'[data-facet="model"] [data-value]':model,'[data-facet="device"] [data-value]':device};
   const filters = {querySelectorAll:key=>groups[key]};
   const cards = [
@@ -22,16 +26,16 @@ test("sidebar intersects filters and search, supports composition, reset and sha
     {textContent:"Wild Forest", dataset:{gameCard:"wild-forest",creator:"Smith",genre:"exploration",models:"gpt-6-3-astra claude-opus-5-5",devices:"pc"}},
     {textContent:"Number Grid", dataset:{gameCard:"number-grid",creator:"Jo",genre:"puzzle",models:"unknown",devices:"mobile"}}
   ];
-  const nodes = {filters,summary:{querySelector:k=>k==="[data-reset]"?reset:count},empty,search,panel,sidebar,
-    "active-count":badge,"search-wrap":searchWrap,"catalog-recent":recent};
+  const nodes = {filters,summary:{querySelector:k=>k==="[data-reset]"?reset:count},empty,search,"panel-toggle":toggle,
+    "active-count":badge,"catalog-recent":recent};
   const document = {querySelector:key=>nodes[key.slice(6,-1)],querySelectorAll:()=>cards};
-  const mq = {matches:true, addEventListener(_,callback){this.change=callback;}};
   const window = {location:{href:"https://example.test/?model=gpt-6-3-astra&genre=racing&device=mobile&q=metro&keep=1#games"},
-    history:{replaceState(_, __, url){window.location.href=url.href;}},addEventListener(key, fn){this[key]=fn;},matchMedia(){return mq;}};
+    history:{replaceState(_, __, url){window.location.href=url.href;}},addEventListener(key, fn){this[key]=fn;}};
   vm.runInNewContext(fs.readFileSync("assets/catalog.js","utf8"),{document,window,URL});
   assert.deepEqual(cards.map(x=>x.hidden),[false,true,true,true]);
   assert.equal(badge.textContent,"3");
-  assert.equal(panel.open,true);
+  assert.equal(toggle.disabled,false);
+  assert.equal(toggle.getAttribute("aria-expanded"),"false");
   assert.equal(search.value,"metro");
   genre[2].click();
   assert.equal(count.textContent,"0");
@@ -44,9 +48,10 @@ test("sidebar intersects filters and search, supports composition, reset and sha
   search.compositionend({});
   assert.deepEqual(cards.map(x=>x.hidden),[true,true,true,false]);
   assert.equal(recent.hidden,true);
-  mq.matches=false;
-  mq.change();
-  assert.equal(panel.open,false);
+  toggle.click();
+  assert.equal(toggle.getAttribute("aria-expanded"),"true");
+  toggle.click();
+  assert.equal(toggle.getAttribute("aria-expanded"),"false");
   reset.click();
   assert.equal(count.textContent,"4");
   assert.equal(recent.hidden,false);
@@ -224,4 +229,19 @@ test("Spanish editorial pilot keeps the original catalogue and a dedicated touch
   assert.match(html.split("data-catalog-grid>")[1], /href="games\/embervale\/"/);
   const detail = fs.readFileSync("_site/es/games/uno-serra-do-sol/index.html","utf8");
   assert.ok(detail.includes('astra-6-3/mobile/?v=2" target="_blank"'));
+});
+
+test("directory reserves filter and search space in static HTML, before enhancement", () => {
+  for (const prefix of ["", "zh/", "ar/"]) {
+    const html = fs.readFileSync("_site/"+prefix+"index.html","utf8");
+    assert.match(html, /data-sidebar>/);
+    assert.match(html, /data-summary>/);
+    assert.match(html, /data-search-wrap>/);
+    assert.match(html, /data-search disabled>/);
+    assert.match(html, /aria-controls="catalog-facets" aria-expanded="false" data-panel-toggle disabled/);
+    assert.match(html, /<fieldset[^>]+data-filters disabled>/);
+  }
+  const js=fs.readFileSync("_site/catalog.js","utf8");
+  assert.match(js,/toggle.disabled = filters.disabled = search.disabled = false/);
+  assert.doesNotMatch(js,/sidebar.hidden|searchWrap.hidden/);
 });
