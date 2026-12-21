@@ -11,6 +11,7 @@ from model_topics import add_topics, model_route
 from localization import CONTROL, LOCALES, MESSAGES, TEXT, RIGHTS_TEXT, PICKER, apply_static, meta
 from game_translations import DESCRIPTIONS
 from discovery import newest
+from creator_resources import creator_resources
 from catalog_copy import COPY as CATALOG_COPY
 from editor_picks import editor_picks
 from quick_art import quick_bg, responsive_preview, CATALOG_SIZES
@@ -25,7 +26,7 @@ WEB_ANALYTICS = (
 )
 REPOSITORY = "https://github.com/BiuBiuHu/game-shelf"
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
-OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent"}
+OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent", "video_url", "prompt_url"}
 
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
           "shooter": "Shooter", "puzzle": "Puzzle", "strategy": "Strategy", "simulation": "Simulation", "other": "Other"}
@@ -50,7 +51,7 @@ def verify(entry, filename):
         raise ValueError("Missing required fields or unknown fields")
     if not isinstance(entry["slug"], str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", entry["slug"]) or entry["slug"] != filename or len(filename) > 60:
         raise ValueError("Slug must match JSON filename and contain lowercase letters, digits and single hyphens only")
-    for key in ("url", "creator_url", "guide_url", "evidence_url", "preview_source", "mobile_url"):
+    for key in ("url", "creator_url", "guide_url", "evidence_url", "preview_source", "mobile_url", "video_url", "prompt_url"):
         if key in entry:
             verify_url(entry[key])
     for key, limit in {"title": 80, "description": 280, "creator": 80, "subtitle": 100, "language_note": 180, "coding_agent": 60}.items():
@@ -205,7 +206,7 @@ def detail(entry, assets="../../", lang="en"):
             f'<h1 class="game-title" data-game-title{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h1>{subtitle}<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p>{facets(entry)}<div class="detail-device">{device_badge(entry)}</div>{tags(entry)}{linked}'
             f'<div class="actions">{play(entry)}{touch}<button class="btn" type="button" data-share hidden> <span data-i18n="copy">Copy game link</span></button></div>'
             f'<p role="status" class="status"></p><p class="note"><span data-i18n="opens">Opens the creator’s game.</span> <span{translation(entry, "cloudNote")}>{note}</span></p></div></div>'
-            f'<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p>{github_credit(entry)}{agent_meta}{disclosure}{preview_credit}</section></article>')
+            f'{creator_resources(entry, lang)}<section class="info">{instructions}<p><span data-i18n="creator">Created by</span> <bdi>{creator}</bdi>{guide}</p>{github_credit(entry)}{agent_meta}{disclosure}{preview_credit}</section></article>')
 
 def structured_data(value):
     data = json.dumps({"@context": "https://schema.org", **value}, ensure_ascii=True).replace("<", "\\u003c")

@@ -2,7 +2,7 @@
 from html import escape
 from localization import LOCALES, MESSAGES, TEXT, PICKER, apply_static, meta
 from game_translations import DESCRIPTIONS
-from discovery import LABELS, PROMPTS, prompt_section
+from discovery import LABELS, prompt_section
 from gpt_topic_copy import COPY as GPT_COPY
 from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY
 
@@ -122,7 +122,7 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     mark=''.join(f'<a class="btn" href="{escape(root+r)}">{escape(n)}</a>' for r,n in related)
     prompts=prompt_section(entries,lang,root)
     if prompts:
-        mark+=f'<a class="btn" href="#creator-prompts">{escape(LABELS[lang][1])} ({sum(e["slug"] in PROMPTS for e in entries)})</a>'
+        mark+=f'<a class="btn" href="#creator-prompts">{escape(LABELS[lang][1])} ({sum(e.get("prompt_url") is not None for e in entries)})</a>'
     schema=structured({"@type":"CollectionPage","url":base+prefix+route,"inLanguage":lang,"name":heading,
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
     loc=base+prefix+route

@@ -17,3 +17,17 @@ test('Astra topic points to the original prompt without copying it or altering c
   assert.doesNotMatch(page, /Build a beautiful third-person 3D cycling game/);
   assert.doesNotMatch(read('gemini-4-games/index.html'), /id="creator-prompts"/);
 });
+
+test('featured creator sources are optional, localized links without media auto-loading', () => {
+  const light = read('zh/games/aurelia-isle-of-light/index.html');
+  assert.match(light, /https:\/\/ammosu\.github\.io\/aurelia-isle-of-light\/" target="_blank"/);
+  assert.match(light, /docs\/PROMPT\.md" target="_blank" rel="external noopener noreferrer">看原始提示词/);
+  assert.match(light, /previews\/aurelia-isle-of-light\.webp/);
+  const garden = read('es/games/youyuan/index.html');
+  assert.match(garden, /https:\/\/justaboringname\.github\.io\/youyuan\/preview\.html" target="_blank" rel="external noopener noreferrer">Ver el vídeo del juego/);
+  assert.match(garden, /previews\/youyuan\.webp/);
+  assert.doesNotMatch(garden, /Leer el prompt original|<iframe|<video|autoplay/);
+  assert.doesNotMatch(read('games/embervale/index.html'), /id="creator-resources"/);
+  assert.match(read('gpt-6-3-astra-games/index.html'), /games\/aurelia-isle-of-light\//);
+  assert.match(read('index.html'), /games\/youyuan\//);
+});

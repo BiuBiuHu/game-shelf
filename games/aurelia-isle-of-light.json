@@ -1,0 +1,26 @@
+{
+  "slug": "aurelia-isle-of-light",
+  "url": "https://ammosu.github.io/aurelia-isle-of-light/",
+  "creator": "ammosu",
+  "creator_github": "ammosu",
+  "creator_url": "https://github.com/ammosu/aurelia-isle-of-light",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/ammosu/aurelia-isle-of-light/blob/fe24eacd37dca054957f7e5ba35b9ccb099b0da5/README.md",
+  "preview_source": "https://github.com/ammosu/aurelia-isle-of-light/blob/fe24eacd37dca054957f7e5ba35b9ccb099b0da5/out/Gliding.png",
+  "title": "Aurelia · Isle of Light",
+  "description": "Explore a windswept island, glide through seven sun shards and relight the lighthouse.",
+  "genre": "exploration",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Gliding",
+    "Island",
+    "WebGL 2"
+  ],
+  "coding_agent": "Codex",
+  "prompt_url": "https://github.com/ammosu/aurelia-isle-of-light/blob/fe24eacd37dca054957f7e5ba35b9ccb099b0da5/docs/PROMPT.md"
+}

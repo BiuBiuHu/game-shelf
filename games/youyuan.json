@@ -1,0 +1,24 @@
+{
+  "slug": "youyuan",
+  "url": "https://justaboringname.github.io/youyuan/",
+  "creator": "Yihan Zhu",
+  "creator_github": "justaboringname",
+  "creator_url": "https://github.com/justaboringname/youyuan",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/justaboringname/youyuan/blob/001e835ca439c91bfad6b9935409494ac196d292/README.md",
+  "preview_source": "https://github.com/justaboringname/youyuan/blob/001e835ca439c91bfad6b9935409494ac196d292/assets/garden.jpg",
+  "title": "Youyuan · Suzhou by Lantern",
+  "description": "Carry a lantern through a moonlit Suzhou garden and find fourteen places that light up as you approach.",
+  "genre": "exploration",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Garden",
+    "Cozy",
+    "WebGL 2"
+  ],
+  "video_url": "https://justaboringname.github.io/youyuan/preview.html"
+}
