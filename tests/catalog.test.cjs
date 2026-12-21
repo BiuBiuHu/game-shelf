@@ -267,3 +267,19 @@ test("large catalog has distinct, localized and directly crawlable pages", () =>
   }
   assert.match(fs.readFileSync("_site/sitemap.xml","utf8"),/https:\/\/gameshelf\.top\/zh\/page\/2\//);
 });
+
+test("NIGHTSHIFT same-brief comparison is canonical, localized, and links original builds", () => {
+  const route = 'nightshift-model-comparison/';
+  for (const prefix of ["","zh/","es/","ar/"]) {
+    const html = fs.readFileSync("_site/"+prefix+route+"index.html","utf8");
+    assert.equal((html.match(/class="topic-card"/g)||[]).length, 2);
+    for (const variant of ["gemini","fable"]) {
+      assert.ok(html.includes(`href="https://lab.edizegemercan.com/play/${variant}/" target="_blank"`));
+      const detail=fs.readFileSync("_site/"+prefix+"games/nightshift-"+variant+"/index.html","utf8");
+      assert.ok(detail.includes(`href="../../${route}"`));
+    }
+    assert.ok(html.includes(`rel="canonical" href="https://gameshelf.top/${prefix}${route}"`));
+    assert.ok(html.includes("Gemini 4 Carbon")&&html.includes("Claude Fable 5.2"));
+  }
+  assert.ok(fs.readFileSync("_site/sitemap.xml","utf8").includes("https://gameshelf.top/zh/"+route));
+});

@@ -18,6 +18,8 @@ from editor_picks import editor_picks
 from quick_art import quick_bg, responsive_preview, CATALOG_SIZES
 from racing_comparison import RACE_COPY, RACE_LABEL, ROUTE as RACE_ROUTE
 
+from nightshift_comparison import COPY as NIGHT_COPY, ROUTE as NIGHT_ROUTE, SLUGS as NIGHT_SLUGS
+
 HERE = Path(__file__).resolve().parent
 BASE = "https://gameshelf.top/"
 # This is a public beacon site identifier, not a Cloudflare API credential.
@@ -209,7 +211,7 @@ def detail_cover(entry, root):
             ' alt="" decoding="async" fetchpriority="high"></div>')
 
 
-def detail(entry, assets="../../", lang="en"):
+def detail(entry, assets="../../", lang="en", show_night=False):
     creator = escape(entry["creator"])
     if "creator_url" in entry:
         creator = f'<a href="{escape(entry["creator_url"])}" target="_blank" rel="external noopener noreferrer">{creator}</a>'
@@ -232,6 +234,8 @@ def detail(entry, assets="../../", lang="en"):
         touch = ""
     note = escape(MESSAGES[lang]["cloudNote"] if entry.get("language_note")=="In-game menus are in Simplified Chinese." else RACE_COPY[lang][2] if entry["slug"].startswith("uno-") else entry.get("language_note", ""))
     model_links = "".join(f'<a class="btn" href="../../{model_route(m)}"><bdi>{escape(MODELS[m])}</bdi></a>' for m in entry.get("models",[]))
+    if show_night and entry["slug"] in NIGHT_SLUGS:
+        model_links+=f'<a class="btn" href="../../{NIGHT_ROUTE}">{escape(NIGHT_COPY[lang][0])}</a>'
     linked = f'<div class="detail-model-links">{model_links}</div>' if model_links else ""
     return (f'<article><div class="feature">{detail_cover(entry, assets)}<div class="copy"><p class="eyebrow"> <span data-i18n="pick">Game Shelf pick</span></p>'
             f'<h1 class="game-title" data-game-title{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h1>{subtitle}<p{translation(entry, "cloudDesc")}>{escape(entry["description"])}</p>{facets(entry)}<div class="detail-device">{device_badge(entry)}</div>{tags(entry)}{linked}'
@@ -277,6 +281,7 @@ def main():
     for slug in DETAIL_ART:
         if slug not in {entry["slug"] for entry in catalog} or not (HERE/"assets"/"previews"/"detail"/f"{slug}.webp").is_file():
             raise SystemExit(f"Missing game or detail screenshot: {slug}")
+    show_night = set(NIGHT_SLUGS).issubset(entry["slug"] for entry in catalog)
     catalog.sort(key=lambda e: (e["slug"] != "cloudtail", e["title"].casefold()))
     out.mkdir(parents=True, exist_ok=True)
     for asset in (HERE/"assets").iterdir():
@@ -338,7 +343,7 @@ def main():
             schema=structured_data({"@type":"WebPage","url":location,"name":entry["title"],"inLanguage":lang,"mainEntity":item})
             assets="../../"+preview_path
             emit(route,game,**meta(base,route,lang,entry["title"]+" | Game Shelf",entry["description"]),
-                 ROOT="../../", ASSETS=assets, SCHEMA=schema, ARTICLE=detail(entry,assets,lang), CONTRIBUTE=contribution)
+                 ROOT="../../", ASSETS=assets, SCHEMA=schema, ARTICLE=detail(entry,assets,lang,show_night), CONTRIBUTE=contribution)
     locations.extend(add_topics(catalog, MODELS, GENRES, base, out, (HERE/"templates"/"model-topic.html").read_text(),
                                 render, structured_data, versions))
     if args.web_analytics:
