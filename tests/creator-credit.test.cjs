@@ -3,7 +3,7 @@ const { readFileSync, existsSync } = require('node:fs');
 const { test } = require('node:test');
 
 const gallery = ['sunwind', 'slopwater', 'frog-ferry', 'storm-run', 'orrow'];
-const captured = new Set(['storm-run', 'slopwater', 'sunwind']);
+const captured = new Set(['storm-run', 'slopwater', 'sunwind', 'frog-ferry']);
 const authorShots = new Set(['orrow', 'lightkeeper', 'torched']);
 const email = 'biubiu_skyline@163.com';
 const sitemap = readFileSync('_site/sitemap.xml', 'utf8');
