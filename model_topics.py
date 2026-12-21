@@ -6,6 +6,8 @@ from discovery import LABELS, prompt_section
 from gpt_topic_copy import COPY as GPT_COPY
 from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY
 
+from nightshift_comparison import COPY as NIGHT_COPY, ROUTE as NIGHT_ROUTE, SLUGS as NIGHT_SLUGS, SOURCE as NIGHT_SOURCE
+
 FAMILIES = {
     "gemini-4-games/": ("Google Gemini 4", ("gemini-4-neon","gemini-4-carbon","gemini-4-hydrogen"), "https://deepmind.google/models/gemini/"),
     "claude-games/": ("Claude", ("claude-opus-5-5","claude-sonnet-5-5","claude-fable-5-2","claude-opus-4-8","claude-opus-4-6"), None),
@@ -53,6 +55,8 @@ def model_route(key):
 def add_topics(catalog, models, genres, base, out, template, render, structured, versions):
     exact={model_route(k):(name,(k,),None) for k,name in models.items() if any(k in e.get("models",[]) for e in catalog)}
     parts={e["slug"]:e for e in catalog}
+    nights=[parts[s] for s in NIGHT_SLUGS if s in parts]
+    has_night=len(nights)==len(NIGHT_SLUGS)
     groupings={**exact, **FAMILIES}
     pages=[]
     for lang,prefix in LOCALES.items():
@@ -78,6 +82,8 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
                 related.append((COMPARISON,COMPARE[lang]))
             if any(e["slug"] in RACE_SLUGS for e in games):
                 related.append((RACE_ROUTE,RACE_COPY[lang][0]))
+            if has_night and any(e["slug"] in NIGHT_SLUGS for e in games):
+                related.append((NIGHT_ROUTE,NIGHT_COPY[lang][0]))
             pages.append(write_topic(base,out,prefix,lang,route,heading,desc,opener,extra,games,related,
                                      models,genres,template,render,structured,versions))
         compare=[parts[s] for s in COMPARED if s in parts]
@@ -94,6 +100,12 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
         links=[(r,n+" · "+str(len(g))) for r,n,g in directory_links]+[(COMPARISON,COMPARE[lang])]
         if len(racers)==len(RACE_SLUGS):
             links.append((RACE_ROUTE,RACE_COPY[lang][0]))
+        if has_night:
+            nightheading,nightintro=NIGHT_COPY[lang]
+            origin=f'<p><a href="{NIGHT_SOURCE}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: Ediz Ege Mercan</a></p>'
+            pages.append(write_topic(base,out,prefix,lang,NIGHT_ROUTE,nightheading,nightintro,nightintro,origin,nights,
+                [(RACE_ROUTE,RACE_COPY[lang][0]),("models/",tx["label"])],models,genres,template,render,structured,versions))
+            links.append((NIGHT_ROUTE,nightheading))
         pages.append(write_topic(base,out,prefix,lang,"models/",tx["label"],tx["intro"],tx["intro"],"",[],links,
                                  models,genres,template,render,structured,versions))
     return pages
