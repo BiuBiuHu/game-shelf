@@ -1,0 +1,26 @@
+{
+  "slug": "hollow-reach",
+  "title": "Hollow Reach",
+  "description": "Pilot a salvage skiff into three rotating asteroids, find the passages and escape with the cores before the faults collapse.",
+  "url": "https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/astra-6-2/index.html",
+  "creator": "Josh English",
+  "creator_url": "https://github.com/josh-english-2k18/webgl-games",
+  "creator_github": "josh-english-2k18",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-2-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://github.com/josh-english-2k18/webgl-games/blob/26588d67e8410aa7c712fd41a93ce2eb2c1b99d0/docs/experiments/asteroids/hollow-reach.md#model-attribution",
+  "preview_source": "https://github.com/josh-english-2k18/webgl-games/blob/26588d67e8410aa7c712fd41a93ce2eb2c1b99d0/experiments/games/space-combat/asteroids/astra-6-2/index.html",
+  "guide_url": "https://github.com/josh-english-2k18/webgl-games/blob/26588d67e8410aa7c712fd41a93ce2eb2c1b99d0/docs/experiments/asteroids/hollow-reach.md",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Salvage",
+    "Space",
+    "WebGL 2"
+  ]
+}
