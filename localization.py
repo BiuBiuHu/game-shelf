@@ -3,6 +3,7 @@ import json
 import re
 from html import escape
 from pathlib import Path
+from challenge_column import COPY as CHALLENGE_COPY
 
 ROOT = Path(__file__).resolve().parent
 MESSAGES = json.loads(re.search(r"const messages = (\{[\s\S]*?\n\});", (ROOT/"assets/i18n.js").read_text())[1])
@@ -48,7 +49,7 @@ def apply_static(html, lang):
     contact = (f'<p class="site-contact">{escape(CONTACT[lang])}: '
                f'<a href="mailto:{CONTACT_EMAIL}"><bdi>{CONTACT_EMAIL}</bdi></a></p>')
     html=html.replace("<!-- site-contact -->", contact)
-    d={**MESSAGES[lang],"models":TEXT[lang]["label"]}
+    d={**MESSAGES[lang],"models":TEXT[lang]["label"],"challenges":CHALLENGE_COPY[lang][0]}
     html=re.sub(r'(<([a-z0-9]+)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>)([^<]*)(</\2>)',
                 lambda m: m[1]+escape(d[m[3]])+m[5] if m[3] in d else m[0],html)
     return re.sub(r'aria-label="[^"]*"(?=[^>]*\bdata-i18n-aria="([^"]+)")',
