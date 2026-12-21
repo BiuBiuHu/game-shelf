@@ -3,43 +3,70 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const vm = require("node:vm");
 
-test("horizontal filters intersect, show empty state, reset, and restore query", () => {
+test("sidebar intersects filters and search, supports composition, reset and shared URLs", () => {
   function button(value = "") {
-    return {dataset:{value},addEventListener(_, fn) {this.click = fn;},
+    return {dataset:{value},addEventListener(key, fn) {this[key] = fn;},
       setAttribute(name, value) {this[name] = value;}, focus() {this.focused = true;}};
   }
   const genre = ["","racing","puzzle","exploration"].map(button);
   const model = ["","gpt-6-3-astra","claude-opus-5-5","unknown"].map(button);
-  const reset = button(), empty={}, count={};
-  const groups = {'[data-facet="genre"] [data-value]':genre,'[data-facet="model"] [data-value]':model};
-  const filters = {querySelector: key => key === "[data-reset]" ? reset : count, querySelectorAll:key=>groups[key]};
+  const device = ["","pc","mobile"].map(button);
+  const reset = button(), empty={}, count={}, badge={}, recent={}, sidebar={}, searchWrap={};
+  const search=button();
+  const panel={querySelector:()=>({focus(){}})};
+  const groups = {'[data-facet="genre"] [data-value]':genre,'[data-facet="model"] [data-value]':model,'[data-facet="device"] [data-value]':device};
+  const filters = {querySelectorAll:key=>groups[key]};
   const cards = [
-    {dataset:{genre:"racing",models:"gpt-6-3-astra"}},
-    {dataset:{genre:"racing",models:"claude-opus-5-5"}},
-    {dataset:{genre:"exploration",models:"gpt-6-3-astra claude-opus-5-5"}},
-    {dataset:{genre:"puzzle",models:"unknown"}}
+    {textContent:"Métro Paris", dataset:{gameCard:"metro-paris",creator:"Thomas Ricouard",genre:"racing",models:"gpt-6-3-astra",devices:"pc mobile"}},
+    {textContent:"Red Racer", dataset:{gameCard:"red-racer",creator:"Lee",genre:"racing",models:"claude-opus-5-5",devices:"pc"}},
+    {textContent:"Wild Forest", dataset:{gameCard:"wild-forest",creator:"Smith",genre:"exploration",models:"gpt-6-3-astra claude-opus-5-5",devices:"pc"}},
+    {textContent:"Number Grid", dataset:{gameCard:"number-grid",creator:"Jo",genre:"puzzle",models:"unknown",devices:"mobile"}}
   ];
-  const document = {querySelector:key=>key==="[data-filters]"||key==="[data-summary]"?filters:empty,querySelectorAll:()=>cards};
-  const window = {location:{href:"https://example.test/?model=gpt-6-3-astra&genre=racing&keep=1#games"},
-    history:{replaceState(_, __, url){window.location.href=url.href;}},addEventListener(key, fn){this[key]=fn;}};
+  const nodes = {filters,summary:{querySelector:k=>k==="[data-reset]"?reset:count},empty,search,panel,sidebar,
+    "active-count":badge,"search-wrap":searchWrap,"catalog-recent":recent};
+  const document = {querySelector:key=>nodes[key.slice(6,-1)],querySelectorAll:()=>cards};
+  const mq = {matches:true, addEventListener(_,callback){this.change=callback;}};
+  const window = {location:{href:"https://example.test/?model=gpt-6-3-astra&genre=racing&device=mobile&q=metro&keep=1#games"},
+    history:{replaceState(_, __, url){window.location.href=url.href;}},addEventListener(key, fn){this[key]=fn;},matchMedia(){return mq;}};
   vm.runInNewContext(fs.readFileSync("assets/catalog.js","utf8"),{document,window,URL});
   assert.deepEqual(cards.map(x=>x.hidden),[false,true,true,true]);
-  assert.equal(genre[1]["aria-pressed"],"true");
-  assert.equal(model[1]["aria-pressed"],"true");
+  assert.equal(badge.textContent,"3");
+  assert.equal(panel.open,true);
+  assert.equal(search.value,"metro");
   genre[2].click();
   assert.equal(count.textContent,"0");
   assert.equal(empty.hidden,false);
   assert.match(window.location.href,/genre=puzzle/);
   model[3].click();
+  search.value="number";
+  search.input({isComposing:true});
+  assert.equal(count.textContent,"0");
+  search.compositionend({});
   assert.deepEqual(cards.map(x=>x.hidden),[true,true,true,false]);
+  assert.equal(recent.hidden,true);
+  mq.matches=false;
+  mq.change();
+  assert.equal(panel.open,false);
   reset.click();
   assert.equal(count.textContent,"4");
+  assert.equal(recent.hidden,false);
   assert.equal(window.location.href,"https://example.test/?keep=1#games");
-  assert.equal(genre[0].focused,true);
+  assert.equal(search.focused,true);
   window.location.href="https://example.test/?model=claude-opus-5-5&genre=invalid";
   window.popstate();
   assert.equal(genre[0]["aria-pressed"],"true");
   assert.deepEqual(cards.map(x=>x.hidden),[true,false,false,true]);
+});
+
+test("catalog uses one set of accessible filter controls with translated search", () => {
+  const zh = fs.readFileSync("_site/zh/index.html", "utf8");
+  const ar = fs.readFileSync("_site/ar/index.html", "utf8");
+  assert.match(zh, /aria-label="搜索游戏或作者"/);
+  assert.match(ar, /dir="rtl"/);
+  assert.match(ar, /aria-label="ابحث عن لعبة أو منشئ"/);
+  assert.equal((zh.match(/data-facet="device"/g) || []).length, 1);
+  assert.match(zh, /<aside class="catalog-sidebar"/);
+  assert.match(zh, /data-search[^]*data-sidebar[^]*data-catalog-grid/);
 });
 
 test("built catalog cards and original game buttons leave the directory tab open", () => {
@@ -150,4 +177,24 @@ test("racing comparison includes four original variants and the distinct touch b
   const detail = fs.readFileSync("_site/zh/games/uno-serra-do-sol/index.html","utf8");
   assert.ok(detail.includes("astra-6-3/mobile/?v=2"));
   assert.match(detail,/需要支持 WebGPU/);
+});
+
+test("editorial homepage serves localised picks in static HTML without heavy media", () => {
+  const expected = ["embervale","the-bell-pond","storm-run"];
+  for (const locale of ["", "zh/", "es/", "ar/"]) {
+    const html = fs.readFileSync("_site/"+locale+"index.html","utf8");
+    const deck = html.match(/<section class="feature-deck"[^]*?<\/section>/)[0];
+    assert.match(deck, /class="deck-browse" href="#games"/);
+    assert.match(html, /class="catalog-head" id="games" tabindex="-1"/);
+    assert.equal((deck.match(/fetchpriority="high"/g)||[]).length, 1);
+    assert.equal((deck.match(/loading="lazy"/g)||[]).length, 2);
+    assert.doesNotMatch(deck, /<video|<iframe|<script/);
+    for(const slug of expected) {
+      assert.ok(deck.includes('href="games/'+slug+'/" target="_blank"'));
+      assert.ok(deck.includes("previews/"+slug+".webp"));
+      assert.ok(fs.statSync("_site/previews/"+slug+".webp").size < 50 * 1024);
+    }
+  }
+  assert.match(fs.readFileSync("_site/zh/index.html","utf8"),/编辑精选/);
+  assert.match(fs.readFileSync("_site/ar/index.html","utf8"),/اختيارات المحررين/);
 });

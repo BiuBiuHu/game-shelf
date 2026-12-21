@@ -35,3 +35,82 @@
 
 .model-topic{padding-block:2.4rem 3rem}.model-topic h1{max-inline-size:22ch;font-size:clamp(2.05rem,5vw,3.4rem);letter-spacing:-.045em}.model-topic h2{font-size:clamp(1.25rem,3vw,1.65rem);margin-block:1.7rem .65rem}.model-topic>article>p{max-inline-size:72ch}.topic-intro{font-size:1.07rem}.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.85rem}.topic-card{min-inline-size:0;background:var(--panel);border:1px solid var(--line);border-radius:.65rem;overflow:hidden}.topic-card img{width:100%;height:auto}.topic-copy{padding:.75rem}.topic-copy h3{font-size:1.05rem}.topic-copy p{font-size:.9rem;margin-block-end:.55rem}.topic-credit{font-size:.82rem}.topic-links{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem .7rem;font-size:.84rem}.site-header .header-nav{flex-wrap:wrap}
 .model-index:not(:empty){margin:.85rem 0 1.15rem}.model-index .btn{max-inline-size:100%;overflow-wrap:anywhere;white-space:normal}.model-topic h1{overflow-wrap:anywhere}.model-topic h3{overflow-wrap:anywhere}.detail-model-links{margin:.5rem 0;display:flex;flex-wrap:wrap;gap:.5rem}
+
+/* Directory only: keep controls separate from the game grid. */
+.catalog-head,.catalog-layout,.catalog-results{display:grid;gap:.72rem;min-inline-size:0}
+.catalog-head{margin-block-end:.8rem}
+.catalog-sidebar{min-inline-size:0}
+.catalog-head .shelf-bar{margin:0;align-items:center;flex-wrap:wrap}
+.catalog-head h1{font-size:clamp(1.48rem,3vw,2.15rem)}
+.catalog-search{display:flex;align-items:center;gap:.58rem;min-inline-size:0;min-height:44px;padding:0 .75rem;border:1px solid #5b4a67;border-radius:.62rem;color:var(--muted);background:var(--panel)}
+.catalog-search:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.catalog-search svg{flex:none}
+.catalog-search input{display:block;inline-size:100%;min-inline-size:0;min-height:44px;padding:0;background:transparent;border:0;outline:0;color:var(--ink);font:inherit;font-size:1rem}
+.catalog-search input::placeholder{color:var(--muted)}
+.catalog-recent,.catalog-layout .catalog-grid{min-inline-size:0}
+.catalog-layout .catalog-empty{min-inline-size:0;margin:.1rem 0;padding:1.1rem;border:1px dashed var(--line);border-radius:.75rem}
+.catalog-panel{border:1px solid var(--line);border-radius:.75rem;background:var(--panel);overflow:clip}
+.catalog-panel summary{display:flex;gap:.45rem;align-items:center;cursor:pointer;min-height:44px;padding:.5rem .82rem;font-weight:780;list-style:none}
+.catalog-panel summary::-webkit-details-marker{display:none}
+.catalog-panel summary::after{content:"";inline-size:.48rem;block-size:.48rem;margin-inline-start:auto;border-inline-end:2px solid var(--muted);border-block-end:2px solid var(--muted);transform:rotate(45deg)}
+.catalog-panel[open] summary::after{transform:rotate(225deg)}
+.filter-badge{display:inline-grid;place-items:center;min-inline-size:1.45rem;border-radius:1rem;background:var(--accent);color:#231827;font-size:.76rem;line-height:1.45}
+.catalog-panel .filter-tabs{margin:0;border:0;padding:.1rem .72rem .78rem;gap:.62rem}
+.catalog-panel .filter-row{grid-template-columns:minmax(0,1fr);gap:.16rem}
+.catalog-panel .filter-row>span{padding:0;color:#eee2f8;font-size:.84rem}
+.catalog-panel .filter-scroll{padding:0;gap:.25rem .3rem}
+.catalog-panel .filter-tab{border-color:#5b4a67;padding:.3rem .55rem;line-height:1.22;font-size:.81rem;min-height:44px}
+.catalog-panel .filter-tab[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#231827}
+.catalog-recent .btn{min-height:36px;padding:.22rem .6rem;font-size:.8rem;line-height:1.3;overflow-wrap:anywhere;max-inline-size:100%}
+.catalog-recent strong{color:var(--muted);font-size:.82rem}
+.catalog-layout .model-label{overflow-wrap:anywhere}
+.catalog-layout .device-badge{font-size:.72rem}
+@media(max-width:390px){
+  .catalog-layout .card-image .device-badge{inset-block-start:.28rem;inset-inline-end:.28rem;max-inline-size:calc(100% - .56rem);white-space:normal}
+}
+@media(min-width:960px){
+  .site-header .header-shell,main:has(.catalog-layout){max-width:1480px;padding-inline:clamp(1.25rem,3.05vw,3.25rem)}
+  .catalog-head{grid-template-columns:minmax(0,1fr) minmax(16rem,24rem);align-items:center;margin-block-end:1.05rem}
+  .catalog-head .shelf-bar{justify-content:flex-start;gap:1.05rem}
+  .catalog-layout:has(.catalog-sidebar:not([hidden])){grid-template-columns:clamp(12.8rem,18vw,15.2rem) minmax(0,1fr);gap:1.35rem;align-items:start}
+  .catalog-sidebar{position:sticky;inset-block-start:1rem;max-block-size:calc(100dvh - 2rem);overflow:auto;border-radius:.75rem;scrollbar-width:thin}
+  .catalog-panel .filter-tab{min-height:34px}
+  .catalog-layout .catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(min-width:1240px){
+  .catalog-layout .catalog-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+/* Width and the explicit 16:9 ratio, not the HTML intrinsic height, size previews. */
+.catalog-layout .card-image>img{height:auto}
+@media(min-width:1150px){
+  .catalog-panel [data-facet="model"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .catalog-panel [data-facet="model"] .filter-tab{text-align:start}
+}
+
+.feature-deck{display:grid;grid-template-columns:minmax(12rem,.62fr) minmax(0,2fr);gap:1.15rem;padding:1.08rem;border:1px solid var(--line);border-radius:1.05rem;background:linear-gradient(145deg,#2b203a,#1e1728);margin-block-end:1.25rem}
+.deck-copy{min-width:0;padding:.55rem .65rem;align-self:center}
+.deck-copy .deck-kicker{margin:0 0 .35rem;color:var(--accent);font-size:.76rem;font-weight:800;letter-spacing:.045em}
+.deck-copy .deck-title{max-inline-size:13ch;color:var(--ink);font-size:clamp(1.75rem,3.3vw,3rem);font-weight:850;line-height:1.1;letter-spacing:-.025em;margin:.2rem 0 .65rem;text-wrap:balance;overflow-wrap:anywhere}
+.deck-title:lang(zh),.deck-title:lang(ja),.deck-title:lang(ko),[dir=rtl] .deck-title{letter-spacing:normal}
+.deck-description{font-size:.9rem;margin-bottom:.37rem}
+.deck-browse{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;color:var(--accent);text-underline-offset:.25em;font-size:.88rem;font-weight:750}
+.catalog-head{scroll-margin-block-start:.9rem}
+.deck-grid{display:grid;grid-template-columns:1.65fr 1fr;grid-template-rows:repeat(2,minmax(7.3rem,1fr));gap:.55rem;min-width:0}
+.deck-tile{min-width:0;display:grid;align-items:end;position:relative;isolation:isolate;overflow:hidden;text-decoration:none;border-radius:.62rem;background:#181326}
+.deck-tile:focus-visible{outline-offset:2px}
+.deck-tile:hover strong{text-decoration:underline;text-underline-offset:.18em}
+.deck-tile:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 18%,#120c1b 100%);z-index:-1}
+.deck-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.deck-tile div{padding:.78rem .85rem;min-width:0;overflow-wrap:anywhere}
+.deck-tile small{display:block;color:#ffe5ad;font-size:.73rem;line-height:1.27}
+.deck-tile strong{font-size:1.03rem;line-height:1.18}
+.deck-lead{grid-row:span 2}.deck-lead strong{font-size:1.5rem}
+@media(max-width:700px){
+  .feature-deck{grid-template-columns:1fr;gap:.4rem;padding:.64rem;margin-block-end:.8rem}
+  .deck-copy{padding:.12rem .26rem}
+  .deck-copy .deck-title{max-inline-size:none;margin:.12rem 0 .3rem;font-size:clamp(1.48rem,5.4vw,2rem)}
+  .deck-description{margin:0;font-size:.83rem;line-height:1.4}
+  .deck-grid{grid-template-rows:repeat(2,minmax(4.45rem,1fr));gap:.33rem}
+  .deck-tile div{padding:.28rem .35rem}.deck-tile small{font-size:.64rem}.deck-tile strong{font-size:.83rem}
+  .deck-lead strong{font-size:1rem}
+}

@@ -11,6 +11,8 @@ from model_topics import add_topics, model_route
 from localization import CONTROL, LOCALES, MESSAGES, TEXT, RIGHTS_TEXT, PICKER, apply_static, meta
 from game_translations import DESCRIPTIONS
 from discovery import newest
+from catalog_copy import COPY as CATALOG_COPY
+from editor_picks import editor_picks
 from racing_comparison import RACE_COPY, RACE_LABEL, ROUTE as RACE_ROUTE
 
 HERE = Path(__file__).resolve().parent
@@ -122,7 +124,7 @@ def filter_option(value, label, i18n=None):
     trans = f' data-i18n="{i18n}"' if i18n else ""
     return f'<button type="button" class="filter-tab" data-value="{value}" aria-pressed="{pressed}"{trans}>{escape(label)}</button>'
 
-def filters(entries):
+def filters(entries, lang):
     genres = set(e["genre"] for e in entries)
     used_models = {m for e in entries for m in e.get("models", [])}
     genre_opts = filter_option("", "All types", "allGenres")
@@ -131,7 +133,12 @@ def filters(entries):
     model_opts += "".join(filter_option(m,label) for m,label in MODELS.items() if m in used_models)
     if any(not e.get("models") for e in entries):
         model_opts += filter_option("unknown","Not disclosed","undisclosed")
+    _, _, device_title, device_any = CATALOG_COPY[lang]
+    device_opts = filter_option("", device_any)
+    device_opts += filter_option("pc", "PC", "devicePC") + filter_option("mobile", "Mobile", "deviceMobile")
     return (f'<div class="catalog-filters filter-tabs" data-filters hidden>'
+            f'<div class="filter-row"><span id="device-label">{escape(device_title)}</span>'
+            f'<div class="filter-scroll" role="group" aria-labelledby="device-label" data-facet="device">{device_opts}</div></div>'
             f'<div class="filter-row"><span id="genre-label" data-i18n="filterGenre">Game type</span>'
             f'<div class="filter-scroll" role="group" aria-labelledby="genre-label" data-facet="genre">{genre_opts}</div></div>'
             f'<div class="filter-row"><span id="model-label" data-i18n="filterModel">Creation model</span>'
@@ -159,8 +166,9 @@ def github_credit(entry):
 def card(entry, assets="./"):
     path = f'games/{entry["slug"]}/'
     models = " ".join(entry.get("models", []) or ["unknown"])
-    return (f'<article class="catalog-card" data-game-card="{entry["slug"]}" data-genre="{entry["genre"]}" data-models="{models}">'
-            f'<a class="card-entry" href="{path}" target="_blank" rel="noopener"><div class="card-image">{cover(entry, assets, eager=entry["slug"] == "cloudtail")}{device_badge(entry)}</div>'
+    devices = " ".join(entry.get("devices", []))
+    return (f'<article class="catalog-card" data-game-card="{entry["slug"]}" data-genre="{entry["genre"]}" data-models="{models}" data-devices="{devices}" data-creator="{escape(entry["creator"])}">'
+            f'<a class="card-entry" href="{path}" target="_blank" rel="noopener"><div class="card-image">{cover(entry, assets)}{device_badge(entry)}</div>'
             f'<h3{translation(entry, "cloudTitle")}>{escape(entry["title"])}</h3></a>'
             f'<div class="card-meta">{facets(entry)}{github_credit(entry)}</div></article>')
 
@@ -258,7 +266,9 @@ def main():
             (folder/"index.html").write_text(apply_static(render(template, **kwargs, **versions),lang))
             locations.append(loc)
         emit("",home, **meta(base,"",lang,home_heading,tx["intro"]), SCHEMA=listing, ROOT="./", ASSETS=preview_path,
-             CARDS="".join(card(e,preview_path) for e in catalog), FILTERS=filters(catalog), TOTAL=str(len(catalog)),
+             CARDS="".join(card(e,preview_path) for e in catalog), FILTERS=filters(catalog,lang), TOTAL=str(len(catalog)),
+             FILTERTITLE=escape(CATALOG_COPY[lang][0]), SEARCHLABEL=escape(CATALOG_COPY[lang][1]),
+             EDITOR=editor_picks(catalog,lang,preview_path,d,MODELS),
              CONTRIBUTE=contribution, REPOSITORY=REPOSITORY, NEWEST=newest(catalog,lang),
              RACES=escape(RACE_LABEL.get(lang,["AI racing comparison"])[0]), RACEURL=RACE_ROUTE)
         emit("rights/",rights_template, **meta(base,"rights/",lang,d["rightsLink"]+" | Game Shelf",RIGHTS_TEXT[lang]),
