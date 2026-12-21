@@ -101,6 +101,8 @@
 .deck-description{font-size:.9rem;margin-bottom:.37rem}
 .deck-browse{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;color:var(--accent);text-underline-offset:.25em;font-size:.88rem;font-weight:750}
 .catalog-head{scroll-margin-block-start:.9rem}
+/* Fragment navigation focuses this non-interactive wrapper; keep the scroll and tab order, not its ring. */
+.catalog-head#games:focus{outline:none}
 .deck-grid{display:grid;grid-template-columns:1.65fr 1fr;grid-template-rows:repeat(2,minmax(7.3rem,1fr));gap:.55rem;min-width:0}
 .deck-tile{min-width:0;display:grid;align-items:end;position:relative;isolation:isolate;overflow:hidden;text-decoration:none;border-radius:.62rem;background:#181326}
 .deck-tile:focus-visible{outline-offset:2px}
