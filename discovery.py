@@ -1,11 +1,7 @@
 """Editor-verified dates and links to prompts published by the creators."""
 from html import escape
 
-ADDED = {"embervale": "2026-12-21", "lightkeeper": "2026-12-17", "torched": "2026-12-17"}
-PROMPTS = {
-    "storm-run": "https://github.com/StarKnightt/storm-run/blob/master/PROMPT.md",
-    "sunwind": "https://x.com/TokenGremlin/status/2131657235101045177",
-}
+ADDED = {"youyuan": "2026-12-21", "aurelia-isle-of-light": "2026-12-21", "embervale": "2026-12-21", "lightkeeper": "2026-12-17", "torched": "2026-12-17"}
 LABELS = {
     "en": ("Recently added", "Creator-shared prompts", "Read original prompt"),
     "zh-Hans": ("最近上架", "作者公开的提示词", "查看原始提示词"),
@@ -36,9 +32,9 @@ def newest(entries, lang):
     return f'<section class="topic-links" aria-label="{escape(LABELS[lang][0])}"><strong>{escape(LABELS[lang][0])}</strong>{links}</section>'
 
 def prompt_section(entries, lang, root):
-    picks=[e for e in entries if e["slug"] in PROMPTS]
+    picks=[e for e in entries if e.get("prompt_url")]
     if not picks:
         return ""
     _, heading, label=LABELS[lang]
-    rows="".join(f'<li><a href="{root}games/{e["slug"]}/" target="_blank" rel="noopener"><bdi>{escape(e["title"])}</bdi></a> · {prompt_link(PROMPTS[e["slug"]],label)}</li>' for e in picks)
+    rows="".join(f'<li><a href="{root}games/{e["slug"]}/" target="_blank" rel="noopener"><bdi>{escape(e["title"])}</bdi></a> · {prompt_link(e["prompt_url"],label)}</li>' for e in picks)
     return f'<section id="creator-prompts" aria-labelledby="creator-prompts-title"><h2 id="creator-prompts-title">{escape(heading)} <small>({len(picks)})</small></h2><ul>{rows}</ul></section>'

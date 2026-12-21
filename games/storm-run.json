@@ -20,5 +20,6 @@
   ],
   "creator_github": "StarKnightt",
   "coding_agent": "Codex",
-  "preview_source": "https://starknightt.github.io/storm-run/"
+  "preview_source": "https://starknightt.github.io/storm-run/",
+  "prompt_url": "https://github.com/StarKnightt/storm-run/blob/master/PROMPT.md"
 }
