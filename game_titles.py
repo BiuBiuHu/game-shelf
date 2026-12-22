@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+blizzard-drift-sonnet|暴雪港湾漂移 · Sonnet 版|暴雪港灣漂移 · Sonnet 版
 blizzard-drift-opus|暴雪港湾漂移|暴雪港灣漂移
 two-tickets-one-day|两张船票，一日海港|兩張船票，一日海港
 broadside|大航海：舷炮交锋|大航海：舷砲交鋒
