@@ -10,6 +10,15 @@ test("sidebar intersects filters and search, supports composition, reset and sha
   }
   const genre = ["","racing","puzzle","exploration"].map(button);
   const model = ["","gpt-6-3-astra","claude-opus-5-5","unknown"].map(button);
+  model[1].dataset.modelProvider="OpenAI";
+  model[2].dataset.modelProvider="Anthropic";
+  const order = ["latest", "provider"].map(value => {
+    const el = button();
+    el.dataset.order = value;
+    return el;
+  });
+  const orderControl = {querySelectorAll:()=>order};
+  const modelGroup = {children:model, replaceChildren(...children){this.children=children;}};
   const device = ["","pc","mobile"].map(button);
   const reset = button(), empty={}, count={}, badge={}, recent={};
   const search=button();
@@ -19,16 +28,16 @@ test("sidebar intersects filters and search, supports composition, reset and sha
   toggle.getAttribute=function(name){return this[name];};
   toggle.getClientRects=()=>[{}];
   const groups = {'[data-facet="genre"] [data-value]':genre,'[data-facet="model"] [data-value]':model,'[data-facet="device"] [data-value]':device};
-  const filters = {querySelectorAll:key=>groups[key]};
+  const filters = {querySelectorAll:key=>groups[key],querySelector:()=>modelGroup};
   const cards = [
     {textContent:"Métro Paris", dataset:{gameCard:"metro-paris",creator:"Thomas Ricouard",genre:"racing",models:"gpt-6-3-astra",devices:"pc mobile"}},
     {textContent:"Red Racer", dataset:{gameCard:"red-racer",creator:"Lee",genre:"racing",models:"claude-opus-5-5",devices:"pc"}},
     {textContent:"Wild Forest", dataset:{gameCard:"wild-forest",creator:"Smith",genre:"exploration",models:"gpt-6-3-astra claude-opus-5-5",devices:"pc"}},
     {textContent:"Number Grid", dataset:{gameCard:"number-grid",creator:"Jo",genre:"puzzle",models:"unknown",devices:"mobile"}}
   ];
-  const nodes = {filters,summary:{querySelector:k=>k==="[data-reset]"?reset:count},empty,search,"panel-toggle":toggle,
+  const nodes = {filters,"model-order":orderControl,summary:{querySelector:k=>k==="[data-reset]"?reset:count},empty,search,"panel-toggle":toggle,
     "active-count":badge,"catalog-recent":recent};
-  const document = {querySelector:key=>nodes[key.slice(6,-1)],querySelectorAll:()=>cards};
+  const document = {querySelector:key=>nodes[key.slice(6,-1)],querySelectorAll:()=>cards,createElement:()=>({})};
   const window = {location:{href:"https://example.test/?model=gpt-6-3-astra&genre=racing&device=mobile&q=metro&keep=1#games"},
     history:{replaceState(_, __, url){window.location.href=url.href;}},addEventListener(key, fn){this[key]=fn;}};
   vm.runInNewContext(fs.readFileSync("assets/catalog.js","utf8"),{document,window,URL});
@@ -37,6 +46,17 @@ test("sidebar intersects filters and search, supports composition, reset and sha
   assert.equal(toggle.disabled,false);
   assert.equal(toggle.getAttribute("aria-expanded"),"false");
   assert.equal(search.value,"metro");
+  const beforeOrder = window.location.href;
+  order[1].click();
+  assert.deepEqual(modelGroup.children.map(node=>node.textContent || node.dataset.value),
+    ["","Anthropic","claude-opus-5-5","OpenAI","gpt-6-3-astra","unknown"]);
+  assert.equal(order[1]["aria-pressed"], "true");
+  assert.equal(model[1]["aria-pressed"], "true");
+  assert.equal(window.location.href, beforeOrder);
+  assert.deepEqual(cards.map(x=>x.hidden),[false,true,true,true]);
+  order[0].click();
+  assert.deepEqual(modelGroup.children, model);
+
   genre[2].click();
   assert.equal(count.textContent,"0");
   assert.equal(empty.hidden,false);
@@ -353,4 +373,15 @@ test("paging scrolls to the catalog without outlining its non-interactive fragme
   assert.match(home, /aria-current="page"/);
   assert.match(css, /\.catalog-head#games:focus\{outline:none\}/);
   assert.match(css, /\.catalog-search:focus-within\{outline:2px solid/);
+});
+
+test("model filters default to verified release order in generated HTML", () => {
+  const zh = fs.readFileSync("_site/zh/index.html", "utf8");
+  assert.match(zh, /data-order="latest" aria-pressed="true">最新发布/);
+  assert.match(zh, /data-order="provider" aria-pressed="false">按厂商/);
+  const group = zh.match(/data-facet="model">([^]*?)<\/div>/)[1];
+  const order = Array.from(group.matchAll(/data-value="([^"]*)"/g), m => m[1]);
+  assert.deepEqual(order.slice(0,4), ["","claude-opus-5-6","claude-sonnet-5-6","gemini-helium"]);
+  assert.equal(order.at(-1), "unknown");
+  assert.equal(order.length, new Set(order).size);
 });

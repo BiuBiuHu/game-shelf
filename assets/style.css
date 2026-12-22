@@ -162,3 +162,9 @@ body>footer{margin-block-start:auto}
 .challenge-game-grid .topic-copy h3{overflow-wrap:anywhere}
 .challenge-game-grid .topic-links{margin-block-start:auto}
 .challenge-details{margin-block:.65rem .1rem;font-size:.88rem}
+
+.model-order{display:flex;flex-wrap:wrap;gap:.3rem;margin:.08rem 0 .38rem;min-inline-size:0}
+.model-order button{min-height:32px;max-inline-size:100%;padding:.2rem .47rem;border:1px solid var(--line);border-radius:.42rem;background:transparent;color:var(--muted);font:inherit;font-size:.75rem;font-weight:650;overflow-wrap:anywhere;cursor:pointer}
+.model-order button[aria-pressed="true"]{background:#3c3034;border-color:#745948;color:var(--accent)}
+.model-provider-heading{flex-basis:100%;margin-block:.25rem .05rem;color:var(--muted);font-size:.75rem;font-weight:650}
+@media(pointer:coarse){.model-order button{min-height:44px}}

@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import shutil
 from urllib.parse import urlsplit
+from model_filter import ORDER_LABELS, VENDORS, newest_models
 from model_topics import add_topics, model_route, challenge_links, localized_challenge_link
 from localization import CONTROL, LOCALES, MESSAGES, TEXT, RIGHTS_TEXT, apply_static, meta
 from game_translations import DESCRIPTIONS
@@ -131,9 +132,10 @@ def facets(entry):
     return (f'<div class="game-facets"><span class="genre-label" data-i18n="genre_{genre}">{GENRES[genre]}</span>'
             f'<span class="model-label">{labels}</span></div>')
 
-def filter_option(value, label, i18n=None):
+def filter_option(value, label, i18n=None, vendor=None):
     pressed = "false" if value else "true"
     trans = f' data-i18n="{i18n}"' if i18n else ""
+    trans += f' data-model-provider="{escape(vendor)}"' if vendor else ""
     return f'<button type="button" class="filter-tab" data-value="{value}" aria-pressed="{pressed}"{trans}>{escape(label)}</button>'
 
 def filters(entries, lang):
@@ -142,7 +144,12 @@ def filters(entries, lang):
     genre_opts = filter_option("", "All types", "allGenres")
     genre_opts += "".join(filter_option(g,label,f"genre_{g}") for g,label in GENRES.items() if g in genres)
     model_opts = filter_option("", "All models", "allModels")
-    model_opts += "".join(filter_option(m,label) for m,label in MODELS.items() if m in used_models)
+    model_opts += "".join(filter_option(m, MODELS[m], vendor=VENDORS.get(m.split("-")[0], ""))
+                          for m in newest_models(m for m in MODELS if m in used_models))
+    labels = ORDER_LABELS[lang]
+    model_order = ('<div class="model-order" role="group" aria-labelledby="model-label" data-model-order>'
+                   f'<button type="button" data-order="latest" aria-pressed="true">{escape(labels[0])}</button>'
+                   f'<button type="button" data-order="provider" aria-pressed="false">{escape(labels[1])}</button></div>')
     if any(not e.get("models") for e in entries):
         model_opts += filter_option("unknown","Not disclosed","undisclosed")
     _, _, device_title, device_any = CATALOG_COPY[lang]
@@ -154,7 +161,7 @@ def filters(entries, lang):
             f'<div class="filter-row"><span id="genre-label" data-i18n="filterGenre">Game type</span>'
             f'<div class="filter-scroll" role="group" aria-labelledby="genre-label" data-facet="genre">{genre_opts}</div></div>'
             f'<div class="filter-row"><span id="model-label" data-i18n="filterModel">Creation model</span>'
-            f'<div class="filter-scroll" role="group" aria-labelledby="model-label" data-facet="model">{model_opts}</div></div>'
+            f'<div>{model_order}<div class="filter-scroll" role="group" aria-labelledby="model-label" data-facet="model">{model_opts}</div></div></div>'
             '</fieldset>')
 
 

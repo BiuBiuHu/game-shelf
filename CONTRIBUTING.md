@@ -22,3 +22,10 @@ You can also use the [public submission form](https://github.com/BiuBiuHu/game-s
 For the card’s device badge, set `devices` to `["pc"]`, `["mobile"]`, or `["pc", "mobile"]`. Record only platforms supported by the creator’s documentation or verified play controls. A game loading on a phone does not establish touch support.
 
 If the author’s GitHub account is public and confirmed, add their handle (without `@`) as `creator_github`. Keep `creator_url` for the original project or creator site, and do not guess an account.
+
+### Creation model filters
+
+When adding a model ID, add its provider prefix and verified release date to
+`model_filter.py` when available. The default is newest verified release first;
+undated models follow dated ones. Provider grouping uses the same model chips
+and order within a provider. This is discovery, not a cross-model quality ranking.
