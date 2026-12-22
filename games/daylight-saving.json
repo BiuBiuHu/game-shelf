@@ -1,0 +1,29 @@
+{
+  "slug": "daylight-saving",
+  "title": "Daylight Saving",
+  "description": "A fresh take on classic Pong: move your paddle to keep the ball in play and watch the score change. Richard Davey made it with Claude Opus 5.6 in a one-prompt Pong test. PC controls tested.",
+  "url": "https://daylight-saving.sixfingerpunch.com/",
+  "creator": "Richard Davey (Photon Storm)",
+  "creator_url": "https://sixfingerpunch.com/",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://x.com/photonstorm/status/2135175339370254455",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Pong",
+    "Arcade",
+    "Ball"
+  ],
+  "controls": [
+    [
+      "Mouse / Up / Down",
+      "Move paddle"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://daylight-saving.sixfingerpunch.com/"
+}
