@@ -76,3 +76,10 @@ DESCRIPTIONS["tire-money"] = {
     "zh-Hant": "Danteboiz420 用 Claude Opus 5.6 製作的網頁甩尾遊戲。在三座圓環和一處貨櫃場練習甩尾，WASD 駕駛，空白鍵拉手煞車。",
     "es": "Juego de derrapes para navegador de Danteboiz420, creado con Claude Opus 5.6. Recorre tres rotondas y un patio de contenedores; pulsa Espacio para usar el freno de mano.",
 }
+
+DESCRIPTIONS["christmas-express-helium"] = {
+    "zh-Hans": "CmdBench 公布的 Gemini Helium 浏览器列车游戏。挑选装满礼物的车厢，控制油门和刹车驶过冰雪高架桥，再在车站标记区停稳。",
+    "zh-Hant": "CmdBench 公布的 Gemini Helium 瀏覽器列車遊戲。挑選裝滿禮物的車廂，控制油門和煞車駛過冰雪高架橋，再在車站標記區停穩。",
+    "es": "Simulador de tren de CmdBench hecho con Gemini Helium. Lleva vagones con regalos por un viaducto helado y frena dentro de la zona de la estación.",
+    "pt": "Simulador de trem da CmdBench feito com Gemini Helium. Leve vagões com presentes por um viaduto congelado e pare dentro da área da estação.",
+}
