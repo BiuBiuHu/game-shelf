@@ -7,6 +7,7 @@ from quick_art import ROOT, has_gameplay_preview
 SIZE = (1200, 630)
 COMPACT_SIZE = (600, 600)
 MARK = "social/share-icon.png"
+BRAND_PREVIEW = "social/chat/game-shelf-logo.jpg"
 GENERIC = "social/directory-card.jpg"
 
 
@@ -46,6 +47,12 @@ def render_social_cards(catalog, out):
     directory = out / "social"
     directory.mkdir(parents=True, exist_ok=True)
     mark(180).save(out / MARK)
+    brand = Image.new("RGB", COMPACT_SIZE, "#513484")
+    badge = mark(590)
+    brand.paste(badge, (5, 5), badge)
+    brand_path = out / BRAND_PREVIEW
+    brand_path.parent.mkdir(parents=True, exist_ok=True)
+    brand.save(brand_path, quality=88, optimize=True, progressive=False)
     generic = Image.new("RGB", SIZE, "#1c1435")
     draw = ImageDraw.Draw(generic)
     for i in range(15):
@@ -79,6 +86,7 @@ def render_social_cards(catalog, out):
 
 
 def social_meta(base, heading, description, image, alt=None):
+    logo = escape(base + BRAND_PREVIEW, quote=True)
     wide = escape(base + image, quote=True)
     compact = escape(base + compact_path(image), quote=True)
     favicon = escape(urlsplit(base).path.rstrip("/") + "/favicon.ico", quote=True)
@@ -89,6 +97,13 @@ def social_meta(base, heading, description, image, alt=None):
         '<meta property="og:site_name" content="Game Shelf">'
         f'<meta property="og:title" content="{title}">'
         f'<meta property="og:description" content="{text}">'
+        # The observed compact DingTalk card places its first preview by the domain.
+        # Other clients can use the alternate screenshot; X gets the wide image.
+        f'<meta property="og:image" content="{logo}">'
+        '<meta property="og:image:type" content="image/jpeg">'
+        '<meta property="og:image:width" content="600">'
+        '<meta property="og:image:height" content="600">'
+        '<meta property="og:image:alt" content="Game Shelf">'
         f'<meta property="og:image" content="{compact}">'
         f'<meta property="og:image:alt" content="{image_alt}">'
         '<meta property="og:image:type" content="image/jpeg">'
@@ -100,7 +115,7 @@ def social_meta(base, heading, description, image, alt=None):
         f'<meta name="twitter:image" content="{wide}">'
         f'<meta name="twitter:image:alt" content="{image_alt}">'
         f'<link rel="icon" href="{favicon}" type="image/x-icon" sizes="16x16 32x32 48x48 96x96">'
-        f'<link rel="image_src" href="{compact}">'
+        f'<link rel="image_src" href="{logo}">'
         f'<link rel="apple-touch-icon" sizes="180x180" href="{escape(base + MARK, quote=True)}">'
     )
 
