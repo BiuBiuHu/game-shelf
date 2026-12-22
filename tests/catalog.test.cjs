@@ -185,7 +185,11 @@ test("racing comparison includes four original variants and the distinct touch b
 });
 
 test("editorial homepage serves localised picks in static HTML without heavy media", () => {
-  const expected = ["embervale","aurelia-isle-of-light","tire-money"];
+  const launch = fs.readFileSync("editor_picks.py", "utf8").match(/^LAUNCH_PICK = "([a-z0-9-]+)"$/m)?.[1];
+  const isLaunchEligible = launch && fs.existsSync(`games/${launch}.json`) && fs.existsSync(`_site/previews/${launch}.webp`) && (() => {
+    const entry = JSON.parse(fs.readFileSync(`games/${launch}.json`, "utf8"));
+    return entry.preview_source && (entry.preview_kind ?? "gameplay") === "gameplay";
+  })();
   for (const locale of ["", "zh/", "es/", "ar/"]) {
     const html = fs.readFileSync("_site/"+locale+"index.html","utf8");
     const deck = html.match(/<section class="feature-deck"[^]*?<\/section>/)[0];
@@ -195,7 +199,9 @@ test("editorial homepage serves localised picks in static HTML without heavy med
     assert.equal((deck.match(/loading="eager"/g)||[]).length, 3);
     assert.equal((deck.match(/data:image\/webp;base64,/g)||[]).length, 3);
     assert.doesNotMatch(deck, /<video|<iframe|<script/);
-    const local = locale === "es/" ? ["uno-serra-do-sol", ...expected.slice(1)] : expected;
+    const localPicks = [locale === "es/" ? "uno-serra-do-sol" : "embervale", "aurelia-isle-of-light", "storm-run"];
+    const local = [...new Set(isLaunchEligible ? [launch, ...localPicks] : localPicks)].slice(0, 3);
+    assert.match(deck, new RegExp(`deck-lead" data-feature-pick="${local[0]}" data-feature-slot="1"`));
     assert.deepEqual([...deck.matchAll(/href="games\/([^/]+)\/" target="_blank"/g)].map(match => match[1]), local);
     for(const slug of local) {
       assert.ok(deck.includes('href="games/'+slug+'/" target="_blank"'));
@@ -244,8 +250,7 @@ test("initial image fetches are bounded while the rest of the grid stays lazy", 
 test("Spanish editorial pilot keeps the original catalogue and a dedicated touch link", () => {
   const html = fs.readFileSync("_site/es/index.html","utf8");
   const deck = html.match(/<section class="feature-deck"[^]*?<\/section>/)[0];
-  assert.match(deck, /Del circuito al rompecabezas/);
-  assert.match(deck, /versión táctil aparte/);
+  assert.match(deck, /Juega a algo nuevo hoy/);
   assert.match(deck, /previews\/small\/uno-serra-do-sol.webp 360w/);
   assert.match(html, /rel="canonical" href="https:\/\/gameshelf\.top\/es\/"/);
   assert.match(html.split("data-catalog-grid>")[1], /href="games\/embervale\/"/);
