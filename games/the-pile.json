@@ -1,0 +1,38 @@
+{
+  "slug": "the-pile",
+  "title": "The Pile",
+  "description": "Climb a giant clay tower using the shapes left by fallen climbers as footholds. Your grip is limited; try to reach the top. The creator designed shared climbing and friend codes, but only a desktop round was tested.",
+  "url": "https://rikinshah787.github.io/the-pile/",
+  "creator": "Rikinshah787",
+  "creator_url": "https://github.com/Rikinshah787/the-pile",
+  "creator_github": "Rikinshah787",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/Rikinshah787/the-pile",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Climbing",
+    "Multiplayer"
+  ],
+  "controls": [
+    [
+      "W / A / S / D",
+      "Climb"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "Hold F",
+      "Harden in place"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://rikinshah787.github.io/the-pile/"
+}

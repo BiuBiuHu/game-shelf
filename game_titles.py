@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+the-pile|黏土叠塔|黏土疊塔
 echo-cave|回声洞窟|回聲洞窟
 tick-tock-extinct|怀表生态岛|懷錶生態島
 pase-al-hueco|直塞足球 3D|直塞足球 3D
