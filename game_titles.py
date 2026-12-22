@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+ramen-rush-sonnet|夜市拉面摊|夜市拉麵攤
 stone-piano|湖畔石琴|湖畔石琴
 dockside-at-dawn|黎明码头|黎明碼頭
 hanami-gp|花见大奖赛：天空赛道|花見大獎賽：天空賽道
