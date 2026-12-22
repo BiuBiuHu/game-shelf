@@ -34,7 +34,7 @@ OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls"
 
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
           "shooter": "Shooter", "puzzle": "Puzzle", "strategy": "Strategy", "simulation": "Simulation", "other": "Other"}
-MODELS = {"gpt-6-3-astra": "GPT-6.3 Astra", "gpt-6": "GPT-6", "gpt-6-astra": "GPT-6 Astra", "gpt-6-2-astra": "GPT-6.2 Astra", "claude-opus-5-5": "Claude Opus 5.5", "claude-opus-5": "Claude Opus 5", "minimax-m4": "MiniMax M4", "claude-sonnet-5-5": "Claude Sonnet 5.5",
+MODELS = {"gpt-6-3-astra": "GPT-6.3 Astra", "gpt-6": "GPT-6", "gpt-6-astra": "GPT-6 Astra", "gpt-6-2-astra": "GPT-6.2 Astra", "claude-opus-5-6": "Claude Opus 5.6", "claude-opus-5-5": "Claude Opus 5.5", "claude-opus-5": "Claude Opus 5", "minimax-m4": "MiniMax M4", "claude-sonnet-5-5": "Claude Sonnet 5.5",
           "gemini-4-neon": "Gemini 4 Neon", "gemini-4-carbon": "Gemini 4 Carbon", "gemini-4-hydrogen": "Gemini 4 Hydrogen", "deepseek-v4-1-flash-1214": "DeepSeek V4.1 Flash (1214)", "kimi-k3": "Kimi K3", "kimi-k3-1-pro": "Kimi K3.1 Pro",
           "claude-fable-5-2": "Claude Fable 5.2", "claude-opus-4-8": "Claude Opus 4.8", "claude-opus-4-6": "Claude Opus 4.6"}
 ICONS = {"platformer": "✦", "exploration": "◇", "racing": "»", "shooter": "⌾", "puzzle": "▦", "strategy": "♟", "simulation": "◉", "other": "◆"}
@@ -365,7 +365,7 @@ def main():
                  FILTERS=filters(catalog,lang), TOTAL=str(len(catalog)),
                  FILTERTITLE=escape(CATALOG_COPY[lang][0]), SEARCHLABEL=escape(CATALOG_COPY[lang][1]),
                  EDITOR=editor_picks(catalog,lang,catalog_assets,d,MODELS) if page==1 else "",
-                 NEWEST=newest([e for e in catalog if has_gameplay_preview(e)],lang) if page==1 else "",
+                 NEWEST=newest(catalog,lang) if page==1 else "",
                  RACES=escape(RACE_LABEL.get(lang,["AI racing comparison"])[0]), RACEURL=RACE_ROUTE)
         emit("rights/",rights_template, **meta(base,"rights/",lang,d["rightsLink"]+" | Game Shelf",RIGHTS_TEXT[lang]),
              ROOT="../", ASSETS="../"+preview_path, REPOSITORY=REPOSITORY, RIGHTS=escape(RIGHTS_TEXT[lang]))

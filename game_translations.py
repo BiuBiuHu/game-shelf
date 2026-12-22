@@ -70,3 +70,9 @@ for lang, labels in RACE_LABEL.items():
     descriptions=(labels[1]+" · "+labels[2], labels[3]+" · "+labels[2], labels[4], labels[5])
     for slug, desc in zip(SLUGS,descriptions):
         DESCRIPTIONS.setdefault(slug,{})[lang]=desc
+
+DESCRIPTIONS["tire-money"] = {
+    "zh-Hans": "Danteboiz420 用 Claude Opus 5.6 制作的网页漂移游戏。在三个环岛和一个集装箱堆场练习漂移，WASD 驾驶，空格拉手刹。",
+    "zh-Hant": "Danteboiz420 用 Claude Opus 5.6 製作的網頁甩尾遊戲。在三座圓環和一處貨櫃場練習甩尾，WASD 駕駛，空白鍵拉手煞車。",
+    "es": "Juego de derrapes para navegador de Danteboiz420, creado con Claude Opus 5.6. Recorre tres rotondas y un patio de contenedores; pulsa Espacio para usar el freno de mano.",
+}

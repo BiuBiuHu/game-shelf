@@ -1,0 +1,33 @@
+{
+  "slug": "tire-money",
+  "title": "TIRE MONEY",
+  "description": "A browser drift game by Danteboiz420, made with Claude Opus 5.6. Drive through three roundabouts and a container yard, and use the handbrake to drift.",
+  "url": "https://tire-money.vercel.app/",
+  "creator": "Danteboiz420",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeCode/comments/1yqhawh/opus_56_is_mad_crazy/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Drifting",
+    "3D"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Drive"
+    ],
+    [
+      "Space",
+      "Handbrake"
+    ],
+    [
+      "Q / E",
+      "Rotate the camera"
+    ]
+  ]
+}
