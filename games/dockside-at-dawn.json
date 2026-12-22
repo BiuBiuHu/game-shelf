@@ -1,0 +1,48 @@
+{
+  "slug": "dockside-at-dawn",
+  "title": "Dockside at Dawn",
+  "description": "A 1960s cartoon-style dock puzzle: push fish crates onto marked plates, slide ice to bridge gaps and sort cargo before the tide. The creator lists 24 piers across three settings and touch controls; we tested the desktop first-pier puzzle.",
+  "url": "https://play.docksideatdawn.com/",
+  "creator": "Chong-U Lim",
+  "creator_url": "https://docksideatdawn.com/",
+  "genre": "puzzle",
+  "models": [
+    "gemini-helium"
+  ],
+  "coding_agent": "Antigravity CLI",
+  "evidence_url": "https://docksideatdawn.com/",
+  "guide_url": "https://docksideatdawn.com/",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "3D",
+    "Sokoban",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "WASD / arrow keys",
+      "Move / push"
+    ],
+    [
+      "Z",
+      "Undo"
+    ],
+    [
+      "H",
+      "Hint"
+    ],
+    [
+      "Esc / P",
+      "Pause"
+    ],
+    [
+      "Touch (author-documented)",
+      "Move / push"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://play.docksideatdawn.com/"
+}
