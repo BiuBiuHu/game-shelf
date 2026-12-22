@@ -1,0 +1,46 @@
+{
+  "slug": "whiteout-run-opus",
+  "title": "Whiteout Run",
+  "description": "Race down a sunlit mountain pass on skis before the powder catches you. Choose the safe ridge or jump across the quicker ravine to reach the refuge. CmdBench built this version with Claude Opus 5.6 in Claude Code.",
+  "url": "https://cmdbench.com/gaming/whiteout-run/claude-opus-5-6-max/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/whiteout-run/claude-opus-5-6-max/",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://cmdbench.com/gaming/whiteout-run/claude-opus-5-6-max/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Skiing",
+    "Snow",
+    "3D"
+  ],
+  "controls": [
+    [
+      "Enter / Start",
+      "Start descent"
+    ],
+    [
+      "A / D or Left / Right",
+      "Steer"
+    ],
+    [
+      "Down",
+      "Brake"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/whiteout-run/claude-opus-5-6-max/build/"
+}
