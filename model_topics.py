@@ -15,7 +15,7 @@ from nightshift_comparison import COPY as NIGHT_COPY, ROUTE as NIGHT_ROUTE, SLUG
 
 FAMILIES = {
     "gemini-4-games/": ("Google Gemini 4", ("gemini-4-neon","gemini-4-carbon","gemini-4-hydrogen"), "https://deepmind.google/models/gemini/"),
-    "claude-games/": ("Claude", ("claude-opus-5-6","claude-opus-5-5","claude-sonnet-5-5","claude-fable-5-2","claude-opus-4-8","claude-opus-4-6"), None),
+    "claude-games/": ("Claude", ("claude-opus-5-6","claude-opus-5-5","claude-sonnet-5-6","claude-sonnet-5-5","claude-fable-5-2","claude-opus-4-8","claude-opus-4-6"), None),
 }
 COMPARISON = "ai-tower-defense-comparison/"
 COMPARED = ("emberwatch","emberheart","emberhold","lanternward")

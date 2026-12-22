@@ -7,6 +7,7 @@ breakwater|风暴中继站|風暴中繼站
 christmas-express-helium|圣诞特快列车|聖誕特快列車
 rockfield-3d|岩群突围 3D|岩群突圍 3D
 times-table|年代游戏表|年代遊戲表
+looptown|环城漫游|環城漫遊
 cinderwatch|余烬守望|餘燼守望
 cloudtail|云尾快递|雲尾快遞
 ding-dong-tower|叮咚大厦|叮咚大廈

@@ -1,0 +1,18 @@
+{
+  "slug": "looptown",
+  "title": "Looptown",
+  "description": "Swing through a city built inside a cylinder, borrow cars and open portals to other worlds. Explore at your own pace, with no missions.",
+  "subtitle": "Opus 5.6 planned and tested the game; Sonnet 5.6 wrote most of the code.",
+  "url": "https://cxkki.github.io/looptown/",
+  "creator": "cxkki",
+  "creator_url": "https://github.com/cxkki",
+  "creator_github": "cxkki",
+  "genre": "exploration",
+  "models": ["claude-sonnet-5-6", "claude-opus-5-6"],
+  "evidence_url": "https://github.com/cxkki/looptown#how-it-was-made",
+  "coding_agent": "Claude Code",
+  "devices": ["pc"],
+  "language_note": "Game interface: English and Turkish.",
+  "tags": ["Sandbox", "3D"],
+  "controls": [["WASD", "Move"], ["Mouse", "Look"], ["M", "Map"], ["V", "Portal gun"]]
+}

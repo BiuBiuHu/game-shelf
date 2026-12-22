@@ -117,3 +117,20 @@ DESCRIPTIONS["times-table"] = dict(zip(LANGS, (
     "Raccogli monete e cartucce in un platform retrò. Cambia le epoche e i generi sbloccati per modificare grafica e regole.",
     "Retro platform oyununda para ve kartuş topla. Grafikleri ve kuralları değiştirmek için açılan dönemler ve türler arasında geçiş yap.",
 )))
+
+DESCRIPTIONS["looptown"] = dict(zip(LANGS, (
+    "在向头顶弯曲的环形城市里荡绳、开车，用传送门去别的世界。没有任务，自由探索。",
+    "在向頭頂彎曲的環形城市裡盪繩、開車，用傳送門去別的世界。沒有任務，自由探索。",
+    "Balancéate por una ciudad cilíndrica, conduce y abre portales a otros mundos. Explora sin misiones.",
+    "Balance-se por uma cidade cilíndrica, dirija e abra portais para outros mundos. Explore sem missões.",
+    "Balancez-vous dans une ville cylindrique, conduisez et ouvrez des portails vers d’autres mondes. Explorez sans missions.",
+    "Schwinge dich durch eine zylindrische Stadt, fahre Auto und öffne Portale zu anderen Welten. Erkunde sie ohne Missionen.",
+    "頭上まで街並みが続く円筒都市をロープや車で移動し、ポータルで別世界へ。ミッションなしで自由に探索できます。",
+    "원통형 도시에서 줄을 타거나 차를 몰고, 포털을 열어 다른 세계도 찾아가세요. 미션 없이 자유롭게 탐험할 수 있습니다.",
+    "تأرجح بالحبل في مدينة أسطوانية، وقد السيارات وافتح بوابات إلى عوالم أخرى. استكشف بحرية من دون مهام.",
+    "बेलनाकार शहर में रस्सी से झूलें, गाड़ी चलाएँ और दूसरे संसारों के लिए पोर्टल खोलें। बिना मिशन के अपनी रफ़्तार से घूमें।",
+    "Berayun dan berkendara di kota berbentuk silinder, lalu buka portal ke dunia lain. Jelajahi sesukamu tanpa misi.",
+    "Раскачивайтесь на верёвке, катайтесь на машинах и открывайте порталы в другие миры. Исследуйте город-цилиндр без заданий.",
+    "Dondolati con la corda, guida e apri portali per altri mondi. Esplora la città cilindrica senza missioni.",
+    "Silindir biçimli şehirde iple sallan, araba sür ve başka dünyalara geçit aç. Görev olmadan dilediğin gibi keşfet.",
+)))
