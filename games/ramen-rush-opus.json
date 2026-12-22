@@ -1,0 +1,50 @@
+{
+  "slug": "ramen-rush-opus",
+  "title": "Ramen Rush · Opus",
+  "description": "Run a rainy-night ramen stall for 60 seconds: watch two pots, pull noodles in the gold zone, match the toppings and ring the bell for animal customers. This is CmdBench’s Claude Opus 5.6 version, built in Claude Code.",
+  "url": "https://cmdbench.com/gaming/ramen-rush/claude-opus-5-6-max/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/ramen-rush/claude-opus-5-6-max/",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://cmdbench.com/gaming/ramen-rush/claude-opus-5-6-max/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Cooking",
+    "Time Management",
+    "2D"
+  ],
+  "controls": [
+    [
+      "Click Start",
+      "Start"
+    ],
+    [
+      "1 / 2",
+      "Cook / pull noodles"
+    ],
+    [
+      "A / S / D",
+      "Toggle toppings"
+    ],
+    [
+      "Space",
+      "Serve"
+    ],
+    [
+      "X",
+      "Clear bowl"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/ramen-rush/claude-opus-5-6-max/build/"
+}
