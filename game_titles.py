@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+tick-tock-extinct|怀表生态岛|懷錶生態島
 pase-al-hueco|直塞足球 3D|直塞足球 3D
 perigee|近月：潮汐归航|近月：潮汐歸航
 moonwake|月航：驶向黎明|月航：駛向黎明

@@ -1,0 +1,41 @@
+{
+  "slug": "tick-tock-extinct",
+  "title": "Tick Tock Extinct",
+  "description": "Guide a pocket-watch island through twelve simulated years by changing its climate and rules. Predict which of six species disappears first. Mainly Opus 5.6, with Sonnet 5.6 plan review. Opens the author's lightweight map mode; 3D is optional.",
+  "url": "https://luxipux.github.io/advent-of-slop-22-pocket-ecosystem/?flat",
+  "creator": "luxipux",
+  "creator_url": "https://github.com/luxipux/advent-of-slop-22-pocket-ecosystem",
+  "creator_github": "luxipux",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6",
+    "claude-sonnet-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/luxipux/advent-of-slop-22-pocket-ecosystem",
+  "guide_url": "https://github.com/luxipux/advent-of-slop-22-pocket-ecosystem",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Ecosystem",
+    "Simulation",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Click / sliders",
+      "Change environmental rules"
+    ],
+    [
+      "Space",
+      "Pause"
+    ],
+    [
+      "1 / 2 / 3",
+      "Simulation speed"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://luxipux.github.io/advent-of-slop-22-pocket-ecosystem/?flat"
+}
