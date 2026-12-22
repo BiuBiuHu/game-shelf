@@ -1,0 +1,49 @@
+{
+  "slug": "hanami-gp",
+  "title": "HANAMI GP · Sky Circuit",
+  "description": "Ride a crane as a samurai in a woodblock-print-style sky race past cherry blossoms and floating islands. Steer, drift, boost and use gifts to overtake rivals.",
+  "url": "https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2",
+  "creator": "NinjaCodex",
+  "creator_url": "https://x.com/N1njaCodex",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://x.com/N1njaCodex/status/2135129312168735103",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Racing",
+    "Ukiyo-e"
+  ],
+  "controls": [
+    [
+      "W / S / ↑ / ↓",
+      "Accelerate / brake"
+    ],
+    [
+      "A / D / ← / →",
+      "Steer"
+    ],
+    [
+      "Q / E",
+      "Drift"
+    ],
+    [
+      "Shift",
+      "Boost"
+    ],
+    [
+      "Space",
+      "Hanabi"
+    ],
+    [
+      "F",
+      "Use gift"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2"
+}
