@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+pase-al-hueco|直塞足球 3D|直塞足球 3D
 perigee|近月：潮汐归航|近月：潮汐歸航
 moonwake|月航：驶向黎明|月航：駛向黎明
 moglass|玻璃杯打地鼠|玻璃杯打地鼠

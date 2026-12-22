@@ -1,0 +1,48 @@
+{
+  "slug": "pase-al-hueco",
+  "title": "Pase al Hueco",
+  "description": "Pick a fictional football club, set its formation, then play a 3D match with passing, shooting and through balls. Quick match, cup, club and training modes are available. The original Spanish interface is designed for landscape phones and also supports keyboards.",
+  "url": "https://masugus.github.io/pase-al-hueco/",
+  "creator": "masugus",
+  "creator_url": "https://github.com/masugus/pase-al-hueco",
+  "creator_github": "masugus",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/masugus/pase-al-hueco",
+  "guide_url": "https://github.com/masugus/pase-al-hueco",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Football",
+    "Sports",
+    "3D"
+  ],
+  "controls": [
+    [
+      "WASD / arrow keys",
+      "Move"
+    ],
+    [
+      "J / K",
+      "Pass / shoot"
+    ],
+    [
+      "I / L",
+      "Through ball / cross"
+    ],
+    [
+      "Space",
+      "Dribble or switch player"
+    ],
+    [
+      "Touch (author-documented)",
+      "Landscape controls"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://masugus.github.io/pase-al-hueco/"
+}
