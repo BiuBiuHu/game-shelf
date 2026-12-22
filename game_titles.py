@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+dancing-robots|舞动机器人|舞動機器人
 mate-o-muerte|马黛茶大作战|馬黛茶大作戰
 daylight-saving|昼光乒乓|晝光乒乓
 apex-rush-superbike|巅峰极速：公路摩托|巔峰極速：公路重機

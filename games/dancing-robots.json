@@ -1,0 +1,48 @@
+{
+  "slug": "dancing-robots",
+  "title": "Dancing Robots",
+  "description": "A Spanish-language rhythm-driven robot run-and-gun. Pick a robot and fight through a neon city as the beat changes your speed. The creator credits Claude Opus 5.6 and Sonnet 5.6 in Gentle Shell. PC tested.",
+  "url": "https://dancing-robots.pages.dev/",
+  "creator": "Demian-7",
+  "creator_url": "https://github.com/Demian-7/dancing-robots",
+  "creator_github": "Demian-7",
+  "genre": "shooter",
+  "models": [
+    "claude-opus-5-6",
+    "claude-sonnet-5-6"
+  ],
+  "coding_agent": "Gentle Shell",
+  "evidence_url": "https://github.com/Demian-7/dancing-robots",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Pixel art",
+    "Rhythm",
+    "Robots"
+  ],
+  "controls": [
+    [
+      "A / D",
+      "Move"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "Mouse / left click",
+      "Aim / shoot"
+    ],
+    [
+      "Right click / E",
+      "Abilities"
+    ],
+    [
+      "P / M",
+      "Pause / mute"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://dancing-robots.pages.dev/"
+}
