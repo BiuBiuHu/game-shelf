@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+hanami-gp|花见大奖赛：天空赛道|花見大獎賽：天空賽道
 the-pile|黏土叠塔|黏土疊塔
 echo-cave|回声洞窟|回聲洞窟
 tick-tock-extinct|怀表生态岛|懷錶生態島
