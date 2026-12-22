@@ -1,0 +1,38 @@
+{
+  "slug": "bloom-isle",
+  "title": "Bloom Isle",
+  "description": "Restore a colorful island by combining matching items, growing flowers, cracking rocks and fulfilling orders from animal residents. Built with Claude Opus 5.6 in plain JavaScript, according to its creator. Free to play on the original site, with ads.",
+  "url": "https://playgama.ai/play/cacu4ulsjbnqfn",
+  "creator": "ContributionRound863",
+  "creator_url": "https://www.reddit.com/user/ContributionRound863/",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1yr22uo/i_built_a_cozy_merge_game_with_claude_code_no/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Merge",
+    "Cozy",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Click watering can",
+      "Generate seeds"
+    ],
+    [
+      "Drag matching items",
+      "Merge"
+    ],
+    [
+      "Click Deliver",
+      "Complete order"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://playgama.ai/play/cacu4ulsjbnqfn"
+}
