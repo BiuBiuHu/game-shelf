@@ -1,0 +1,42 @@
+{
+  "slug": "magnet-league-sonnet",
+  "title": "Magnet League",
+  "description": "Drive an ivory magnetic cart around an induction rink in a 60-second football duel. Pull the steel ball in by holding Space, then release to fire past the violet rival. CmdBench built this version with Claude Sonnet 5.6 in Claude Code.",
+  "url": "https://cmdbench.com/gaming/magnet-league/claude-sonnet-5-6-max/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/magnet-league/claude-sonnet-5-6-max/",
+  "genre": "simulation",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://cmdbench.com/gaming/magnet-league/claude-sonnet-5-6-max/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Sports",
+    "Football",
+    "Physics"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Drive"
+    ],
+    [
+      "Hold Space",
+      "Pull ball"
+    ],
+    [
+      "Release Space",
+      "Fire ball"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/magnet-league/claude-sonnet-5-6-max/build/"
+}

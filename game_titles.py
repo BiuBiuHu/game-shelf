@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+magnet-league-sonnet|磁力联赛|磁力聯賽
 ramen-rush-opus|夜市拉面摊 · Opus 版|夜市拉麵攤 · Opus 版
 ramen-rush-sonnet|夜市拉面摊|夜市拉麵攤
 stone-piano|湖畔石琴|湖畔石琴
