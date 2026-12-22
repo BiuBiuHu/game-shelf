@@ -1,0 +1,46 @@
+{
+  "slug": "broadside",
+  "title": "Broadside",
+  "description": "Captain a voxel-style sailing ship, trade, explore ports and battle ships in a shared sea. Andrew Wilkinson credits Claude Opus 5.6 for this MMO expansion. Guest desktop sailing tested; latency was high and human-to-human play was not verified.",
+  "url": "https://broadside.fun/",
+  "creator": "Andrew Wilkinson",
+  "creator_url": "https://andrewwilkinson.io/",
+  "genre": "strategy",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1yr2vcr/i_let_opus_56_run_on_my_pirate_game_for_12_hours/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Pirates",
+    "Sailing",
+    "Multiplayer"
+  ],
+  "controls": [
+    [
+      "A / D",
+      "Steer and weigh anchor"
+    ],
+    [
+      "Q / E",
+      "Fire port or starboard"
+    ],
+    [
+      "Space",
+      "Fire forward"
+    ],
+    [
+      "M",
+      "Open chart"
+    ],
+    [
+      "1",
+      "Emergency repairs"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://broadside.fun/"
+}
