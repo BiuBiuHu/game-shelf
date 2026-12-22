@@ -1,0 +1,42 @@
+{
+  "slug": "planet-smasher-sonnet",
+  "title": "Planet Smasher · Sonnet",
+  "description": "Send a comet around a moon and rock shield, then shatter the colorful ice ring without touching the blue planet. This Sonnet 5.6 version of the CmdBench challenge has 80 ice pieces and an adjustable aim and power gauge. Desktop tested.",
+  "url": "https://cmdbench.com/gaming/planet-smasher/claude-sonnet-5-6-max/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/planet-smasher/claude-sonnet-5-6-max/",
+  "genre": "puzzle",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://cmdbench.com/gaming/planet-smasher/claude-sonnet-5-6-max/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Space",
+    "Physics",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Left / Right",
+      "Aim"
+    ],
+    [
+      "Up / Down",
+      "Power"
+    ],
+    [
+      "Space",
+      "Launch"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/planet-smasher/claude-sonnet-5-6-max/build/"
+}

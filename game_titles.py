@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+planet-smasher-sonnet|彗星破冰 · Sonnet 版|彗星破冰 · Sonnet 版
 planet-smasher-opus|彗星破冰|彗星破冰
 blizzard-drift-sonnet|暴雪港湾漂移 · Sonnet 版|暴雪港灣漂移 · Sonnet 版
 blizzard-drift-opus|暴雪港湾漂移|暴雪港灣漂移
