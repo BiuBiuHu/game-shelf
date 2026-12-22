@@ -1,10 +1,11 @@
 """Static social previews; previews are fetched by social crawlers, not page visitors."""
 from html import escape
-from pathlib import Path
+from urllib.parse import urlsplit
 from PIL import Image, ImageDraw, ImageOps
 from quick_art import ROOT, has_gameplay_preview
 
 SIZE = (1200, 630)
+COMPACT_SIZE = (600, 600)
 MARK = "social/share-icon.png"
 GENERIC = "social/directory-card.jpg"
 
@@ -23,6 +24,24 @@ def mark(size):
     return img.resize((size, size), Image.Resampling.LANCZOS)
 
 
+def compact_path(image):
+    """Query-free path for chat crawlers; the original wide image stays available."""
+    return "social/chat/" + image.removeprefix("social/").split("?", 1)[0]
+
+
+def save_compact(source, out, path, variant):
+    # On the home art the gameplay starts on the right; avoid clipping its headline.
+    x_focus = 1.0 if variant == "home" else 0.28 if path == "social/games/tire-money.jpg" else 0.5
+    centering = (x_focus, 0.5)
+    compact = ImageOps.fit(source, COMPACT_SIZE, Image.Resampling.LANCZOS, centering=centering)
+    if variant != "generic":
+        badge = mark(122)
+        compact.paste(badge, (434, 38), badge)
+    dest = out / compact_path(path)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    compact.save(dest, quality=82, optimize=True, progressive=False)
+
+
 def render_social_cards(catalog, out):
     directory = out / "social"
     directory.mkdir(parents=True, exist_ok=True)
@@ -35,6 +54,10 @@ def render_social_cards(catalog, out):
                                76, outline="#402a68", width=2)
     generic.paste(mark(262), (469,184), mark(262))
     generic.save(out / GENERIC, quality=88, optimize=True)
+    save_compact(generic, out, GENERIC, "generic")
+    for name in ("home-card.jpg", "home-card-zh.jpg"):
+        with Image.open(directory / name) as home:
+            save_compact(home.convert("RGB"), out, "social/" + name, "home")
     game_dir = directory / "games"
     game_dir.mkdir(exist_ok=True)
     for entry in catalog:
@@ -48,6 +71,7 @@ def render_social_cards(catalog, out):
             canvas = Image.new("RGB", SIZE, "#1c1435")
             shot = ImageOps.contain(source.convert("RGB"), SIZE, Image.Resampling.LANCZOS)
             canvas.paste(shot, ((SIZE[0]-shot.width)//2, (SIZE[1]-shot.height)//2))
+        save_compact(canvas, out, "social/games/" + slug + ".jpg", "game")
         # Both the logo and its padding survive a centered 1:1 crop.
         badge = mark(132)
         canvas.paste(badge, (735, 45), badge)
@@ -55,7 +79,9 @@ def render_social_cards(catalog, out):
 
 
 def social_meta(base, heading, description, image, alt=None):
-    url = escape(base + image, quote=True)
+    wide = escape(base + image, quote=True)
+    compact = escape(base + compact_path(image), quote=True)
+    favicon = escape(urlsplit(base).path.rstrip("/") + "/favicon.ico", quote=True)
     title = escape(heading, quote=True)
     text = escape(description, quote=True)
     image_alt = escape(alt or heading, quote=True)
@@ -63,17 +89,18 @@ def social_meta(base, heading, description, image, alt=None):
         '<meta property="og:site_name" content="Game Shelf">'
         f'<meta property="og:title" content="{title}">'
         f'<meta property="og:description" content="{text}">'
-        f'<meta property="og:image" content="{url}">'
+        f'<meta property="og:image" content="{compact}">'
         f'<meta property="og:image:alt" content="{image_alt}">'
         '<meta property="og:image:type" content="image/jpeg">'
-        '<meta property="og:image:width" content="1200">'
-        '<meta property="og:image:height" content="630">'
+        '<meta property="og:image:width" content="600">'
+        '<meta property="og:image:height" content="600">'
         '<meta name="twitter:card" content="summary_large_image">'
         f'<meta name="twitter:title" content="{title}">'
         f'<meta name="twitter:description" content="{text}">'
-        f'<meta name="twitter:image" content="{url}">'
+        f'<meta name="twitter:image" content="{wide}">'
         f'<meta name="twitter:image:alt" content="{image_alt}">'
-        f'<link rel="shortcut icon" href="{escape(base + "favicon.ico", quote=True)}">'
+        f'<link rel="icon" href="{favicon}" type="image/x-icon" sizes="16x16 32x32 48x48 96x96">'
+        f'<link rel="image_src" href="{compact}">'
         f'<link rel="apple-touch-icon" sizes="180x180" href="{escape(base + MARK, quote=True)}">'
     )
 
