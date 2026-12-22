@@ -7,6 +7,7 @@ from discovery import LABELS, prompt_section
 from challenge_column import COPY as CHALLENGES, ROUTE as CHALLENGE_ROUTE, ROUND_DETAILS, SEARCH_TITLES
 from quick_art import has_gameplay_preview
 from site_header import site_header
+from social_cards import collection_social
 from gpt_topic_copy import COPY as GPT_COPY, PICK_LINKS, PICK_SLUGS
 from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY
 
@@ -220,9 +221,11 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     loc=base+prefix+route
     section = "challenges" if route in (COMPARISON,RACE_ROUTE,NIGHT_ROUTE) else "models"
     current = "page" if route=="models/" else "location"
+    candidates = sorted(entries, key=lambda entry: entry["slug"] != "tire-money") if route == model_route("claude-opus-5-6") else entries
     page=render(template,**meta(base,route,lang,heading+" | Game Shelf",description),
                 HEADER=site_header(root,assets,versions["MARKVER"],section,current),
                 ASSETS=assets, ROOT=root, HEADING=escape(heading), INTRO=escape(intro), EXTRA=extra,
+                SOCIAL=collection_social(base,heading+" | Game Shelf",description,candidates,display_title,lang),
                 TOPICLINKS=mark, CARDS="".join(cards), PROMPTSSECTION=prompts, SCHEMA=schema, **versions)
     dest=out/prefix/route
     dest.mkdir(parents=True,exist_ok=True)
@@ -259,7 +262,9 @@ def write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,re
                 HEADER=site_header(root,assets,versions["MARKVER"],"challenges"),
                 ASSETS=assets,ROOT=root,HEADING=escape(title),INTRO=escape(intro),
                 EXTRA=f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS="".join(jumps),
-                CARDS="".join(sections),PROMPTSSECTION="",SCHEMA=schema,**versions)
+                CARDS="".join(sections),PROMPTSSECTION="",SCHEMA=schema,
+                SOCIAL=collection_social(base,SEARCH_TITLES[lang]+" | Game Shelf",search_description,
+                                         [entry for group in rounds for entry in group[3]], display_title,lang), **versions)
     dest=out/prefix/CHALLENGE_ROUTE
     dest.mkdir(parents=True,exist_ok=True)
     (dest/"index.html").write_text(apply_static(html,lang))
