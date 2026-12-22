@@ -1,0 +1,29 @@
+{
+  "slug": "two-tickets-one-day",
+  "title": "Two Tickets, One Day",
+  "description": "Spend a day in a Mediterranean paper-theatre harbour: choose five activities, from a sunrise swim to breakfast and beyond, and watch the scene change. Destinflow credits Claude Opus 5.6. Desktop choices tested; original in English and Turkish.",
+  "url": "https://claude.ai/artifact/XkhWzwvyW2QrDmBsHQVGEd",
+  "creator": "Destinflow (@antalya)",
+  "creator_url": "https://claude.ai/u/antalya",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeAI/comments/1yr490i/opus_56_surprised_me_one_brief_27_minutes_and_a/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Cozy",
+    "Choice-driven",
+    "Paper theatre"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Choose a ticket for each activity"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://claude.ai/artifact/XkhWzwvyW2QrDmBsHQVGEd"
+}
