@@ -1,6 +1,8 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const brand = 'https://gameshelf.top/social/chat/game-shelf-logo.jpg';
+const images = head => [...head.matchAll(/property="og:image" content="([^"]+)"/g)].map(([,url]) => url);
 
 test('all 15 homepages serve localized social metadata and same-origin JPEG previews', () => {
   const locales = ['', 'zh/', 'zh-hant/', 'es/', 'pt/', 'fr/', 'de/', 'ja/', 'ko/', 'ar/', 'hi/', 'id/', 'ru/', 'it/', 'tr/'];
@@ -37,16 +39,17 @@ test('detail, topic, comparison, pagination and rights pages have unique-context
   ];
   for (const [route, image, headline] of cases) {
     const head = fs.readFileSync('_site/' + route + 'index.html', 'utf8').split('</head>')[0];
-    assert.equal((head.match(/property="og:image"/g) || []).length, 1, route);
+    assert.equal(images(head).length, 2, route);
     assert.match(head.match(/property="og:title" content="([^"]+)"/)?.[1] || '', headline, route);
     assert.ok(head.includes(`property="og:url" content="https://gameshelf.top/${route}"`), route);
-    const url = head.match(/property="og:image" content="([^"]+)"/)?.[1];
+    const [logo, url] = images(head);
+    assert.equal(logo, brand, route);
     assert.ok(url?.startsWith('https://gameshelf.top/' + image.replace("social/", "social/chat/")), route);
     const wide = head.match(/name="twitter:image" content="([^"]+)"/)?.[1];
     assert.equal(new URL(wide).pathname, new URL(url).pathname.replace('/social/chat/', '/social/'), route);
     assert.match(head, /property="og:image:width" content="600"/);
     assert.match(head, /property="og:image:height" content="600"/);
-    assert.ok(head.includes(`rel="image_src" href="${url}"`), route);
+    assert.ok(head.includes(`rel="image_src" href="${brand}"`), route);
     assert.ok(head.includes('href="https://gameshelf.top/social/share-icon.png"'), route);
     const asset = fs.readFileSync('_site' + new URL(url).pathname);
     assert.equal(asset.readUInt16BE(0), 0xffd8, route);
@@ -55,16 +58,20 @@ test('detail, topic, comparison, pagination and rights pages have unique-context
   }
 });
 
-test('all public HTML routes have one social preview, without loading it as page content', () => {
+test('all public routes announce the logo first and page art second, without fetching either in the body', () => {
   const routes = [...fs.readFileSync('_site/sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/gameshelf\.top\/(.*?)<\/loc>/g)];
   assert.ok(routes.length > 1000);
+  const logoBytes = fs.readFileSync("_site" + new URL(brand).pathname);
+  assert.equal(logoBytes.readUInt16BE(0), 0xffd8);
+  assert.ok(logoBytes.length < 50_000);
   for (const [,route] of routes) {
     const [head, body] = fs.readFileSync('_site/' + route + 'index.html', 'utf8').split('</head>');
-    const compact = head.match(/property="og:image" content="([^"]+)"/)?.[1];
+    const [logo, compact] = images(head);
+    assert.equal(logo, brand, route);
     assert.ok(compact?.startsWith('https://gameshelf.top/social/chat/'), route);
     assert.equal(new URL(compact).search, '', route);
     assert.ok(fs.statSync('_site' + new URL(compact).pathname).size < 100_000, route);
-    assert.equal((head.match(/property="og:image"/g) || []).length, 1, route);
+    assert.equal(images(head).length, 2, route);
     assert.doesNotMatch(body, /(?:src|srcset)="[^"]*\/social\//, route);
   }
 });
