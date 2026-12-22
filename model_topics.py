@@ -122,7 +122,10 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
                 example=next((e for e in games if e["slug"]=="tire-money"),None)
                 if example:
                     heading,desc,opener,pick,controls,credit=OPUS56_SEARCH[lang]
-                    extra=(f'<h2><a href="../games/tire-money/">{escape(pick)}</a></h2>'
+                    release_label=("Anthropic 发布说明（2026 年 12 月 21 日）" if lang=="zh-Hans" else "Anthropic release announcement (December 21, 2026)")
+                    extra=(f'<p><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" '
+                           f'target="_blank" rel="noopener noreferrer">{escape(release_label)}</a></p>'
+                           f'<h2><a href="../games/tire-money/">{escape(pick)}</a></h2>'
                            f'<p>{escape(controls)}</p><p><a href="{escape(example["evidence_url"])}" '
                            f'target="_blank" rel="noopener noreferrer">{escape(credit)}</a></p>')
             if origin: extra+=f'<p><a href="{escape(origin)}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: {escape(name)}</a></p>'
