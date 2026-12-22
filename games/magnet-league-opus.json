@@ -1,0 +1,42 @@
+{
+  "slug": "magnet-league-opus",
+  "title": "Magnet League · Opus",
+  "description": "Drive a magnetic cart around an induction rink in a 60-second football duel. Hold Space to attract the steel ball, then release to shoot toward the pink goal. CmdBench built this version with Claude Opus 5.6 in Claude Code.",
+  "url": "https://cmdbench.com/gaming/magnet-league/claude-opus-5-6-max/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/magnet-league/claude-opus-5-6-max/",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://cmdbench.com/gaming/magnet-league/claude-opus-5-6-max/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Sports",
+    "Football",
+    "Physics"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Drive"
+    ],
+    [
+      "Hold Space",
+      "Pull ball"
+    ],
+    [
+      "Release Space",
+      "Fire ball"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/magnet-league/claude-opus-5-6-max/build/"
+}
