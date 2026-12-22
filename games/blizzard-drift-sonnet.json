@@ -1,0 +1,46 @@
+{
+  "slug": "blizzard-drift-sonnet",
+  "title": "Blizzard Drift · Sonnet",
+  "description": "Slide a rally coupe through a snowy harbor in a 45-second drift challenge. This Sonnet 5.6 take on the same CmdBench prompt uses a distance-to-flag meter and a visible slip indicator. Desktop steering and handbrake tested.",
+  "url": "https://cmdbench.com/gaming/blizzard-drift/claude-sonnet-5-6-max/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/blizzard-drift/claude-sonnet-5-6-max/",
+  "genre": "racing",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://cmdbench.com/gaming/blizzard-drift/claude-sonnet-5-6-max/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Drifting",
+    "Snow",
+    "3D"
+  ],
+  "controls": [
+    [
+      "Enter / Start",
+      "Start"
+    ],
+    [
+      "A / D or Left / Right",
+      "Steer"
+    ],
+    [
+      "Space",
+      "Handbrake"
+    ],
+    [
+      "R",
+      "Restart"
+    ],
+    [
+      "P",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/blizzard-drift/claude-sonnet-5-6-max/build/"
+}
