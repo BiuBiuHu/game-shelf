@@ -151,3 +151,20 @@ DESCRIPTIONS["rockfield-3d-astra"] = dict(zip(LANGS, (
     "Pilota un intercettore, distruggi asteroidi e raccogli tre frammenti per il colpo triplo.",
     "Önleme gemisiyle asteroitleri parçala ve üçlü atış için üç parça topla.",
 )))
+
+DESCRIPTIONS["hold-up-the-sun"] = dict(zip(LANGS, (
+    "用鼠标引领椋鸟群飞过黄昏河谷，把发光的小鸟带进队伍。只要鸟群还在飞，就能留住夕阳。",
+    "用滑鼠帶領椋鳥群飛越黃昏河谷，把發光小鳥帶進隊伍。只要鳥群還在飛，就能留住夕陽。",
+    "Guía una bandada por un valle al anochecer y reúne aves luminosas. Sigue volando para retrasar la puesta del sol.",
+    "Guie um bando pelo vale ao entardecer e recolha pássaros luminosos. Continue voando para adiar o pôr do sol.",
+    "Guidez une nuée d’étourneaux dans une vallée au crépuscule et rassemblez les oiseaux lumineux. Continuez à voler pour retarder le coucher du soleil.",
+    "Führe einen Starenschwarm in der Dämmerung durchs Tal und sammle leuchtende Vögel ein. Flieg weiter, damit die Sonne nicht untergeht.",
+    "夕暮れの谷でムクドリの群れを導き、光る鳥を仲間に。飛び続けて日没を遅らせよう。",
+    "황혼의 계곡을 지나는 찌르레기 떼를 이끌고 빛나는 새를 모으세요. 계속 날아 해가 지지 않게 하세요.",
+    "قد سربًا من الزرازير عبر وادٍ عند الغسق واجمع الطيور المضيئة. واصل الطيران لتؤخر غروب الشمس.",
+    "साँझ की घाटी में पक्षियों के झुंड को ले जाएँ और चमकते पक्षियों को साथ मिलाएँ। सूरज को डूबने से रोकने के लिए उड़ते रहें।",
+    "Pandu kawanan burung melintasi lembah saat senja dan kumpulkan burung yang bercahaya. Teruslah terbang untuk menunda matahari terbenam.",
+    "Ведите стаю скворцов по долине в сумерках и собирайте светящихся птиц. Продолжайте лететь, чтобы оттянуть закат.",
+    "Guida uno stormo di storni in una valle al crepuscolo e raduna gli uccelli luminosi. Continua a volare per ritardare il tramonto.",
+    "Sığırcık sürüsünü alacakaranlıkta vadiden geçir ve ışıldayan kuşları topla. Güneşin batmasını geciktirmek için uçmayı sürdür.",
+)))
