@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+moglass|玻璃杯打地鼠|玻璃杯打地鼠
 astral-orrery|天枢浑仪|天樞渾儀
 aurelia-isle-of-light|奥雷莉亚：光之岛|奧雷莉亞：光之島
 boba-soda|啵啵汽水厂|啵啵汽水廠

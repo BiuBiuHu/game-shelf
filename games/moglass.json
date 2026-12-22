@@ -1,0 +1,28 @@
+{
+  "slug": "moglass",
+  "title": "MOGLASS モグラス",
+  "description": "Watch shadows in frosted glass cups, then whack the moles as they emerge. Sunrise to sunset lasts 60 seconds; golden moles earn more points, sunflowers add time, and hedgehogs cost time. The original game interface is Japanese.",
+  "url": "https://share.akirafunakoshi.com/20261222-opus56-benchmark/09-moglass/",
+  "creator": "Akira Papa (あきらパパ)",
+  "creator_url": "https://x.com/akira_papa_IT",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://x.com/akira_papa_IT/status/2135167555170173239",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Arcade",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Click",
+      "Whack a mole as it emerges"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://share.akirafunakoshi.com/20261222-opus56-benchmark/09-moglass/"
+}
