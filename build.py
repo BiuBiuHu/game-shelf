@@ -14,7 +14,7 @@ from game_titles import display_title
 from discovery import newest
 from creator_resources import creator_resources
 from catalog_copy import COPY as CATALOG_COPY
-from share_copy import HOME_SHARE
+from share_copy import HOME_SHARE, game_share_description
 from social_cards import GENERIC, collection_social, game_image, render_social_cards, social_meta
 from pagination import PAGE_SIZE, page_label, page_route, pagination
 from editor_picks import editor_picks
@@ -397,7 +397,7 @@ def main():
             assets="../../"+preview_path
             emit(route,game,**meta(base,route,lang,name+" | Game Shelf",entry["description"]),
                  ROOT="../../", ASSETS=assets, SCHEMA=schema,
-                 SOCIAL=social_meta(base, name+" | Game Shelf", entry["description"], game_image(raw),
+                 SOCIAL=social_meta(base, name+" | Game Shelf", game_share_description(entry, lang, MODELS), game_image(raw),
                                     name if has_gameplay_preview(raw) else "Game Shelf"),
                  ARTICLE=detail(entry,assets,lang,comparisons_by_game.get(entry["slug"], ())))
     locations.extend(add_topics(catalog, MODELS, GENRES, base, out, (HERE/"templates"/"model-topic.html").read_text(),
