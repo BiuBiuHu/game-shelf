@@ -1,0 +1,9 @@
+ROCKFIELD 3D benchmark builds by GameSlop (gameslop.live).
+Game Shelf captured both examples during play on December 22, 2026.
+Used as credited editorial illustrations comparing the original builds; no game files or publisher-supplied media are redistributed.
+Source and methodology: https://gameslop.live/astra-6-3-vs-opus-5-6/
+
+GPT-6.3 Astra: https://gameslop.live/lab/retro-3d/gpt-6-3-astra-asteroids-1/
+Claude Opus 5.6: https://gameslop.live/lab/retro-3d/claude-opus-5-6-asteroids-1/
+
+Thumbnails are cropped for the card layout. Detail images preserve the capture framing.

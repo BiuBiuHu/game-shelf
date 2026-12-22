@@ -9,6 +9,8 @@
   "models": ["claude-opus-5-6"],
   "evidence_url": "https://gameslop.live/claude-opus-5-6-games/",
   "devices": ["pc"],
+  "preview_source": "https://gameslop.live/lab/retro-3d/claude-opus-5-6-asteroids-1/",
+  "preview_kind": "gameplay",
   "tags": ["Space", "Arcade", "3D"],
   "controls": [["Enter", "Start"], ["← / →", "Rotate"], ["↑", "Thrust"], ["Space", "Fire"], ["↓", "Warp"]]
 }

@@ -9,6 +9,8 @@
   "models": ["gpt-6-3-astra"],
   "evidence_url": "https://gameslop.live/astra-6-3-vs-opus-5-6/",
   "devices": ["pc"],
+  "preview_source": "https://gameslop.live/lab/retro-3d/gpt-6-3-astra-asteroids-1/",
+  "preview_kind": "gameplay",
   "tags": ["Space", "Arcade", "3D"],
   "controls": [["Enter", "Start"], ["← / →", "Rotate"], ["↑", "Thrust"], ["Space", "Fire"]]
 }

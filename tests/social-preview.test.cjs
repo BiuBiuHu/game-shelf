@@ -31,7 +31,9 @@ test('all 15 homepages serve localized social metadata and same-origin JPEG prev
 test('detail, topic, comparison, pagination and rights pages have unique-context social cards', () => {
   const cases = [
     ['zh/games/tire-money/', 'social/games/tire-money.jpg', /TIRE MONEY|轮胎/],
-    ['games/rockfield-3d/', 'social/directory-card.jpg', /ROCKFIELD 3D/],
+    ['games/rockfield-3d/', 'social/games/rockfield-3d.jpg', /ROCKFIELD 3D/],
+    ['games/rockfield-3d-astra/', 'social/games/rockfield-3d-astra.jpg', /ROCKFIELD 3D/],
+    ['zh/rockfield-3d-model-comparison/', 'social/games/rockfield-3d-astra.jpg', /岩群突围 3D/],
     ['fr/claude-opus-5-6-games/', 'social/games/tire-money.jpg', /Claude Opus 5.6/],
     ['zh/ai-tower-defense-comparison/', 'social/games/emberwatch.jpg', /同一提示词/],
     ['es/page/2/', 'social/', /2/],
