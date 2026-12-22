@@ -1,0 +1,46 @@
+{
+  "slug": "apex-rush-superbike",
+  "title": "Apex Rush · Superbike",
+  "description": "Ride a superbike along a sunset highway, dodge traffic, collect diamonds and unlock new bikes and maps. Race three computer rivals or ride solo. GPT-6.3 Astra built the game; Gemini 4 Neon supplied the prompt. PC tested; touch controls reported by creator.",
+  "url": "https://apex-rush-highway.cladoatcake2048.chatgpt.site/",
+  "creator": "Sree",
+  "creator_url": "https://github.com/VSrikanth05/apex-rush",
+  "creator_github": "VSrikanth05",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://x.com/srikanthvaluri/status/2135003250244120713",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Motorcycle",
+    "3D",
+    "Racing"
+  ],
+  "controls": [
+    [
+      "W / Up",
+      "Accelerate"
+    ],
+    [
+      "S / Down",
+      "Brake"
+    ],
+    [
+      "A/D / arrows",
+      "Steer"
+    ],
+    [
+      "Space / Shift",
+      "Nitro"
+    ],
+    [
+      "R",
+      "Restart after crash"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://apex-rush-highway.cladoatcake2048.chatgpt.site/"
+}
