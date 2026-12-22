@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+beltworks|玩具工厂：传送带|玩具工廠：輸送帶
 plumb|果冻李子|果凍李子
 dancing-robots|舞动机器人|舞動機器人
 mate-o-muerte|马黛茶大作战|馬黛茶大作戰

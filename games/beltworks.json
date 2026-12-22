@@ -1,0 +1,38 @@
+{
+  "slug": "beltworks",
+  "title": "BELTWORKS: Factory Automation Game",
+  "description": "Build conveyor belts on a wooden toy workbench, connect crates to machines and deliver toys by train. Published by nilni with Claude Opus 5.6 and Claude Code. PC tested; touch is listed by the creator but untested. Original host has ads.",
+  "url": "https://www.aigameshare.com/games/beltworks-factory-automation-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/beltworks-factory-automation-game",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Automation",
+    "Factory",
+    "Strategy"
+  ],
+  "controls": [
+    [
+      "Mouse drag",
+      "Lay belts from crates"
+    ],
+    [
+      "Click machines",
+      "Inspect them"
+    ],
+    [
+      "Mouse wheel",
+      "Zoom"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/beltworks-factory-automation-game"
+}
