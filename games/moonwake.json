@@ -1,0 +1,43 @@
+{
+  "slug": "moonwake",
+  "title": "Moonwake",
+  "description": "Steer a small sailing boat through moonlit reefs, collect lanterns and leap over obstacles during a 90-second voyage from the Jade Strait to Dawn Passage. The creator's same-prompt companion to Perigee.",
+  "url": "https://tempura-code.github.io/moonwake/",
+  "creator": "Xdontbanme (Tempura-code)",
+  "creator_url": "https://github.com/Tempura-code/moonwake",
+  "creator_github": "Tempura-code",
+  "genre": "other",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://x.com/iwueysixbsbxmjs/status/2135159657652207939",
+  "guide_url": "https://github.com/Tempura-code/moonwake",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Same prompt",
+    "Moonlit sea"
+  ],
+  "controls": [
+    [
+      "Enter",
+      "Start"
+    ],
+    [
+      "← / → / A / D",
+      "Steer"
+    ],
+    [
+      "Space",
+      "Wind leap"
+    ],
+    [
+      "Touch drag / tap (author guide)",
+      "Steer / leap"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://tempura-code.github.io/moonwake/"
+}

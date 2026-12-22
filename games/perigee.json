@@ -1,0 +1,39 @@
+{
+  "slug": "perigee",
+  "title": "Perigee",
+  "description": "Move the moon to pull the tide and guide lantern boats safely to the harbour over seven nights. One of two games made by the same creator under the same open-ended prompt; the creator recommends a computer or landscape phone.",
+  "url": "https://tempura-code.github.io/perigee/",
+  "creator": "Xdontbanme (Tempura-code)",
+  "creator_url": "https://github.com/Tempura-code/perigee",
+  "creator_github": "Tempura-code",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://x.com/iwueysixbsbxmjs/status/2135159657652207939",
+  "guide_url": "https://github.com/Tempura-code/perigee",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Same prompt",
+    "Moonlit sea"
+  ],
+  "controls": [
+    [
+      "Mouse / arrow keys",
+      "Move the moon"
+    ],
+    [
+      "Click / Space",
+      "Start or continue"
+    ],
+    [
+      "R",
+      "Retry"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://tempura-code.github.io/perigee/"
+}
