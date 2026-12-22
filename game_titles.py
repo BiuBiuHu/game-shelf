@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+perigee|近月：潮汐归航|近月：潮汐歸航
+moonwake|月航：驶向黎明|月航：駛向黎明
 moglass|玻璃杯打地鼠|玻璃杯打地鼠
 astral-orrery|天枢浑仪|天樞渾儀
 aurelia-isle-of-light|奥雷莉亚：光之岛|奧雷莉亞：光之島
