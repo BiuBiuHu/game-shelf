@@ -72,6 +72,25 @@ def localized_challenge_link(route, index, lang):
 def model_route(key):
     return key + "-games/"
 
+OPUS56_SEARCH = {
+    "en": (
+        "Claude Opus 5.6 Games You Can Play Online",
+        "Play TIRE MONEY, a 3D browser drifting game credited to Claude Opus 5.6. See the creator’s source, a gameplay screenshot and desktop keyboard controls.",
+        "Looking for games made with Claude Opus 5.6? Start with TIRE MONEY, a 3D drifting game by Danteboiz420. We opened the original site and drove the car in a desktop browser.",
+        "Start with TIRE MONEY",
+        "Use WASD to drive and Space for the handbrake. Try holding a drift around the first roundabout. Mobile play has not been verified.",
+        "Read the creator’s model disclosure",
+    ),
+    "zh-Hans": (
+        "Claude Opus 5.6 做的游戏：网页在线试玩",
+        "在线试玩 Claude Opus 5.6 制作的网页漂移游戏 TIRE MONEY。查看真实驾驶截图、电脑键盘操作和作者的模型说明。",
+        "想看 Claude Opus 5.6 能做出什么样的游戏？先试 Danteboiz420 的 3D 漂移游戏《TIRE MONEY》。我们在电脑浏览器打开作者原站并实测开车。",
+        "先试《TIRE MONEY》",
+        "用 WASD 驾驶，空格拉手刹，进第一个环岛试着保持漂移。手机触屏未验证。",
+        "查看作者的模型说明",
+    ),
+}
+
 def add_topics(catalog, models, genres, base, out, template, render, structured, versions):
     exact={model_route(k):(name,(k,),None) for k,name in models.items() if any(k in e.get("models",[]) for e in catalog)}
     parts={e["slug"]:e for e in catalog}
@@ -99,6 +118,13 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
                 links = "".join(f'<li><a href="../games/{slug}/">{escape(display_title(available[slug], lang))}</a>: {escape(label)}</li>'
                                 for slug,label in zip(PICK_SLUGS,PICK_LINKS[lang]) if slug in available)
                 extra=f'<h2>{escape(copy["PICKTITLE"])}</h2><p>{escape(copy["PICKS"])}</p><ul>{links}</ul><p>{escape(copy["SOURCE"])}</p>'
+            if keys==("claude-opus-5-6",) and lang in OPUS56_SEARCH:
+                example=next((e for e in games if e["slug"]=="tire-money"),None)
+                if example:
+                    heading,desc,opener,pick,controls,credit=OPUS56_SEARCH[lang]
+                    extra=(f'<h2><a href="../games/tire-money/">{escape(pick)}</a></h2>'
+                           f'<p>{escape(controls)}</p><p><a href="{escape(example["evidence_url"])}" '
+                           f'target="_blank" rel="noopener noreferrer">{escape(credit)}</a></p>')
             if origin: extra+=f'<p><a href="{escape(origin)}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: {escape(name)}</a></p>'
             related=[(r,models[k]) for k in keys if (r:=model_route(k))!=route and r in exact]
             if any(key.startswith(("gemini-4-", "gpt-6-3-")) for key in keys):
