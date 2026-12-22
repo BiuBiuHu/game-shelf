@@ -36,7 +36,7 @@ test("all four rounds are linked from the column and remain independently crawla
       assert.match(read(lang+round), /href="\.\.\/same-brief-challenges\//);
     }
     const pictures = [...page.matchAll(/<img src="([^"]*previews\/[^"]+)"[^>]+>/g)];
-    assert.equal(pictures.length,10);
+    assert.equal(pictures.length,12);
     assert.ok(pictures.every(m=>existsSync("_site/"+m[1].replace(/^(?:\.\.\/)+/,""))));
     assert.doesNotMatch(page, /<iframe|<video/);
   }
@@ -106,4 +106,19 @@ test("search titles identify playable AI game comparisons and challenge particip
   }
   assert.match(read("zh/"+route),/<title>AI 游戏同题比赛：在线试玩与模型对比 \| Game Shelf<\/title>/);
   assert.match(read(route),/<title>Same-Brief AI Game Challenges: Play and Compare/);
+});
+
+test("both ROCKFIELD originals have distinct credited gameplay frames in round and detail pages", () => {
+  const slugs = ["rockfield-3d-astra", "rockfield-3d"];
+  for (const lang of locales) {
+    for (const slug of slugs) {
+      for (const page of [read(lang+rounds[3]), read(lang+route)]) {
+        assert.ok(page.includes(`/previews/${slug}.webp"`), lang+slug);
+      }
+      const detail = read(lang+`games/${slug}/`);
+      assert.ok(detail.includes(`/previews/detail/${slug}.webp"`), lang+slug);
+      assert.ok(detail.includes(JSON.parse(readFileSync(`games/${slug}.json`, 'utf8')).preview_source));
+    }
+  }
+  assert.notDeepEqual(readFileSync("_site/previews/rockfield-3d-astra.webp"),readFileSync("_site/previews/rockfield-3d.webp"));
 });
