@@ -1,0 +1,43 @@
+{
+  "slug": "potkukelkka",
+  "title": "Potkukelkka",
+  "description": "Ride a kicksled around Helsinki's snowy Senate Square, collect parcels from market stalls and deliver them to the tram before it leaves. The creator also documents touch steering.",
+  "url": "https://potkukelkka.timb.dev/",
+  "creator": "Tim Borovkov",
+  "creator_url": "https://github.com/timborovkov/potkukelkka",
+  "creator_github": "timborovkov",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/timborovkov/potkukelkka",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "3D",
+    "Arcade",
+    "Holiday"
+  ],
+  "controls": [
+    [
+      "W / ↑",
+      "Kick"
+    ],
+    [
+      "A / D / ← / →",
+      "Steer"
+    ],
+    [
+      "S / ↓ / Space",
+      "Brake"
+    ],
+    [
+      "Touch drag (creator-documented)",
+      "Steer; automatically kicks"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://potkukelkka.timb.dev/"
+}
