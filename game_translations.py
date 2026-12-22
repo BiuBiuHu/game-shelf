@@ -83,3 +83,20 @@ DESCRIPTIONS["christmas-express-helium"] = {
     "es": "Simulador de tren de CmdBench hecho con Gemini Helium. Lleva vagones con regalos por un viaducto helado y frena dentro de la zona de la estación.",
     "pt": "Simulador de trem da CmdBench feito com Gemini Helium. Leve vagões com presentes por um viaduto congelado e pare dentro da área da estação.",
 }
+
+DESCRIPTIONS["rockfield-3d"] = dict(zip(LANGS, (
+    "驾驶飞船击碎小行星，避开飞散的碎片，撑过一波又一波的岩群。",
+    "駕駛飛船擊碎小行星，避開四散的碎片，挺過一波又一波的岩群。",
+    "Pilota una nave, rompe asteroides y esquiva sus fragmentos para pasar a la siguiente oleada.",
+    "Pilote uma nave, destrua asteroides e desvie dos fragmentos para chegar à próxima onda.",
+    "Pilotez un vaisseau, brisez les astéroïdes et évitez les débris pour atteindre la vague suivante.",
+    "Steuere ein Raumschiff, zerlege Asteroiden und weiche Trümmern aus, um die nächste Welle zu erreichen.",
+    "宇宙船を操縦して小惑星を砕き、飛び散る破片をかわして次のウェーブを目指そう。",
+    "우주선을 조종해 소행성을 부수고 파편을 피해 다음 웨이브에 도전하세요.",
+    "قُد مركبة فضائية وحطّم الكويكبات وتفادَ الحطام للوصول إلى الموجة التالية.",
+    "अंतरिक्षयान चलाएँ, क्षुद्रग्रह तोड़ें और मलबे से बचकर अगली लहर तक पहुँचें।",
+    "Kendalikan pesawat, hancurkan asteroid, dan hindari puingnya untuk mencapai gelombang berikutnya.",
+    "Управляйте кораблём, разбивайте астероиды и уклоняйтесь от обломков, чтобы пройти к следующей волне.",
+    "Pilota una navicella, frantuma gli asteroidi e schiva i detriti per arrivare all’ondata successiva.",
+    "Uzay gemini yönet, asteroitleri parçala ve bir sonraki dalgaya geçmek için parçalardan kaç.",
+)))
