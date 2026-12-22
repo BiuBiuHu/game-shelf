@@ -4,7 +4,7 @@ const { test } = require("node:test");
 const locales = ["","zh/","zh-hant/","es/","pt/","fr/","de/","ja/","ko/","ar/","hi/","id/","ru/","it/","tr/"];
 const titles = new Set();
 const route = "same-brief-challenges/";
-const rounds = ["nightshift-model-comparison/","ai-tower-defense-comparison/","ai-racing-game-comparison/"];
+const rounds = ["nightshift-model-comparison/","ai-tower-defense-comparison/","ai-racing-game-comparison/","rockfield-3d-model-comparison/"];
 const read = path => readFileSync(`_site/${path}index.html`, "utf8");
 const schema = body => JSON.parse(body.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
 test("the header and model index link to a localized challenge column, not a temporary model", () => {
@@ -23,13 +23,13 @@ test("the header and model index link to a localized challenge column, not a tem
   }
   assert.equal(titles.size,15);
 });
-test("all three original rounds are linked from the column and remain independently crawlable", () => {
+test("all four rounds are linked from the column and remain independently crawlable", () => {
   const base = "https://gameshelf.top/";
   const sitemap = readFileSync("_site/sitemap.xml","utf8");
   for (const lang of locales) {
     const page = read(lang+route);
     assert.ok(sitemap.includes(`<loc>${base}${lang}${route}</loc>`));
-    assert.deepEqual(schema(page).mainEntity.itemListElement.map(x=>x.url), rounds.map(r=>base+lang+r));
+    assert.deepEqual(schema(page).mainEntity.itemListElement.map(x=>x.url), [rounds[3],...rounds.slice(0,3)].map(r=>base+lang+r));
     for (const round of rounds) {
       assert.ok(page.includes(`href="../${round}"`));
       assert.ok(sitemap.includes(`<loc>${base}${lang}${round}</loc>`));
@@ -44,11 +44,11 @@ test("all three original rounds are linked from the column and remain independen
 
 
 test("all rounds show their builds and original play buttons without another navigation step", () => {
-  const sections = ["nightshift", "tower-defense", "racing"];
+  const sections = ["rockfield-3d","nightshift", "tower-defense", "racing"];
   for (const lang of locales) {
     const page = read(lang+route);
     const cards = [...page.matchAll(/data-challenge-play="([^"]+)" href="([^"]+)" target="_blank" rel="noopener noreferrer"/g)];
-    assert.equal(cards.length,10,lang);
+    assert.equal(cards.length,12,lang);
     for (const [,slug,url] of cards) {
       assert.equal(url,JSON.parse(readFileSync(`games/${slug}.json`,"utf8")).url);
     }
@@ -89,6 +89,7 @@ test("switching sections preserves the home header, locale selector and GitHub c
 
 test("search titles identify playable AI game comparisons and challenge participants link to their own round", () => {
   const members = [
+    [rounds[3], ["rockfield-3d-astra","rockfield-3d"]],
     [rounds[0], ["nightshift-fable","nightshift-gemini"]],
     [rounds[1], ["emberwatch","emberheart","emberhold","lanternward"]],
     [rounds[2], ["uno-serra-da-mata","uno-circuito-da-serra","uno-serra-do-lume","uno-serra-do-sol"]],
