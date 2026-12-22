@@ -1,0 +1,37 @@
+{
+  "slug": "stone-piano",
+  "title": "Stone Piano",
+  "description": "Tap drifting Go stones at the beat line to play classical piano by a mountain lake. The creator used Claude Opus 5.5 for the original game and Opus 5.6 for ten updated landscapes. Desktop Lake Braies tested; touch author-documented.",
+  "url": "https://habitus33.vercel.app/stone-piano/p/je-te-veux.braies.1.85.20261222.e",
+  "creator": "Caterpillar-Afraid",
+  "creator_url": "https://www.reddit.com/user/Caterpillar-Afraid/",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6",
+    "claude-opus-5-5"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.reddit.com/r/ClaudeCoding/comments/1yqxjjv/i_gave_opus_56_three_short_prompts_80_minutes/",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Rhythm",
+    "Music",
+    "Relaxing",
+    "WebGL2"
+  ],
+  "controls": [
+    [
+      "Space / any letter",
+      "Tap the beat"
+    ],
+    [
+      "Touch (author-documented)",
+      "Tap the beat"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://habitus33.vercel.app/stone-piano/p/je-te-veux.braies.1.85.20261222.e"
+}
