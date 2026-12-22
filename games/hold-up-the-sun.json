@@ -1,0 +1,14 @@
+{
+  "slug": "hold-up-the-sun",
+  "title": "Hold Up the Sun",
+  "description": "Guide a flock of starlings along a valley at dusk and scoop up glowing birds. Keep flying to hold back the sunset.",
+  "url": "https://opengame.io/g/k6j2ff7gex",
+  "creator": "Nathanael Bekhterev",
+  "creator_url": "https://x.com/NaBekhterev",
+  "genre": "exploration",
+  "models": ["claude-opus-5-6"],
+  "evidence_url": "https://x.com/NaBekhterev/status/2135129837207744797",
+  "devices": ["pc"],
+  "tags": ["Flying", "3D"],
+  "controls": [["Mouse", "Lead the flock"]]
+}
