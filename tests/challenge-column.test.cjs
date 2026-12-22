@@ -78,6 +78,9 @@ test("switching sections preserves the home header, locale selector and GitHub c
     const neutral = (header,path) => header.replace(/ aria-current="(?:page|location)"/g,"")
       .replace(/ (href|src)="([^"]+)"/g,(_,attr,value)=>` ${attr}="${new URL(value,base+path).href}"`);
     const homeHeader = neutral(shared(read(lang)),"");
+    const browseLink = /<a href="([^"]+)"(?: aria-current="[^"]+")? data-i18n="browse">/;
+    assert.equal(homeHeader.match(browseLink)[1], base, lang + " homepage");
+    assert.match(read(lang), /class="deck-browse" href="#games"/);
     for (const path of paths) {
       const header = shared(read(lang+path));
       assert.equal(neutral(header,path),homeHeader,lang+path);
