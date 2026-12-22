@@ -1,0 +1,37 @@
+{
+  "slug": "sunset-clash",
+  "title": "Sunset Clash",
+  "description": "Choose one of five low-poly fighters and battle at a shrine under a sunset sky. Play the arcade mode or challenge another player on the same keyboard.",
+  "url": "https://sunset-clash.vercel.app/",
+  "creator": "czar",
+  "creator_url": "https://x.com/czarr122123",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://x.com/czarr122123/status/2135106708943061141",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Fighting",
+    "3D",
+    "Local multiplayer"
+  ],
+  "controls": [
+    [
+      "A / D",
+      "Move"
+    ],
+    [
+      "W / S",
+      "Jump / block"
+    ],
+    [
+      "J / K / L",
+      "Light / heavy / special attack"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://sunset-clash.vercel.app/"
+}
