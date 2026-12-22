@@ -5,6 +5,8 @@ from quick_art import quick_bg, responsive_preview, FEATURED_SIZES, has_gameplay
 
 PICKS = ("embervale", "aurelia-isle-of-light", "storm-run")
 MARKET_PICKS = {"es": ("uno-serra-do-sol", "aurelia-isle-of-light", "storm-run")}
+# Rotate this slot after each model launch with a verified game and real screenshot.
+LAUNCH_PICK = "tire-money"
 MARKET_LEAD_SIZES = "(min-width: 1480px) 470px, (min-width: 701px) 38vw, 54vw"
 COPY = {
     "en": ("Editor’s picks", "Play something new today.", "From desktop adventures to mobile puzzles. No account needed.", "Browse all games"),
@@ -28,7 +30,7 @@ def editor_picks(entries, lang, assets, messages, models):
     by_slug = {entry["slug"]: entry for entry in entries if has_gameplay_preview(entry)}
     slugs = MARKET_PICKS.get(lang, PICKS)
     # Keep eligible local picks, then fill empty slots using eligible defaults and the catalog.
-    ranked = dict.fromkeys((*slugs, *PICKS, *by_slug))
+    ranked = dict.fromkeys((*slugs[:2], LAUNCH_PICK, *slugs[2:], *PICKS, *by_slug))
     picks = [by_slug[slug] for slug in ranked if slug in by_slug][:3]
     if not picks:
         return ""
