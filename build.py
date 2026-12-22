@@ -15,6 +15,7 @@ from discovery import newest
 from creator_resources import creator_resources
 from catalog_copy import COPY as CATALOG_COPY
 from share_copy import HOME_SHARE
+from social_cards import GENERIC, collection_social, game_image, render_social_cards, social_meta
 from pagination import PAGE_SIZE, page_label, page_route, pagination
 from editor_picks import editor_picks
 from site_header import REPOSITORY, site_header
@@ -325,6 +326,7 @@ def main():
             shutil.copytree(asset,out/asset.name,dirs_exist_ok=True)
         else:
             shutil.copyfile(asset,out/asset.name)
+    render_social_cards(catalog, out)
     rights_template = (HERE/"templates"/"rights.html").read_text()
     locations = []
     for lang,prefix in LOCALES.items():
@@ -356,21 +358,11 @@ def main():
                 headline, summary = HOME_SHARE[lang]
                 heading = f"{headline} | Game Shelf"
                 share_image = "home-card-zh.jpg" if lang == "zh-Hans" else "home-card.jpg"
-                share_url = escape(base + "social/" + share_image, quote=True)
-                share_alt = escape(heading, quote=True)
-                social = (
-                    '<meta property="og:site_name" content="Game Shelf">'
-                    f'<meta property="og:image" content="{share_url}">'
-                    f'<meta property="og:image:alt" content="{share_alt}">'
-                    '<meta property="og:image:type" content="image/jpeg">'
-                    '<meta property="og:image:width" content="1200">'
-                    '<meta property="og:image:height" content="630">'
-                    '<meta name="twitter:card" content="summary_large_image">'
-                    f'<meta name="twitter:image" content="{share_url}">'
-                )
+                social = social_meta(base, heading, summary, "social/" + share_image)
             else:
                 heading = home_heading + " · " + page_label(lang, page)
-                summary, social = tx["intro"], ""
+                summary = tx["intro"]
+                social = collection_social(base, heading, summary, catalog[offset:end], display_title, lang)
             listing = structured_data({"@type":"CollectionPage","url":local_base+route,"name":heading,"inLanguage":lang,
                 "mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i,"name":display_title(e,lang),
                 "url":local_base+f'games/{e["slug"]}/'} for i,e in enumerate(catalog[offset:end],offset+1)]}})
@@ -387,7 +379,8 @@ def main():
                  NEWEST=newest(catalog,lang) if page==1 else "",
                  RACES=escape(RACE_LABEL.get(lang,["AI racing comparison"])[0]), RACEURL=RACE_ROUTE)
         emit("rights/",rights_template, **meta(base,"rights/",lang,d["rightsLink"]+" | Game Shelf",RIGHTS_TEXT[lang]),
-             ROOT="../", ASSETS="../"+preview_path, REPOSITORY=REPOSITORY, RIGHTS=escape(RIGHTS_TEXT[lang]))
+             ROOT="../", ASSETS="../"+preview_path, REPOSITORY=REPOSITORY, RIGHTS=escape(RIGHTS_TEXT[lang]),
+             SOCIAL=social_meta(base, d["rightsLink"]+" | Game Shelf", RIGHTS_TEXT[lang], GENERIC, "Game Shelf"))
         for raw in catalog:
             entry = {**raw, "description":DESCRIPTIONS.get(raw["slug"],{}).get(lang,raw["description"])}
             route=f'games/{entry["slug"]}/'
@@ -403,7 +396,10 @@ def main():
             schema=structured_data({"@type":"WebPage","url":location,"name":name,"inLanguage":lang,"mainEntity":item})
             assets="../../"+preview_path
             emit(route,game,**meta(base,route,lang,name+" | Game Shelf",entry["description"]),
-                 ROOT="../../", ASSETS=assets, SCHEMA=schema, ARTICLE=detail(entry,assets,lang,comparisons_by_game.get(entry["slug"], ())))
+                 ROOT="../../", ASSETS=assets, SCHEMA=schema,
+                 SOCIAL=social_meta(base, name+" | Game Shelf", entry["description"], game_image(raw),
+                                    name if has_gameplay_preview(raw) else "Game Shelf"),
+                 ARTICLE=detail(entry,assets,lang,comparisons_by_game.get(entry["slug"], ())))
     locations.extend(add_topics(catalog, MODELS, GENRES, base, out, (HERE/"templates"/"model-topic.html").read_text(),
                                 render, structured_data, versions))
     if tracking:
