@@ -365,7 +365,7 @@ def main():
                  FILTERS=filters(catalog,lang), TOTAL=str(len(catalog)),
                  FILTERTITLE=escape(CATALOG_COPY[lang][0]), SEARCHLABEL=escape(CATALOG_COPY[lang][1]),
                  EDITOR=editor_picks(catalog,lang,catalog_assets,d,MODELS) if page==1 else "",
-                 NEWEST=newest([e for e in catalog if has_gameplay_preview(e)],lang) if page==1 else "",
+                 NEWEST=newest(catalog,lang) if page==1 else "",
                  RACES=escape(RACE_LABEL.get(lang,["AI racing comparison"])[0]), RACEURL=RACE_ROUTE)
         emit("rights/",rights_template, **meta(base,"rights/",lang,d["rightsLink"]+" | Game Shelf",RIGHTS_TEXT[lang]),
              ROOT="../", ASSETS="../"+preview_path, REPOSITORY=REPOSITORY, RIGHTS=escape(RIGHTS_TEXT[lang]))
