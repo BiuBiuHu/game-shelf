@@ -1,0 +1,6 @@
+Game: Mate o Muerte
+Creator: Gentleman Programming, https://github.com/Gentleman-Programming/mate-o-muerte
+Model evidence: https://github.com/Gentleman-Programming/mate-o-muerte
+Original game: https://gentleman-programming.github.io/mate-o-muerte/
+Gameplay capture: 2026-12-23 (PC).
+Game Shelf links to the original creator; no game files redistributed.
