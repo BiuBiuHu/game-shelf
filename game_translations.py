@@ -100,3 +100,20 @@ DESCRIPTIONS["rockfield-3d"] = dict(zip(LANGS, (
     "Pilota una navicella, frantuma gli asteroidi e schiva i detriti per arrivare all’ondata successiva.",
     "Uzay gemini yönet, asteroitleri parçala ve bir sonraki dalgaya geçmek için parçalardan kaç.",
 )))
+
+DESCRIPTIONS["times-table"] = dict(zip(LANGS, (
+    "从复古平台跳跃开始，收集金币和游戏卡带；切换已解锁的年代与类型，画面和玩法都会变。",
+    "從復古平台跳躍開始，收集金幣和遊戲卡帶；切換已解鎖的年代與類型，畫面和玩法都會變。",
+    "Recoge monedas y cartuchos en un plataformas retro. Cambia de época y género al desbloquearlos para transformar las reglas y los gráficos.",
+    "Colete moedas e cartuchos em um jogo de plataforma retrô. Alterne entre épocas e gêneros desbloqueados para mudar as regras e o visual.",
+    "Collectez pièces et cartouches dans un jeu de plateforme rétro. Changez d’époque et de genre pour transformer les règles et les graphismes.",
+    "Sammle Münzen und Spielmodule in einem Retro-Plattformer. Wechsle zwischen freigeschalteten Jahren und Genres, um Regeln und Grafik zu ändern.",
+    "レトロなアクションゲームでコインとカートリッジを集め、解放した年代やジャンルを切り替えてルールと画面の変化を楽しもう。",
+    "레트로 플랫포머에서 동전과 게임 카트리지를 모으고, 해금한 시대와 장르를 바꿔 화면과 규칙을 바꿔 보세요.",
+    "اجمع العملات وأشرطة الألعاب في لعبة منصات قديمة، ثم بدّل بين العصور والأنواع التي فتحتها لتغيير الرسومات والقواعد.",
+    "रेट्रो प्लेटफ़ॉर्मर में सिक्के और गेम कार्ट्रिज जुटाएँ, फिर दृश्य और नियम बदलने के लिए खुले हुए दौर और शैलियाँ चुनें।",
+    "Kumpulkan koin dan kartrid dalam game platform retro. Ganti era dan genre yang terbuka untuk mengubah grafis dan aturan.",
+    "Собирайте монеты и картриджи в ретроплатформере. Меняйте открытые эпохи и жанры, чтобы менять графику и правила.",
+    "Raccogli monete e cartucce in un platform retrò. Cambia le epoche e i generi sbloccati per modificare grafica e regole.",
+    "Retro platform oyununda para ve kartuş topla. Grafikleri ve kuralları değiştirmek için açılan dönemler ve türler arasında geçiş yap.",
+)))
