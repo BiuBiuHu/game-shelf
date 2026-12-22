@@ -1,0 +1,43 @@
+{
+  "slug": "mate-o-muerte",
+  "title": "Mate o Muerte",
+  "description": "A Spanish-language retro run-and-gun across ten levels to reclaim the galaxy’s yerba mate. Claude Opus 5.6 via Gentle Shell made code, design and music; Codex CLI made the art. PC tested; local co-op and touch documented by the creator.",
+  "url": "https://gentleman-programming.github.io/mate-o-muerte/",
+  "creator": "Gentleman Programming",
+  "creator_url": "https://github.com/Gentleman-Programming/mate-o-muerte",
+  "creator_github": "Gentleman-Programming",
+  "genre": "shooter",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Gentle Shell",
+  "evidence_url": "https://github.com/Gentleman-Programming/mate-o-muerte",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Pixel art",
+    "Retro",
+    "Run and gun"
+  ],
+  "controls": [
+    [
+      "Arrows / WASD",
+      "Move"
+    ],
+    [
+      "X / J",
+      "Shoot"
+    ],
+    [
+      "Z / K / Space",
+      "Jump"
+    ],
+    [
+      "Esc / P",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://gentleman-programming.github.io/mate-o-muerte/"
+}
