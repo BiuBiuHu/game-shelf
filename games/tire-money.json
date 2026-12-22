@@ -29,5 +29,7 @@
       "Q / E",
       "Rotate the camera"
     ]
-  ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://tire-money.vercel.app/"
 }
