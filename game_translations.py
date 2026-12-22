@@ -168,3 +168,20 @@ DESCRIPTIONS["hold-up-the-sun"] = dict(zip(LANGS, (
     "Guida uno stormo di storni in una valle al crepuscolo e raduna gli uccelli luminosi. Continua a volare per ritardare il tramonto.",
     "Sığırcık sürüsünü alacakaranlıkta vadiden geçir ve ışıldayan kuşları topla. Güneşin batmasını geciktirmek için uçmayı sürdür.",
 )))
+
+DESCRIPTIONS["sunset-clash"] = dict(zip(LANGS, (
+    '选择五位低多边形格斗家之一，在落日下的神社进行对战。可以挑战单人街机模式，也可以两个人共用一台电脑键盘对战。',
+    '選擇五位低多邊形格鬥家之一，在落日下的神社進行對戰。可以挑戰單人街機模式，也可以兩人共用一台電腦鍵盤對戰。',
+    'Elige uno de cinco luchadores de estética poligonal y combate en un santuario al atardecer. Juega en modo arcade o enfrenta a otra persona en el mismo teclado.',
+    'Escolha um dos cinco lutadores de visual low-poly e lute em um santuário ao pôr do sol. Jogue no modo arcade ou desafie outra pessoa no mesmo teclado.',
+    'Choisissez un des cinq combattants low-poly et affrontez vos adversaires dans un sanctuaire au coucher du soleil. Jouez en mode arcade ou à deux sur le même clavier.',
+    'Wähle einen von fünf Low-Poly-Kämpfern und tritt bei Sonnenuntergang an einem Schrein an. Spiele im Arcade-Modus oder zu zweit an derselben Tastatur.',
+    'ローポリゴンの格闘家5人から選び、夕暮れの神社で対戦しよう。アーケードモードや、1台のキーボードを使う2人対戦が楽しめる。',
+    '로우 폴리곤 격투가 다섯 명 중 한 명을 골라 노을이 지는 신사에서 대결하세요. 아케이드 모드와 같은 키보드로 즐기는 2인 대전이 있습니다.',
+    'اختر واحداً من خمسة مقاتلين بأسلوب المضلعات البسيط وتنافس في معبد عند الغروب. العب نمط الأركيد أو تحدَّ لاعباً آخر على لوحة المفاتيح نفسها.',
+    'पाँच लो-पॉली लड़ाकों में से एक चुनें और सूर्यास्त के समय एक मंदिर में मुकाबला करें। आर्केड मोड खेलें या एक ही कीबोर्ड पर दूसरे खिलाड़ी को चुनौती दें।',
+    'Pilih satu dari lima petarung low-poly dan bertarung di kuil saat matahari terbenam. Mainkan mode arkade atau tantang pemain lain dengan satu keyboard.',
+    'Выберите одного из пяти низкополигональных бойцов и сражайтесь у святилища на закате. Играйте в аркадном режиме или вдвоём на одной клавиатуре.',
+    'Scegli uno dei cinque lottatori low-poly e combatti in un santuario al tramonto. Gioca in modalità arcade o sfida un’altra persona sulla stessa tastiera.',
+    'Beş düşük poligonlu dövüşçüden birini seç ve gün batımında bir tapınakta mücadele et. Arcade modunda oyna veya aynı klavyeyi kullanarak bir rakiple karşılaş.',
+)))
