@@ -14,6 +14,7 @@ from game_titles import display_title
 from discovery import newest
 from creator_resources import creator_resources
 from catalog_copy import COPY as CATALOG_COPY
+from share_copy import HOME_SHARE
 from pagination import PAGE_SIZE, page_label, page_route, pagination
 from editor_picks import editor_picks
 from site_header import REPOSITORY, site_header
@@ -351,7 +352,25 @@ def main():
             end = offset + PAGE_SIZE
             relative_root = "../" * route.count("/")
             catalog_assets = relative_root + preview_path if relative_root else preview_path
-            heading = home_heading if page == 1 else home_heading + " · " + page_label(lang, page)
+            if page == 1:
+                headline, summary = HOME_SHARE[lang]
+                heading = f"{headline} | Game Shelf"
+                share_image = "home-card-zh.jpg" if lang == "zh-Hans" else "home-card.jpg"
+                share_url = escape(base + "social/" + share_image, quote=True)
+                share_alt = escape(heading, quote=True)
+                social = (
+                    '<meta property="og:site_name" content="Game Shelf">'
+                    f'<meta property="og:image" content="{share_url}">'
+                    f'<meta property="og:image:alt" content="{share_alt}">'
+                    '<meta property="og:image:type" content="image/jpeg">'
+                    '<meta property="og:image:width" content="1200">'
+                    '<meta property="og:image:height" content="630">'
+                    '<meta name="twitter:card" content="summary_large_image">'
+                    f'<meta name="twitter:image" content="{share_url}">'
+                )
+            else:
+                heading = home_heading + " · " + page_label(lang, page)
+                summary, social = tx["intro"], ""
             listing = structured_data({"@type":"CollectionPage","url":local_base+route,"name":heading,"inLanguage":lang,
                 "mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i,"name":display_title(e,lang),
                 "url":local_base+f'games/{e["slug"]}/'} for i,e in enumerate(catalog[offset:end],offset+1)]}})
@@ -359,7 +378,7 @@ def main():
             parked = [(i,e) for i,e in enumerate(catalog) if i<offset or i>=end]
             inactive = ('<template data-catalog-reserve>' +
                 "".join(card(e,catalog_assets,root=relative_root,order=i,lang=lang) for i,e in parked) + '</template>') if parked else ""
-            emit(route,home, **meta(base,route,lang,heading,tx["intro"]), SCHEMA=listing,
+            emit(route,home, **meta(base,route,lang,heading,summary), SOCIAL=social, SCHEMA=listing,
                  ROOT=relative_root or "./", ASSETS=catalog_assets, PAGE=str(page), PAGESIZE=str(PAGE_SIZE),
                  CARDS=visible, RESERVE=inactive, PAGER=pagination(lang,page,total_pages,relative_root),
                  FILTERS=filters(catalog,lang), TOTAL=str(len(catalog)),
