@@ -7,6 +7,36 @@
   const groups = Object.fromEntries(names.map(name => [
     name, [...filters.querySelectorAll(`[data-facet="${name}"] [data-value]`)]
   ]));
+  const modelOrder = $("model-order");
+  if (modelOrder) {
+    const modelGroup = filters.querySelector('[data-facet="model"]');
+    const controls = [...modelOrder.querySelectorAll("[data-order]")];
+    const original = groups.model;
+    const divider = name => {
+      const label = document.createElement("span");
+      label.className = "model-provider-heading";
+      label.textContent = name;
+      return label;
+    };
+    const providers = new Map();
+    for (const chip of original) {
+      const name = chip.dataset.modelProvider;
+      if (!name) continue;
+      if (!providers.has(name)) providers.set(name, []);
+      providers.get(name).push(chip);
+    }
+    const byProvider = [
+      ...original.filter(chip => !chip.dataset.value),
+      ...[...providers.keys()].sort().flatMap(name => [divider(name), ...providers.get(name)]),
+      ...original.filter(chip => chip.dataset.value && !chip.dataset.modelProvider)
+    ];
+    for (const choice of controls) {
+      choice.addEventListener("click", () => {
+        for (const other of controls) other.setAttribute("aria-pressed", String(other === choice));
+        modelGroup.replaceChildren(...(choice.dataset.order === "provider" ? byProvider : original));
+      });
+    }
+  }
   const summary = $("summary");
   const reset = summary.querySelector("[data-reset]");
   const count = summary.querySelector("[data-count]");

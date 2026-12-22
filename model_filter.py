@@ -1,0 +1,42 @@
+"""Presentation metadata for catalog model filters (not a capability leaderboard)."""
+
+# Dates come from provider/official platform announcements. Unverified dates
+# remain absent and are listed below known launches, never guessed from a name.
+# https://openai.com/news/product-releases/
+# https://www.anthropic.com/news/models
+# https://deepmind.google/models/model-cards/
+# https://console.volcengine.com/ark/region:cn-beijing/docs/agent-plan-personal-model-release
+RELEASES = {
+    "claude-opus-5-6": "2026-12-21", "claude-sonnet-5-6": "2026-12-21",
+    "gemini-helium": "2026-12-18", "deepseek-v4-1-flash-1214": "2026-12-15",
+    "gpt-6-3-astra": "2026-12-11", "minimax-m4": "2026-12-08",
+    "gemini-4-neon": "2026-11-18", "gpt-6-2-astra": "2026-11-17",
+    "gemini-4-hydrogen": "2026-11-12", "gemini-4-carbon": "2026-11-10",
+    "claude-fable-5-2": "2026-11-09", "kimi-k3-1-pro": "2026-10-24",
+    "claude-sonnet-5-5": "2026-09-28", "claude-opus-5-5": "2026-09-22",
+    "gpt-6-astra": "2026-09-03", "claude-opus-5": "2026-07-24",
+    "claude-opus-4-8": "2026-05-28", "claude-opus-4-6": "2026-02-05",
+}
+VENDORS = {"gpt": "OpenAI", "claude": "Anthropic", "gemini": "Google",
+           "deepseek": "DeepSeek", "kimi": "Moonshot AI", "minimax": "MiniMax"}
+ORDER_LABELS = {
+    "en": ("Newest first", "By provider"),
+    "zh-Hans": ("最新发布", "按厂商"),
+    "zh-Hant": ("最新發布", "按廠商"),
+    "es": ("Más recientes", "Por proveedor"),
+    "pt": ("Mais recentes", "Por fornecedor"),
+    "fr": ("Plus récents", "Par fournisseur"),
+    "de": ("Neueste zuerst", "Nach Anbieter"),
+    "ja": ("新しい順", "提供元別"),
+    "ko": ("최신순", "제공사별"),
+    "ar": ("الأحدث أولًا", "حسب المزود"),
+    "hi": ("नवीनतम पहले", "प्रदाता के अनुसार"),
+    "id": ("Terbaru", "Menurut penyedia"),
+    "ru": ("Сначала новые", "По поставщику"),
+    "it": ("Più recenti", "Per fornitore"),
+    "tr": ("En yeni", "Sağlayıcıya göre"),
+}
+
+
+def newest_models(models):
+    return sorted(models, key=lambda slug: RELEASES.get(slug, ""), reverse=True)
