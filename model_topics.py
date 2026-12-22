@@ -91,6 +91,24 @@ OPUS56_SEARCH = {
     ),
 }
 
+# Keep the existing canonical page for each locale, with real play evidence.
+for local_opus in """zh-Hant|Claude Opus 5.6 做的遊戲：網頁線上試玩|在電腦瀏覽器玩 3D 甩尾遊戲 TIRE MONEY。查看實玩畫面、鍵盤操作與作者的模型說明。|先玩《TIRE MONEY》|WASD 駕駛，空白鍵拉手煞車；試著在第一座圓環持續甩尾。尚未驗證手機觸控。|查看作者的模型說明
+es|Juegos con Claude Opus 5.6 para jugar en línea|Prueba TIRE MONEY, un juego de derrapes en 3D para navegador. Incluye una captura real, controles de PC y la fuente del autor.|Empieza con TIRE MONEY|Usa WASD para conducir y Espacio para el freno de mano. Prueba un derrape en la primera rotonda. Sin prueba táctil en móvil.|Ver qué modelo usó el autor
+pt|Jogos feitos com Claude Opus 5.6 para jogar online|Jogue TIRE MONEY, um jogo 3D de drift no navegador. Veja a imagem de gameplay, os controles no PC e a fonte do criador.|Comece por TIRE MONEY|Use WASD para dirigir e Espaço para o freio de mão. Tente derrapar na primeira rotatória. Controles de toque não verificados.|Veja o modelo indicado pelo criador
+fr|Jeux créés avec Claude Opus 5.6 à jouer en ligne|Jouez à TIRE MONEY, un jeu de drift en 3D dans le navigateur. Retrouvez une capture en jeu, les commandes sur ordinateur et la source du créateur.|Commencez par TIRE MONEY|Conduisez avec WASD et utilisez Espace pour le frein à main. Essayez de déraper au premier rond-point. Le tactile n’a pas été vérifié.|Voir le modèle indiqué par le créateur
+de|Browser-Spiele mit Claude Opus 5.6 online spielen|Spiele TIRE MONEY, ein 3D-Driftspiel im Browser. Mit Gameplay-Bild, PC-Steuerung und Modellnachweis des Entwicklers.|Probier zuerst TIRE MONEY|Fahre mit WASD, bremse mit der Leertaste. Versuch am ersten Kreisverkehr zu driften. Touch-Steuerung wurde nicht geprüft.|Modellangabe des Entwicklers ansehen
+ja|Claude Opus 5.6で作られたブラウザーゲーム|3Dドリフトゲーム「TIRE MONEY」をPCのブラウザーで試せます。実際のゲーム画面、操作方法、制作者のモデル情報を掲載。|まずは「TIRE MONEY」|WASDで運転、スペースでサイドブレーキ。最初のラウンドアバウトでドリフトを試してみましょう。タッチ操作は未検証です。|制作者によるモデル情報を見る
+ko|Claude Opus 5.6으로 만든 브라우저 게임|PC 브라우저에서 3D 드리프트 게임 TIRE MONEY를 플레이하세요. 실제 게임 화면, 조작법, 제작자의 모델 출처를 확인할 수 있습니다.|TIRE MONEY부터 플레이하기|WASD로 운전하고 스페이스바로 핸드브레이크를 사용하세요. 첫 회전교차로에서 드리프트를 시도해 보세요. 터치 조작은 확인하지 않았습니다.|제작자가 밝힌 모델 확인하기
+ar|ألعاب متصفح صُنعت باستخدام Claude Opus 5.6|جرّب TIRE MONEY، لعبة انجراف ثلاثية الأبعاد في المتصفح. شاهد لقطة من اللعب وتعرّف على تحكم الحاسوب ومصدر النموذج.|ابدأ بلعبة TIRE MONEY|استخدم WASD للقيادة ومفتاح المسافة لفرامل اليد. جرّب الانجراف عند أول دوّار. لم نتحقق من التحكم باللمس.|اطّلع على النموذج الذي ذكره المطوّر
+hi|Claude Opus 5.6 से बने ऑनलाइन ब्राउज़र गेम|TIRE MONEY को कंप्यूटर के ब्राउज़र में खेलें। इस 3D ड्रिफ़्ट गेम का असली स्क्रीनशॉट, कंट्रोल और निर्माता का मॉडल स्रोत देखें।|पहले TIRE MONEY खेलें|WASD से गाड़ी चलाएँ और हैंडब्रेक के लिए स्पेस दबाएँ। पहले गोलचक्कर पर ड्रिफ़्ट आज़माएँ। टच कंट्रोल की जाँच नहीं हुई है।|निर्माता ने कौन-सा मॉडल इस्तेमाल किया
+id|Game browser buatan Claude Opus 5.6 yang bisa dimainkan online|Mainkan TIRE MONEY, game drift 3D di browser. Lihat tangkapan layar permainan, kontrol PC, dan sumber model dari pembuatnya.|Mulai dengan TIRE MONEY|Pakai WASD untuk menyetir dan Spasi untuk rem tangan. Coba drift di bundaran pertama. Kontrol sentuh belum diverifikasi.|Lihat keterangan model dari pembuat
+ru|Браузерные игры, сделанные с Claude Opus 5.6|Играйте в TIRE MONEY, трёхмерную игру про дрифт в браузере. На странице есть кадр из игры, управление на ПК и источник автора.|Начните с TIRE MONEY|Управляйте с помощью WASD, а ручной тормоз включайте пробелом. Попробуйте дрифт на первом кольце. Сенсорное управление не проверено.|Посмотреть, какую модель указал автор
+it|Giochi creati con Claude Opus 5.6 da giocare online|Prova TIRE MONEY, un gioco di drift 3D nel browser. Trovi uno screenshot di gioco, i comandi per PC e la fonte del creatore.|Inizia con TIRE MONEY|Usa WASD per guidare e la barra spaziatrice per il freno a mano. Prova a derapare alla prima rotonda. I comandi touch non sono stati verificati.|Vedi il modello indicato dall’autore
+tr|Claude Opus 5.6 ile yapılan tarayıcı oyunları|Tarayıcıda 3D drift oyunu TIRE MONEY’yi oyna. Gerçek oyun görüntüsünü, PC kontrollerini ve yapımcının model kaynağını gör.|TIRE MONEY ile başla|WASD ile sür, el freni için Boşluk tuşunu kullan. İlk dönel kavşakta drift yapmayı dene. Dokunmatik kontroller doğrulanmadı.|Yapımcının model açıklamasına bak""".splitlines():
+    locale, title, summary, pick, controls, credit = local_opus.split("|")
+    OPUS56_SEARCH[locale] = (title, summary, summary, pick, controls, credit)
+
+
 def add_topics(catalog, models, genres, base, out, template, render, structured, versions):
     exact={model_route(k):(name,(k,),None) for k,name in models.items() if any(k in e.get("models",[]) for e in catalog)}
     parts={e["slug"]:e for e in catalog}
@@ -122,7 +140,7 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
                 example=next((e for e in games if e["slug"]=="tire-money"),None)
                 if example:
                     heading,desc,opener,pick,controls,credit=OPUS56_SEARCH[lang]
-                    release_label=("Anthropic 发布说明（2026 年 12 月 21 日）" if lang=="zh-Hans" else "Anthropic release announcement (December 21, 2026)")
+                    release_label=("Anthropic 发布说明（2026 年 12 月 21 日）" if lang=="zh-Hans" else "Anthropic release announcement (December 21, 2026)" if lang=="en" else "Anthropic · 2026-12-21")
                     extra=(f'<p><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" '
                            f'target="_blank" rel="noopener noreferrer">{escape(release_label)}</a></p>'
                            f'<h2><a href="../games/tire-money/">{escape(pick)}</a></h2>'
