@@ -13,6 +13,8 @@ from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE 
 
 from nightshift_comparison import COPY as NIGHT_COPY, ROUTE as NIGHT_ROUTE, SLUGS as NIGHT_SLUGS, SOURCE as NIGHT_SOURCE
 
+from rockfield_comparison import COPY as ROCK_COPY, ROUTE as ROCK_ROUTE, SLUGS as ROCK_SLUGS, SOURCE as ROCK_SOURCE
+
 FAMILIES = {
     "gemini-4-games/": ("Google Gemini 4", ("gemini-4-neon","gemini-4-carbon","gemini-4-hydrogen"), "https://deepmind.google/models/gemini/"),
     "claude-games/": ("Claude", ("claude-opus-5-6","claude-opus-5-5","claude-sonnet-5-6","claude-sonnet-5-5","claude-fable-5-2","claude-opus-4-8","claude-opus-4-6"), None),
@@ -57,7 +59,7 @@ COMPARISON_NOTES = {
 def challenge_links(catalog):
     """Build reverse links only for rounds whose pages are actually generated."""
     available = {game["slug"] for game in catalog}
-    groups = ((0, COMPARISON, COMPARED), (1, RACE_ROUTE, RACE_SLUGS), (2, NIGHT_ROUTE, NIGHT_SLUGS))
+    groups = ((0, COMPARISON, COMPARED), (1, RACE_ROUTE, RACE_SLUGS), (2, NIGHT_ROUTE, NIGHT_SLUGS), (3, ROCK_ROUTE, ROCK_SLUGS))
     by_slug = {}
     for index, route, slugs in groups:
         if set(slugs).issubset(available):
@@ -67,7 +69,8 @@ def challenge_links(catalog):
 
 
 def localized_challenge_link(route, index, lang):
-    return CHALLENGES[lang][0] + " · " + CHALLENGES[lang][3][index]
+    label = ROCK_COPY[lang][0] if route==ROCK_ROUTE else CHALLENGES[lang][3][index]
+    return CHALLENGES[lang][0] + " · " + label
 
 
 def model_route(key):
@@ -115,6 +118,8 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
     parts={e["slug"]:e for e in catalog}
     nights=[parts[s] for s in NIGHT_SLUGS if s in parts]
     has_night=len(nights)==len(NIGHT_SLUGS)
+    rocks=[parts[s] for s in ROCK_SLUGS if s in parts]
+    has_rock=len(rocks)==len(ROCK_SLUGS)
     groupings={**exact, **FAMILIES}
     pages=[]
     for lang,prefix in LOCALES.items():
@@ -155,6 +160,8 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
                 related.append((RACE_ROUTE,RACE_COPY[lang][0]))
             if has_night and any(e["slug"] in NIGHT_SLUGS for e in games):
                 related.append((NIGHT_ROUTE,NIGHT_COPY[lang][0]))
+            if has_rock and any(e["slug"] in ROCK_SLUGS for e in games):
+                related.append((ROCK_ROUTE,ROCK_COPY[lang][0]))
             pages.append(write_topic(base,out,prefix,lang,route,heading,desc,opener,extra,games,related,
                                      models,genres,template,render,structured,versions))
         compare=[parts[s] for s in COMPARED if s in parts]
@@ -174,7 +181,14 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
             origin=f'<p><a href="{NIGHT_SOURCE}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: Ediz Ege Mercan</a></p>'
             pages.append(write_topic(base,out,prefix,lang,NIGHT_ROUTE,nightheading,nightintro,nightintro,origin,nights,
                 [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",tx["label"])],models,genres,template,render,structured,versions))
+        if has_rock:
+            heading, intro=ROCK_COPY[lang]
+            origin=f'<p><a href="{ROCK_SOURCE}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: GameSlop</a></p>'
+            pages.append(write_topic(base,out,prefix,lang,ROCK_ROUTE,heading,intro,intro,origin,rocks,
+                [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),(model_route("gpt-6-3-astra"),models["gpt-6-3-astra"]),(model_route("claude-opus-5-6"),models["claude-opus-5-6"])],
+                models,genres,template,render,structured,versions))
         rounds = [
+            (3, "rockfield-3d", ROCK_ROUTE, rocks, ROCK_SLUGS, "GameSlop", ROCK_COPY[lang][1]),
             (2, "nightshift", NIGHT_ROUTE, nights, NIGHT_SLUGS, "Ediz Ege Mercan", NIGHT_COPY[lang][1]),
             (0, "tower-defense", COMPARISON, compare, COMPARED, "Adam Holter", COMPARISON_NOTES[lang]),
             (1, "racing", RACE_ROUTE, racers, RACE_SLUGS, "ViktorKav", RACE_COPY[lang][1]+" "+RACE_COPY[lang][2]),
@@ -219,7 +233,7 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     schema=structured({"@type":"CollectionPage","url":base+prefix+route,"inLanguage":lang,"name":heading,
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
     loc=base+prefix+route
-    section = "challenges" if route in (COMPARISON,RACE_ROUTE,NIGHT_ROUTE) else "models"
+    section = "challenges" if route in (COMPARISON,RACE_ROUTE,NIGHT_ROUTE,ROCK_ROUTE) else "models"
     current = "page" if route=="models/" else "location"
     candidates = sorted(entries, key=lambda entry: entry["slug"] != "tire-money") if route == model_route("claude-opus-5-6") else entries
     page=render(template,**meta(base,route,lang,heading+" | Game Shelf",description),
@@ -241,7 +255,7 @@ def write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,re
     for index,anchor,route,games,required,creator,summary in rounds:
         if not games or len(games)!=len(required):
             continue
-        name = names[index]
+        name = ROCK_COPY[lang][0] if route==ROCK_ROUTE else names[index]
         section_id = f"round-{anchor}"
         jumps.append(f'<a class="btn" href="#{section_id}">{escape(name)}</a>')
         games_html = "".join(topic_game_card(e,lang,root,assets,models,genres,challenge=True) for e in games)

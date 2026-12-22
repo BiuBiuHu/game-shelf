@@ -134,3 +134,20 @@ DESCRIPTIONS["looptown"] = dict(zip(LANGS, (
     "Dondolati con la corda, guida e apri portali per altri mondi. Esplora la città cilindrica senza missioni.",
     "Silindir biçimli şehirde iple sallan, araba sür ve başka dünyalara geçit aç. Görev olmadan dilediğin gibi keşfet.",
 )))
+
+DESCRIPTIONS["rockfield-3d-astra"] = dict(zip(LANGS, (
+    "驾驶截击机打碎小行星。集齐三枚能量碎片，就能三连发。",
+    "駕駛截擊機打碎小行星。集齊三枚能量碎片，就能三連發。",
+    "Pilota un interceptor, rompe asteroides y recoge tres fragmentos para el disparo triple.",
+    "Pilote um interceptador, destrua asteroides e junte três fragmentos para o disparo triplo.",
+    "Pilotez un intercepteur, brisez les astéroïdes et ramassez trois fragments pour le tir triple.",
+    "Steuere einen Abfangjäger, zerstöre Asteroiden und sammle drei Splitter für Dreifachschüsse.",
+    "迎撃機で小惑星を砕き、破片を3つ集めて三連射を使おう。",
+    "요격기로 소행성을 부수고 파편 세 개를 모아 삼중 사격을 쓰세요.",
+    "قد مركبة اعتراض وحطّم الكويكبات واجمع ثلاث شظايا لإطلاق ثلاثي.",
+    "यान से क्षुद्रग्रह तोड़ें और तिहरे शॉट के लिए तीन टुकड़े जुटाएँ।",
+    "Kendalikan pesawat pencegat, hancurkan asteroid, dan kumpulkan tiga pecahan untuk tembakan rangkap tiga.",
+    "Управляйте перехватчиком, разбивайте астероиды и собирайте три осколка для тройного выстрела.",
+    "Pilota un intercettore, distruggi asteroidi e raccogli tre frammenti per il colpo triplo.",
+    "Önleme gemisiyle asteroitleri parçala ve üçlü atış için üç parça topla.",
+)))

@@ -1,0 +1,14 @@
+{
+  "slug": "rockfield-3d-astra",
+  "title": "ROCKFIELD 3D (Astra)",
+  "description": "The GPT-6.3 Astra version of GameSlop’s asteroid challenge. Pilot an interceptor, shoot asteroids and collect three flux shards for triple fire.",
+  "url": "https://gameslop.live/lab/retro-3d/gpt-6-3-astra-asteroids-1/",
+  "creator": "GameSlop",
+  "creator_url": "https://gameslop.live/",
+  "genre": "shooter",
+  "models": ["gpt-6-3-astra"],
+  "evidence_url": "https://gameslop.live/astra-6-3-vs-opus-5-6/",
+  "devices": ["pc"],
+  "tags": ["Space", "Arcade", "3D"],
+  "controls": [["Enter", "Start"], ["← / →", "Rotate"], ["↑", "Thrust"], ["Space", "Fire"]]
+}
