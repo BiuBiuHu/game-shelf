@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+apex-rush-superbike|巅峰极速：公路摩托|巔峰極速：公路重機
 magnet-league-opus|磁力联赛 · Opus 版|磁力聯賽 · Opus 版
 planet-smasher-sonnet|彗星破冰 · Sonnet 版|彗星破冰 · Sonnet 版
 planet-smasher-opus|彗星破冰|彗星破冰
