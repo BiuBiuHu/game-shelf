@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+plumb|果冻李子|果凍李子
 dancing-robots|舞动机器人|舞動機器人
 mate-o-muerte|马黛茶大作战|馬黛茶大作戰
 daylight-saving|昼光乒乓|晝光乒乓

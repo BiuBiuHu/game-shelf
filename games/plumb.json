@@ -1,0 +1,47 @@
+{
+  "slug": "plumb",
+  "title": "Plumb",
+  "description": "Tilt green hills to roll a soft plum, collect berries to grow, and bump or split the jelly to reach the flag across twelve levels. Made with Claude Opus 5.6 in one ololo session. PC tested; touch is described by the creator but not tested.",
+  "url": "https://ololo-dev.github.io/jelly-tilt-opus-5-6/",
+  "creator": "ololo-dev",
+  "creator_url": "https://github.com/ololo-dev/jelly-tilt-opus-5-6",
+  "creator_github": "ololo-dev",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/ololo-dev/jelly-tilt-opus-5-6",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Physics",
+    "Jelly",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Left / Right or A / D",
+      "Tilt the world"
+    ],
+    [
+      "Both directions, release",
+      "Bump"
+    ],
+    [
+      "Down / S",
+      "Split"
+    ],
+    [
+      "Up / W (hold)",
+      "Gather"
+    ],
+    [
+      "Esc",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ololo-dev.github.io/jelly-tilt-opus-5-6/"
+}
