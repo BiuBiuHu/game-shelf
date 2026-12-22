@@ -1,0 +1,6 @@
+Game: Dancing Robots
+Creator: Demian-7, https://github.com/Demian-7/dancing-robots
+Model evidence: https://github.com/Demian-7/dancing-robots
+Original game: https://dancing-robots.pages.dev/
+Gameplay capture: 2026-12-23 (PC).
+Game Shelf links to the original creator; no game files redistributed.
