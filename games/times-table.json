@@ -1,0 +1,14 @@
+{
+  "slug": "times-table",
+  "title": "Times Table: year × genre",
+  "description": "Begin in a retro platformer and collect coins and game cartridges. Change the year and genre to change the graphics and rules as you progress.",
+  "url": "https://play-times-table.netlify.app/",
+  "creator": "Ethan Mollick",
+  "creator_url": "https://www.oneusefulthing.org/",
+  "genre": "platformer",
+  "models": ["claude-opus-5-6"],
+  "evidence_url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+  "devices": ["pc"],
+  "tags": ["Retro", "Arcade"],
+  "controls": [["WASD", "Move"], ["Space", "Act or jump"], ["Arrow keys", "Switch unlocked eras and genres"]]
+}
