@@ -1,0 +1,42 @@
+{
+  "slug": "planet-smasher-opus",
+  "title": "Planet Smasher",
+  "description": "Aim a comet around a moon, past a rock arc and into a ring of ice without touching the blue planet. Adjust angle and power to break as much ice as you can in one shot. CmdBench’s Claude Opus 5.6 build; desktop controls tested.",
+  "url": "https://cmdbench.com/gaming/planet-smasher/claude-opus-5-6-max/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/planet-smasher/claude-opus-5-6-max/",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://cmdbench.com/gaming/planet-smasher/claude-opus-5-6-max/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Space",
+    "Physics",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Left / Right",
+      "Aim"
+    ],
+    [
+      "Up / Down",
+      "Power"
+    ],
+    [
+      "Space",
+      "Launch"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/planet-smasher/claude-opus-5-6-max/build/"
+}
