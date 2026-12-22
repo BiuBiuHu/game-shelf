@@ -6,7 +6,7 @@ from quick_art import quick_bg, responsive_preview, FEATURED_SIZES, has_gameplay
 PICKS = ("embervale", "aurelia-isle-of-light", "storm-run")
 MARKET_PICKS = {"es": ("uno-serra-do-sol", "aurelia-isle-of-light", "storm-run")}
 # Rotate the primary hero after each model launch with a verified game and real screenshot.
-LAUNCH_PICK = "tire-money"
+LAUNCH_PICK = "looptown"
 MARKET_LEAD_SIZES = "(min-width: 1480px) 470px, (min-width: 701px) 38vw, 54vw"
 COPY = {
     "en": ("Editor’s picks", "Play something new today.", "From desktop adventures to mobile puzzles. No account needed.", "Browse all games"),

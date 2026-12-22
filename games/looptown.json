@@ -14,5 +14,7 @@
   "devices": ["pc"],
   "language_note": "Game interface: English and Turkish.",
   "tags": ["Sandbox", "3D"],
+  "preview_source": "https://github.com/cxkki/looptown/blob/main/screenshot.jpg",
+  "preview_kind": "gameplay",
   "controls": [["WASD", "Move"], ["Mouse", "Look"], ["M", "Map"], ["V", "Portal gun"]]
 }
