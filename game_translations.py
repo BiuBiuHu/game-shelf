@@ -185,3 +185,20 @@ DESCRIPTIONS["sunset-clash"] = dict(zip(LANGS, (
     'Scegli uno dei cinque lottatori low-poly e combatti in un santuario al tramonto. Gioca in modalità arcade o sfida un’altra persona sulla stessa tastiera.',
     'Beş düşük poligonlu dövüşçüden birini seç ve gün batımında bir tapınakta mücadele et. Arcade modunda oyna veya aynı klavyeyi kullanarak bir rakiple karşılaş.',
 )))
+
+DESCRIPTIONS["potkukelkka"] = dict(zip(LANGS, (
+    "骑滑橇穿过赫尔辛基白雪皑皑的圣诞市集，从摊位收集包裹，在电车离站前送达。",
+    "騎滑橇穿越赫爾辛基白雪皚皚的聖誕市集，從攤位收集包裹，在電車離站前送達。",
+    "Recorre en trineo el mercado navideño nevado de Helsinki, recoge paquetes y entrégalos antes de que salga el tranvía.",
+    "Percorra de trenó o mercado de Natal nevado de Helsinque, recolha encomendas e entregue-as antes de o bonde partir.",
+    "Parcourez en trottinette des neiges le marché de Noël d’Helsinki, collectez les colis et livrez-les avant le départ du tramway.",
+    "Fahre mit einem Tretschlitten über Helsinkis verschneiten Weihnachtsmarkt, sammle Pakete und liefere sie vor der Abfahrt der Straßenbahn ab.",
+    "ヘルシンキの雪のクリスマスマーケットをキックスレッドで巡り、荷物を集めて路面電車の出発前に届けよう。",
+    "헬싱키의 눈 덮인 크리스마스 시장을 킥슬레드로 돌아다니며 소포를 모아 트램이 떠나기 전에 배달하세요.",
+    "تجوّل بزلاجة في سوق عيد الميلاد الثلجي في هلسنكي، واجمع الطرود وسلّمها قبل انطلاق الترام.",
+    "हेलसिंकी के बर्फ़ीले क्रिसमस बाज़ार में स्लेज चलाएँ, पार्सल इकट्ठे करें और ट्राम के जाने से पहले पहुँचाएँ।",
+    "Naiki kereta luncur di pasar Natal Helsinki yang bersalju, kumpulkan paket dan kirim sebelum trem berangkat.",
+    "Катайтесь на финских санках по заснежённой рождественской ярмарке Хельсинки, собирайте посылки и доставляйте их до отправления трамвая.",
+    "Percorri in slitta il mercatino natalizio innevato di Helsinki, raccogli i pacchi e consegnali prima della partenza del tram.",
+    "Helsinki'nin karlı Noel pazarında kızakla dolaş, paketleri topla ve tramvay kalkmadan teslim et.",
+)))

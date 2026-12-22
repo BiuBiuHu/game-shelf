@@ -1,0 +1,5 @@
+Potkukelkka by Tim Borovkov.
+Original playable game: https://potkukelkka.timb.dev/
+Author and model evidence: https://github.com/timborovkov/potkukelkka
+Game Shelf captured this editorial still during a desktop round on 22 December 2026.
+Card images are cropped for layout. No game files are redistributed.

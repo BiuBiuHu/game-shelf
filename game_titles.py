@@ -8,6 +8,7 @@ christmas-express-helium|圣诞特快列车|聖誕特快列車
 rockfield-3d|岩群突围 3D|岩群突圍 3D
 rockfield-3d-astra|岩群突围 3D（Astra 版）|岩群突圍 3D（Astra 版）
 times-table|年代游戏表|年代遊戲表
+potkukelkka|圣诞市集滑橇|聖誕市集滑橇
 sunset-clash|落日对决|落日對決
 hold-up-the-sun|托住太阳|托住太陽
 looptown|环城漫游|環城漫遊
