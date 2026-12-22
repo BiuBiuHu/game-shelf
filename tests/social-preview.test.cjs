@@ -60,3 +60,20 @@ test('all public HTML routes have one social preview, without loading it as page
     assert.doesNotMatch(body, /(?:src|srcset)="[^"]*\/social\//, route);
   }
 });
+
+test('game card leads with model and gameplay while attribution stays on the page', () => {
+  for (const locale of ['', 'zh/', 'zh-hant/', 'es/', 'pt/', 'fr/', 'de/', 'ja/', 'ko/', 'ar/', 'hi/', 'id/', 'ru/', 'it/', 'tr/']) {
+    const html = fs.readFileSync('_site/' + locale + 'games/tire-money/index.html', 'utf8');
+    const [head, body] = html.split('</head>');
+    const desc = head.match(/property="og:description" content="([^"]+)"/)?.[1];
+    assert.ok(desc?.includes('Claude Opus 5.6'), locale);
+    assert.doesNotMatch(desc, /Danteboiz420/);
+    assert.ok(head.includes(`name="twitter:description" content="${desc}"`), locale);
+    assert.match(body, /Danteboiz420/);
+    assert.match(head, /rel="shortcut icon" href="https:\/\/gameshelf\.top\/favicon\.ico"/);
+    assert.equal(head.match(/property="og:description"/g)?.length, 1);
+  }
+  const zh = fs.readFileSync('_site/zh/games/tire-money/index.html','utf8');
+  assert.match(zh, /property="og:description" content="Claude Opus 5\.6 制作的赛车漂移游戏/);
+  assert.match(zh, /name="description" content="Danteboiz420 用 Claude Opus 5\.6/);
+});

@@ -48,8 +48,9 @@ def render_social_cards(catalog, out):
             canvas = Image.new("RGB", SIZE, "#1c1435")
             shot = ImageOps.contain(source.convert("RGB"), SIZE, Image.Resampling.LANCZOS)
             canvas.paste(shot, ((SIZE[0]-shot.width)//2, (SIZE[1]-shot.height)//2))
-        badge = mark(78)
-        canvas.paste(badge, (1075, 504), badge)
+        # Both the logo and its padding survive a centered 1:1 crop.
+        badge = mark(132)
+        canvas.paste(badge, (735, 45), badge)
         canvas.save(game_dir / f"{slug}.jpg", quality=88, optimize=True)
 
 
@@ -60,6 +61,8 @@ def social_meta(base, heading, description, image, alt=None):
     image_alt = escape(alt or heading, quote=True)
     return (
         '<meta property="og:site_name" content="Game Shelf">'
+        f'<meta property="og:title" content="{title}">'
+        f'<meta property="og:description" content="{text}">'
         f'<meta property="og:image" content="{url}">'
         f'<meta property="og:image:alt" content="{image_alt}">'
         '<meta property="og:image:type" content="image/jpeg">'
@@ -70,12 +73,13 @@ def social_meta(base, heading, description, image, alt=None):
         f'<meta name="twitter:description" content="{text}">'
         f'<meta name="twitter:image" content="{url}">'
         f'<meta name="twitter:image:alt" content="{image_alt}">'
+        f'<link rel="shortcut icon" href="{escape(base + "favicon.ico", quote=True)}">'
         f'<link rel="apple-touch-icon" sizes="180x180" href="{escape(base + MARK, quote=True)}">'
     )
 
 
 def game_image(entry):
-    return f'social/games/{entry["slug"]}.jpg' if has_gameplay_preview(entry) else GENERIC
+    return f'social/games/{entry["slug"]}.jpg?v=2' if has_gameplay_preview(entry) else GENERIC
 
 
 def collection_social(base, heading, description, entries, display_title, lang):
