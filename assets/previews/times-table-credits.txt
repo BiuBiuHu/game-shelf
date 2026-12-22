@@ -1,0 +1,5 @@
+Times Table: year × genre by Ethan Mollick.
+Original playable game: https://play-times-table.netlify.app/
+Author and model / prompt evidence: https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep
+Game Shelf captured this editorial still during a desktop round on 22 December 2026.
+Card images are cropped for layout. No game files are redistributed.
