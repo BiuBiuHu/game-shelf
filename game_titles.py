@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+broadside|大航海：舷炮交锋|大航海：舷砲交鋒
 whiteout-run-opus|雪域速降|雪域速降
 bloom-isle|花开小岛|花開小島
 marble-mayhem-sonnet|弹珠狂飙|彈珠狂飆
