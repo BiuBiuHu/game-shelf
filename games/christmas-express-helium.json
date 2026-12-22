@@ -1,0 +1,35 @@
+{
+  "slug": "christmas-express-helium",
+  "title": "Christmas Express",
+  "description": "CmdBench’s Gemini Helium browser train simulation. Choose gift cars, manage throttle and braking across an icy alpine viaduct, then stop in the marked station zone.",
+  "url": "https://cmdbench.com/gaming/christmas-express/gemini-helium-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/christmas-express/gemini-helium-xhigh/",
+  "genre": "simulation",
+  "models": [
+    "gemini-helium"
+  ],
+  "coding_agent": "Antigravity CLI",
+  "evidence_url": "https://cmdbench.com/gaming/christmas-express/gemini-helium-xhigh/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Trains",
+    "Winter"
+  ],
+  "controls": [
+    [
+      "← / →",
+      "Choose cars"
+    ],
+    [
+      "Space",
+      "Depart"
+    ],
+    [
+      "↑ / ↓",
+      "Throttle / brake"
+    ]
+  ]
+}
