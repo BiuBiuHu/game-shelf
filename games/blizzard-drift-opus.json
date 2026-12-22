@@ -1,0 +1,42 @@
+{
+  "slug": "blizzard-drift-opus",
+  "title": "Blizzard Drift",
+  "description": "Slide a rally coupe through a snowy harbor at dusk in a 45-second drifting challenge. Use the handbrake and countersteer to chain clean passes between illuminated flags. CmdBench built this version with Claude Opus 5.6 in Claude Code.",
+  "url": "https://cmdbench.com/gaming/blizzard-drift/claude-opus-5-6-max/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/blizzard-drift/claude-opus-5-6-max/",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://cmdbench.com/gaming/blizzard-drift/claude-opus-5-6-max/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Drifting",
+    "Snow",
+    "3D"
+  ],
+  "controls": [
+    [
+      "Enter / Start",
+      "Start"
+    ],
+    [
+      "A / D or Left / Right",
+      "Steer"
+    ],
+    [
+      "Space",
+      "Handbrake"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/blizzard-drift/claude-opus-5-6-max/build/"
+}
