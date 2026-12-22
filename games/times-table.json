@@ -6,9 +6,32 @@
   "creator": "Ethan Mollick",
   "creator_url": "https://www.oneusefulthing.org/",
   "genre": "platformer",
-  "models": ["claude-opus-5-6"],
+  "models": [
+    "claude-opus-5-6"
+  ],
   "evidence_url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-  "devices": ["pc"],
-  "tags": ["Retro", "Arcade"],
-  "controls": [["WASD", "Move"], ["Space", "Act or jump"], ["Arrow keys", "Switch unlocked eras and genres"]]
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Retro",
+    "Arcade"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "Space",
+      "Act or jump"
+    ],
+    [
+      "Arrow keys",
+      "Switch unlocked eras and genres"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://play-times-table.netlify.app/",
+  "prompt_url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
 }
