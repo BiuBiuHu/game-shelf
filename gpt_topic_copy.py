@@ -26,3 +26,27 @@ COPY = {
                     NAVLABEL="专题导航", BROWSE="浏览全部游戏", LANGUAGE="English", ALTLANG="en",
                     PLAY="打开原版", DETAILS="游戏详情", EVIDENCE="模型出处", MOBILE="电脑 + 手机", PC="电脑"),
 }
+# These two editions already receive non-brand search visits. Keep the same URLs.
+COPY["es"] = dict(
+    HEADING="Juegos hechos con GPT-6.3 Astra para jugar en el navegador",
+    DESCRIPTION="Prueba juegos de GPT-6.3 Astra: puzles táctiles, carreras aéreas y un simulador del metro de París. Verifica el dispositivo y la fuente de cada juego.",
+    INTRO="Descubre juegos de navegador creados con GPT-6.3 Astra. Cada ficha enlaza el original del autor y la fuente que identifica el modelo.",
+    PICKTITLE="Qué jugar en móvil o en PC",
+    PICKS="En móvil, mueve los espejos de The Bell Pond o atraviesa puertas en FLINCH. En PC, conduce un tren en Métro Paris o explora bajo el agua en Slopwater.",
+    SOURCE="El modelo y los controles se indican a partir de las fuentes de cada juego. Las versiones son de sus creadores; no alojamos los archivos.",
+)
+COPY["tr"] = dict(
+    HEADING="Tarayıcıda oynanabilen GPT-6.3 Astra oyunları",
+    DESCRIPTION="GPT-6.3 Astra ile yapılan tarayıcı oyunlarını deneyin: dokunmatik bulmaca, uçuş yarışı ve Paris metrosu. Cihaz desteğini ve yapımcı kaynaklarını görün.",
+    INTRO="GPT-6.3 Astra ile yapılan tarayıcı oyunlarını keşfedin. Her oyunda yapımcının orijinal bağlantısı ve modelin belirtildiği kaynak bulunur.",
+    PICKTITLE="Telefonda veya bilgisayarda ne oynanır?",
+    PICKS="Telefonda The Bell Pond’da aynaları çevirin veya FLINCH’te kapılardan uçun. Bilgisayarda Métro Paris’te tren sürün veya Slopwater’da su altını keşfedin.",
+    SOURCE="Model ve kontrol bilgileri oyunun kendi kaynaklarına dayanır. Oyun dosyalarını Game Shelf barındırmaz.",
+)
+PICK_LINKS = {
+    "en": ("Touch puzzle", "Flight time trial", "Desktop train simulator", "Desktop underwater exploration"),
+    "zh-Hans": ("触屏镜面解谜", "飞行计时挑战", "电脑版地铁模拟", "电脑版水下探索"),
+    "es": ("Puzle táctil", "Contrarreloj aérea", "Simulador de metro para PC", "Exploración submarina para PC"),
+    "tr": ("Dokunmatik bulmaca", "Süreli uçuş yarışı", "Bilgisayar için metro simülasyonu", "Bilgisayar için su altı keşfi"),
+}
+PICK_SLUGS = ("the-bell-pond", "flinch", "metro-paris", "slopwater")

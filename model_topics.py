@@ -7,7 +7,7 @@ from discovery import LABELS, prompt_section
 from challenge_column import COPY as CHALLENGES, ROUTE as CHALLENGE_ROUTE, ROUND_DETAILS, SEARCH_TITLES
 from quick_art import has_gameplay_preview
 from site_header import site_header
-from gpt_topic_copy import COPY as GPT_COPY
+from gpt_topic_copy import COPY as GPT_COPY, PICK_LINKS, PICK_SLUGS
 from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY
 
 from nightshift_comparison import COPY as NIGHT_COPY, ROUTE as NIGHT_ROUTE, SLUGS as NIGHT_SLUGS, SOURCE as NIGHT_SOURCE
@@ -95,7 +95,10 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
             if keys==("gpt-6-3-astra",) and lang in GPT_COPY:
                 copy=GPT_COPY[lang]
                 heading,desc,opener=copy["HEADING"],copy["DESCRIPTION"],copy["INTRO"]
-                extra=f'<h2>{escape(copy["PICKTITLE"])}</h2><p>{escape(copy["PICKS"])}</p><p>{escape(copy["SOURCE"])}</p>'
+                available = {e["slug"]: e for e in games}
+                links = "".join(f'<li><a href="../games/{slug}/">{escape(display_title(available[slug], lang))}</a>: {escape(label)}</li>'
+                                for slug,label in zip(PICK_SLUGS,PICK_LINKS[lang]) if slug in available)
+                extra=f'<h2>{escape(copy["PICKTITLE"])}</h2><p>{escape(copy["PICKS"])}</p><ul>{links}</ul><p>{escape(copy["SOURCE"])}</p>'
             if origin: extra+=f'<p><a href="{escape(origin)}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: {escape(name)}</a></p>'
             related=[(r,models[k]) for k in keys if (r:=model_route(k))!=route and r in exact]
             if any(key.startswith(("gemini-4-", "gpt-6-3-")) for key in keys):
