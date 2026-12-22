@@ -185,7 +185,7 @@ test("racing comparison includes four original variants and the distinct touch b
 });
 
 test("editorial homepage serves localised picks in static HTML without heavy media", () => {
-  const expected = ["embervale","aurelia-isle-of-light","storm-run"];
+  const expected = ["embervale","aurelia-isle-of-light","tire-money"];
   for (const locale of ["", "zh/", "es/", "ar/"]) {
     const html = fs.readFileSync("_site/"+locale+"index.html","utf8");
     const deck = html.match(/<section class="feature-deck"[^]*?<\/section>/)[0];
