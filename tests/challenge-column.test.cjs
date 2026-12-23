@@ -159,3 +159,21 @@ test("registered rounds link model pages, source, distinct original games and re
     }
   }
 });
+
+test("Magnet League model labels match the original CmdBench version URLs", () => {
+  const versions = [
+    ["magnet-league-opus", "claude-opus-5-6-max", "claude-opus-5-6"],
+    ["magnet-league-sonnet", "claude-sonnet-5-6-max", "claude-sonnet-5-6"],
+    ["magnet-league-astra", "gpt-6-3-astra-xhigh", "gpt-6-3-astra"]
+  ];
+  for (const [slug, build, model] of versions) {
+    const entry = JSON.parse(readFileSync(`games/${slug}.json`, "utf8"));
+    assert.equal(entry.url, `https://cmdbench.com/gaming/magnet-league/${build}/build/`);
+    assert.deepEqual(entry.models, [model]);
+    assert.ok(registry.find(round => round.key === "magnet-league").slugs.includes(slug));
+  }
+  for (const lang of locales) {
+    const compare = read(lang + "magnet-league-model-comparison/");
+    for (const [slug] of versions) assert.ok(compare.includes(`data-challenge-play="${slug}"`));
+  }
+});

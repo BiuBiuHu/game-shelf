@@ -7,7 +7,7 @@
   "creator_url": "https://cmdbench.com/gaming/magnet-league/",
   "genre": "simulation",
   "models": [
-    "claude-opus-5-6"
+    "gpt-6-3-astra"
   ],
   "evidence_url": "https://cmdbench.com/gaming/magnet-league/",
   "devices": [
