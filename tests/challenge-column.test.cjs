@@ -188,3 +188,12 @@ test("Christmas Express Muse retains original model, playable-demo limitation an
   assert.ok(registry.find(r=>r.key==="christmas-express").slugs.includes(slug));
   for(const lang of locales) assert.ok(read(lang+"christmas-express-model-comparison/").includes('data-challenge-play="'+slug+'"'));
 });
+
+test("Planet Smasher Gemini Helium uses its own original version and model evidence", () => {
+  const slug="planet-smasher-helium";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["gemini-helium"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/planet-smasher/gemini-helium-xhigh/build/");
+  assert.ok(registry.find(r=>r.key==="planet-smasher").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"planet-smasher-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
