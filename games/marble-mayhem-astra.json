@@ -1,0 +1,37 @@
+{
+  "slug": "marble-mayhem-astra",
+  "title": "Marble Mayhem",
+  "description": "Race a gold marble against 15 rivals on a gear-driven 3D track. Choose a safe wide route or a faster chute at two forks. CmdBench GPT-6.3 Astra Extra high version; PC start and rail switching verified, touch untested.",
+  "url": "https://cmdbench.com/gaming/marble-mayhem/gpt-6-3-astra-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/marble-mayhem/",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/marble-mayhem/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Marbles",
+    "Physics",
+    "3D"
+  ],
+  "controls": [
+    [
+      "Enter / Start",
+      "Start race"
+    ],
+    [
+      "A / D or Left / Right",
+      "Switch rails"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/marble-mayhem/gpt-6-3-astra-xhigh/build/"
+}
