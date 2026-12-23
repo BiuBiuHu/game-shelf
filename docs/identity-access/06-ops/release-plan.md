@@ -24,7 +24,7 @@
 
 ### 2.2 变更来源与发布决策证据
 
-单仓 BiuBiuHu/game-shelf。默认分支 main 基点 3d160df，承接已验收本地版本后保存点 6d2ceda。分支 feature/identity-oauth-staging。代码候选 `b5239315126fabedf5f3d997cb0d5edac043be87`。未推送、未归并，无默认分支 merge commit、线上部署或预发 deployment ID。
+单仓 BiuBiuHu/game-shelf。默认分支 main 基点 3d160df，承接已验收本地版本后保存点 6d2ceda。分支 feature/identity-oauth-staging。代码候选 `b5239315126fabedf5f3d997cb0d5edac043be87`。功能分支已推送，交接前已核对远端审批提交 3fe5a95。见[接手说明](../HANDOFF.md)。未归并，无默认分支 merge commit、线上部署或预发 deployment ID。
 
 | 组件 | 决策 | 反查与依据 |
 |---|---|---|
