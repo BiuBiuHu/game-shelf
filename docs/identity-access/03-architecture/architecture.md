@@ -5,11 +5,13 @@
 v0.1 · 2026-12-23 · 针对不同域名与不受信任的游戏脚本，选择顶层导航、一次性交接和服务端授权。
 v0.2 · 2026-12-23 · 补充可运行的本地实现与目标架构差异，防止将开发适配器发布。
 
+v0.3 · 2026-12-23 · 将身份提供方验证拆为可单独关停的试验，降低接入风险。
+
 ## 1. 当前决策
 
 沿用隔离游戏源。账号 Worker 提供可信页面和 API，游戏 Worker 只管自己作品的会话与同源 WS。D1 是拟用的身份与授权存储，Lobby 保留 SQLite。本地仿真已使用 Miniflare D1、三个独立游戏 Worker 和 SQLite Lobby，无云端建库。
 
-本机由 Node HTTPS 网关编排 D1、模拟提供方和投稿校验。写决策在单进程内串行执行，关联记录以 D1 batch 提交。游戏网关通过 Miniflare 私有绑定兑换票据，重连同时检查本局凭据与作品内主体。会员连接约每 45 秒复核，游客每次开局无需访问身份服务。操作员通过私有 Unix 套接字审核。真实多实例锁、服务端身份核验、云暂存和实际授权端点尚未接入。
+本机由 Node HTTPS 网关编排 D1、模拟提供方和投稿校验。写决策在单进程内串行执行，关联记录以 D1 batch 提交。游戏网关通过 Miniflare 私有绑定兑换票据，重连同时检查本局凭据与作品内主体。会员连接约每 45 秒复核，游客每次开局无需访问身份服务。操作员通过私有 Unix 套接字审核。真实多实例锁、服务端身份核验、云暂存和真实账号联测仍待完成。
 
 ## 2. 分层架构
 
@@ -44,6 +46,33 @@ flowchart TD
 REQ-IA-01 由游戏网关本地发放匿名游戏会话。02、03 归身份服务。04 归作品服务。05 由网关和 Lobby 共管。06 对应配额及清理，07 对应运行核验。
 
 ## 4. 调用关系
+
+本轮 b523931 使用独立的短期身份验证入口，只有登录、查看当前主体和退出。沿用 oauth4webapi，Access JWT 使用 jose 校验。专用 D1 的 pilot_guard 核对环境，pilot_quota 限制窗口，pilot_sessions 以条件更新原子消费五分钟事务并轮换会话。派生玩家标记只用于试验，页面展示前 12 位，绝不作为授权依据。平台账号、记录继承及游戏交接仍在本地实验室。
+
+```mermaid
+sequenceDiagram
+  participant B as 受邀浏览器
+  participant X as Cloudflare Access
+  participant W as 独立身份 Worker
+  participant D as 专属 D1
+  participant P as Google 或 GitHub
+  B->>X: HTTPS 同步访问与成员准入
+  X->>W: HTTPS JWT 含专属 aud 和主体
+  W->>X: HTTPS 公钥获取并校验签名
+  W->>D: 同步核对 origin 与 epoch
+  B->>X: POST 登录表单含 CSRF
+  X->>W: 准入后转发同源请求
+  W->>D: 限额与一次性事务
+  W-->>B: 303 至固定授权页
+  B->>P: HTTPS PKCE S256 授权
+  P-->>B: 回调 code 与 state
+  B->>X: 顶层 GET 固定回调
+  X->>W: 验证准入后交回请求
+  W->>D: 原子认领，校验浏览器和提供方
+  W->>P: 同步服务端换码，验证 ID Token 或读取用户 ID
+  W->>D: 校验事务仍有效并轮换会话
+  W-->>B: HttpOnly 会话与 303 干净地址
+```
 
 ```mermaid
 sequenceDiagram

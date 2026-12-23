@@ -6,7 +6,15 @@ v0.1 · 2026-12-23 · 建立首轮可追踪需求和验收证据清单。
 
 v0.2 · 2026-12-23 · 归档本地回归结果与证据，版本 b66ecf4。
 
+v0.3 · 2026-12-23 · 增加 b523931 构建与复验证据。
+
 ## 1. 证据摘要
+
+本次评审包 evidence/ 下 suite.log 为 11 项测试和构建摘要，browser4.log 为两种屏幕，lab.log 为三款游戏回归。shots/ 中 Google 和 GitHub 各含 start、cancel、restored 和 logout 四张实际功能页。REQ-IA-02、03、06、07 对应 tests/staging.test.mjs 和 tests/pilot-browser.py，REQ-IA-01、04、05 对应 tests/browser.py。IA-19 的真实验证缺失。
+
+代码 b523931，构建模块 SHA-256 为 `9c79a06bc5cc34239e0426c5fc2e2126d3392a28d87e0957a66cd6351d18d2a0`。本机 Node 24.22.3、Miniflare 5.20261217.1、Chromium 156.0.8078.79。复查模块包含真实提供方 URL 和 pilot_guard，排除原站、旧预发、模拟入口、作品、游戏和审核工具。旧版证据记录在上一份本地包。
+
+### v0.2 本地基线
 
 已完成本地实现、复验及[逐项判定](../05-testing/test-report.md)。分发包内 evidence/ 保存测试摘要与截图，测试生成数据不入库。
 

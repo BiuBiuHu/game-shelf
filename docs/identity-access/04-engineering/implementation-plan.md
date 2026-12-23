@@ -5,7 +5,11 @@
 v0.1 · 2026-12-23 · 从最新主干起步，分步验证新身份与旧游戏契约。
 v0.2 · 2026-12-23 · 以 992bbaa 为审核保存点，恢复基线并实现本地账号和游戏闭环。
 
+v0.3 · 2026-12-23 · 同步主干后分离真实端点与实验室。
+
 ## 1. 当前决策
+
+用户要求推进实际提供方接入及部署评审。本地实施使用 implementation-loop，远端按 release-gated 评审。原工作树 eeaf989 干净，git ls-remote 确认 main，git pull --ff-only 至 3d160df 后新建 feature/identity-oauth-staging，合入已验收本地基线得到 6d2ceda。9324405 完成端点，b523931 完成 Worker。未更改远端。
 
 implementation-loop · 仅本地实施。931aa2e 引入固定基线，2f8234e 为本地身份和审核中间保存点，e4c2f63 接通 UI 与游戏，b66ecf4 固定跨标签复测夹具。真实提供方与共享预发尚未获部署批准。
 
