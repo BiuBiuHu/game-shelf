@@ -1,0 +1,4 @@
+Gelgit — ratelonai
+Actual gameplay screenshot captured by Game Shelf, 2026-12-23, from https://ratelonai.github.io/opus56/gelgit/
+Model evidence: https://github.com/ratelonai/opus56
+PC opening tested: right-arrow run, visible speed from 0 to 26 and HUD run 1/8. Later runs not verified. No game files redistributed.
