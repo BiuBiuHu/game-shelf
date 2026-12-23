@@ -1,0 +1,4 @@
+Actual gameplay screenshot captured by Game Shelf on 2026-12-23.
+Creator: CmdBench. Model and common prompt: https://cmdbench.com/gaming/ramen-rush/
+Play: https://cmdbench.com/gaming/ramen-rush/gpt-6-3-astra-xhigh/build/
+Game and artwork remain the creator’s work; editorial gameplay screenshot only.
