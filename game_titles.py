@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+marble-mayhem-helium|弹珠狂飙 · Gemini 版|彈珠狂飆 · Gemini 版
 marble-mayhem-opus|弹珠狂飙 · Opus 版|彈珠狂飆 · Opus 版
 marble-mayhem-astra|弹珠狂飙 · Astra 版|彈珠狂飆 · Astra 版
 blizzard-drift-helium|暴雪港湾漂移 · Gemini 版|暴雪港灣漂移 · Gemini 版

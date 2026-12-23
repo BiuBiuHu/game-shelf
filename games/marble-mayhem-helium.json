@@ -1,0 +1,38 @@
+{
+  "slug": "marble-mayhem-helium",
+  "title": "Marble Mayhem · Gemini Helium",
+  "description": "Race 15 rivals on a suspended clockwork track and switch between the safe rail and chute. Gemini Helium Extra high, Antigravity CLI 1.6.0; PC start and rail switching verified, touch untested. The source notes one additional workspace-only instruction.",
+  "url": "https://cmdbench.com/gaming/marble-mayhem/gemini-helium-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/marble-mayhem/gemini-helium-xhigh/",
+  "genre": "racing",
+  "models": [
+    "gemini-helium"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/marble-mayhem/gemini-helium-xhigh/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Marbles",
+    "Physics",
+    "3D"
+  ],
+  "controls": [
+    [
+      "Start race",
+      "Start race"
+    ],
+    [
+      "A / D or Left / Right",
+      "Switch rails"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/marble-mayhem/gemini-helium-xhigh/build/",
+  "coding_agent": "Antigravity CLI 1.6.0"
+}

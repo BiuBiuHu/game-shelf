@@ -1,0 +1,4 @@
+Creator: CmdBench / CmdBrief
+Source: https://cmdbench.com/gaming/marble-mayhem/gemini-helium-xhigh/
+Original game: https://cmdbench.com/gaming/marble-mayhem/gemini-helium-xhigh/build/
+Real gameplay screenshot captured by Game Shelf on 2026-12-24 (UTC+8), after Start Race and D switched SAFE to CHUTE; timer advanced 0.15 to 0.50 to 0.90 seconds, place P7/16. PC tested; touch and race completion not verified. Source notes one additional workspace-only prompt instruction. No game files mirrored.
