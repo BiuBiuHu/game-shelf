@@ -53,3 +53,18 @@ npm run test:e2e
 状态保存在 .local 下，或用 SHELF_STATE 指定专属私有目录。关闭时按 Ctrl+C。切换空目录可从干净状态启动。SHELF_DISABLE_ACCOUNT=1 npm start 停用新登录、投稿写入和会员身份交接。测试截图默认位于 .local/evidence，支持 SHELF_EVIDENCE 覆盖。不要提交用户包、证书、数据库、会话或审核套接字。
 
 服务端依赖单进程串行协调和 D1 batch，上传先在内存中校验大小，再交 Python 做单包校验。管理员依赖本机权限。正式接入前仍需实现和核验实际 OAuth 客户端、跨实例一致性、独立运维身份及远端存储与配额策略。不要把模拟提供方挂到任何共享入口。
+
+## 独立 OAuth 预发候选
+
+`npm start` 继续只启动本机模拟环境。独立的 `staging/worker.mjs` 使用 Google OpenID Connect 和 GitHub OAuth App 的固定官方端点。只验证身份、恢复与注销，当前不会访问三款游戏或写入正式账号。构建与离线验证如下。
+
+```sh
+npm ci
+npm run build:staging
+npm test
+npm run test:pilot
+```
+
+输出位于 `.local/identity-staging.mjs`。测试用 Miniflare 拦截所有第三方请求，使用本机生成的签名和临时数据库。浏览器脚本将授权选择替换为本机跳转，无需真实凭据。测试不证明真实提供方同意页或 Access 已通过。不要将 .local 目录作为静态资源上传。
+
+[发布评审](../docs/identity-access/06-ops/release-plan.md)和[配置与回退](../docs/identity-access/06-ops/ops-runbook.md)列出待核验的独立入口、访问控制、数据库和预算。只有编译后的 Worker 模块可进入评审。不要上传本地测试入口、测试密钥、浏览器测试或任何用户包。

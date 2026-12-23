@@ -29,12 +29,14 @@ export function provider(env, name) {
     secret,
     oidc: name === 'google',
     callback: env.STAGING_ORIGIN + '/v1/callback/' + name,
-    transport: (url, init) => {
+    transport: async (url, init) => {
       const { token, keys, user } = metadata.endpoints;
       requireThat(
         url === token ? init.method === 'POST' : (url === keys || url === user) && init.method === 'GET',
       );
-      return fetch(url, { ...init, redirect: 'error' });
+      const response = await fetch(url, { ...init, redirect: 'manual' });
+      requireThat(response.status < 300 || response.status >= 400);
+      return response;
     },
   });
 }
