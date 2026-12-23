@@ -168,3 +168,16 @@ body>footer{margin-block-start:auto}
 .model-order button[aria-pressed="true"]{background:#3c3034;border-color:#745948;color:var(--accent)}
 .model-provider-heading{flex-basis:100%;margin-block:.25rem .05rem;color:var(--muted);font-size:.75rem;font-weight:650}
 @media(pointer:coarse){.model-order button{min-height:44px}}
+
+/* Compact contest directory; full gameplay and provenance stay on each round page. */
+.challenge-index-card{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:var(--card,var(--panel,transparent));display:flex;flex-direction:column;scroll-margin-block-start:1rem}
+.challenge-index-preview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;min-width:0;aspect-ratio:32/9;overflow:hidden;text-decoration:none}
+.challenge-index-preview img{width:100%;height:100%;object-fit:cover;display:block}
+.challenge-index-copy{display:flex;flex-direction:column;align-items:flex-start;gap:.55rem;padding:.8rem;flex:1;min-width:0}
+.challenge-index-copy h2{margin:0;font-size:1.08rem;line-height:1.35;overflow-wrap:anywhere}
+.challenge-index-copy h2 a{color:inherit;text-decoration:none}
+.challenge-index-copy h2 a:hover{text-decoration:underline}
+.challenge-models{display:flex;flex-wrap:wrap;gap:.3rem}
+.challenge-model-badge{font-size:.75rem;color:var(--muted);border:1px solid var(--line);padding:.18rem .35rem;border-radius:.4rem}
+.challenge-index-credit{font-size:.8rem;margin:0;color:var(--muted)}
+.challenge-index-copy .primary{margin-block-start:auto}

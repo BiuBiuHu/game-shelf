@@ -14,6 +14,7 @@ from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE 
 from nightshift_comparison import COPY as NIGHT_COPY, ROUTE as NIGHT_ROUTE, SLUGS as NIGHT_SLUGS, SOURCE as NIGHT_SOURCE
 
 from rockfield_comparison import COPY as ROCK_COPY, ROUTE as ROCK_ROUTE, SLUGS as ROCK_SLUGS, SOURCE as ROCK_SOURCE
+from same_brief_rounds import ROUNDS as EDITORIAL_ROUNDS, verified_rounds, route_for, title_for, round_copy
 
 FAMILIES = {
     "gemini-4-games/": ("Google Gemini 4", ("gemini-4-neon","gemini-4-carbon","gemini-4-hydrogen"), "https://deepmind.google/models/gemini/"),
@@ -65,11 +66,15 @@ def challenge_links(catalog):
         if set(slugs).issubset(available):
             for slug in slugs:
                 by_slug.setdefault(slug, []).append((route, index))
+    for round_, games in verified_rounds(catalog):
+        for game in games:
+            by_slug.setdefault(game["slug"], []).append((route_for(round_), -1))
     return by_slug
 
 
 def localized_challenge_link(route, index, lang):
-    label = ROCK_COPY[lang][0] if route==ROCK_ROUTE else CHALLENGES[lang][3][index]
+    registered = next((r for r in EDITORIAL_ROUNDS if route_for(r) == route), None)
+    label = title_for(registered, lang) if registered else ROCK_COPY[lang][0] if route==ROCK_ROUTE else CHALLENGES[lang][3][index]
     return CHALLENGES[lang][0] + " · " + label
 
 
@@ -141,6 +146,7 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
     has_night=len(nights)==len(NIGHT_SLUGS)
     rocks=[parts[s] for s in ROCK_SLUGS if s in parts]
     has_rock=len(rocks)==len(ROCK_SLUGS)
+    editorial_rounds=list(verified_rounds(catalog))
     groupings={**exact, **FAMILIES}
     pages=[]
     for lang,prefix in LOCALES.items():
@@ -195,6 +201,9 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
                 related.append((NIGHT_ROUTE,NIGHT_COPY[lang][0]))
             if has_rock and any(e["slug"] in ROCK_SLUGS for e in games):
                 related.append((ROCK_ROUTE,ROCK_COPY[lang][0]))
+            for round_, round_games in editorial_rounds:
+                if any(any(m in e["models"] for m in keys) for e in round_games):
+                    related.append((route_for(round_), round_copy(round_, round_games, lang, models)[0]))
             pages.append(write_topic(base,out,prefix,lang,route,heading,desc,opener,extra,games,related,
                                      models,genres,template,render,structured,versions))
         compare=[parts[s] for s in COMPARED if s in parts]
@@ -226,6 +235,21 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
             (0, "tower-defense", COMPARISON, compare, COMPARED, "Adam Holter", COMPARISON_NOTES[lang]),
             (1, "racing", RACE_ROUTE, racers, RACE_SLUGS, "ViktorKav", RACE_COPY[lang][1]+" "+RACE_COPY[lang][2]),
         ]
+        for round_, round_games in editorial_rounds:
+            new_route=route_for(round_)
+            heading, intro=round_copy(round_, round_games, lang, models)
+            source=(f'<p><a href="{escape(round_["source"])}" target="_blank" rel="noopener noreferrer">'
+                    f'{escape(tx["evidence"])}: {escape(round_["creator"])}</a></p>')
+            # Original social posts may be inaccessible in some regions.
+            # Link creator-authored guides as additionally available references.
+            guide_links = dict((e["guide_url"],display_title(e,lang)) for e in round_games if e.get("guide_url"))
+            if guide_links:
+                source += '<p>' + " · ".join(f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: {escape(label)}</a>' for url,label in guide_links.items()) + '</p>'
+            model_ids=list(dict.fromkeys(m for game in round_games for m in game["models"]))
+            related=[(CHALLENGE_ROUTE,CHALLENGES[lang][0])]+[(model_route(m),models[m]) for m in model_ids]
+            pages.append(write_topic(base,out,prefix,lang,new_route,heading,intro,intro,source,round_games,related,
+                         models,genres,template,render,structured,versions))
+            rounds.append((-1,round_["key"],new_route,round_games,round_["slugs"],round_["creator"],intro))
         pages.append(write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,render,structured,versions))
         pages.append(write_topic(base,out,prefix,lang,"models/",tx["label"],tx["intro"],tx["intro"],"",[],links,
                                  models,genres,template,render,structured,versions))
@@ -253,9 +277,10 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     d=MESSAGES[lang]; tx=TEXT[lang]
     root="../"*route.count("/")
     assets="../"*(prefix+route).count("/")
+    is_round = route in (COMPARISON,RACE_ROUTE,NIGHT_ROUTE,ROCK_ROUTE) or any(route_for(r)==route for r in EDITORIAL_ROUNDS)
     cards=[]; items=[]
     for i,e in enumerate(entries,1):
-        cards.append(topic_game_card(e,lang,root,assets,models,genres))
+        cards.append(topic_game_card(e,lang,root,assets,models,genres,challenge=is_round))
         items.append({"@type":"ListItem","position":i,"name":display_title(e,lang),"url":base+prefix+f'games/{e["slug"]}/'})
     if not cards:
         items=[{"@type":"ListItem","position":i,"name":n,"url":base+prefix+r} for i,(r,n) in enumerate(related,1)]
@@ -266,7 +291,7 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     schema=structured({"@type":"CollectionPage","url":base+prefix+route,"inLanguage":lang,"name":heading,
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
     loc=base+prefix+route
-    section = "challenges" if route in (COMPARISON,RACE_ROUTE,NIGHT_ROUTE,ROCK_ROUTE) else "models"
+    section = "challenges" if is_round else "models"
     current = "page" if route=="models/" else "location"
     candidates = sorted(entries, key=lambda entry: entry["slug"] != "tire-money") if route == model_route("claude-opus-5-6") else entries
     page=render(template,**meta(base,route,lang,heading+" | Game Shelf",description),
@@ -288,27 +313,36 @@ def write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,re
     for index,anchor,route,games,required,creator,summary in rounds:
         if not games or len(games)!=len(required):
             continue
-        name = ROCK_COPY[lang][0] if route==ROCK_ROUTE else names[index]
+        registered=next((r for r in EDITORIAL_ROUNDS if route_for(r)==route),None)
+        name = round_copy(registered, games, lang, models)[0] if registered else ROCK_COPY[lang][0] if route==ROCK_ROUTE else names[index]
         section_id = f"round-{anchor}"
-        jumps.append(f'<a class="btn" href="#{section_id}">{escape(name)}</a>')
-        games_html = "".join(topic_game_card(e,lang,root,assets,models,genres,challenge=True) for e in games)
+        # Index is a compact directory, not a nested collection of full rounds.
+        # Keep stable fragment IDs for saved links and expose the independent
+        # round as a normal crawlable destination.
+        destination = root + route
         details_title = ROUND_DETAILS[lang]
+        preview = "".join(
+            f'<img src="{assets}previews/{escape(e["slug"])}.webp" width="480" height="270" loading="lazy" alt="{escape(display_title(e,lang))}">'
+            for e in [entry for entry in games if has_gameplay_preview(entry)][:2])
+        ids = list(dict.fromkeys(e["models"][0] for e in games if e.get("models")))
+        badges = "".join(f'<span class="challenge-model-badge"><bdi>{escape(models[m])}</bdi></span>' for m in ids)
+        card_name=title_for(registered,lang) if registered else name
         sections.append(
-            f'<section class="challenge-group" id="{section_id}" aria-labelledby="{section_id}-title">'
-            f'<div class="challenge-group-title"><h2 id="{section_id}-title">{escape(name)}</h2>'
-            f'<p><bdi>{escape(creator)}</bdi> · {escape(builds.format(n=len(games)))}</p></div>'
-            f'<p class="challenge-summary">{escape(summary)}</p>'
-            f'<div class="challenge-game-grid">{games_html}</div>'
-            f'<p class="challenge-details"><a href="{root}{route}">{escape(details_title)}</a></p></section>')
+            f'<article class="challenge-index-card" id="{section_id}" aria-labelledby="{section_id}-title">'
+            f'<a class="challenge-index-preview" href="{destination}" aria-label="{escape(name)}">{preview}</a>'
+            f'<div class="challenge-index-copy"><h2 id="{section_id}-title"><a href="{destination}">{escape(card_name)}</a></h2>'
+            f'<div class="challenge-models">{badges}</div>'
+            f'<p class="challenge-index-credit"><bdi>{escape(creator)}</bdi> · {escape(builds.format(n=len(games)))}</p>'
+            f'<a class="btn primary" href="{destination}">{escape(details_title)}</a></div></article>')
         items.append({"@type":"ListItem","position":len(items)+1,"name":name,"url":base+prefix+route})
     location=base+prefix+CHALLENGE_ROUTE
     schema=structured({"@type":"CollectionPage","url":location,"inLanguage":lang,"name":title,
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
-    search_description = intro + (" " + " · ".join(item["name"] for item in items) if items else "")
+    search_description = intro + (" " + " · ".join(item["name"] for item in items[:4]) if items else "")
     html=render(template,**meta(base,CHALLENGE_ROUTE,lang,SEARCH_TITLES[lang]+" | Game Shelf",search_description),
                 HEADER=site_header(root,assets,versions["MARKVER"],"challenges"),
                 ASSETS=assets,ROOT=root,HEADING=escape(title),INTRO=escape(intro),
-                EXTRA=f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS="".join(jumps),
+                EXTRA=f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS="",
                 CARDS="".join(sections),PROMPTSSECTION="",SCHEMA=schema,
                 SOCIAL=collection_social(base,SEARCH_TITLES[lang]+" | Game Shelf",search_description,
                                          [entry for group in rounds for entry in group[3]], display_title,lang), **versions)
