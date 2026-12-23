@@ -61,5 +61,10 @@
     "kind": "quote",
     "source": "https://www.reddit.com/r/ClaudeCoding/comments/1yqxjjv/i_gave_opus_56_three_short_prompts_80_minutes/",
     "text": "[Landscape-only]\nExplore ways to depict the mountains and fields in the background more realistically, and propose them.\nStart with Annecy.\nDo the other lakes too!"
+  },
+  "slopwater": {
+    "kind": "adapted",
+    "source": "https://developers.openai.com/showcase/slopwater",
+    "text": "Build an original browser-based submarine exploration game in a mysterious alien ocean. Begin deep underwater in a tiny sub with minimal interface. Create beautiful, immersive environments, giant curious but non-hostile marine creatures, varied places to explore and an atmospheric visual style. Prioritize rendering performance and polished gameplay, and iteratively test and share visual progress until the exploration feels complete."
   }
 }
