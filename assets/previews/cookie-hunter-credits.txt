@@ -1,0 +1,4 @@
+Creator: Ark (@quimedesu)
+Original game: https://quimmedes.github.io/tidebloom/
+Creator model evidence: https://x.com/quimedesu/status/2135150686715465897
+Actual PC gameplay captured by Game Shelf on 24 December 2026 UTC+8. Continue, W and Space; cookie count 3 to 6 in default mode; then Low graphics reload, character and Heliotree Isle rendered with 9 cookies. Long startup and intermittent dark rendering in cloud browser. Touch advertised, not independently tested. No mirrored files, no full original prompt located.
