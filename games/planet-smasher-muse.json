@@ -1,0 +1,42 @@
+{
+  "slug": "planet-smasher-muse",
+  "title": "Planet Smasher · Muse Glimmer 1.5",
+  "description": "Aim a comet around an ochre moon and break the 31-piece ice ring without hitting the blue planet or stone shield. CmdBench Muse Glimmer 1.5 Extra high; PC shot broke 2 pieces and scored 50. Touch unverified.",
+  "url": "https://cmdbench.com/gaming/planet-smasher/muse-glimmer-1-5-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/planet-smasher/muse-glimmer-1-5-xhigh/",
+  "genre": "puzzle",
+  "models": [
+    "muse-glimmer-1-5"
+  ],
+  "coding_agent": "OpenCode 2.5.1",
+  "evidence_url": "https://cmdbench.com/gaming/planet-smasher/muse-glimmer-1-5-xhigh/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Space",
+    "Physics",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Left / Right",
+      "Aim"
+    ],
+    [
+      "Up / Down",
+      "Power"
+    ],
+    [
+      "Space",
+      "Launch"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/planet-smasher/muse-glimmer-1-5-xhigh/build/"
+}
