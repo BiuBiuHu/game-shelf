@@ -1,0 +1,34 @@
+{
+  "slug": "vapurda-simit-opus",
+  "title": "Vapurda Simit · Opus 5.6",
+  "description": "Sell sesame bread rings aboard a Karaköy ferry in Istanbul for 60 seconds. Click approaching gulls to protect the tray and serve more customers. Yapaymesai identifies this as the Claude Opus 5.6 build. Turkish interface; PC tested.",
+  "url": "https://umutkulgi-png.github.io/simit-oyunu/opus-5-6.html",
+  "creator": "yapaymesai",
+  "creator_url": "https://github.com/umutkulgi-png/simit-oyunu",
+  "creator_github": "umutkulgi-png",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/umutkulgi-png/simit-oyunu",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Istanbul",
+    "Food",
+    "Timing"
+  ],
+  "controls": [
+    [
+      "Mouse click",
+      "Chase gulls away"
+    ],
+    [
+      "Start",
+      "Start a 60-second round"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://umutkulgi-png.github.io/simit-oyunu/opus-5-6.html"
+}

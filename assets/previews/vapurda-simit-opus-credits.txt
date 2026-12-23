@@ -1,0 +1,4 @@
+Vapurda Simit — yapaymesai (umutkulgi-png)
+Actual gameplay screenshot captured by Game Shelf, 2026-12-23, from https://umutkulgi-png.github.io/simit-oyunu/opus-5-6.html
+Model evidence: https://github.com/umutkulgi-png/simit-oyunu
+PC opening tested: sold counter 0 to 2, timer 60 to 56; click gameplay. Touch not independently tested. No game files redistributed.
