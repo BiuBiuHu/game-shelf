@@ -1,0 +1,46 @@
+{
+  "slug": "undelivered",
+  "title": "Undelivered",
+  "description": "Become a courier delivering seven lost letters before sunrise. Jump, glide and dash through dreamlike floating islands. Likhith Kotha made this 3D adventure with Claude Opus 5.6. PC movement verified; touch and gamepad controls are documented by the creator.",
+  "url": "https://likhith02.github.io/undelivered/",
+  "creator": "Likhith Kotha",
+  "creator_url": "https://github.com/Likhith02/undelivered",
+  "creator_github": "Likhith02",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/Likhith02/undelivered",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Exploration",
+    "Platformer"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Move"
+    ],
+    [
+      "Drag mouse",
+      "Look around"
+    ],
+    [
+      "Space",
+      "Jump / glide"
+    ],
+    [
+      "E",
+      "Interact"
+    ],
+    [
+      "Shift",
+      "Dash"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://likhith02.github.io/undelivered/"
+}
