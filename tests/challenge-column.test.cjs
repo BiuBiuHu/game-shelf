@@ -233,3 +233,13 @@ test("Blizzard Drift Muse uses its original source and correct model", () => {
   assert.ok(registry.find(r=>r.key==="blizzard-drift").slugs.includes(slug));
   for(const lang of locales) assert.ok(read(lang+"blizzard-drift-model-comparison/").includes('data-challenge-play="'+slug+'"'));
 });
+
+test("Blizzard Drift Gemini Helium retains its original source and extra-instruction disclosure", () => {
+  const slug="blizzard-drift-helium";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["gemini-helium"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/blizzard-drift/gemini-helium-xhigh/build/");
+  assert.match(entry.description,/additional workspace-only instruction/);
+  assert.ok(registry.find(r=>r.key==="blizzard-drift").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"blizzard-drift-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});

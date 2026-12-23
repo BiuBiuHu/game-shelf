@@ -1,0 +1,42 @@
+{
+  "slug": "blizzard-drift-helium",
+  "title": "Blizzard Drift · Gemini Helium",
+  "description": "Drive a red coupe around a lit snowy harbor circuit in 45 seconds. Gemini Helium Extra high, Antigravity CLI 1.6.0; PC start and steering verified, phone untested. The source notes one additional workspace-only instruction.",
+  "url": "https://cmdbench.com/gaming/blizzard-drift/gemini-helium-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/blizzard-drift/gemini-helium-xhigh/",
+  "genre": "racing",
+  "models": [
+    "gemini-helium"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/blizzard-drift/gemini-helium-xhigh/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Drifting",
+    "Snow",
+    "3D"
+  ],
+  "controls": [
+    [
+      "Start",
+      "Start"
+    ],
+    [
+      "A / D or Left / Right",
+      "Steer"
+    ],
+    [
+      "Space",
+      "Slide"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/blizzard-drift/gemini-helium-xhigh/build/",
+  "coding_agent": "Antigravity CLI 1.6.0"
+}

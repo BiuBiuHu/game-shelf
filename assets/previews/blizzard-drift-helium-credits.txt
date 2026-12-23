@@ -1,0 +1,6 @@
+Game: Blizzard Drift · Gemini Helium
+Creator: CmdBench
+Original game: https://cmdbench.com/gaming/blizzard-drift/gemini-helium-xhigh/build/
+Creator model evidence: https://cmdbench.com/gaming/blizzard-drift/gemini-helium-xhigh/
+Common challenge: https://cmdbench.com/gaming/blizzard-drift/
+Gameplay capture: 2026-12-24 PC; Start, A, D, Space; car and track visibly moved, timer advanced 44.9 to 43.4 seconds, capture at 43.5. No clean gate, full round, or mobile test. Author notes one added workspace-only instruction. Game Shelf links to the creator; no game files redistributed.
