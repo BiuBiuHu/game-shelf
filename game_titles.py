@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+code-finder-ep0|代码寻踪：序章|代碼尋蹤：序章
 silicon-trail|硅谷创业之路|矽谷創業之路
 monolith-breaker|浮空城堡：物理破坏|浮空城堡：物理破壞
 scuff-club|微型赛车俱乐部|微型賽車俱樂部
