@@ -1,0 +1,44 @@
+{
+  "slug": "last-blockbuster-opus55",
+  "title": "The Last Blockbuster",
+  "description": "Manage Oregon’s last video rental store for seven days. Ring up customers, replenish shelves and balance the budget. Kyrob321’s fan-made Claude Opus 5.5 Medium version of the same challenge; PC tested with a successful checkout.",
+  "url": "https://kyrob321.github.io/opus-5-6-vs-5-5/blockbuster-opus-5-5/",
+  "creator": "Kyrob321",
+  "creator_url": "https://github.com/Kyrob321/opus-5-6-vs-5-5",
+  "creator_github": "Kyrob321",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "evidence_url": "https://kyrob321.github.io/opus-5-6-vs-5-5/",
+  "prompt_url": "https://kyrob321.github.io/opus-5-6-vs-5-5/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Management",
+    "Time Management",
+    "2D",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "Space",
+      "Ring up"
+    ],
+    [
+      "R",
+      "Restock"
+    ],
+    [
+      "P",
+      "Pause"
+    ],
+    [
+      "H",
+      "Help"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://kyrob321.github.io/opus-5-6-vs-5-5/blockbuster-opus-5-5/"
+}
