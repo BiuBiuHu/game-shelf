@@ -1,0 +1,41 @@
+{
+  "slug": "planet-smasher-astra",
+  "title": "Planet Smasher · Astra",
+  "description": "Guide a glowing comet around the moon to shatter a 64-piece ice ring without striking the blue planet. GPT-6.3 Astra Extra high; PC aim, power, launch and replay verified. Touch is described but untested.",
+  "url": "https://cmdbench.com/gaming/planet-smasher/gpt-6-3-astra-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/planet-smasher/",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/planet-smasher/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Space",
+    "Physics",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Left / Right",
+      "Aim"
+    ],
+    [
+      "Up / Down",
+      "Power"
+    ],
+    [
+      "Space",
+      "Launch"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/planet-smasher/gpt-6-3-astra-xhigh/build/"
+}

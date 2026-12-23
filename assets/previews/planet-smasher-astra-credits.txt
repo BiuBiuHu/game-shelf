@@ -1,0 +1,6 @@
+Game: Planet Smasher · Astra
+Creator: CmdBench
+Original game: https://cmdbench.com/gaming/planet-smasher/gpt-6-3-astra-xhigh/build/
+Creator model evidence: https://cmdbench.com/gaming/planet-smasher/
+Common challenge: https://cmdbench.com/gaming/planet-smasher/
+Gameplay capture: 2026-12-23 PC; Start, increase power from 70% to 71%, Launch; 21/64 ice segments broken but planet hit, invalid score zero. Retry reset and second launch captured active flight. Mobile not tested. Game Shelf links to the creator; no game files redistributed.
