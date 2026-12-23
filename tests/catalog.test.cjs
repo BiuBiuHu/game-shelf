@@ -385,3 +385,20 @@ test("model filters default to verified release order in generated HTML", () => 
   assert.equal(order.at(-1), "unknown");
   assert.equal(order.length, new Set(order).size);
 });
+
+test('Opus model topic uses actual localized gameplay examples and canonical urls', () => {
+  for (const [locale, picks] of [
+    ['', ['last-rewind-video', 'ham-sandwich']],
+    ['zh/', ['last-rewind-video', 'ham-sandwich']],
+    ['es/', ['cuatro-en-raya', 'pase-al-hueco']],
+    ['ja/', ['hodomari-lights', 'moglass']],
+    ['tr/', ['vapurda-simit-opus', 'gelgit']],
+  ]) {
+    const html = fs.readFileSync('_site/' + locale + 'claude-opus-5-6-games/index.html', 'utf8');
+    assert.match(html, /Claude Opus 5\.6/);
+    assert.ok(html.includes('https://gameshelf.top/' + locale + 'claude-opus-5-6-games/'));
+    for (const slug of picks) assert.ok(html.includes('href="../games/' + slug + '/"'), locale + slug);
+    if (locale === 'tr/') assert.ok(html.indexOf('href="../games/vapurda-simit-opus/"') < html.indexOf('href="../games/tire-money/"'));
+    if (locale === 'es/') assert.ok(html.indexOf('href="../games/cuatro-en-raya/"') < html.indexOf('href="../games/tire-money/"'));
+  }
+});
