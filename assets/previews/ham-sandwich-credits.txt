@@ -1,0 +1,4 @@
+The Ham Sandwich Problem — Mehdi Talebi
+Actual gameplay screenshot captured by Game Shelf, 2026-12-23, from https://mehditalebi.dev/showcase/claude-opus-5-6/ham-sandwich/
+Model evidence: visible page credits Claude Opus 5.6.
+PC tested: tomato cut 51.9:48.1, 1.9% off; advanced to pretzel order. No game files redistributed.
