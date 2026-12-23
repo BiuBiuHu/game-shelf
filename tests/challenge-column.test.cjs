@@ -178,3 +178,13 @@ test("Magnet League model labels match the original CmdBench version URLs", () =
     for (const [slug] of versions) assert.ok(compare.includes(`data-challenge-play="${slug}"`));
   }
 });
+
+test("Christmas Express Muse retains original model, playable-demo limitation and round", () => {
+  const slug="christmas-express-muse";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["muse-glimmer-1-5"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/christmas-express/muse-glimmer-1-5-xhigh/build/");
+  assert.match(entry.description,/unavoidable bridge failure/);
+  assert.ok(registry.find(r=>r.key==="christmas-express").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"christmas-express-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
