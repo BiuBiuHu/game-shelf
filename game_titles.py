@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+out-in-480|微观潜航：480秒|微觀潛航：480秒
 origami|折纸之旅|摺紙之旅
 cebados|马黛茶：最后的热水行动|馬黛茶：最後的熱水行動
 ramen-rush-muse|夜市拉面摊 · Muse 版|夜市拉麵攤 · Muse 版

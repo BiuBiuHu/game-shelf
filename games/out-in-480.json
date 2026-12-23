@@ -1,0 +1,42 @@
+{
+  "slug": "out-in-480",
+  "title": "Out in 480",
+  "description": "Pilot a microscopic submarine through a fictional human body. The full run gives you 480 seconds of power; switch off systems to conserve energy and steer through the flow. An Arcade Alley experiment by rgijerde with Opus 5.6. PC test dive verified.",
+  "url": "https://rgijerde.github.io/Arcade-Alley/out-in-480/",
+  "creator": "rgijerde",
+  "creator_url": "https://github.com/rgijerde/Arcade-Alley",
+  "creator_github": "rgijerde",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/rgijerde/Arcade-Alley",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Submarine",
+    "Resource Management"
+  ],
+  "controls": [
+    [
+      "Arrow keys / mouse",
+      "Steer"
+    ],
+    [
+      "1 / 2 / 3 / 4",
+      "Switch off a system"
+    ],
+    [
+      "Boost button (hold)",
+      "Boost"
+    ],
+    [
+      "I",
+      "Invert vertical controls"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://rgijerde.github.io/Arcade-Alley/out-in-480/"
+}
