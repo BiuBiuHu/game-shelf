@@ -47,3 +47,24 @@ def pairs_from_rounds(rounds):
 
 def destination(pair, rounds):
     return pair_route(pair) if len(rounds) >= MIN_ROUNDS else rounds[0][0]
+
+
+# Localized controls shared by the two crawlable directory views.
+VIEW_COPY = {}
+for line in """en|Compare by game|Compare by model|Browse by model pair and compare their real gameplay across common challenges.
+zh-Hans|按游戏|按模型|按模型组合浏览，对比它们完成多道游戏题目的真实效果。
+zh-Hant|按遊戲|按模型|按模型組合瀏覽，比較它們完成多道遊戲題目的真實效果。
+es|Por juego|Por modelo|Explora parejas de modelos y compara sus juegos reales en retos comunes.
+pt|Por jogo|Por modelo|Explore pares de modelos e compare seus jogos reais em desafios comuns.
+fr|Par jeu|Par modèle|Explorez les paires de modèles et comparez leurs jeux sur des défis communs.
+de|Nach Spiel|Nach Modell|Entdecke Modellpaare und vergleiche ihre echten Spiele zu gemeinsamen Aufgaben.
+ja|ゲーム別|モデル別|モデルの組み合わせから、共通課題で作った実際のゲームを比較できます。
+ko|게임별|모델별|모델 조합을 찾아 공통 과제에서 만든 실제 게임을 비교하세요.
+ar|حسب اللعبة|حسب النموذج|تصفح أزواج النماذج وقارن ألعابها الفعلية عبر تحديات مشتركة.
+hi|गेम के अनुसार|मॉडल के अनुसार|मॉडल के जोड़े देखें और साझा चुनौतियों में उनके वास्तविक गेम की तुलना करें।
+id|Menurut game|Menurut model|Jelajahi pasangan model dan bandingkan game nyata dalam tantangan bersama.
+ru|По игре|По модели|Выберите пары моделей и сравните их реальные игры по общим заданиям.
+it|Per gioco|Per modello|Esplora coppie di modelli e confronta i loro giochi reali su sfide comuni.
+tr|Oyuna göre|Modele göre|Model çiftlerine göz atıp ortak görevlerdeki gerçek oyunlarını karşılaştır.""".splitlines():
+    lang, *labels = line.split("|")
+    VIEW_COPY[lang] = labels

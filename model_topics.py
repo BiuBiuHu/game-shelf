@@ -15,7 +15,7 @@ from nightshift_comparison import COPY as NIGHT_COPY, ROUTE as NIGHT_ROUTE, SLUG
 
 from rockfield_comparison import COPY as ROCK_COPY, ROUTE as ROCK_ROUTE, SLUGS as ROCK_SLUGS, SOURCE as ROCK_SOURCE
 from same_brief_rounds import ROUNDS as EDITORIAL_ROUNDS, verified_rounds, route_for, title_for, round_copy
-from model_pairs import COPY as PAIR_COPY, ROUTE as PAIR_HUB, MIN_ROUNDS, pairs_from_rounds, pair_route, destination
+from model_pairs import COPY as PAIR_COPY, VIEW_COPY, ROUTE as PAIR_HUB, MIN_ROUNDS, pairs_from_rounds, pair_route, destination
 
 FAMILIES = {
     "gemini-4-games/": ("Google Gemini 4", ("gemini-4-neon","gemini-4-carbon","gemini-4-hydrogen"), "https://deepmind.google/models/gemini/"),
@@ -323,6 +323,37 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     return loc
 
 
+def compare_view_switch(lang, active):
+    """Real static links keep the two views accessible, shareable and crawlable."""
+    game, model, _ = VIEW_COPY[lang]
+    links = [(CHALLENGE_ROUTE, game, "game"), (PAIR_HUB, model, "model")]
+    body = "".join(
+        f'<a href="../{route}" data-compare-view="{view}"' +
+        (' aria-current="page"' if active == view else '') +
+        f'>{escape(label)}</a>' for route,label,view in links)
+    return f'<nav class="compare-view-switch" aria-label="{escape(CHALLENGES[lang][0])}">{body}</nav>'
+
+
+def compare_preview(entries, lang, assets, models, destination, name, *, caption=None):
+    """Two actual gameplay screenshots; their primary models are labeled."""
+    shots = "".join(
+        f'<span class="compare-shot" data-preview-model="{escape(e["models"][0])}">'
+        f'<img src="{assets}previews/{escape(e["slug"])}.webp" width="480" height="270" loading="lazy" alt="{escape(display_title(e,lang))}">'
+        f'<span class="compare-shot-label"><bdi>{escape(models[e["models"][0]])}</bdi></span></span>'
+        for e in entries[:2])
+    title = f'<span class="compare-preview-caption">{escape(caption)}</span>' if caption else ""
+    return f'<a class="challenge-index-preview" href="{escape(destination)}" aria-label="{escape(name)}">{shots}{title}</a>'
+
+
+def paired_screenshots(pair, rows):
+    # Both images must come from the SAME verified round, in model-label order.
+    for route, entries, _ in rows:
+        chosen = [next((e for e in entries if e["models"][0] == m and has_gameplay_preview(e)), None) for m in pair]
+        if all(chosen):
+            return route, chosen
+    raise ValueError(f"Missing a real paired gameplay preview for {pair}")
+
+
 def write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,render,structured,versions):
     title,intro,disclosure,names,builds = CHALLENGES[lang]
     root = "../"
@@ -339,15 +370,13 @@ def write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,re
         # round as a normal crawlable destination.
         destination = root + route
         details_title = ROUND_DETAILS[lang]
-        preview = "".join(
-            f'<img src="{assets}previews/{escape(e["slug"])}.webp" width="480" height="270" loading="lazy" alt="{escape(display_title(e,lang))}">'
-            for e in [entry for entry in games if has_gameplay_preview(entry)][:2])
+        preview = compare_preview([e for e in games if has_gameplay_preview(e)],lang,assets,models,destination,name)
         ids = list(dict.fromkeys(e["models"][0] for e in games if e.get("models")))
         badges = "".join(f'<span class="challenge-model-badge"><bdi>{escape(models[m])}</bdi></span>' for m in ids)
         card_name=title_for(registered,lang) if registered else name
         sections.append(
             f'<article class="challenge-index-card" id="{section_id}" aria-labelledby="{section_id}-title">'
-            f'<a class="challenge-index-preview" href="{destination}" aria-label="{escape(name)}">{preview}</a>'
+            + preview +
             f'<div class="challenge-index-copy"><h2 id="{section_id}-title"><a href="{destination}">{escape(card_name)}</a></h2>'
             f'<div class="challenge-models">{badges}</div>'
             f'<p class="challenge-index-credit"><bdi>{escape(creator)}</bdi> · {escape(builds.format(n=len(games)))}</p>'
@@ -360,7 +389,7 @@ def write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,re
     html=render(template,**meta(base,CHALLENGE_ROUTE,lang,SEARCH_TITLES[lang]+" | Game Shelf",search_description),
                 HEADER=site_header(root,assets,versions["MARKVER"],"challenges"),
                 ASSETS=assets,ROOT=root,HEADING=escape(title),INTRO=escape(intro),
-                EXTRA=f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS=f'<a class="btn primary" href="../{PAIR_HUB}">{escape(PAIR_COPY[lang][5])}</a>',
+                EXTRA=compare_view_switch(lang,"game")+f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS="",
                 CARDS="".join(sections),PROMPTSSECTION="",SCHEMA=schema,
                 SOCIAL=collection_social(base,SEARCH_TITLES[lang]+" | Game Shelf",search_description,
                                          [entry for group in rounds for entry in group[3]], display_title,lang), **versions)
@@ -385,13 +414,13 @@ def write_model_pairs(base,out,prefix,lang,pairs,rounds,models,genres,template,r
         registered=next((r for r in EDITORIAL_ROUNDS if route_for(r)==route),None)
         names[route]=title_for(registered,lang) if registered else ROCK_COPY[lang][0].split(" · ")[0] if route==ROCK_ROUTE else CHALLENGES[lang][3][index]
 
-    def emit(route, heading, desc, extra, links, cards, items, entries):
+    def emit(route, heading, desc, extra, links, cards, items, entries, *, display_heading=None, visible_intro=None):
         loc=base+prefix+route
         schema=structured({"@type":"CollectionPage","url":loc,"inLanguage":lang,"name":heading,
                            "mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i,"name":n,"url":base+prefix+r} for i,(r,n) in enumerate(items,1)]}})
         html=render(template,**meta(base,route,lang,heading+" | Game Shelf",desc),
                     HEADER=site_header(root,assets,versions["MARKVER"],"challenges","location"),
-                    ASSETS=assets,ROOT=root,HEADING=escape(heading),INTRO=escape(desc),EXTRA=extra,
+                    ASSETS=assets,ROOT=root,HEADING=escape(display_heading or heading),INTRO=escape(visible_intro or desc),EXTRA=extra,
                     TOPICLINKS="".join(f'<a class="btn" href="{root+r}">{escape(n)}</a>' for r,n in links),
                     CARDS=cards,PROMPTSSECTION="",SCHEMA=schema,
                     SOCIAL=collection_social(base,heading+" | Game Shelf",desc,entries,display_title,lang),**versions)
@@ -408,7 +437,11 @@ def write_model_pairs(base,out,prefix,lang,pairs,rounds,models,genres,template,r
         count=count_label.format(n=len(rows))
         teasers=" · ".join(names[r] for r,_,_ in rows)
         # A pair represented by one challenge links directly to that canonical round.
-        directory.append(f'<article class="challenge-index-card model-pair-card" data-model-pair="{escape(" ".join(pair))}">'
+        preview_round, preview_entries=paired_screenshots(pair,rows)
+        preview=compare_preview(preview_entries,lang,assets,models,root+route,label,caption=names[preview_round])
+        previews.extend(preview_entries)
+        directory.append(f'<article class="challenge-index-card model-pair-card" data-model-pair="{escape(" ".join(pair))}" data-preview-round="{escape(preview_round)}">'
+                         + preview +
                          f'<div class="challenge-index-copy"><h2><a href="{root+route}"><bdi>{escape(label)}</bdi></a></h2>'
                          f'<p class="challenge-index-credit">{escape(count)}</p><p>{escape(teasers)}</p>'
                          f'<a class="btn primary" href="{root+route}">{escape(view_label if long else ROUND_DETAILS[lang])}</a></div></article>')
@@ -422,11 +455,12 @@ def write_model_pairs(base,out,prefix,lang,pairs,rounds,models,genres,template,r
             note=f'<p class="challenge-note">{escape(open_label)} · {escape(CHALLENGES[lang][2])}</p>' if mode=="open" else ""
             cards="".join(topic_game_card(e,lang,root,assets,models,genres,challenge=True) for e in entries)
             sections.append(f'<section class="challenge-group" data-pair-round="{escape(round_route)}"><div class="challenge-group-title"><h2><a href="{root+round_route}">{escape(label_round)}</a></h2></div>{note}<div class="challenge-game-grid">{cards}</div><p class="challenge-details"><a href="{root+round_route}">{escape(ROUND_DETAILS[lang])}</a></p></section>')
-        previews.extend(all_entries[:2])
         description=f'{label} · {count}. {intro}'
         pages.append(emit(route,f'{label} · {cross_label}',description,f'<p class="challenge-note">{escape(disclosure)}</p>',
                           [(PAIR_HUB,title),(CHALLENGE_ROUTE,CHALLENGES[lang][0])]+[(model_route(m),models[m]) for m in pair],
                           "".join(sections),[(r,names[r]) for r,_,_ in rows],all_entries))
-    pages.append(emit(PAIR_HUB,title,intro,f'<p class="challenge-note">{escape(disclosure)}</p>',
-                      [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",TEXT[lang]["label"])],"".join(directory),items,previews))
+    _, _, hub_intro = VIEW_COPY[lang]
+    search_desc = hub_intro + " " + " · ".join(pair_name(pair,models) for pair in list(pairs)[:3])
+    pages.append(emit(PAIR_HUB,title+" · "+CHALLENGES[lang][0],search_desc,compare_view_switch(lang,"model")+f'<p class="challenge-note">{escape(disclosure)}</p>',
+                      [],"".join(directory),items,previews,display_heading=CHALLENGES[lang][0],visible_intro=hub_intro))
     return pages
