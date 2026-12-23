@@ -1,0 +1,4 @@
+Actual gameplay screenshot captured by Game Shelf on 2026-12-23.
+Creator: Isusun. Production report: https://github.com/Isusun/RPG-5.6/blob/main/REPORT.md
+Play: https://isusun.github.io/RPG-5.6/dist/
+Claude Opus 5.6 code/design/dialogue/music; Codex image generation (image model unspecified) credited in the report. Game and artwork remain the creator’s work; editorial screenshot only.
