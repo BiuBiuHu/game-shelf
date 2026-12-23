@@ -280,10 +280,10 @@ test("Mannequin Night Opus and Astra have a shared brief, independent playable l
   const entry=JSON.parse(readFileSync("games/"+op+".json","utf8"));
   assert.deepEqual(entry.models,["claude-opus-5-6"]);
   assert.equal(entry.url,"https://cmdbench.com/gaming/mannequin-night/claude-opus-5-6-max/build/");
-  assert.deepEqual(registry.find(r=>r.key==="mannequin-night").slugs,[op,ast,"mannequin-night-sonnet","mannequin-night-helium"]);
+  assert.deepEqual(registry.find(r=>r.key==="mannequin-night").slugs,[op,ast,"mannequin-night-sonnet","mannequin-night-helium","mannequin-night-muse"]);
   for(const lang of locales) {
     const html=read(lang+"mannequin-night-model-comparison/");
-    for(const slug of [op,ast,"mannequin-night-sonnet","mannequin-night-helium"]) assert.ok(html.includes('data-challenge-play="'+slug+'"'));
+    for(const slug of [op,ast,"mannequin-night-sonnet","mannequin-night-helium","mannequin-night-muse"]) assert.ok(html.includes('data-challenge-play="'+slug+'"'));
   }
 });
 
@@ -301,6 +301,16 @@ test("Mannequin Night Gemini preserves original model and workspace prompt cavea
   assert.deepEqual(entry.models,["gemini-helium"]);
   assert.equal(entry.url,"https://cmdbench.com/gaming/mannequin-night/gemini-helium-xhigh/build/");
   assert.match(entry.description,/additional workspace-only instruction/);
+  assert.equal(entry.preview_kind,"gameplay");
+  for(const lang of locales) assert.ok(read(lang+"mannequin-night-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
+
+test("Mannequin Night Muse keeps its independent model, gameplay and PC controls", () => {
+  const slug="mannequin-night-muse";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["muse-glimmer-1-5"]);
+  assert.deepEqual(entry.devices,["pc"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/mannequin-night/muse-glimmer-1-5-xhigh/build/");
   assert.equal(entry.preview_kind,"gameplay");
   for(const lang of locales) assert.ok(read(lang+"mannequin-night-model-comparison/").includes('data-challenge-play="'+slug+'"'));
 });
