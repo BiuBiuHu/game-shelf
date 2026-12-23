@@ -1,0 +1,6 @@
+Game: Scuff Club
+Creator: Hydracat (Ok-Elderberry-467)
+Model evidence: https://www.reddit.com/r/aigamedev/comments/1yro71o/one_shotted_mini_rc_racer_in_browser_with/
+Original game: https://hydracat.xyz/play/scuffclub/
+Gameplay capture: 2026-12-23 (PC Quick Race, Up-arrow acceleration 0 to 14; screenshot at 1.8 seconds; split-screen/online modes untested; slow rendering in our test browser).
+Game Shelf links to the creator; no game files redistributed.

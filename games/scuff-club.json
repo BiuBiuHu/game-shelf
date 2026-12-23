@@ -1,0 +1,33 @@
+{
+  "slug": "scuff-club",
+  "title": "Scuff Club",
+  "description": "Race tiny RC cars around an oversized school classroom or a Christmas villa. Hydracat credits Claude Opus 5.6. Quick Race acceleration tested on PC; split-screen and online modes are advertised but not tested. 3D rendering is demanding.",
+  "url": "https://hydracat.xyz/play/scuffclub/",
+  "creator": "Hydracat (Ok-Elderberry-467)",
+  "creator_url": "https://hydracat.xyz/",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1yro71o/one_shotted_mini_rc_racer_in_browser_with/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "RC cars",
+    "3D racing",
+    "Drifting"
+  ],
+  "controls": [
+    [
+      "Enter",
+      "Open race menu"
+    ],
+    [
+      "Up arrow",
+      "Accelerate in Quick Race"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://hydracat.xyz/play/scuffclub/"
+}

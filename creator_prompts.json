@@ -56,5 +56,10 @@
     "kind": "adapted",
     "source": "https://github.com/Gentleman-Programming/mate-o-muerte/blob/84ed8317d919d10ae1781527c31dde5584bd6067/odd/tasks/gentle-contra.md",
     "text": "Crea un juego de acción lateral 2D original para navegador, con estética pixel art retro, tres vidas y diez niveles con mecánicas y ambientaciones distintas. Ofrece tres personajes seleccionables con habilidades y animaciones propias. Implementa movimiento, salto giratorio con disparo direccional, agacharse, plataformas, colisiones, puntos de control e invulnerabilidad temporal. Añade cinco estilos de armas, mejoras, enemigos con comportamientos variados y jefes diferentes, incluido un jefe final de varias fases. Diseña los personajes, animaciones y fondos parallax con recursos visuales originales; sintetiza música y efectos retro. Añade selección, instrucciones, HUD, pausa, victoria, derrota y récords locales. Incluye cooperativo local, controles táctiles y mando si es viable, secretos y una razón para volver a jugar después de perder. Comprueba que la campaña completa sea jugable de principio a fin. Adaptación de las especificaciones y peticiones públicas del creador, no una transcripción íntegra."
+  },
+  "stone-piano": {
+    "kind": "quote",
+    "source": "https://www.reddit.com/r/ClaudeCoding/comments/1yqxjjv/i_gave_opus_56_three_short_prompts_80_minutes/",
+    "text": "[Landscape-only]\nExplore ways to depict the mountains and fields in the background more realistically, and propose them.\nStart with Annecy.\nDo the other lakes too!"
   }
 }
