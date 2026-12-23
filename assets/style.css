@@ -181,3 +181,6 @@ body>footer{margin-block-start:auto}
 .challenge-model-badge{font-size:.75rem;color:var(--muted);border:1px solid var(--line);padding:.18rem .35rem;border-radius:.4rem}
 .challenge-index-credit{font-size:.8rem;margin:0;color:var(--muted)}
 .challenge-index-copy .primary{margin-block-start:auto}
+
+/* Copyable creator prompt on the game detail, with no third-party scripts. */
+.prompt-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.prompt-heading h2{margin:0}.prompt-text,.prompt-license pre{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;max-width:100%;padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font:0.9rem/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;user-select:text;text-align:start}.prompt-text{max-height:36rem;overflow:auto;overscroll-behavior:contain}.prompt-copy[hidden]{display:none}.prompt-provenance,.prompt-source,.prompt-status{color:var(--muted);font-size:.86rem}.prompt-status:empty{display:none}.prompt-license{color:var(--muted);font-size:.85rem}

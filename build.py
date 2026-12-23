@@ -14,6 +14,7 @@ from game_translations import DESCRIPTIONS
 from game_titles import display_title
 from discovery import newest
 from creator_resources import creator_resources
+from prompt_panel import validate_prompts
 from catalog_copy import COPY as CATALOG_COPY
 from share_copy import HOME_SHARE, game_share_description
 from social_cards import GENERIC, collection_social, game_image, render_social_cards, social_meta
@@ -322,6 +323,7 @@ def main():
         catalog.append(entry)
     if not catalog:
         raise SystemExit("Catalog must contain at least one game")
+    validate_prompts(catalog)
     for slug in PIXEL_ART:
         if slug not in {entry["slug"] for entry in catalog} or not (HERE/"assets"/"previews"/"detail"/f"{slug}.webp").is_file():
             raise SystemExit(f"Missing game or detail screenshot: {slug}")
