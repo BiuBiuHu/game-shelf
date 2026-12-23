@@ -249,9 +249,18 @@ test("Marble Mayhem Astra and Sonnet share the original brief and independently 
   const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
   assert.deepEqual(entry.models,["gpt-6-3-astra"]);
   assert.equal(entry.url,"https://cmdbench.com/gaming/marble-mayhem/gpt-6-3-astra-xhigh/build/");
-  assert.deepEqual(registry.find(r=>r.key==="marble-mayhem").slugs,["marble-mayhem-sonnet",slug]);
+  assert.deepEqual(registry.find(r=>r.key==="marble-mayhem").slugs,["marble-mayhem-sonnet",slug,"marble-mayhem-opus"]);
   for(const lang of locales) {
     const html=read(lang+"marble-mayhem-model-comparison/");
     for (const variant of ["marble-mayhem-sonnet",slug]) assert.ok(html.includes('data-challenge-play="'+variant+'"'));
   }
+});
+
+test("Marble Mayhem Opus retains its original model and author-reported flicker", () => {
+  const slug="marble-mayhem-opus";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["claude-opus-5-6"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/marble-mayhem/claude-opus-5-6-max/build/");
+  assert.match(entry.description,/author reports brief desktop rendering flicker/);
+  for(const lang of locales) assert.ok(read(lang+"marble-mayhem-model-comparison/").includes('data-challenge-play="'+slug+'"'));
 });

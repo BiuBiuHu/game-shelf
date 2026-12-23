@@ -1,0 +1,42 @@
+{
+  "slug": "marble-mayhem-opus",
+  "title": "Marble Mayhem",
+  "description": "Race 15 rivals down a suspended 3D clockwork course and switch between wide and fast lanes. CmdBench Claude Opus 5.6 Max; PC start and switching verified, touch untested. The author reports brief desktop rendering flicker.",
+  "url": "https://cmdbench.com/gaming/marble-mayhem/claude-opus-5-6-max/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/marble-mayhem/claude-opus-5-6-max/",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/marble-mayhem/claude-opus-5-6-max/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Marbles",
+    "Physics",
+    "3D"
+  ],
+  "controls": [
+    [
+      "Enter / Space",
+      "Start race"
+    ],
+    [
+      "A / D or Left / Right",
+      "Switch rails"
+    ],
+    [
+      "P",
+      "Pause"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/marble-mayhem/claude-opus-5-6-max/build/",
+  "coding_agent": "Claude Code"
+}
