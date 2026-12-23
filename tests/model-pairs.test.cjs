@@ -62,3 +62,32 @@ test('each multi-round model pair groups real versions by theme and preserves pl
   if(rs.some(([r])=>r==='moonlit-sea-model-comparison/'))assert.match(html,/data-pair-round="moonlit-sea-model-comparison\/"[^]*?<p class="challenge-note">/);
  }
 });
+
+test('both comparison perspectives share a static localized switch and every model pair has real labeled same-round screenshots',()=>{
+ for(const l of locales){
+  const gameView=get(l,'same-brief-challenges/'), modelView=get(l,hub);
+  assert.equal(modelView.match(/<h1>([^<]+)<\/h1>/)[1],gameView.match(/<h1>([^<]+)<\/h1>/)[1]);
+  for(const [view,active] of [[gameView,'game'],[modelView,'model']]){
+   const nav=view.match(/<nav class="compare-view-switch"[^>]*>[^]*?<\/nav>/)[0];
+   assert.match(nav,/href="\.\.\/same-brief-challenges\/" data-compare-view="game"/);
+   assert.match(nav,/href="\.\.\/model-comparisons\/" data-compare-view="model"/);
+   assert.equal((nav.match(/aria-current="page"/g)||[]).length,1);
+   assert.ok(nav.includes('data-compare-view="'+active+'" aria-current="page"'));
+   assert.match(view,/<link rel="canonical" href="https:\/\/gameshelf\.top\//);
+   assert.match(view,/<link rel="alternate" hreflang=/);
+  }
+  for(const [pair,rs] of pairs){
+   const entry=modelView.split('data-model-pair="'+pair+'"')[1].split('</article>')[0];
+   const round=entry.match(/data-preview-round="([^"]+)"/)[1];
+   const previews=[...entry.matchAll(/data-preview-model="([^"]+)"><img src="[^"]*previews\/([^"]+)\.webp"/g)];
+   assert.equal(previews.length,2,pair);
+   assert.deepEqual(previews.map(p=>p[1]),pair.split(' '));
+   assert.ok(rs.some(([r,slugs])=>r===round&&previews.every(p=>slugs.includes(p[2]))));
+   for(const [,model,slug] of previews){
+    assert.equal(game(slug).models[0],model);
+    assert.equal(game(slug).preview_kind||'gameplay','gameplay');assert.ok(game(slug).preview_source);
+    assert.ok(existsSync('_site/previews/'+slug+'.webp'));
+   }
+  }
+ }
+});
