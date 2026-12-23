@@ -1,0 +1,42 @@
+{
+  "slug": "mannequin-night-muse",
+  "title": "Mannequin Night · Muse Glimmer 1.5",
+  "description": "Explore a dark department store with wood floors and a circular flashlight beam; find the brass key and escape. Muse Glimmer 1.5 Extra high; PC start, movement and turning verified, full escape untested. The source reports no on-screen phone controls.",
+  "url": "https://cmdbench.com/gaming/mannequin-night/muse-glimmer-1-5-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/mannequin-night/muse-glimmer-1-5-xhigh/",
+  "genre": "exploration",
+  "models": [
+    "muse-glimmer-1-5"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/mannequin-night/muse-glimmer-1-5-xhigh/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Horror",
+    "Escape"
+  ],
+  "controls": [
+    [
+      "Enter / R",
+      "Start or restart"
+    ],
+    [
+      "W / S or Up / Down",
+      "Walk"
+    ],
+    [
+      "A / D or Left / Right",
+      "Turn"
+    ],
+    [
+      "Drag",
+      "Look around"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/mannequin-night/muse-glimmer-1-5-xhigh/build/",
+  "coding_agent": "OpenCode 2.5.1"
+}

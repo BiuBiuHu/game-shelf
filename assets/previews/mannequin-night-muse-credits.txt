@@ -1,0 +1,4 @@
+Creator: CmdBench (CmdBrief)
+Model evidence and shared prompt: https://cmdbench.com/gaming/mannequin-night/muse-glimmer-1-5-xhigh/ (Muse Glimmer 1.5 Extra high, OpenCode 2.5.1, 19 December 2026; one attempt)
+Original game: https://cmdbench.com/gaming/mannequin-night/muse-glimmer-1-5-xhigh/build/
+Actual PC gameplay captured by Game Shelf 24 December 2026 UTC+8: Enter, W and arrow keys changed viewpoint; timer 0.0 to 2.0. Full escape and touch not verified, source reports no phone screen controls. No mirrored files.
