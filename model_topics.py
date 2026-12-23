@@ -113,6 +113,27 @@ tr|Claude Opus 5.6 ile yapılan tarayıcı oyunları|Tarayıcıda 3D drift oyunu
     OPUS56_SEARCH[locale] = (title, summary, summary, pick, controls, credit)
 
 
+# Local editorial examples, selected for language-relevant gameplay and observed search demand.
+# Do not claim mobile support or an independently measured model ranking.
+OPUS_MARKET_PICKS = {
+    "en": ("Try these games", "Explore playable Claude Opus 5.6 games: 3D drifting, video store management and physics puzzles. See gameplay, controls and creator sources.", ("last-rewind-video", "ham-sandwich")),
+    "zh-Hans": ("更多实玩推荐", "在线试玩 Claude Opus 5.6 制作的 3D 漂移、录像带店经营和物理解谜游戏，查看实玩截图、电脑操作和作者出处。", ("last-rewind-video", "ham-sandwich")),
+    "zh-Hant": ("更多實玩推薦", "線上試玩 Claude Opus 5.6 製作的 3D 甩尾、錄影帶店經營與物理解謎遊戲，查看實玩畫面、電腦操作及作者出處。", ("last-rewind-video", "ham-sandwich")),
+    "es": ("Juegos para probar", "Juega en línea a juegos creados con Claude Opus 5.6: cuatro en raya, fútbol 3D y derrapes. Capturas reales, controles y fuentes de los autores.", ("cuatro-en-raya", "pase-al-hueco")),
+    "pt": ("Jogos para experimentar", "Jogue online jogos criados com Claude Opus 5.6: drift 3D, gestão de videolocadora e quebra-cabeças de física. Imagens reais, controles e fontes.", ("last-rewind-video", "ham-sandwich")),
+    "fr": ("Jeux à essayer", "Jouez en ligne à des jeux créés avec Claude Opus 5.6 : drift 3D, gestion de vidéoclub et casse-têtes de physique. Captures, commandes et sources.", ("last-rewind-video", "ham-sandwich")),
+    "de": ("Spiele zum Ausprobieren", "Spiele Browsergames mit Claude Opus 5.6: 3D-Drift, Videotheken-Simulation und Physikrätsel. Echte Spielbilder, Steuerung und Quellen.", ("last-rewind-video", "ham-sandwich")),
+    "ja": ("日本語で遊べる作品", "Claude Opus 5.6で作られたブラウザーゲーム。日本語の港町RPGやグラスのモグラたたき、3Dドリフトを紹介。実際の画面と作者の情報付き。", ("hodomari-lights", "moglass")),
+    "ko": ("추천 게임", "Claude Opus 5.6으로 만든 3D 드리프트, 비디오 대여점 경영, 물리 퍼즐을 브라우저에서 플레이하세요. 실제 화면, 조작법, 제작자 출처를 확인하세요.", ("last-rewind-video", "ham-sandwich")),
+    "ar": ("ألعاب للتجربة", "العب ألعاب المتصفح المصنوعة باستخدام Claude Opus 5.6: الانجراف ثلاثي الأبعاد وإدارة متجر أشرطة الفيديو وألغاز الفيزياء. صور لعب وتحكم ومصادر المؤلفين.", ("last-rewind-video", "ham-sandwich")),
+    "hi": ("इन खेलों को आज़माएँ", "Claude Opus 5.6 से बने ब्राउज़र गेम खेलें: 3D ड्रिफ्ट, वीडियो दुकान प्रबंधन और भौतिकी पहेलियाँ। वास्तविक स्क्रीनशॉट, कंट्रोल और लेखक के स्रोत देखें।", ("last-rewind-video", "ham-sandwich")),
+    "id": ("Game untuk dicoba", "Mainkan game browser buatan Claude Opus 5.6: drift 3D, pengelolaan toko video dan teka-teki fisika. Lihat gameplay, kontrol dan sumber kreator.", ("last-rewind-video", "ham-sandwich")),
+    "ru": ("Игры, которые стоит попробовать", "Играйте в браузерные игры на Claude Opus 5.6: 3D-дрифт, управление видеопрокатом и физические головоломки. Кадры, управление и источники авторов.", ("last-rewind-video", "ham-sandwich")),
+    "it": ("Giochi da provare", "Gioca online ai giochi creati con Claude Opus 5.6: drift 3D, gestione di una videoteca ed enigmi di fisica. Screenshot, comandi e fonti degli autori.", ("last-rewind-video", "ham-sandwich")),
+    "tr": ("Türkçe oynanabilen oyunlar", "Claude Opus 5.6 ile yapılan tarayıcı oyunları: Karaköy vapurunda simit sat, Gelgit'te koş veya 3D drift yap. Gerçek oyun görselleri, kontroller ve kaynaklar.", ("vapurda-simit-opus", "gelgit")),
+}
+
+
 def add_topics(catalog, models, genres, base, out, template, render, structured, versions):
     exact={model_route(k):(name,(k,),None) for k,name in models.items() if any(k in e.get("models",[]) for e in catalog)}
     parts={e["slug"]:e for e in catalog}
@@ -146,12 +167,24 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
                 example=next((e for e in games if e["slug"]=="tire-money"),None)
                 if example:
                     heading,desc,opener,pick,controls,credit=OPUS56_SEARCH[lang]
+                    market_label, market_summary, market_slugs = OPUS_MARKET_PICKS[lang]
+                    local_games = {e["slug"]: e for e in games if has_gameplay_preview(e)}
+                    local_picks = [local_games[slug] for slug in market_slugs if slug in local_games]
+                    if len(local_picks) == len(market_slugs):
+                        desc = market_summary
+                        opener = market_summary
                     release_label=("Anthropic 发布说明（2026 年 12 月 21 日）" if lang=="zh-Hans" else "Anthropic release announcement (December 21, 2026)" if lang=="en" else "Anthropic · 2026-12-21")
                     extra=(f'<p><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" '
                            f'target="_blank" rel="noopener noreferrer">{escape(release_label)}</a></p>'
                            f'<h2><a href="../games/tire-money/">{escape(pick)}</a></h2>'
                            f'<p>{escape(controls)}</p><p><a href="{escape(example["evidence_url"])}" '
                            f'target="_blank" rel="noopener noreferrer">{escape(credit)}</a></p>')
+                    if len(local_picks) == len(market_slugs):
+                        items = "".join(f'<li><a href="../games/{escape(e["slug"])}/">{escape(display_title(e, lang))}</a>: '
+                                        f'{escape(DESCRIPTIONS.get(e["slug"], {}).get(lang, e["description"]))}</li>'
+                                        for e in local_picks)
+                        local_extra = f'<h2>{escape(market_label)}</h2><ul>{items}</ul>'
+                        extra = local_extra + extra if lang in ("tr", "es", "ja") else extra + local_extra
             if origin: extra+=f'<p><a href="{escape(origin)}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: {escape(name)}</a></p>'
             related=[(r,models[k]) for k in keys if (r:=model_route(k))!=route and r in exact]
             if any(key.startswith(("gemini-4-", "gpt-6-3-")) for key in keys):

@@ -3,7 +3,7 @@
 
   <h1>Game Shelf</h1>
   <p><strong>Collect and share the joy people create.</strong></p>
-  <p>Game Shelf is a community-curated directory of AI-made browser games, including GPT-6.3 Astra and Gemini 4. We did not make the games listed here.<br>We credit the people who made them and link to their original releases.</p>
+  <p>Game Shelf is a community-curated directory of AI-made browser games, including GPT-6.3 Astra, Claude Opus 5.6, and Gemini 4. We did not make the games listed here.<br>We credit the people who made them and link to their original releases.</p>
   <p>游戏由各自的创作者制作。Game Shelf 只做收录和展示，注明作者与出处，并链接到原版。</p>
   <p>
     <a href="https://gameshelf.top/"><strong>▶ Browse &amp; play</strong></a> ·
@@ -18,6 +18,17 @@ Start with **[the GPT-6.3 Astra browser games collection](https://gameshelf.top/
 
 - **[Read the creators’ original prompts](https://gameshelf.top/gpt-6-3-astra-games/#creator-prompts):** see the actual briefs for Storm Run and Sunwind.
 - **[Try four AI racers built from the same brief](https://gameshelf.top/ai-racing-game-comparison/):** compare the games by playing them, not by watching demos.
+
+## Claude Opus 5.6 games you can play
+
+Explore **[Claude Opus 5.6 browser games](https://gameshelf.top/claude-opus-5-6-games/)** ([中文](https://gameshelf.top/zh/claude-opus-5-6-games/) · [Español](https://gameshelf.top/es/claude-opus-5-6-games/) · [Türkçe](https://gameshelf.top/tr/claude-opus-5-6-games/) · [日本語](https://gameshelf.top/ja/claude-opus-5-6-games/)).
+
+- [TIRE MONEY](https://gameshelf.top/games/tire-money/) — desktop 3D drifting by Danteboiz420.
+- [Last Rewind Video](https://gameshelf.top/games/last-rewind-video/) — manage a retro video store, by Kyrob321.
+- [Vapurda Simit](https://gameshelf.top/tr/games/vapurda-simit-opus/) — serve simit on a Karaköy ferry, by yapaymesai.
+- [The Lights of Hodomari](https://gameshelf.top/ja/games/hodomari-lights/) — non-combat pixel RPG by Isusun.
+
+Original playable releases, actual gameplay images and creator model credits accompany the listings.
 
 ## A couple of games to try
 
