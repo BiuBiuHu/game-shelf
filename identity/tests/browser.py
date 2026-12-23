@@ -149,7 +149,7 @@ with tempfile.TemporaryDirectory(prefix='gs-id-') as tmp,sync_playwright() as pw
         maker(a)
         browser=pw.chromium.launch(**args)
         print('Chromium',browser.version)
-        guest=browser.new_page(viewport={'width':390,'height':844},has_touch=True)
+        guest=browser.new_context(viewport={'width':390,'height':844},has_touch=True).new_page()
         home(guest)
         play.capture(guest,'mobile')
         act(guest,'play:comet')
