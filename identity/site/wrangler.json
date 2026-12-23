@@ -1,0 +1,14 @@
+{
+  "name":"gs-site-stg",
+  "main":"worker.mjs",
+  "compatibility_date":"2026-12-14",
+  "compatibility_flags":["nodejs_compat"],
+  "workers_dev":true,
+  "preview_urls":false,
+  "observability":{"enabled":false},
+  "assets":{"directory":"../.local/stage-site","binding":"ASSETS","run_worker_first":true},
+  "vars":{"STAGING_ORIGIN":"https://gs-site-stg.491887095.workers.dev","OAUTH_ENABLED":"0"},
+  "durable_objects":{"bindings":[{"name":"ACCOUNTS","class_name":"Accounts"},{"name":"LOBBY","class_name":"SiteLobby"}]},
+  "migrations":[{"tag":"v1","new_sqlite_classes":["Accounts","SiteLobby"]}],
+  "rules":[{"type":"Text","globs":["**/*.sql"],"fallthrough":true}]
+}

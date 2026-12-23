@@ -1,0 +1,262 @@
+import { art } from './art.js';
+
+const $ = (s) => document.querySelector(s);
+const lang = document.documentElement.lang;
+const zh = lang.startsWith('zh');
+const t = (cn, en) => (zh ? cn : en);
+const nav = $('.header-nav');
+const room = $('#gs-room-list');
+const rooms = new URL('rooms/', nav.querySelector('a').href);
+const names = {
+  orbit: [t('星轨棋', 'Orbit'), t('轮流落子，率先连成一线。', 'Take turns to make three in a row.')],
+  comet: [
+    t('彗星猎手', 'Comet'),
+    t('抢先点亮彗星，先拿到 5 分获胜。', 'Catch the comet. First to five wins.'),
+  ],
+  lights: [
+    t('星灯搭档', 'Star Lights'),
+    t('和搭档一起，点亮全部九盏星灯。', 'Work together to light all nine stars.'),
+  ],
+};
+const link = document.createElement('a');
+link.href = rooms.href;
+link.className = 'gs-room-link';
+link.textContent = t('联机游戏室', 'Multiplayer');
+if (room) link.setAttribute('aria-current', 'page');
+nav.lastElementChild.before(link);
+const account = document.createElement('button');
+account.type = 'button';
+account.className = 'gs-account';
+account.textContent = t('登录', 'Sign in');
+account.setAttribute('aria-haspopup', 'dialog');
+$('.header-actions').append(account);
+const modal = document.createElement('dialog');
+modal.className = 'gs-modal';
+modal.setAttribute('aria-labelledby', 'gs-title');
+const notice = document.createElement('div');
+notice.className = 'gs-notice';
+notice.setAttribute('role', 'status');
+document.body.append(modal, notice);
+let me, busy, timer;
+function say(text) {
+  (modal.open ? modal : document.body).append(notice);
+  notice.textContent = text;
+  clearTimeout(timer);
+  timer = setTimeout(() => (notice.textContent = ''), 4000);
+}
+function panel(title, html) {
+  modal.innerHTML =
+    '<button type="button" class="gs-x" data-gs="close" aria-label="' +
+    t('关闭', 'Close') +
+    '">×</button><h2 id="gs-title"></h2>' +
+    html;
+  $('#gs-title').textContent = title;
+  if (!modal.open) modal.showModal();
+}
+const button = (action, label, primary = false) =>
+  '<button type="button" data-gs="' +
+  action +
+  '" class="' +
+  (primary ? 'gs-primary' : 'gs-outline') +
+  '">' +
+  label +
+  '</button>';
+async function request(path, body) {
+  const r = await fetch('/v1/' + path, {
+    cache: 'no-store',
+    signal: AbortSignal.timeout(15000),
+    ...(body
+      ? {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': me.csrf },
+          body: JSON.stringify(body),
+        }
+      : {}),
+  });
+  if (!r.ok) throw Error(t('请求未完成，请刷新后重试。', 'Request failed. Refresh and try again.'));
+  return r.json();
+}
+function render() {
+  account.textContent = me.user?.name || t('登录', 'Sign in');
+  if (!room) return;
+  const games = me.games.filter((g) => Object.hasOwn(names, g.game));
+  room.innerHTML =
+    '<p>' +
+    t(
+      '两人一局。发房间码邀请好友，或直接随机匹配。游客也能玩。',
+      'Play as a guest or sign in. Share a room code or find a match.',
+    ) +
+    '</p>' +
+    '<section class="gs-grid">' +
+    games
+      .map(
+        ({ game }) =>
+          '<article>' +
+          art(game) +
+          '<div><h2>' +
+          names[game][0] +
+          '</h2><p>' +
+          names[game][1] +
+          '</p><div class="gs-controls">' +
+          button('play:' + game, t('直接开玩', 'Play'), true) +
+          button('invite:' + game, t('邀请好友', 'Invite')) +
+          '</div></div></article>',
+      )
+      .join('') +
+    '</section>' +
+    '<section class="gs-recent"><h2>' +
+    t('最近启动', 'Recently played') +
+    '</h2>' +
+    (me.recent.length
+      ? me.recent
+          .filter((id) => Object.hasOwn(names, id))
+          .map((id) => button('play:' + id, names[id][0]))
+          .join('')
+      : '<p>' + t('从这里启动的游戏会出现在此处。', 'Games you launch here will appear here.') + '</p>') +
+    '</section>';
+}
+async function refresh() {
+  const fresh = await request('me');
+  if (JSON.stringify(me) !== JSON.stringify(fresh)) {
+    me = fresh;
+    render();
+  }
+}
+function profile() {
+  if (me.user) {
+    const provider = me.user.provider === 'google' ? 'Google' : 'GitHub';
+    panel(
+      me.user.name,
+      '<p>' +
+        provider +
+        t(' 已登录', ' · Signed in') +
+        '</p><a class="gs-primary" href="' +
+        rooms.pathname +
+        '">' +
+        link.textContent +
+        '</a>' +
+        button('logout', t('退出登录', 'Sign out')),
+    );
+  } else {
+    const providers = me.providers || [];
+    panel(
+      t('登录 Game Shelf', 'Sign in to Game Shelf'),
+      '<p>' +
+        (!providers.length
+          ? t('当前环境尚未配置登录。游客可继续联机。', 'Sign-in is unavailable. Guest play is open.')
+          : me.local
+            ? t('本地模拟授权，请使用测试身份。', 'Local simulation. Use a test identity.')
+            : t('登录后可保留最近启动的联机游戏。', 'Sign in to keep your recent multiplayer games.')) +
+        '</p>' +
+        providers
+          .map((id, i) =>
+            button(
+              'login:' + id,
+              t('使用 ', 'Continue with ') + (id === 'google' ? 'Google' : 'GitHub') + t(' 登录', ''),
+              !i,
+            ),
+          )
+          .join('') +
+        button('close', t('暂不登录', 'Maybe later')),
+    );
+  }
+}
+async function act(action) {
+  if (busy) return;
+  busy = true;
+  try {
+    const [op, id] = action.split(':');
+    if (op === 'close') return modal.close();
+    if (op === 'profile') {
+      await refresh();
+      return profile();
+    }
+    if (op === 'login') {
+      const { url } = await request('login/' + id, {});
+      sessionStorage.setItem('gs-return', location.pathname + location.search + location.hash);
+      location.assign(url);
+      return;
+    }
+    if (op === 'logout' || op === 'import') {
+      await request(op === 'logout' ? 'logout' : 'imports', { accept: id === 'yes' });
+      modal.close();
+      await refresh();
+      if (op === 'logout') say(t('已退出登录', 'Signed out'));
+      return;
+    }
+    if (op === 'play' || op === 'invite') {
+      const { origin, ticket, path } = await request('launch', { game: id });
+      if (path === '/play/' + id + '/') return location.assign(path + (op === 'invite' ? '?invite=1' : ''));
+      if (!me.local || !me.games.some((g) => g.game === id && g.origin === origin))
+        throw Error('Invalid game');
+      const form = document.createElement('form');
+      form.action = origin + '/_shelf/entry' + (op === 'invite' ? '?invite=1' : '');
+      form.method = 'POST';
+      const input = document.createElement('input');
+      input.type = 'hidden';
+      input.name = ticket ? 'ticket' : 'mode';
+      input.value = ticket || 'guest';
+      form.append(input);
+      document.body.append(form);
+      form.submit();
+    }
+  } catch (e) {
+    say(e.message);
+  } finally {
+    busy = false;
+  }
+}
+account.onclick = () => act('profile');
+for (const region of [modal, room])
+  region?.addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-gs]');
+    if (b) act(b.dataset.gs);
+  });
+async function init() {
+  let status = new URLSearchParams(location.search).get('status');
+  if (location.pathname === '/rooms/' && ['ok', 'retry', 'cancel'].includes(status)) {
+    const saved = sessionStorage.getItem('gs-return');
+    sessionStorage.removeItem('gs-return');
+    const target = new URL(saved || '/', location.origin);
+    if (
+      target.origin === location.origin &&
+      target.pathname !== '/rooms/' &&
+      !target.pathname.startsWith('/v1/')
+    ) {
+      sessionStorage.setItem('gs-status', status);
+      return location.replace(target.href);
+    }
+    history.replaceState(null, '', '/rooms/');
+  } else {
+    status = sessionStorage.getItem('gs-status');
+    sessionStorage.removeItem('gs-status');
+  }
+  await refresh();
+  if (status)
+    say(
+      status === 'ok' && me.user
+        ? t('已登录', 'Signed in')
+        : t('授权未完成，可继续以游客身份玩。', 'Sign-in cancelled. You can still play.'),
+    );
+  if (me.pending?.length)
+    panel(
+      t('导入本机记录？', 'Import local games?'),
+      '<p>' +
+        me.pending
+          .filter((id) => Object.hasOwn(names, id))
+          .map((id) => names[id][0])
+          .join(' · ') +
+        '</p>' +
+        button('import:yes', t('导入', 'Import'), true) +
+        button('import:no', t('跳过', 'Skip')),
+    );
+}
+window.addEventListener('pageshow', (e) => {
+  if (e.persisted) location.reload();
+});
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && !busy) refresh().catch(() => {});
+});
+init().catch(() => {
+  if (room) room.textContent = t('游戏室暂不可用，请稍后刷新。', 'Multiplayer is temporarily unavailable.');
+});

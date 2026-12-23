@@ -175,6 +175,13 @@ export class Store {
       ...(action === 'clear' ? [['DELETE FROM recent WHERE person=?', s.id]] : []),
     );
   }
+  async record(s, game) {
+    if (s.track)
+      await this.batch(
+        ['INSERT OR REPLACE INTO recent VALUES(?,?,?)', s.id, game, this.clock()],
+        this.trim(s.id),
+      );
+  }
   async launch(s, game, scope) {
     const now = this.clock(),
       ops = [];

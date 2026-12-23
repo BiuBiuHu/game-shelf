@@ -68,3 +68,9 @@ npm run test:pilot
 输出位于 `.local/identity-staging.mjs`。测试用 Miniflare 拦截所有第三方请求，使用本机生成的签名和临时数据库。浏览器脚本将授权选择替换为本机跳转，无需真实凭据。测试不证明真实提供方同意页或 Access 已通过。不要将 .local 目录作为静态资源上传。
 
 [发布评审](../docs/identity-access/06-ops/release-plan.md)和[配置与回退](../docs/identity-access/06-ops/ops-runbook.md)列出待核验的独立入口、访问控制、数据库和预算。只有编译后的 Worker 模块可进入评审。不要上传本地测试入口、测试密钥、浏览器测试或任何用户包。
+
+## 主站整合版
+
+在项目根目录安装上文的两组依赖后运行 `cd identity && npm run site`。该模式与 `npm start` 共用本机端口，二选一。整合版首页为 https://id.localhost:8790/zh/ ，联机入口为 https://id.localhost:8790/zh/rooms/ 。使用本地测试身份即可验证授权、取消、刷新、退出和最近启动。原静态构建及 8000 端口不处理账号请求。
+
+[整合预发说明](site/README.md)记录了独立的部署入口和验证范围。

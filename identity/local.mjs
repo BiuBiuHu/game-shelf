@@ -8,6 +8,7 @@ import http from 'node:http';
 import net from 'node:net';
 import { unlinkSync, lstatSync } from 'node:fs';
 import https from 'node:https';
+import { withCatalog } from './site/local.mjs';
 import { database } from './database.mjs';
 import { mockProviders } from './mock.mjs';
 import { creator } from './creator.mjs';
@@ -143,11 +144,10 @@ try {
     services.push(worker.close);
   }
   await start(https.createServer({ key, cert }, loginHandler(login, hub, providers)), 8791);
+  const integrated = process.env.SHELF_SITE === '1';
+  const handler = hubHandler({ hub, login, games, providers, store, creator: staff, enabled, integrated });
   await start(
-    https.createServer(
-      { key, cert },
-      hubHandler({ hub, login, games, providers, store, creator: staff, enabled }),
-    ),
+    https.createServer({ key, cert }, integrated ? withCatalog(handler, hub, games) : handler),
     8790,
   );
   console.log('Ready', hub);

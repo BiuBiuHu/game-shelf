@@ -7,6 +7,7 @@
   },
   "scripts": {
     "start": "node local.mjs",
+    "site": "python3 site/build.py && SHELF_SITE=1 node local.mjs",
     "test": "node --test tests/*.test.mjs",
     "test:e2e": "python3 tests/browser.py",
     "review": "node operator.mjs",

@@ -152,7 +152,7 @@ el('resume').onclick = () => {
   client.rejoin();
 };
 el('copy').onclick = async () => {
-  const url = new URL(location.origin);
+  const url = new URL(location.pathname, location.origin);
   url.hash = room.code;
   try {
     await navigator.clipboard.writeText(url.href);
@@ -168,6 +168,6 @@ document.querySelector('form').onsubmit = (event) => {
 el('code').value = location.hash.slice(1, 9);
 render();
 if (new URLSearchParams(location.search).get('invite') === '1') {
-  window.history.replaceState(null, '', '/');
+  window.history.replaceState(null, '', location.pathname);
   el('create').click();
 }

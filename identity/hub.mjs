@@ -41,6 +41,7 @@ const readJSON = async (req) => {
 };
 const web = new Map([
   ['/', ['index.html', 'text/html']],
+  ['/art.js', ['art.js', 'text/javascript']],
   ['/app.js', ['app.js', 'text/javascript']],
   ['/style.css', ['style.css', 'text/css']],
   ['/mark.svg', ['../../assets/game-shelf-mark.svg', 'image/svg+xml']],
@@ -66,7 +67,17 @@ function protect(fn) {
     }
   };
 }
-export function hubHandler({ hub, login, games, providers, store: s, creator, enabled = true }) {
+export function hubHandler({
+  hub,
+  login,
+  games,
+  providers,
+  store: s,
+  creator,
+  enabled = true,
+  integrated = false,
+}) {
+  const back = integrated ? '/rooms/?status=' : '/?status=';
   const seed = random();
   const csrf = (k) => createHmac('sha256', seed).update(k).digest('base64url');
   const origins = games.map((g) => g.origin).join(' ');
@@ -89,7 +100,7 @@ export function hubHandler({ hub, login, games, providers, store: s, creator, en
         const flow = await s.exclusive(async () =>
           s.consume(await s.session(key), provider, u.searchParams.get('state')),
         );
-        if (u.searchParams.has('error')) return redirect(res, '/?status=cancel');
+        if (u.searchParams.has('error')) return redirect(res, back + 'cancel');
         const user = await providers.get(provider).finish(u, flow);
         const newKey = await s.exclusive(async () => {
           const guest = await s.session(key);
@@ -97,9 +108,9 @@ export function hubHandler({ hub, login, games, providers, store: s, creator, en
           return s.login(guest, { provider, ...user });
         });
         cookie(res, newKey);
-        return redirect(res, '/?status=ok');
+        return redirect(res, back + 'ok');
       } catch {
-        return redirect(res, '/?status=retry');
+        return redirect(res, back + 'retry');
       }
     }
     if (req.method === 'GET' && path === '/v1/me') {
@@ -114,6 +125,8 @@ export function hubHandler({ hub, login, games, providers, store: s, creator, en
         send(res, {
           csrf: csrf(key),
           enabled,
+          local: true,
+          providers: enabled ? [...providers.keys()] : [],
           games: games.map(({ game, origin }) => ({ game, origin })),
           recent,
           pending,

@@ -49,6 +49,8 @@ export class Shelf {
     if (this.#ws) throw new Error('connection_active');
     if (frame.op !== 'rejoin') this.#resume = null;
     const url = new URL('/_shelf/v1', location.origin);
+    const gamePath = /^\/play\/(orbit|comet|lights)\/$/.exec(location.pathname);
+    if (gamePath) url.pathname += '/' + gamePath[1];
     url.protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
     const socket = (this.#ws = new WebSocket(url));
     let joined = false;
