@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+lukewarm|温水难题：十间酒店|溫水難題：十間飯店
 last-rewind-video|最后的录像带店|最後的錄影帶店
 hodomari-lights|霍多马里之灯|霍多馬里之燈
 cuatro-en-raya|四子棋：策略对弈|四子棋：策略對弈
