@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+nook-and-tidy|温馨小屋：房间收纳|溫馨小屋：房間收納
 snaggle-yarn-dragon|毛线龙：解救小猫|毛線龍：解救小貓
 lazy-tuna|懒懒金枪鱼：寿司消除|懶懶鮪魚：壽司消除
 cookie-hunter|饼干猎人|餅乾獵人
