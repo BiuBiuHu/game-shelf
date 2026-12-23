@@ -108,11 +108,12 @@ def exercise(urls, playwright):
     browser.close()
 
 
-with subprocess.Popen(['node', 'local.mjs', 'demo'], stdout=subprocess.PIPE, text=True) as servers:
-    try:
-        urls = [servers.stdout.readline().strip() for _ in cases]
-        assert all(u.startswith('http://') for u in urls), urls
-        with sync_playwright() as playwright:
-            exercise(urls, playwright)
-    finally:
-        servers.terminate()
+if __name__ == '__main__':
+    with subprocess.Popen(['node', 'local.mjs', 'demo'], stdout=subprocess.PIPE, text=True) as servers:
+        try:
+            urls = [servers.stdout.readline().strip() for _ in cases]
+            assert all(u.startswith('http://') for u in urls), urls
+            with sync_playwright() as playwright:
+                exercise(urls, playwright)
+        finally:
+            servers.terminate()

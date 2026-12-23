@@ -20,6 +20,7 @@ const errors = {
   not_ready: '请等待另一位玩家连接。',
   bad_code: '请检查房间码。',
   bad_ticket: '重连凭证已失效。',
+  rate_limit: '操作过于频繁，请在一分钟后重试。',
   busy: '当前房间已满，请稍后重试。',
   event_limit: '本局已达到操作上限，请退出后新建房间。',
   timeout: '等待超时，请重新开始。',
@@ -73,8 +74,7 @@ function render() {
     ? '等待两名玩家加入'
     : !ready
       ? '等候重新连接'
-      : result ||
-        (game === 'comet' ? '点击发光的彗星' : turn === room.seat ? '轮到你了' : '等待搭档行动');
+      : result || (game === 'comet' ? '点击发光的彗星' : turn === room.seat ? '轮到你了' : '等待搭档行动');
   cells.forEach((cell, i) => {
     const value = preview && game === 'orbit' ? [1, 0, 2, 0, 1, 2, 0, 0, 1][i] : board[i];
     cell.className = '';
@@ -167,3 +167,7 @@ document.querySelector('form').onsubmit = (event) => {
 };
 el('code').value = location.hash.slice(1, 9);
 render();
+if (new URLSearchParams(location.search).get('invite') === '1') {
+  window.history.replaceState(null, '', '/');
+  el('create').click();
+}

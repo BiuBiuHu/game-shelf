@@ -9,7 +9,11 @@ import { once } from 'node:events';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 
-export async function serve({ root, game, version, online = false, port = 8787 }) {
+export function gameOrigin(game, version, port, secure) {
+  return (secure ? 'https://' : 'http://') + game + '.' + version.slice(0, 24) + '.localhost:' + port;
+}
+
+export async function serve({ root, game, version, online = false, port = 8787, identity }) {
   const tmp = mkdtempSync(join(tmpdir(), 'shelf-runtime-'));
   let mf;
   async function close() {
@@ -26,13 +30,14 @@ export async function serve({ root, game, version, online = false, port = 8787 }
         encoding: 'utf8',
       }),
     );
-    const origin = 'http://' + game + '.' + version.slice(0, 24) + '.localhost:' + port;
+    const origin = gameOrigin(game, version, port, !!identity);
     mf = new Miniflare(
       convertV4MiniflareOptions({
         host: '127.0.0.1',
         port,
         cf: false,
         modules: true,
+        modulesRoot: here,
         scriptPath: join(here, 'worker.mjs'),
         compatibilityDate: '2026-12-14',
         assets: {
@@ -41,7 +46,22 @@ export async function serve({ root, game, version, online = false, port = 8787 }
           run_worker_first: true,
           routerConfig: { has_user_worker: true },
         },
-        bindings: { ORIGIN: origin, GAME: game, VERSION: version, ONLINE: online, HEADERS: headers },
+        ...(identity
+          ? {
+              https: true,
+              httpsKey: identity.key,
+              httpsCert: identity.cert,
+              serviceBindings: { IDENTITY: identity.verify },
+            }
+          : {}),
+        bindings: {
+          ...(identity ? { HUB: identity.hub } : {}),
+          ORIGIN: origin,
+          GAME: game,
+          VERSION: version,
+          ONLINE: online,
+          HEADERS: headers,
+        },
         durableObjects: { LOBBY: { className: 'Lobby', useSQLite: true } },
       }),
     );

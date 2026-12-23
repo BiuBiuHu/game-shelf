@@ -1,16 +1,93 @@
+const cookie = (req, name) =>
+  (req.headers.get('Cookie') || '')
+    .split(/;\s*/)
+    .find((p) => p.startsWith(name + '='))
+    ?.slice(name.length + 1);
+const setCookie = (name, value, ttl) =>
+  name + '=' + value + '; Path=/; Max-Age=' + ttl + '; HttpOnly; Secure; SameSite=Lax';
+async function digest(value) {
+  const data = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value));
+  return Array.from(new Uint8Array(data), (b) => b.toString(16).padStart(2, '0')).join('');
+}
+async function identity(env, op, value) {
+  const r = await env.IDENTITY.fetch('https://identity.internal/' + op, {
+    method: 'POST',
+    body: value,
+    signal: AbortSignal.timeout(4500),
+  });
+  if (!r.ok) return null;
+  return r.text();
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.origin !== env.ORIGIN) return new Response(null, { status: 403 });
+    if (env.HUB && url.pathname === '/_shelf/entry') {
+      if (
+        request.method !== 'POST' ||
+        request.headers.get('Origin') !== env.HUB ||
+        !request.headers.get('Content-Type')?.startsWith('application/x-www-form-urlencoded') ||
+        Number(request.headers.get('Content-Length')) > 512
+      )
+        return new Response(null, { status: 403 });
+      const params = new URLSearchParams(await request.text());
+      const destination = env.ORIGIN + (url.searchParams.get('invite') === '1' ? '/?invite=1' : '/');
+      if (params.get('mode') === 'guest')
+        return new Response(null, {
+          status: 303,
+          headers: {
+            Location: destination,
+            'Cache-Control': 'no-store',
+            'Set-Cookie': setCookie('__Host-play', '', 0),
+          },
+        });
+      const ticket = params.get('ticket');
+      if (!ticket || !/^[a-zA-Z0-9_-]{43}$/.test(ticket)) return new Response(null, { status: 400 });
+      const key = await identity(env, 'redeem', ticket);
+      if (!key) return new Response('Launch expired. Return to Game Shelf.', { status: 403 });
+      return new Response(null, {
+        status: 303,
+        headers: {
+          Location: destination,
+          'Cache-Control': 'no-store',
+          'Set-Cookie': setCookie('__Host-play', key, 900),
+        },
+      });
+    }
     if (url.pathname === '/_shelf/v1') {
       if (env.ONLINE !== true) return new Response(null, { status: 404 });
       if (request.headers.get('Origin') !== env.ORIGIN) return new Response(null, { status: 403 });
       if (request.method !== 'GET' || request.headers.get('Upgrade')?.toLowerCase() !== 'websocket') {
         return new Response(null, { status: 426 });
       }
-      return env.LOBBY.getByName(JSON.stringify([env.ORIGIN, env.GAME, env.VERSION])).fetch(request);
+      // Never forward client-supplied identity headers or raw cookies to a room.
+      const internal = new Headers(request.headers);
+      for (const h of ['Cookie', 'X-Player', 'X-Lease']) internal.delete(h);
+      if (env.HUB) {
+        const play = cookie(request, '__Host-play');
+        if (play) {
+          const lease = await digest(play);
+          const player = await identity(env, 'resolve', lease);
+          if (!player) return new Response('Session expired', { status: 401 });
+          internal.set('X-Player', player);
+          internal.set('X-Lease', lease);
+        } else {
+          const guest = cookie(request, '__Host-guest');
+          if (!guest || !/^[0-9a-f-]{36}$/.test(guest)) return new Response(null, { status: 401 });
+          internal.set('X-Player', await digest(env.ORIGIN + '|' + guest));
+        }
+      }
+      return env.LOBBY.getByName(JSON.stringify([env.ORIGIN, env.GAME, env.VERSION])).fetch(
+        new Request(request, { headers: internal }),
+      );
     }
     if (!['GET', 'HEAD'].includes(request.method)) return new Response(null, { status: 405 });
+    if (
+      env.HUB &&
+      (url.pathname.startsWith('/_shelf/') || request.headers.get('Service-Worker') === 'script')
+    )
+      return new Response(null, { status: 403 });
     const file = await env.ASSETS.fetch(request);
     const response = new Response(file.body, file);
     for (const [name, value] of Object.entries(env.HEADERS)) response.headers.set(name, value);
@@ -19,11 +96,15 @@ export default {
       const socket = env.ORIGIN.replace(/^http/, 'ws');
       response.headers.set(
         'Content-Security-Policy',
-        env.HEADERS['Content-Security-Policy'].replace(
-          "connect-src 'self'",
-          "connect-src 'self' " + socket,
-        ),
+        env.HEADERS['Content-Security-Policy'].replace("connect-src 'self'", "connect-src 'self' " + socket),
       );
+    }
+    if (
+      env.HUB &&
+      (url.pathname === '/' || url.pathname === '/index.html') &&
+      !cookie(request, '__Host-guest')
+    ) {
+      response.headers.append('Set-Cookie', setCookie('__Host-guest', crypto.randomUUID(), 604800));
     }
     return response;
   },
@@ -42,17 +123,28 @@ const send = (ws, data) => {
 };
 
 export class Lobby {
-  constructor(ctx) {
+  constructor(ctx, env) {
+    this.env = env;
     this.ctx = ctx;
     this.store = ctx.storage.kv;
   }
 
-  fetch() {
+  fetch(request) {
     if (this.ctx.getWebSockets().length >= CAPACITY) return new Response(null, { status: 429 });
     const pair = new WebSocketPair();
     const id = crypto.randomUUID();
     this.ctx.acceptWebSocket(pair[1], [id]);
-    pair[1].serializeAttachment({ id, since: Date.now(), count: 0, idle: Date.now() + 15_000 });
+    const player = request.headers.get('X-Player'),
+      lease = request.headers.get('X-Lease');
+    pair[1].serializeAttachment({
+      id,
+      player,
+      lease,
+      checkAt: Date.now() + 45000,
+      since: Date.now(),
+      count: 0,
+      idle: Date.now() + 15_000,
+    });
     this.schedule();
     return new Response(null, { status: 101, webSocket: pair[0] });
   }
@@ -64,19 +156,38 @@ export class Lobby {
     }
   }
 
-  alarm() {
+  async alarm() {
     this.scheduled = false;
     const now = Date.now();
     let pending = false;
-    for (const [, room] of this.store.list()) {
+    for (const [key, room] of this.store.list()) {
+      if (key.startsWith('@')) {
+        if (room.until <= now) this.store.delete(key);
+        else pending = true;
+        continue;
+      }
       if (!this.expired(room, now)) pending = true;
     }
+    const checks = [];
     for (const ws of this.ctx.getWebSockets()) {
-      if (ws.deserializeAttachment().idle <= now) ws.close(4000, 'idle');
+      const meta = ws.deserializeAttachment();
+      if (meta.idle <= now) ws.close(4000, 'idle');
+      else if (meta.lease && meta.checkAt <= now) {
+        meta.checkAt = now + 45000;
+        ws.serializeAttachment(meta);
+        checks.push(
+          identity(this.env, 'resolve', meta.lease)
+            .catch(() => null)
+            .then((player) => {
+              if (!player || player !== meta.player) ws.close(4009, 'session expired');
+            }),
+        );
+      }
     }
     if (pending || this.ctx.getWebSockets().length) {
       this.schedule();
     }
+    await Promise.all(checks);
   }
 
   socket(id) {
@@ -172,7 +283,7 @@ export class Lobby {
       room = this.store.get(code);
       if (!room || this.expired(room, now)) return error('room_missing');
       if (op === 'rejoin') {
-        player = room.players.find((p) => p.ticket === msg.ticket);
+        player = room.players.find((p) => p.ticket === msg.ticket && p.player === meta.player);
         if (!player) return error('bad_ticket');
         // Replace a half-open socket. Its late close must not evict this seat.
         this.socket(player.id)?.close(4001, 'replaced');
@@ -182,9 +293,18 @@ export class Lobby {
       if (!Number.isInteger(size) || size < 2 || size > 8 || !label(mode) || !label(region)) {
         return error('bad_options');
       }
+      if (meta.player) {
+        const key = '@' + meta.player;
+        const bucket = this.store.get(key);
+        const rate = bucket && bucket.until > now ? bucket : { until: now + 60000, count: 0 };
+        if (rate.count >= 12) return error('rate_limit');
+        rate.count++;
+        this.store.put(key, rate);
+      }
       const queue = JSON.stringify([mode, region, size]);
       let count = 0;
-      for (const [, candidate] of this.store.list()) {
+      for (const [key, candidate] of this.store.list()) {
+        if (key.startsWith('@')) continue;
         if (this.expired(candidate, now)) continue;
         count++;
         if (op === 'match' && candidate.public && !candidate.started && candidate.queue === queue) {
@@ -213,7 +333,7 @@ export class Lobby {
     if (!player) {
       let seat = 1;
       while (room.players.some((p) => p.seat === seat)) seat++;
-      player = { seat, ticket: crypto.randomUUID() };
+      player = { seat, player: meta.player, ticket: crypto.randomUUID() };
       room.players.push(player);
       if (room.players.length === room.size) {
         room.started = true;
