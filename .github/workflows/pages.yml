@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      indexnow_full:
+        description: Notify all current canonical URLs (initial setup or recovery only)
+        type: boolean
+        default: false
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -16,6 +21,7 @@ jobs:
       - run: python3 -m pip install --requirement requirements.txt
       - run: python3 build.py
       - run: node --test tests/*.test.cjs
+      - run: python3 -m unittest discover -s tests -p test_indexnow.py
       - name: Build production site
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         env:
@@ -26,6 +32,11 @@ jobs:
           else
             python3 build.py --web-analytics
           fi
+      - name: Publish IndexNow ownership proof (production only)
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'BiuBiuHu/game-shelf'
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: python3 scripts/indexnow.py write-key --site _site
       - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:
@@ -46,3 +57,47 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+
+  indexnow:
+    name: Notify IndexNow after production deployment
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'BiuBiuHu/game-shelf'
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    concurrency:
+      group: game-shelf-indexnow
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --requirement requirements.txt
+      - name: Plan new, changed and removed canonical URLs
+        env:
+          BEFORE: ${{ github.event.before }}
+          BOOTSTRAP: ${{ inputs.indexnow_full }}
+        run: |
+          python3 build.py
+          if [ "$BOOTSTRAP" = "true" ]; then
+            python3 scripts/indexnow.py plan --site _site --full --output "$RUNNER_TEMP/indexnow-plan.json"
+          elif [[ "$BEFORE" =~ ^[0-9a-f]{40}$ ]] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
+            git fetch --no-tags --depth=1 origin "$BEFORE"
+            git cat-file -e "$BEFORE^{commit}"
+            if ! git cat-file -e "$BEFORE:scripts/indexnow.py" 2>/dev/null; then
+              # First deployment of the integration: initial full canonical set.
+              python3 scripts/indexnow.py plan --site _site --full --output "$RUNNER_TEMP/indexnow-plan.json"
+            else
+              previous="$(mktemp -d)"
+              git archive "$BEFORE" | tar -x -C "$previous"
+              (cd "$previous" && python3 build.py)
+              python3 scripts/indexnow.py plan --site _site --previous "$previous/_site" --output "$RUNNER_TEMP/indexnow-plan.json"
+            fi
+          else
+            # A normal manual redeploy is not a reason to resubmit every URL.
+            python3 scripts/indexnow.py plan --site _site --output "$RUNNER_TEMP/indexnow-plan.json"
+          fi
+      - name: Verify live ownership and notify participating engines
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: python3 scripts/indexnow.py submit --plan "$RUNNER_TEMP/indexnow-plan.json"

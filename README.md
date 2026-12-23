@@ -69,6 +69,8 @@ For editorially verified same-brief rounds, add the shared source, title, and ex
 
 For a fork, set **Settings → Pages → Source → GitHub Actions**. Update `BASE` and `REPOSITORY` in `build.py` for your domain and repository. Pull requests validate the catalog; pushes to `main` deploy.
 
+For Game Shelf production only, the `INDEXNOW_KEY` repository Actions secret enables a domain ownership file in the production artifact. After a successful main deployment, the IndexNow job verifies the live ownership proof and sitemap, then notifies participating engines of new, changed, and removed canonical URLs. The first integration deploy sends the current sitemap once; manual redeploy does not submit again unless the explicit recovery input is selected. No IndexNow write occurs during a pull request or on a fork. HTTP 200/202 is a notification receipt, not proof of indexing.
+
 </details>
 
 ---
