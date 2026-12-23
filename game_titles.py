@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+christmas-express-opus|圣诞特快列车 · Opus 版|聖誕特快列車 · Opus 版
+christmas-express-sonnet|圣诞特快列车 · Sonnet 版|聖誕特快列車 · Sonnet 版
 sanjay-city-life|班加罗尔城市生活|班加羅爾城市生活
 code-finder-ep0|代码寻踪：序章|代碼尋蹤：序章
 silicon-trail|硅谷创业之路|矽谷創業之路
