@@ -197,3 +197,12 @@ test("Planet Smasher Gemini Helium uses its own original version and model evide
   assert.ok(registry.find(r=>r.key==="planet-smasher").slugs.includes(slug));
   for(const lang of locales) assert.ok(read(lang+"planet-smasher-model-comparison/").includes('data-challenge-play="'+slug+'"'));
 });
+
+test("Planet Smasher Muse retains its own model attribution and source", () => {
+  const slug="planet-smasher-muse";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["muse-glimmer-1-5"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/planet-smasher/muse-glimmer-1-5-xhigh/build/");
+  assert.ok(registry.find(r=>r.key==="planet-smasher").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"planet-smasher-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
