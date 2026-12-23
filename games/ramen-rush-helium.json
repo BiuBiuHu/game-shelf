@@ -1,0 +1,51 @@
+{
+  "slug": "ramen-rush-helium",
+  "title": "Ramen Rush · Gemini Helium",
+  "description": "Run a rainy ramen stall: start two pots, pull noodles on time, match toppings and serve in 60 seconds. CmdBench used Gemini Helium extra high and added one workspace-only instruction to the shared brief. Desktop tested.",
+  "url": "https://cmdbench.com/gaming/ramen-rush/gemini-helium-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/ramen-rush/gemini-helium-xhigh/",
+  "genre": "simulation",
+  "models": [
+    "gemini-helium"
+  ],
+  "coding_agent": "Antigravity CLI 1.6.0",
+  "evidence_url": "https://cmdbench.com/gaming/ramen-rush/gemini-helium-xhigh/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Cooking",
+    "Time Management",
+    "2D",
+    "Same brief"
+  ],
+  "controls": [
+    [
+      "1 / 2",
+      "Boil / pull / dump noodles"
+    ],
+    [
+      "A / S / D",
+      "Toggle toppings"
+    ],
+    [
+      "Space",
+      "Serve"
+    ],
+    [
+      "C",
+      "Clear bowl"
+    ],
+    [
+      "P",
+      "Pause"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/ramen-rush/gemini-helium-xhigh/build/"
+}
