@@ -5,6 +5,10 @@ const locales = ["","zh/","zh-hant/","es/","pt/","fr/","de/","ja/","ko/","ar/","
 const titles = new Set();
 const route = "same-brief-challenges/";
 const rounds = ["nightshift-model-comparison/","ai-tower-defense-comparison/","ai-racing-game-comparison/","rockfield-3d-model-comparison/"];
+const registry = JSON.parse(readFileSync("same_brief_rounds.json", "utf8"));
+const newRounds = registry.map(x => x.key + "-model-comparison/");
+const publishedRounds = [rounds[3], ...rounds.slice(0,3), ...newRounds];
+const builds = 12 + registry.reduce((count, round) => count + round.slugs.length, 0);
 const read = path => readFileSync(`_site/${path}index.html`, "utf8");
 const schema = body => JSON.parse(body.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
 test("the header and model index link to a localized challenge column, not a temporary model", () => {
@@ -23,43 +27,45 @@ test("the header and model index link to a localized challenge column, not a tem
   }
   assert.equal(titles.size,15);
 });
-test("all four rounds are linked from the column and remain independently crawlable", () => {
+test("all registered rounds are linked from the column and remain independently crawlable", () => {
   const base = "https://gameshelf.top/";
   const sitemap = readFileSync("_site/sitemap.xml","utf8");
   for (const lang of locales) {
     const page = read(lang+route);
     assert.ok(sitemap.includes(`<loc>${base}${lang}${route}</loc>`));
-    assert.deepEqual(schema(page).mainEntity.itemListElement.map(x=>x.url), [rounds[3],...rounds.slice(0,3)].map(r=>base+lang+r));
-    for (const round of rounds) {
+    assert.deepEqual(schema(page).mainEntity.itemListElement.map(x=>x.url), publishedRounds.map(r=>base+lang+r));
+    for (const round of publishedRounds) {
       assert.ok(page.includes(`href="../${round}"`));
       assert.ok(sitemap.includes(`<loc>${base}${lang}${round}</loc>`));
       assert.match(read(lang+round), /href="\.\.\/same-brief-challenges\//);
     }
     const pictures = [...page.matchAll(/<img src="([^"]*previews\/[^"]+)"[^>]+>/g)];
-    assert.equal(pictures.length,12);
+    assert.equal(pictures.length,publishedRounds.length*2);
     assert.ok(pictures.every(m=>existsSync("_site/"+m[1].replace(/^(?:\.\.\/)+/,""))));
     assert.doesNotMatch(page, /<iframe|<video/);
   }
 });
 
 
-test("all rounds show their builds and original play buttons without another navigation step", () => {
-  const sections = ["rockfield-3d","nightshift", "tower-defense", "racing"];
+test("the directory lists compact round cards and direct original play is on each independent page", () => {
+  const sections = ["rockfield-3d","nightshift", "tower-defense", "racing", ...registry.map(x=>x.key)];
   for (const lang of locales) {
     const page = read(lang+route);
-    const cards = [...page.matchAll(/data-challenge-play="([^"]+)" href="([^"]+)" target="_blank" rel="noopener noreferrer"/g)];
-    assert.equal(cards.length,12,lang);
-    for (const [,slug,url] of cards) {
-      assert.equal(url,JSON.parse(readFileSync(`games/${slug}.json`,"utf8")).url);
+    assert.doesNotMatch(page,/data-challenge-play|class="topic-card"/,lang);
+    assert.deepEqual([...page.matchAll(/class="challenge-index-card" id="round-([^"]+)"/g)].map(x=>x[1]),sections,lang);
+    let count=0;
+    for (const round of publishedRounds) {
+      assert.ok(page.includes('href="../'+round+'"'),lang+round);
+      const detail=read(lang+round);
+      const cards=[...detail.matchAll(/data-challenge-play="([^"]+)" href="([^"]+)" target="_blank" rel="noopener noreferrer"/g)];
+      assert.ok(cards.length>=2,lang+round);
+      for (const [,slug,url] of cards) assert.equal(url,JSON.parse(readFileSync(`games/${slug}.json`,"utf8")).url);
+      count+=cards.length;
     }
-    assert.deepEqual([...page.matchAll(/class="challenge-group" id="round-([^"]+)"/g)].map(x=>x[1]),sections,lang);
-    for(const section of sections) {
-      assert.ok(page.includes(`href="#round-${section}"`),lang);
-      assert.ok(page.includes(`id="round-${section}"`),lang);
-    }
+    assert.equal(count,builds,lang);
     const touch = JSON.parse(readFileSync("games/uno-serra-do-sol.json","utf8")).mobile_url;
-    assert.ok(page.includes(`href="${touch}" target="_blank"`));
-    assert.doesNotMatch(page, /<details|role="tablist"/);
+    assert.ok(read(lang+rounds[2]).includes(`href="${touch}" target="_blank"`));
+    assert.doesNotMatch(page,/iframe|<video|<details|role="tablist"/);
   }
 });
 
@@ -96,6 +102,7 @@ test("search titles identify playable AI game comparisons and challenge particip
     [rounds[0], ["nightshift-fable","nightshift-gemini"]],
     [rounds[1], ["emberwatch","emberheart","emberhold","lanternward"]],
     [rounds[2], ["uno-serra-da-mata","uno-circuito-da-serra","uno-serra-do-lume","uno-serra-do-sol"]],
+    ...registry.map(round => [round.key + "-model-comparison/", round.slugs]),
   ];
   for (const lang of locales) {
     const column = read(lang + route);
@@ -124,4 +131,31 @@ test("both ROCKFIELD originals have distinct credited gameplay frames in round a
     }
   }
   assert.notDeepEqual(readFileSync("_site/previews/rockfield-3d-astra.webp"),readFileSync("_site/previews/rockfield-3d.webp"));
+});
+
+test("registered rounds link model pages, source, distinct original games and real localized social metadata", () => {
+  for (const lang of locales) {
+    for (const round of registry) {
+      const pageRoute = round.key + "-model-comparison/";
+      const page = read(lang + pageRoute);
+      assert.ok(page.includes("https://gameshelf.top/" + lang + pageRoute), lang+round.key);
+      assert.ok(page.includes(round.source), lang+round.key);
+      assert.match(page, /aria-current="location" data-i18n="challenges"|data-i18n="challenges" aria-current="location"/);
+      assert.match(page, /property="og:image"/);
+      const ids = new Set();
+      const urls = new Set();
+      for (const slug of round.slugs) {
+        const entry = JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+        ids.add(entry.models[0]);
+        urls.add(entry.url);
+        assert.ok(entry.creator && entry.evidence_url,slug);
+        assert.ok(page.includes(entry.url), lang+slug);
+        assert.ok(page.includes('/previews/'+slug+'.webp"'), lang+slug);
+        assert.ok(read(lang+entry.models[0]+"-games/").includes('href="../'+pageRoute+'"'),lang+slug);
+      }
+      assert.ok(ids.size>=2);
+      assert.equal(urls.size,round.slugs.length);
+      assert.equal(schema(page).mainEntity.itemListElement.length,round.slugs.length);
+    }
+  }
 });

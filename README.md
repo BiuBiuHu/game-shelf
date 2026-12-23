@@ -47,7 +47,7 @@ Original playable releases, actual gameplay images and creator model credits acc
   </tr>
 </table>
 
-Browse by genre, model, or device. Curious what different models make from the same brief? Try the [racing comparison](https://gameshelf.top/ai-racing-game-comparison/) or the [tower defense comparison](https://gameshelf.top/ai-tower-defense-comparison/).
+Browse by genre, model, or device. Curious what different models make from the same brief? Explore the [Same-Brief Challenges column](https://gameshelf.top/same-brief-challenges/), including [Ramen Rush](https://gameshelf.top/ramen-rush-model-comparison/) and [Blizzard Drift](https://gameshelf.top/blizzard-drift-model-comparison/), or try the [racing comparison](https://gameshelf.top/ai-racing-game-comparison/) or the [tower defense comparison](https://gameshelf.top/ai-tower-defense-comparison/).
 
 ## Put a game on the shelf
 
@@ -64,6 +64,8 @@ python3 -m http.server 8000 --directory _site
 ```
 
 Open <http://localhost:8000>. To check your changes, run `node --test tests/*.test.cjs` after building.
+
+For editorially verified same-brief rounds, add the shared source, title, and existing game slugs to `same_brief_rounds.json`. The build includes only documented versions with real gameplay previews, then generates the localized round, source links, and round/model/game cross-links. Do not infer a shared prompt from matching game names.
 
 For a fork, set **Settings → Pages → Source → GitHub Actions**. Update `BASE` and `REPOSITORY` in `build.py` for your domain and repository. Pull requests validate the catalog; pushes to `main` deploy.
 
