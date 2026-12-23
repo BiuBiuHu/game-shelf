@@ -280,10 +280,10 @@ test("Mannequin Night Opus and Astra have a shared brief, independent playable l
   const entry=JSON.parse(readFileSync("games/"+op+".json","utf8"));
   assert.deepEqual(entry.models,["claude-opus-5-6"]);
   assert.equal(entry.url,"https://cmdbench.com/gaming/mannequin-night/claude-opus-5-6-max/build/");
-  assert.deepEqual(registry.find(r=>r.key==="mannequin-night").slugs,[op,ast,"mannequin-night-sonnet"]);
+  assert.deepEqual(registry.find(r=>r.key==="mannequin-night").slugs,[op,ast,"mannequin-night-sonnet","mannequin-night-helium"]);
   for(const lang of locales) {
     const html=read(lang+"mannequin-night-model-comparison/");
-    for(const slug of [op,ast,"mannequin-night-sonnet"]) assert.ok(html.includes('data-challenge-play="'+slug+'"'));
+    for(const slug of [op,ast,"mannequin-night-sonnet","mannequin-night-helium"]) assert.ok(html.includes('data-challenge-play="'+slug+'"'));
   }
 });
 
@@ -293,4 +293,14 @@ test("Mannequin Night Sonnet keeps its own original and verified model", () => {
   assert.deepEqual(entry.models,["claude-sonnet-5-6"]);
   assert.equal(entry.url,"https://cmdbench.com/gaming/mannequin-night/claude-sonnet-5-6-max/build/");
   assert.equal(entry.preview_kind,"gameplay");
+});
+
+test("Mannequin Night Gemini preserves original model and workspace prompt caveat", () => {
+  const slug="mannequin-night-helium";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["gemini-helium"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/mannequin-night/gemini-helium-xhigh/build/");
+  assert.match(entry.description,/additional workspace-only instruction/);
+  assert.equal(entry.preview_kind,"gameplay");
+  for(const lang of locales) assert.ok(read(lang+"mannequin-night-model-comparison/").includes('data-challenge-play="'+slug+'"'));
 });

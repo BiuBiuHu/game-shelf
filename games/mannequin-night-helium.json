@@ -1,0 +1,46 @@
+{
+  "slug": "mannequin-night-helium",
+  "title": "Mannequin Night · Gemini Helium",
+  "description": "Explore a black-and-gold department store after closing, find the brass key and escape. Gemini Helium Extra high; PC start, movement and turning verified, touch and full escape untested. The source notes one additional workspace-only instruction.",
+  "url": "https://cmdbench.com/gaming/mannequin-night/gemini-helium-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/mannequin-night/gemini-helium-xhigh/",
+  "genre": "exploration",
+  "models": [
+    "gemini-helium"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/mannequin-night/gemini-helium-xhigh/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Horror",
+    "Escape"
+  ],
+  "controls": [
+    [
+      "Enter Store",
+      "Start"
+    ],
+    [
+      "W / S or Up / Down",
+      "Walk"
+    ],
+    [
+      "A / D",
+      "Sidestep"
+    ],
+    [
+      "Left / Right or drag",
+      "Turn"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/mannequin-night/gemini-helium-xhigh/build/",
+  "coding_agent": "Antigravity CLI 1.6.0"
+}
