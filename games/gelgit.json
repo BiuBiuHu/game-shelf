@@ -1,0 +1,42 @@
+{
+  "slug": "gelgit",
+  "title": "Gelgit",
+  "description": "Run, jump, and dash across a luminous seaside platform. The creator describes eight runs in which replays of your earlier routes return as hazards. Claude Opus 5.6 wrote the code, according to ratelonai. Turkish interface; PC opening tested.",
+  "url": "https://ratelonai.github.io/opus56/gelgit/",
+  "creator": "ratelonai",
+  "creator_url": "https://github.com/ratelonai/opus56",
+  "creator_github": "ratelonai",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/ratelonai/opus56",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Platformer",
+    "Time Loop"
+  ],
+  "controls": [
+    [
+      "Left / Right",
+      "Run"
+    ],
+    [
+      "Space",
+      "Jump / double jump"
+    ],
+    [
+      "Shift",
+      "Dash"
+    ],
+    [
+      "Down",
+      "Slide / dive"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ratelonai.github.io/opus56/gelgit/"
+}

@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+gelgit|潮汐回环|潮汐迴環
 vapurda-simit-opus|渡轮芝麻圈：Opus 版|渡輪芝麻圈：Opus 版
 ham-sandwich|一刀均分：三明治难题|一刀均分：三明治難題
 beltworks|玩具工厂：传送带|玩具工廠：輸送帶
