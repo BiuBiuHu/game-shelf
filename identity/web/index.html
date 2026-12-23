@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>双人游戏室 · Game Shelf</title>
+  <link rel="icon" href="/mark.svg" />
+  <link rel="stylesheet" href="/style.css" />
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/"><img src="/mark.svg" alt="" width="36" height="36" />Game Shelf</a>
+      <nav>
+        <button data-act="home" aria-current="page">游戏室</button><button data-act="studio">我的作品</button>
+      </nav>
+      <button class="account" id="account" data-act="account">登录</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="home">
+      <div class="intro">
+        <div>
+          <div class="kicker">PLAY TOGETHER</div>
+          <h1>双人游戏室</h1>
+          <p>选一款游戏，发个房间码给朋友，或者随机匹配。</p>
+        </div>
+        <span class="badge">游客可玩</span>
+      </div>
+      <div id="games"></div>
+      <section class="history">
+        <div class="bar">
+          <h2>最近启动</h2>
+          <button class="text" data-act="settings">管理记录</button>
+        </div>
+        <div id="recent"></div>
+      </section>
+    </section>
+    <section id="studio" hidden>
+      <div class="kicker">CREATOR STUDIO</div>
+      <h1>我的作品</h1>
+      <div id="projects"></div>
+    </section>
+    <footer>Game Shelf <span>本地体验版 · 模拟授权 · 仅使用测试资料</span></footer>
+  </main>
+  <dialog id="panel" aria-labelledby="title">
+    <button class="close" aria-label="关闭" data-act="close">×</button>
+    <h2 id="title"></h2>
+    <div id="body"></div>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+  <script type="module" src="/app.js"></script>
+</html>

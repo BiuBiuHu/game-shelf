@@ -1,0 +1,486 @@
+[
+  {
+    "id": "IA-01",
+    "requirement": "REQ-IA-01",
+    "priority": "P0",
+    "title": "游客即玩",
+    "system": "目录、游戏",
+    "scopeType": "core-smoke",
+    "preconditions": [
+      "匿名用户，有新旧两种邀请链接"
+    ],
+    "steps": [
+      "清空站点数据，分别从原站外链、游戏直链、好友邀请进入，禁用第三方 Cookie"
+    ],
+    "expectedResults": [
+      "直接打开游戏，邀请预填房间码并由用户确认加入，原站外链仍指向作者"
+    ],
+    "sideEffects": [
+      "无强制登录，无目录浏览建号或 OAuth 请求"
+    ],
+    "evidence": [
+      "网络请求计数、首屏截图、建号数"
+    ],
+    "automation": "浏览器导航与 network 监听"
+  },
+  {
+    "id": "IA-02",
+    "requirement": "REQ-IA-01",
+    "priority": "P0",
+    "title": "身份服务不可用",
+    "system": "游戏网关",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "本地关停账号服务，游客未登录"
+    ],
+    "steps": [
+      "打开直链、建房、匹配，再访问本人作品"
+    ],
+    "expectedResults": [
+      "本地游客联机仍可用，作品管理提示稍后重试"
+    ],
+    "sideEffects": [
+      "不冒充会员，不放行写操作"
+    ],
+    "evidence": [
+      "双端截图、服务日志"
+    ],
+    "automation": "故障注入和浏览器断言"
+  },
+  {
+    "id": "IA-03",
+    "requirement": "REQ-IA-02",
+    "priority": "P0",
+    "title": "首次登录继承本机记录",
+    "system": "账号、数据库",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "新 Google 测试身份，游客最近启动过 A、B"
+    ],
+    "steps": [
+      "在可信账号页同意保留数据，完成授权，重启浏览器后查看最近启动"
+    ],
+    "expectedResults": [
+      "同一主体由游客升级，A、B 各出现一次，冷启动身份一致"
+    ],
+    "sideEffects": [
+      "不复制席位、房间码或第三方资料"
+    ],
+    "evidence": [
+      "登录前后主体别名、授权消费记录、冷启动截图"
+    ],
+    "automation": "Playwright 持久上下文与数据库对照"
+  },
+  {
+    "id": "IA-04",
+    "requirement": "REQ-IA-02",
+    "priority": "P0",
+    "title": "老账号切换",
+    "system": "账号、数据库",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "GitHub 已有账号含 B，本机游客含 A、B"
+    ],
+    "steps": [
+      "登录已有账号，先选不导入，再在独立夹具中确认导入两次"
+    ],
+    "expectedResults": [
+      "前者仍仅 B，后者 A、B 去重，已有数据不丢失"
+    ],
+    "sideEffects": [
+      "不自动覆盖，不转移项目和角色"
+    ],
+    "evidence": [
+      "导入记录、账号页和数据差异"
+    ],
+    "automation": "OAuth 夹具与幂等断言"
+  },
+  {
+    "id": "IA-05",
+    "requirement": "REQ-IA-02",
+    "priority": "P0",
+    "title": "同名同邮箱",
+    "system": "认证",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "两个提供方返回相同邮箱和昵称，不同稳定标识"
+    ],
+    "steps": [
+      "分别在干净浏览器完成登录，修改昵称后再次登录原提供方"
+    ],
+    "expectedResults": [
+      "不同提供方创建独立身份，昵称变化不改变原主体"
+    ],
+    "sideEffects": [
+      "不按邮箱或昵称合并，不继承角色"
+    ],
+    "evidence": [
+      "身份表计数、角色快照"
+    ],
+    "automation": "提供方夹具"
+  },
+  {
+    "id": "IA-06",
+    "requirement": "REQ-IA-02",
+    "priority": "P0",
+    "title": "取消及失败恢复",
+    "system": "浏览器、认证",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "游客记录 A，已选定返回作品"
+    ],
+    "steps": [
+      "依次模拟拒绝授权、取消和交换超时，重试一次"
+    ],
+    "expectedResults": [
+      "恢复游客状态和原目标，明确告知重试，成功时只建一次关联"
+    ],
+    "sideEffects": [
+      "失败不消费游客数据，不重试已用授权码"
+    ],
+    "evidence": [
+      "错误提示、主体计数、事务状态"
+    ],
+    "automation": "回调夹具"
+  },
+  {
+    "id": "IA-07",
+    "requirement": "REQ-IA-03",
+    "priority": "P0",
+    "title": "一次性回调",
+    "system": "认证、数据库",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "有效授权事务及错环境、错浏览器、过期夹具"
+    ],
+    "steps": [
+      "并发提交同一回调，再分别运行错误夹具及错误 nonce"
+    ],
+    "expectedResults": [
+      "有效事务仅一次生效，错误夹具均拒绝"
+    ],
+    "sideEffects": [
+      "不签发第二会话，无跨环境请求"
+    ],
+    "evidence": [
+      "回调结果和消费行数"
+    ],
+    "automation": "本地并发请求、OIDC 测试提供方"
+  },
+  {
+    "id": "IA-08",
+    "requirement": "REQ-IA-03",
+    "priority": "P0",
+    "title": "退出与失效",
+    "system": "账号、网关",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "登录后有两标签页和一条游戏连接"
+    ],
+    "steps": [
+      "从一页退出，在另页尝试写入、入房和重连，再重启"
+    ],
+    "expectedResults": [
+      "旧会话无法写入或重连，在线连接在规定时限内终止，再玩为新游客"
+    ],
+    "sideEffects": [
+      "不自动恢复旧身份，不删其他设备会话"
+    ],
+    "evidence": [
+      "请求状态、关闭事件、会话撤销时间"
+    ],
+    "automation": "多页与时钟测试"
+  },
+  {
+    "id": "IA-09",
+    "requirement": "REQ-IA-03",
+    "priority": "P0",
+    "title": "已登录会话保护",
+    "system": "浏览器、网关",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "两个独立游戏源和一个账号源"
+    ],
+    "steps": [
+      "查看脱敏 Cookie 属性，模拟不受信来源的写操作和外部返回地址"
+    ],
+    "expectedResults": [
+      "仅接受同源且有防伪凭据的写操作，回跳限定到已登记作品"
+    ],
+    "sideEffects": [
+      "脚本、日志、URL 和游戏域无平台凭据"
+    ],
+    "evidence": [
+      "属性清单、被拒写入数、跳转主机"
+    ],
+    "automation": "本地跨源契约"
+  },
+  {
+    "id": "IA-10",
+    "requirement": "REQ-IA-04",
+    "priority": "P0",
+    "title": "创作者授权与建稿",
+    "system": "作者、审核、数据库",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "新玩家和不同的审核员"
+    ],
+    "steps": [
+      "申请创作者，审批前试建稿，审批后创建首个项目，重复提交同一请求"
+    ],
+    "expectedResults": [
+      "审批前拒绝，审批后只生成一份归属申请人的草稿"
+    ],
+    "sideEffects": [
+      "无默认创作者身份，无自动发布"
+    ],
+    "evidence": [
+      "审批事件、owner 记录、草稿状态"
+    ],
+    "automation": "受控角色夹具和 API"
+  },
+  {
+    "id": "IA-11",
+    "requirement": "REQ-IA-04",
+    "priority": "P0",
+    "title": "作品隔离和旧作保护",
+    "system": "托管、数据库",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "作者甲乙、旧的无归属样例"
+    ],
+    "steps": [
+      "乙尝试替换甲的版本、读私有稿、提交旧作及自审，甲提交新版本"
+    ],
+    "expectedResults": [
+      "乙各操作被拒，甲只能生成待审版本"
+    ],
+    "sideEffects": [
+      "旧作不被认领，现行摘要不变"
+    ],
+    "evidence": [
+      "对象版本、拒绝原因、审计"
+    ],
+    "automation": "授权矩阵"
+  },
+  {
+    "id": "IA-12",
+    "requirement": "REQ-IA-04",
+    "priority": "P0",
+    "title": "审核与撤权",
+    "system": "托管、审核",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "已提交版本，审核员和作者分离"
+    ],
+    "steps": [
+      "审核固定摘要后替换包并重试，撤销作者资格，再次提交"
+    ],
+    "expectedResults": [
+      "摘要不符不能复用批准，撤权后已开页面写入被拒"
+    ],
+    "sideEffects": [
+      "无部署、无权限缓存放行"
+    ],
+    "evidence": [
+      "校验结果、审计和旧版本摘要"
+    ],
+    "automation": "CLI 加受控接口"
+  },
+  {
+    "id": "IA-13",
+    "requirement": "REQ-IA-05",
+    "priority": "P0",
+    "title": "一次性游戏交接",
+    "system": "账号、游戏网关",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "新会话，已登记游戏与版本，两个游戏网关"
+    ],
+    "steps": [
+      "按指定作品启动，再测同票重放、错游戏、错版本、错环境及到期"
+    ],
+    "expectedResults": [
+      "仅首次正确消费成功，短期游戏会话只在指定来源生效"
+    ],
+    "sideEffects": [
+      "无平台 Cookie 下发至游戏，不传跨游戏稳定标识"
+    ],
+    "evidence": [
+      "票据消费计数、WS 握手、脱敏来源"
+    ],
+    "automation": "服务绑定和时钟夹具"
+  },
+  {
+    "id": "IA-14",
+    "requirement": "REQ-IA-05",
+    "priority": "P0",
+    "title": "双端恢复与隔离",
+    "system": "SDK、Lobby",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "两个独立会话，另一款游戏与不同玩家"
+    ],
+    "steps": [
+      "建房加入、操作、断线，在 30 秒内恢复，再尝试旧票及不同主体恢复，跨游戏加入"
+    ],
+    "expectedResults": [
+      "原座位、进度一致，旧票和错误主体拒绝，跨游戏找不到该房间"
+    ],
+    "sideEffects": [
+      "未授权方看不到事件或票据"
+    ],
+    "evidence": [
+      "两端截图、101、席位数"
+    ],
+    "automation": "Chromium 两个上下文"
+  },
+  {
+    "id": "IA-15",
+    "requirement": "REQ-IA-05",
+    "priority": "P0",
+    "title": "登录不打断对局",
+    "system": "游戏、账号",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "游客对局中，另一标签页可登录"
+    ],
+    "steps": [
+      "另一页登录，再回到游戏操作，结束后从账号页重新启动"
+    ],
+    "expectedResults": [
+      "原局身份保持，下一局才使用新身份"
+    ],
+    "sideEffects": [
+      "不静默改席位，不把旧对局归为可信成绩"
+    ],
+    "evidence": [
+      "匿名席位对照、下一局身份范围"
+    ],
+    "automation": "跨标签页场景"
+  },
+  {
+    "id": "IA-16",
+    "requirement": "REQ-IA-06",
+    "priority": "P0",
+    "title": "资源上限和重试",
+    "system": "房间、配额",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "时钟可控，设置测试阈值 N"
+    ],
+    "steps": [
+      "以同一主体发起 N 和 N+1 次建房，重复同一操作，等待窗口恢复"
+    ],
+    "expectedResults": [
+      "在限制内成功，超限明确告知等待时间，幂等重试只计一次"
+    ],
+    "sideEffects": [
+      "无多余席位和重复扣额，刷新不重置服务端额度"
+    ],
+    "evidence": [
+      "计数器、拒绝码、恢复时间"
+    ],
+    "automation": "并发和计时测试"
+  },
+  {
+    "id": "IA-17",
+    "requirement": "REQ-IA-06",
+    "priority": "P0",
+    "title": "审核包边界",
+    "system": "托管、存储",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "自有 HTML 和 ZIP，有效许可"
+    ],
+    "steps": [
+      "检查单文件 20 MiB、总量 50 MiB、500 文件等于和超出边界，另测缺许可"
+    ],
+    "expectedResults": [
+      "符合限制且授权完整才可进入待审，超出或缺许可拒绝"
+    ],
+    "sideEffects": [
+      "未通过的包不进入公开快照"
+    ],
+    "evidence": [
+      "校验码、快照清单"
+    ],
+    "automation": "Python 单包夹具"
+  },
+  {
+    "id": "IA-18",
+    "requirement": "REQ-IA-06",
+    "priority": "P0",
+    "title": "数据清理",
+    "system": "账号、运维",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "游客记录临近到期，另有独立账号"
+    ],
+    "steps": [
+      "推进至保留期后清理两次，核对两个主体和脱敏日志",
+      "玩家在一台设备清空并关闭记录，再启动作品，从另一台设备重开；同时尝试先前的导入批次"
+    ],
+    "expectedResults": [
+      "过期游客数据按策略删除，另一个主体不变",
+      "已清空记录不会回填，其他设备可见清空结果，关闭记录后仍可直玩"
+    ],
+    "sideEffects": [
+      "不暴露令牌、票据和邮箱，无跨主体删除"
+    ],
+    "evidence": [
+      "清理计数、保留范围与日志抽查"
+    ],
+    "automation": "本地时钟与数据比对"
+  },
+  {
+    "id": "IA-19",
+    "requirement": "REQ-IA-07",
+    "priority": "P0",
+    "title": "真实提供方及浏览器",
+    "system": "真实授权、账号",
+    "scopeType": "changed-feature",
+    "preconditions": [
+      "隔离环境、有真实测试账号和已登记回调"
+    ],
+    "steps": [
+      "分别完成 Google 和 GitHub 真授权，冷启动、退出，桌面和触控复验",
+      "在第二台测试设备使用同一提供方登录，对照已保存的最近启动，与第一台已退出会话分开验证"
+    ],
+    "expectedResults": [
+      "两条链路都能恢复同一业务主体，各自注销后失效",
+      "新设备可见相同的已保存作品，原设备的已撤销会话仍不可用"
+    ],
+    "sideEffects": [
+      "不使用正式账号库，不保留提供方访问令牌"
+    ],
+    "evidence": [
+      "脱敏回跳、主体别名、设备与版本"
+    ],
+    "automation": "获准后受控真账号和浏览器自动化"
+  },
+  {
+    "id": "IA-20",
+    "requirement": "REQ-IA-07",
+    "priority": "P0",
+    "title": "兼容与回退",
+    "system": "目录、运维",
+    "scopeType": "impacted-regression",
+    "preconditions": [
+      "现有目录、原有三款冒烟基线和独立测试版本"
+    ],
+    "steps": [
+      "运行目录回归，关闭新登录与新交接，再从旧邀请进入"
+    ],
+    "expectedResults": [
+      "目录语言和外链保持，旧版独立可用，新管理写入关闭"
+    ],
+    "sideEffects": [
+      "不向正式站发写请求，不把会员请求当游客接收"
+    ],
+    "evidence": [
+      "构建差异、开关和主机清单"
+    ],
+    "automation": "原站回归及回退演习"
+  }
+]

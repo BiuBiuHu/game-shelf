@@ -1,0 +1,14 @@
+{
+  "name": "game-shelf-identity-lab",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.19" },
+  "scripts": {
+    "start": "node local.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "python3 tests/browser.py",
+    "review": "node operator.mjs"
+  },
+  "dependencies": { "oauth4webapi": "3.8.9" },
+  "devDependencies": { "jose": "6.3.1", "miniflare": "5.20261217.1", "prettier": "3.10.3" }
+}

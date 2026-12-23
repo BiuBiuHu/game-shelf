@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN" data-game="{{game}}">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<title>{{title}} · Game Shelf</title>
+<header><strong><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 23V9h4V5h16v4h4v14h-5v-4H9v4z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M8 13h7m-3-4v8m7-5h2m1 3h2" stroke="currentColor" stroke-width="2.5"/></svg>Game Shelf</strong><span>本地联机测试</span></header>
+<main>
+<section>
+<div class="tag">PLAY LAB &nbsp; / &nbsp; 0{{number}}</div>
+<h1>{{title}}</h1>
+<p>{{rule}}</p>
+<div id="lobby">
+<button id="create" class="primary">创建好友房间</button>
+<button id="match">随机匹配</button>
+<form><input id="code" aria-label="房间码" placeholder="输入 8 位房间码" maxlength="8" pattern="[A-Fa-f0-9]{8}" required autocomplete="off"><button>加入</button></form>
+</div>
+<div id="session" hidden>
+<label>房间码</label>
+<div class="invite"><b id="number"></b><button id="copy">复制邀请链接</button></div>
+<div class="actions"><button id="resume" class="primary" hidden>重新连接</button><button id="leave">退出房间</button></div>
+</div>
+<p id="notice" role="status"></p>
+</section>
+<section class="arena">
+<div class="top"><span id="one">玩家 1</span><em>✦</em><span id="two">玩家 2</span></div>
+<div id="board" aria-label="对局"></div>
+<div id="hint" aria-live="polite">等待两名玩家加入</div>
+</section>
+</main>
+<script type="module" src="play.mjs"></script>
+</html>
