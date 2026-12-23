@@ -1,0 +1,4 @@
+Creator: CmdBench (CmdBrief)
+Model evidence and common prompt: https://cmdbench.com/gaming/mannequin-night/claude-sonnet-5-6-max/ (Claude Sonnet 5.6 Max, Claude Code 2.1.354, 21 December 2026; same written prompt as Opus and Astra, one attempt each)
+Original game: https://cmdbench.com/gaming/mannequin-night/claude-sonnet-5-6-max/build/
+Actual PC gameplay captured by Game Shelf 24 December 2026 UTC+8: Enter started, W and Right shifted viewpoint, timer 0.0 to 0.7. Full escape and touch not verified. No mirrored files.

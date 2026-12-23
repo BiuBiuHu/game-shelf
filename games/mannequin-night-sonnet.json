@@ -1,0 +1,46 @@
+{
+  "slug": "mannequin-night-sonnet",
+  "title": "Mannequin Night",
+  "description": "Explore a closed department store with a green exit and a red-skirted mannequin, find the brass key and escape while using light to freeze mannequins. CmdBench Claude Sonnet 5.6 Max; PC start, movement and turning verified, touch and full escape untested.",
+  "url": "https://cmdbench.com/gaming/mannequin-night/claude-sonnet-5-6-max/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/mannequin-night/claude-sonnet-5-6-max/",
+  "genre": "exploration",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/mannequin-night/claude-sonnet-5-6-max/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Horror",
+    "Escape"
+  ],
+  "controls": [
+    [
+      "Enter / Start",
+      "Start"
+    ],
+    [
+      "W / S",
+      "Walk"
+    ],
+    [
+      "A / D",
+      "Sidestep"
+    ],
+    [
+      "Left / Right or drag",
+      "Turn"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/mannequin-night/claude-sonnet-5-6-max/build/",
+  "coding_agent": "Claude Code"
+}
