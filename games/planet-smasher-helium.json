@@ -1,0 +1,42 @@
+{
+  "slug": "planet-smasher-helium",
+  "title": "Planet Smasher · Gemini Helium",
+  "description": "Aim a comet around the moon to break 36 ice blocks while avoiding the planet and rocks. CmdBench Gemini Helium Extra high; PC shot broke one ice segment. Source notes one extra workspace instruction in the shared brief. Phone unverified.",
+  "url": "https://cmdbench.com/gaming/planet-smasher/gemini-helium-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/planet-smasher/gemini-helium-xhigh/",
+  "genre": "puzzle",
+  "models": [
+    "gemini-helium"
+  ],
+  "coding_agent": "Antigravity CLI 1.6.0",
+  "evidence_url": "https://cmdbench.com/gaming/planet-smasher/gemini-helium-xhigh/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Space",
+    "Physics",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Left / Right",
+      "Aim"
+    ],
+    [
+      "Up / Down",
+      "Power"
+    ],
+    [
+      "Space",
+      "Launch"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/planet-smasher/gemini-helium-xhigh/build/"
+}
