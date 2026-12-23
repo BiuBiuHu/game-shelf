@@ -1,0 +1,6 @@
+Game: Blizzard Drift · Muse Glimmer 1.5
+Creator: CmdBench
+Original game: https://cmdbench.com/gaming/blizzard-drift/muse-glimmer-1-5-xhigh/build/
+Creator model evidence: https://cmdbench.com/gaming/blizzard-drift/muse-glimmer-1-5-xhigh/
+Common challenge: https://cmdbench.com/gaming/blizzard-drift/
+Gameplay capture: 2026-12-24 PC; R starts, A and Space produced visible steering and 30-degree slip, timer advanced 44.8 to 42.6 and 41.2 seconds. Night scene is naturally dark; no completed round or mobile test. Game Shelf links to the creator; no game files redistributed.
