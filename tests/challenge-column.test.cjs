@@ -164,7 +164,8 @@ test("Magnet League model labels match the original CmdBench version URLs", () =
   const versions = [
     ["magnet-league-opus", "claude-opus-5-6-max", "claude-opus-5-6"],
     ["magnet-league-sonnet", "claude-sonnet-5-6-max", "claude-sonnet-5-6"],
-    ["magnet-league-astra", "gpt-6-3-astra-xhigh", "gpt-6-3-astra"]
+    ["magnet-league-astra", "gpt-6-3-astra-xhigh", "gpt-6-3-astra"],
+    ["magnet-league-muse", "muse-glimmer-1-5-xhigh", "muse-glimmer-1-5"]
   ];
   for (const [slug, build, model] of versions) {
     const entry = JSON.parse(readFileSync(`games/${slug}.json`, "utf8"));

@@ -1,0 +1,46 @@
+{
+  "slug": "magnet-league-muse",
+  "title": "Magnet League · Muse Glimmer 1.5",
+  "description": "Drive a teal cart in a copper-edged tabletop rink, attract the steel ball and release to shoot during a 60-second duel. CmdBench Muse Glimmer 1.5 Extra high; PC start, driving and shooting verified. The source notes mobile layout clipping.",
+  "url": "https://cmdbench.com/gaming/magnet-league/muse-glimmer-1-5-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/magnet-league/muse-glimmer-1-5-xhigh/",
+  "genre": "simulation",
+  "models": [
+    "muse-glimmer-1-5"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/magnet-league/muse-glimmer-1-5-xhigh/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Sports",
+    "Football",
+    "Physics"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Drive"
+    ],
+    [
+      "Hold Space",
+      "Pull ball"
+    ],
+    [
+      "Release Space",
+      "Fire ball"
+    ],
+    [
+      "R",
+      "Restart"
+    ],
+    [
+      "P",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/magnet-league/muse-glimmer-1-5-xhigh/build/",
+  "coding_agent": "OpenCode 2.5.1"
+}
