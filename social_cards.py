@@ -40,7 +40,13 @@ def save_compact(source, out, path, variant):
         compact.paste(badge, (434, 38), badge)
     dest = out / compact_path(path)
     dest.parent.mkdir(parents=True, exist_ok=True)
-    compact.save(dest, quality=82, optimize=True, progressive=False)
+    # Preserve the full-size gameplay image; only the compact chat variant has a strict byte budget.
+    for quality in range(82, 27, -5):
+        compact.save(dest, quality=quality, optimize=True, progressive=False)
+        if dest.stat().st_size < 100_000:
+            break
+    else:
+        raise ValueError(f"Compact social preview exceeded budget: {path}")
 
 
 def render_social_cards(catalog, out):

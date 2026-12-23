@@ -1,0 +1,43 @@
+{
+  "slug": "hodomari-lights",
+  "title": "The Lights of Hodomari (ホドマリの灯)",
+  "description": "A short non-combat pixel RPG about Mio saying goodbye to a seaside town. Explore the harbour, meet residents and help relight its lighthouse. Isusun credits Claude Opus 5.6 for code, design, dialogue and music; art made with Codex image generation. Japanese; PC tested.",
+  "url": "https://isusun.github.io/RPG-5.6/dist/",
+  "creator": "Isusun",
+  "creator_url": "https://github.com/Isusun/RPG-5.6",
+  "creator_github": "Isusun",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/Isusun/RPG-5.6/blob/main/REPORT.md",
+  "prompt_url": "https://github.com/Isusun/RPG-5.6/blob/main/PROMPT.md",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Pixel Art",
+    "RPG",
+    "Story"
+  ],
+  "controls": [
+    [
+      "WASD / Arrows",
+      "Walk"
+    ],
+    [
+      "Z / Enter",
+      "Talk / confirm"
+    ],
+    [
+      "X",
+      "Menu"
+    ],
+    [
+      "M",
+      "Sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://isusun.github.io/RPG-5.6/dist/"
+}
