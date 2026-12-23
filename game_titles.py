@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+planet-smasher-astra|彗星破冰 · Astra 版|彗星破冰 · Astra 版
 planet-smasher-muse|彗星破冰 · Muse 版|彗星破冰 · Muse 版
 planet-smasher-helium|彗星破冰 · Gemini Helium 版|彗星破冰 · Gemini Helium 版
 christmas-express-muse|圣诞特快列车 · Muse 版|聖誕特快列車 · Muse 版

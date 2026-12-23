@@ -206,3 +206,12 @@ test("Planet Smasher Muse retains its own model attribution and source", () => {
   assert.ok(registry.find(r=>r.key==="planet-smasher").slugs.includes(slug));
   for(const lang of locales) assert.ok(read(lang+"planet-smasher-model-comparison/").includes('data-challenge-play="'+slug+'"'));
 });
+
+test("Planet Smasher Astra uses its original source and correct model", () => {
+  const slug="planet-smasher-astra";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["gpt-6-3-astra"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/planet-smasher/gpt-6-3-astra-xhigh/build/");
+  assert.ok(registry.find(r=>r.key==="planet-smasher").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"planet-smasher-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
