@@ -34,3 +34,14 @@ test('one-click prompt copy sends the displayed text and shows localized status'
   assert.equal(copied,content.textContent);
   assert.equal(status.textContent,'已复制');
 });
+
+test('Meta model is discoverable with a verified release source, without displacing newer models', () => {
+  const home = readFileSync('_site/zh/index.html','utf8');
+  assert.ok(home.includes('data-value="muse-glimmer-1-5"'));
+  assert.match(home,/data-value="muse-glimmer-1-5"[^>]*data-model-provider="Meta"/);
+  const topic = readFileSync('_site/zh/muse-glimmer-1-5-games/index.html','utf8');
+  assert.ok(topic.includes('https://research.meta.ai/blog/muse-glimmer-1-5'));
+  assert.ok(topic.includes('ramen-rush-muse'));
+  const round = readFileSync('_site/zh/ramen-rush-model-comparison/index.html','utf8');
+  assert.equal((round.match(/data-challenge-play/g)||[]).length,5);
+});

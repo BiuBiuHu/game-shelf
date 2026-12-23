@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+ramen-rush-muse|夜市拉面摊 · Muse 版|夜市拉麵攤 · Muse 版
 ramen-rush-helium|夜市拉面摊 · Gemini 版|夜市拉麵攤 · Gemini 版
 last-blockbuster-opus55|最后一家录像带店 · Opus 5.5|最後一家錄影帶店 · Opus 5.5
 ramen-rush-astra|夜市拉面摊 · Astra 版|夜市拉麵攤 · Astra 版
