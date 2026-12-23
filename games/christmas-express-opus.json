@@ -1,0 +1,37 @@
+{
+  "slug": "christmas-express-opus",
+  "title": "Christmas Express · Opus",
+  "creator": "CmdBench",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Trains",
+    "Winter"
+  ],
+  "controls": [
+    [
+      "← / →",
+      "Choose cars"
+    ],
+    [
+      "Space",
+      "Depart"
+    ],
+    [
+      "↑ / ↓",
+      "Throttle / brake"
+    ]
+  ],
+  "description": "Deliver gifts by steam train through a warmly lit snowy village. Set cargo, watch bridge stress and brake at the station. CmdBench Claude Opus 5.6 Max; PC departure and throttle tested.",
+  "url": "https://cmdbench.com/gaming/christmas-express/claude-opus-5-6-max/build/",
+  "creator_url": "https://cmdbench.com/gaming/christmas-express/claude-opus-5-6-max/",
+  "evidence_url": "https://cmdbench.com/gaming/christmas-express/claude-opus-5-6-max/",
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/christmas-express/claude-opus-5-6-max/build/"
+}

@@ -1,0 +1,6 @@
+Game: Blizzard Drift · Astra
+Creator: CmdBench
+Original game: https://cmdbench.com/gaming/blizzard-drift/gpt-6-3-astra-xhigh/build/
+Creator model evidence: https://cmdbench.com/gaming/blizzard-drift/
+Common challenge: https://cmdbench.com/gaming/blizzard-drift/
+Gameplay capture: 2026-12-23 PC; Start, A, Space; visible car steering, grip changed to slide, timer 44.8 to 40.3 seconds; image at 37.5 seconds after a missed flag. No complete match or mobile test. Game Shelf links to the creator; no game files redistributed.

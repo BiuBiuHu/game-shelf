@@ -1,0 +1,42 @@
+{
+  "slug": "kiln-time",
+  "title": "Kiln Time",
+  "description": "Bounce a ball off a clay paddle, shatter glazed bricks and collect upgrades between walls. Mihai Molnar credits Claude Opus 5.6 for the code and text. PC paddle and launch tested; touch documented. Flashing and screen shake; shake adjustable.",
+  "url": "https://mihai-molnar.github.io/kiln-time/",
+  "creator": "Mihai Molnar",
+  "creator_url": "https://github.com/mihai-molnar",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://vexx84.itch.io/kiln-time",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Arcade",
+    "Brick breaker",
+    "Roguelite"
+  ],
+  "controls": [
+    [
+      "Mouse / arrows",
+      "Move"
+    ],
+    [
+      "Space / click",
+      "Launch"
+    ],
+    [
+      "P / Esc",
+      "Pause; adjust shake"
+    ],
+    [
+      "Touch",
+      "Supported according to creator"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://mihai-molnar.github.io/kiln-time/"
+}

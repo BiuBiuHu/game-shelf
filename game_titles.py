@@ -1,5 +1,19 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+blizzard-drift-muse|暴雪港湾漂移 · Muse 版|暴雪港灣漂移 · Muse 版
+blizzard-drift-astra|暴雪港湾漂移 · Astra 版|暴雪港灣漂移 · Astra 版
+planet-smasher-astra|彗星破冰 · Astra 版|彗星破冰 · Astra 版
+planet-smasher-muse|彗星破冰 · Muse 版|彗星破冰 · Muse 版
+planet-smasher-helium|彗星破冰 · Gemini Helium 版|彗星破冰 · Gemini Helium 版
+christmas-express-muse|圣诞特快列车 · Muse 版|聖誕特快列車 · Muse 版
+magnet-league-muse|磁力联赛 · Muse 版|磁力聯賽 · Muse 版
+magnet-league-astra|磁力联赛 · Astra 版|磁力聯賽 · Astra 版
+kiln-time|陶窑弹球：打砖块|陶窯彈球：打磚塊
+christmas-express-opus|圣诞特快列车 · Opus 版|聖誕特快列車 · Opus 版
+christmas-express-sonnet|圣诞特快列车 · Sonnet 版|聖誕特快列車 · Sonnet 版
+sanjay-city-life|班加罗尔城市生活|班加羅爾城市生活
+code-finder-ep0|代码寻踪：序章|代碼尋蹤：序章
+silicon-trail|硅谷创业之路|矽谷創業之路
 monolith-breaker|浮空城堡：物理破坏|浮空城堡：物理破壞
 scuff-club|微型赛车俱乐部|微型賽車俱樂部
 die-on-your-mark|片场摆拍：演好尸体|片場擺拍：演好屍體

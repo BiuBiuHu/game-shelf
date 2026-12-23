@@ -159,3 +159,77 @@ test("registered rounds link model pages, source, distinct original games and re
     }
   }
 });
+
+test("Magnet League model labels match the original CmdBench version URLs", () => {
+  const versions = [
+    ["magnet-league-opus", "claude-opus-5-6-max", "claude-opus-5-6"],
+    ["magnet-league-sonnet", "claude-sonnet-5-6-max", "claude-sonnet-5-6"],
+    ["magnet-league-astra", "gpt-6-3-astra-xhigh", "gpt-6-3-astra"],
+    ["magnet-league-muse", "muse-glimmer-1-5-xhigh", "muse-glimmer-1-5"]
+  ];
+  for (const [slug, build, model] of versions) {
+    const entry = JSON.parse(readFileSync(`games/${slug}.json`, "utf8"));
+    assert.equal(entry.url, `https://cmdbench.com/gaming/magnet-league/${build}/build/`);
+    assert.deepEqual(entry.models, [model]);
+    assert.ok(registry.find(round => round.key === "magnet-league").slugs.includes(slug));
+  }
+  for (const lang of locales) {
+    const compare = read(lang + "magnet-league-model-comparison/");
+    for (const [slug] of versions) assert.ok(compare.includes(`data-challenge-play="${slug}"`));
+  }
+});
+
+test("Christmas Express Muse retains original model, playable-demo limitation and round", () => {
+  const slug="christmas-express-muse";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["muse-glimmer-1-5"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/christmas-express/muse-glimmer-1-5-xhigh/build/");
+  assert.match(entry.description,/unavoidable bridge failure/);
+  assert.ok(registry.find(r=>r.key==="christmas-express").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"christmas-express-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
+
+test("Planet Smasher Gemini Helium uses its own original version and model evidence", () => {
+  const slug="planet-smasher-helium";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["gemini-helium"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/planet-smasher/gemini-helium-xhigh/build/");
+  assert.ok(registry.find(r=>r.key==="planet-smasher").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"planet-smasher-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
+
+test("Planet Smasher Muse retains its own model attribution and source", () => {
+  const slug="planet-smasher-muse";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["muse-glimmer-1-5"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/planet-smasher/muse-glimmer-1-5-xhigh/build/");
+  assert.ok(registry.find(r=>r.key==="planet-smasher").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"planet-smasher-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
+
+test("Planet Smasher Astra uses its original source and correct model", () => {
+  const slug="planet-smasher-astra";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["gpt-6-3-astra"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/planet-smasher/gpt-6-3-astra-xhigh/build/");
+  assert.ok(registry.find(r=>r.key==="planet-smasher").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"planet-smasher-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
+
+test("Blizzard Drift Astra uses its original source and correct model", () => {
+  const slug="blizzard-drift-astra";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["gpt-6-3-astra"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/blizzard-drift/gpt-6-3-astra-xhigh/build/");
+  assert.ok(registry.find(r=>r.key==="blizzard-drift").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"blizzard-drift-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
+
+test("Blizzard Drift Muse uses its original source and correct model", () => {
+  const slug="blizzard-drift-muse";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["muse-glimmer-1-5"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/blizzard-drift/muse-glimmer-1-5-xhigh/build/");
+  assert.ok(registry.find(r=>r.key==="blizzard-drift").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"blizzard-drift-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});

@@ -1,0 +1,39 @@
+{
+  "slug": "sanjay-city-life",
+  "title": "Sanjay City Life",
+  "description": "Explore a 3D Bengaluru neighborhood, deliver parcels and repair fiber cables. Creator Sanju3014 credits Claude Opus 5.6 for the JavaScript and game systems. Kannada and English; PC walking tested, Android support described by the creator. Lower graphics may help.",
+  "url": "https://sanju3014.github.io/sanjay-city-life-2027/",
+  "creator": "Sanju3014",
+  "creator_url": "https://github.com/sanju3014",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yqz646/i_install_broadband_in_bengaluru_i_built_a_3d/",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Open world",
+    "City life",
+    "3D",
+    "India"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "Esc",
+      "Pause and settings"
+    ],
+    [
+      "Android",
+      "Supported according to creator"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://sanju3014.github.io/sanjay-city-life-2027/"
+}

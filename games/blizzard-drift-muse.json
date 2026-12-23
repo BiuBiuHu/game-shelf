@@ -1,0 +1,38 @@
+{
+  "slug": "blizzard-drift-muse",
+  "title": "Blizzard Drift · Muse Glimmer 1.5",
+  "description": "Drive a red coupe along a dark snowy harbor loop and drift through lit gates during 45 seconds. Muse Glimmer 1.5 Extra high, OpenCode 2.5.1; PC R start, steering and drift verified. Phone not tested.",
+  "url": "https://cmdbench.com/gaming/blizzard-drift/muse-glimmer-1-5-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/blizzard-drift/muse-glimmer-1-5-xhigh/",
+  "genre": "racing",
+  "models": [
+    "muse-glimmer-1-5"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/blizzard-drift/muse-glimmer-1-5-xhigh/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Drifting",
+    "Snow",
+    "3D"
+  ],
+  "controls": [
+    [
+      "R",
+      "Start / restart"
+    ],
+    [
+      "A / D or Left / Right",
+      "Steer"
+    ],
+    [
+      "Hold Space",
+      "Drift"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/blizzard-drift/muse-glimmer-1-5-xhigh/build/",
+  "coding_agent": "OpenCode 2.5.1"
+}

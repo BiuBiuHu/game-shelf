@@ -1,0 +1,6 @@
+Game: Sanjay City Life
+Creator: Sanju3014
+Original game: https://sanju3014.github.io/sanjay-city-life-2027/
+Creator model disclosure: https://www.reddit.com/r/ClaudeGameDev/comments/1yqz646/i_install_broadband_in_bengaluru_i_built_a_3d/
+Gameplay capture: 2026-12-23 PC entered city with ₹500; W changed task distance 6 to 7m, actual movement. Android described by creator, not tested.
+Game Shelf links to the creator; no game files redistributed.

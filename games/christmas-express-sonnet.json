@@ -1,0 +1,37 @@
+{
+  "slug": "christmas-express-sonnet",
+  "title": "Christmas Express · Sonnet",
+  "creator": "CmdBench",
+  "genre": "simulation",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Trains",
+    "Winter"
+  ],
+  "controls": [
+    [
+      "← / →",
+      "Choose cars"
+    ],
+    [
+      "Space",
+      "Depart"
+    ],
+    [
+      "↑ / ↓",
+      "Throttle / brake"
+    ]
+  ],
+  "description": "Deliver gifts on a low-poly alpine railway at dusk. Choose cars, balance bridge strain and stop at the station. CmdBench Claude Sonnet 5.6 Max; PC car loading, departure and throttle tested.",
+  "url": "https://cmdbench.com/gaming/christmas-express/claude-sonnet-5-6-max/build/",
+  "creator_url": "https://cmdbench.com/gaming/christmas-express/claude-sonnet-5-6-max/",
+  "evidence_url": "https://cmdbench.com/gaming/christmas-express/claude-sonnet-5-6-max/",
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/christmas-express/claude-sonnet-5-6-max/build/"
+}

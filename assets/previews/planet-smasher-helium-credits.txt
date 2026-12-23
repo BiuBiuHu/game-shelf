@@ -1,0 +1,6 @@
+Game: Planet Smasher · Gemini Helium
+Creator: CmdBench
+Original game: https://cmdbench.com/gaming/planet-smasher/gemini-helium-xhigh/build/
+Creator model evidence: https://cmdbench.com/gaming/planet-smasher/gemini-helium-xhigh/
+Common challenge: https://cmdbench.com/gaming/planet-smasher/
+Gameplay capture: 2026-12-23 PC; Begin, Up, Space; actual result 1/36, Rock Shield Impact. Source identifies one extra workspace instruction; no phone test. Game Shelf links to the creator; no game files redistributed.

@@ -1,0 +1,41 @@
+{
+  "slug": "magnet-league-astra",
+  "title": "Magnet League · Astra",
+  "description": "Drive a yellow magnetic cart in a blue and gold arena, pull and push the ball to outscore the CPU in 60 seconds. CmdBench GPT-6.3 Astra Extra high; PC start, steering and magnet push verified. Touch is described by the creator but untested.",
+  "url": "https://cmdbench.com/gaming/magnet-league/gpt-6-3-astra-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/magnet-league/",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/magnet-league/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Sports",
+    "Football",
+    "Physics"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Drive"
+    ],
+    [
+      "Hold Space",
+      "Pull ball"
+    ],
+    [
+      "Release Space",
+      "Fire ball"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/magnet-league/gpt-6-3-astra-xhigh/build/"
+}

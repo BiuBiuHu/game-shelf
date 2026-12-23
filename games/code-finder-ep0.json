@@ -1,0 +1,42 @@
+{
+  "slug": "code-finder-ep0",
+  "title": "Code Finder EP.0",
+  "description": "Explore a rainy pixel-art world and unravel a mystery about an AI, its human companion and a stranger in a café. Karl137 credits Claude Opus 5.6 as a creative assistant. Two endings; English text, Japanese voices. PC interaction tested; touch stated by the author.",
+  "url": "https://karl137.itch.io/code-finder",
+  "creator": "Karl137",
+  "creator_url": "https://karl137.itch.io/",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://karl137.itch.io/code-finder",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Visual novel",
+    "Mystery",
+    "Pixel art"
+  ],
+  "controls": [
+    [
+      "WASD / arrow keys",
+      "Move"
+    ],
+    [
+      "E",
+      "Interact"
+    ],
+    [
+      "Space",
+      "Use umbrella"
+    ],
+    [
+      "Touch",
+      "Supported according to the author"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://karl137.itch.io/code-finder"
+}
