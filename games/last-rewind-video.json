@@ -1,0 +1,43 @@
+{
+  "slug": "last-rewind-video",
+  "title": "Last Rewind Video",
+  "description": "Run a small video rental store for seven days: rewind returned tapes, stock shelves and serve customers to reach $2,000. A fan-made Claude Opus 5.6 simulation by Kyrob321 using the same brief as an Opus 5.5 build. Keyboard and mouse; PC tested.",
+  "url": "https://kyrob321.github.io/opus-5-6-vs-5-5/blockbuster-opus-5-6/",
+  "creator": "Kyrob321",
+  "creator_url": "https://github.com/Kyrob321/opus-5-6-vs-5-5",
+  "creator_github": "Kyrob321",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/Kyrob321/opus-5-6-vs-5-5",
+  "prompt_url": "https://kyrob321.github.io/opus-5-6-vs-5-5/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Management",
+    "3D",
+    "Strategy"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "E",
+      "Interact"
+    ],
+    [
+      "P",
+      "Help"
+    ],
+    [
+      "M",
+      "Sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://kyrob321.github.io/opus-5-6-vs-5-5/blockbuster-opus-5-6/"
+}

@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+last-rewind-video|最后的录像带店|最後的錄影帶店
 hodomari-lights|霍多马里之灯|霍多馬里之燈
 cuatro-en-raya|四子棋：策略对弈|四子棋：策略對弈
 gelgit|潮汐回环|潮汐迴環
