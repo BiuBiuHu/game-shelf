@@ -1,0 +1,41 @@
+{
+  "slug": "blizzard-drift-astra",
+  "title": "Blizzard Drift · Astra",
+  "description": "Drift a red rally coupe through a snowy industrial harbor for 45 seconds, linking clean flag passes with steering and handbrake. GPT-6.3 Astra Extra high; PC start, steering and slide verified. Touch not tested.",
+  "url": "https://cmdbench.com/gaming/blizzard-drift/gpt-6-3-astra-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/blizzard-drift/",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/blizzard-drift/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Drifting",
+    "Snow",
+    "3D"
+  ],
+  "controls": [
+    [
+      "Enter / Start",
+      "Start"
+    ],
+    [
+      "A / D or Left / Right",
+      "Steer"
+    ],
+    [
+      "Space",
+      "Handbrake"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/blizzard-drift/gpt-6-3-astra-xhigh/build/"
+}
