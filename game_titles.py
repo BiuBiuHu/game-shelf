@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+lazy-tuna|懒懒金枪鱼：寿司消除|懶懶鮪魚：壽司消除
 cookie-hunter|饼干猎人|餅乾獵人
 mannequin-night-muse|人偶之夜 · Muse 版|人偶之夜 · Muse 版
 mannequin-night-helium|人偶之夜 · Gemini 版|人偶之夜 · Gemini 版
