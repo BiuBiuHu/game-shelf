@@ -1,0 +1,50 @@
+{
+  "slug": "ramen-rush-astra",
+  "title": "Ramen Rush · Astra",
+  "description": "Run a rainy-night ramen stall for 60 seconds. Watch two pots, pull noodles in the green zone, match animal customers’ toppings and ring the bell. CmdBench identifies this as GPT-6.3 Astra extra-high effort; desktop tested.",
+  "url": "https://cmdbench.com/gaming/ramen-rush/gpt-6-3-astra-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/ramen-rush/",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/ramen-rush/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Cooking",
+    "Time Management",
+    "2D",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "Enter",
+      "Start"
+    ],
+    [
+      "1 / 2",
+      "Boil / pull noodles"
+    ],
+    [
+      "A / S / D",
+      "Toggle toppings"
+    ],
+    [
+      "Space",
+      "Serve"
+    ],
+    [
+      "X",
+      "Clear bowl"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/ramen-rush/gpt-6-3-astra-xhigh/build/"
+}
