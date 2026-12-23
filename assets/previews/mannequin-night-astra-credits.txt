@@ -1,0 +1,4 @@
+Creator: CmdBench (CmdBrief)
+Model evidence: https://cmdbench.com/gaming/mannequin-night/ (GPT-6.3 Astra Extra high, 12 December 2026)
+Original game: https://cmdbench.com/gaming/mannequin-night/gpt-6-3-astra-xhigh/build/
+Actual PC gameplay captured by Game Shelf 24 December 2026 UTC+8: Enter started, W and Right changed viewpoint; HUD timer advanced 0.30 to 1.80. Full escape and touch not verified. No mirrored game files.
