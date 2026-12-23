@@ -1,0 +1,41 @@
+{
+  "slug": "monolith-breaker",
+  "title": "Monolith Breaker",
+  "description": "Collapse floating fantasy citadels with a limited number of shots in this 3D physics puzzle. Fresh Out of Beta credits Claude Opus 5.6 for code. Start and firing tested with a desktop mouse; 3D rendering can be demanding.",
+  "url": "https://freshoutofbeta.itch.io/monolith-breaker",
+  "creator": "freshoutofbeta",
+  "creator_url": "https://freshoutofbeta.itch.io/",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://freshoutofbeta.itch.io/monolith-breaker",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Physics puzzle",
+    "3D",
+    "Arcade"
+  ],
+  "controls": [
+    [
+      "Mouse / Space",
+      "Aim and fire"
+    ],
+    [
+      "WASD / drag",
+      "Orbit the view"
+    ],
+    [
+      "1 / 2 / 3",
+      "Switch shot types"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://freshoutofbeta.itch.io/monolith-breaker"
+}
