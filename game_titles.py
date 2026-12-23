@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+last-blockbuster-opus55|最后一家录像带店 · Opus 5.5|最後一家錄影帶店 · Opus 5.5
 ramen-rush-astra|夜市拉面摊 · Astra 版|夜市拉麵攤 · Astra 版
 lukewarm|温水难题：十间酒店|溫水難題：十間飯店
 last-rewind-video|最后的录像带店|最後的錄影帶店
