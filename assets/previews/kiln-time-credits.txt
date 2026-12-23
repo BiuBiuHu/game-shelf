@@ -1,0 +1,7 @@
+Game: Kiln Time
+Creator: Mihai Molnar
+Original game: https://mihai-molnar.github.io/kiln-time/
+Author model disclosure: https://vexx84.itch.io/kiln-time
+Public source: https://github.com/mihai-molnar/kiln-time
+Gameplay capture: 2026-12-23, PC entered first wall, Right shifted paddle, Space launched ball and screenshot shows airborne ball. Touch described by author, not tested.
+Game Shelf links to the creator; no game files redistributed.

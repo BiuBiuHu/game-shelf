@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+kiln-time|陶窑弹球：打砖块|陶窯彈球：打磚塊
 christmas-express-opus|圣诞特快列车 · Opus 版|聖誕特快列車 · Opus 版
 christmas-express-sonnet|圣诞特快列车 · Sonnet 版|聖誕特快列車 · Sonnet 版
 sanjay-city-life|班加罗尔城市生活|班加羅爾城市生活
