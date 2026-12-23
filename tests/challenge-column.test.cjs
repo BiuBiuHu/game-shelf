@@ -224,3 +224,12 @@ test("Blizzard Drift Astra uses its original source and correct model", () => {
   assert.ok(registry.find(r=>r.key==="blizzard-drift").slugs.includes(slug));
   for(const lang of locales) assert.ok(read(lang+"blizzard-drift-model-comparison/").includes('data-challenge-play="'+slug+'"'));
 });
+
+test("Blizzard Drift Muse uses its original source and correct model", () => {
+  const slug="blizzard-drift-muse";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["muse-glimmer-1-5"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/blizzard-drift/muse-glimmer-1-5-xhigh/build/");
+  assert.ok(registry.find(r=>r.key==="blizzard-drift").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"blizzard-drift-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
