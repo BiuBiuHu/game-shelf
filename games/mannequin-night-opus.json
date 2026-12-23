@@ -1,0 +1,46 @@
+{
+  "slug": "mannequin-night-opus",
+  "title": "Mannequin Night",
+  "description": "Explore a closed department store with an illuminated atrium and escalator, collect the brass key and escape the mannequins. CmdBench Claude Opus 5.6 Max; PC start, movement and turning verified, touch and full escape untested.",
+  "url": "https://cmdbench.com/gaming/mannequin-night/claude-opus-5-6-max/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/mannequin-night/claude-opus-5-6-max/",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/mannequin-night/claude-opus-5-6-max/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Horror",
+    "Escape"
+  ],
+  "controls": [
+    [
+      "Enter / Start",
+      "Start"
+    ],
+    [
+      "W / S",
+      "Walk"
+    ],
+    [
+      "A / D",
+      "Sidestep"
+    ],
+    [
+      "Left / Right or drag",
+      "Turn"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/mannequin-night/claude-opus-5-6-max/build/",
+  "coding_agent": "Claude Code"
+}

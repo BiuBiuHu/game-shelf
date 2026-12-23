@@ -274,3 +274,15 @@ test("Marble Mayhem Gemini Helium has a distinct original, screenshot and extra-
   assert.equal(entry.preview_kind,"gameplay");
   for(const lang of locales) assert.ok(read(lang+"marble-mayhem-model-comparison/").includes('data-challenge-play="'+slug+'"'));
 });
+
+test("Mannequin Night Opus and Astra have a shared brief, independent playable links and real screenshots", () => {
+  const op="mannequin-night-opus", ast="mannequin-night-astra";
+  const entry=JSON.parse(readFileSync("games/"+op+".json","utf8"));
+  assert.deepEqual(entry.models,["claude-opus-5-6"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/mannequin-night/claude-opus-5-6-max/build/");
+  assert.deepEqual(registry.find(r=>r.key==="mannequin-night").slugs,[op,ast]);
+  for(const lang of locales) {
+    const html=read(lang+"mannequin-night-model-comparison/");
+    for(const slug of [op,ast]) assert.ok(html.includes('data-challenge-play="'+slug+'"'));
+  }
+});
