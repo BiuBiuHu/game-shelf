@@ -4,17 +4,29 @@
 
 v0.1 · 2026-12-23 · 建立首轮可追踪需求和验收证据清单。
 
+v0.2 · 2026-12-23 · 归档本地回归结果与证据，版本 b66ecf4。
+
 ## 1. 证据摘要
 
-已完成需求、代码基线、选型和文档核查。新身份功能尚未实施。
+已完成本地实现、复验及[逐项判定](../05-testing/test-report.md)。分发包内 evidence/ 保存测试摘要与截图，测试生成数据不入库。
 
 ## 2. 命令证据
 
 2026-12-23 仓库根目录，git ls-remote --symref origin HEAD 确认 main，git rev-parse HEAD origin/main 确认同步。git show 1091ab8:hosting/hostctl.py 和预发 Worker 复核独立域、限额和连接策略。npm view 核对候选版本。
 
+复现命令见[策略](../05-testing/test-strategy.md)。自动化套件通过 84 项，浏览器流程单列。
+
+| 证据 | 脚本或套件 | 结果 | 归档日志 |
+|---|---|---|---|
+| 目录 | build.py、tests/*.test.cjs、test_indexnow.py | 115 款、15 种语言、2340 条 URL，55 + 4 通过，IndexNow 使用模拟响应 | catalog.log |
+| 托管、边界 | hosting/tests、identity/tests/limits.py | 9 + 2 通过 | intake.log |
+| 房间 | multiplayer/tests，启用 SHELF_TEST_EXPIRY | 8 通过，含真实等待计时器 | final-rooms.log |
+| 授权、网关、创作、存储、房间 | identity/tests 下 auth、hub、creator、store、lobby 测试 | 6 通过 | units.log |
+| 浏览器 | identity/tests/browser.py 调用 multiplayer/tests/play.py | 通过，含重启、注销和三款游戏 | e2e6.log |
+
 ## 3. 页面和客户端证据
 
-[界面原型](../02-ui/markdown-prototype.md)只作设计。未来需要桌面、触控、冷启动、授权取消、申请退回及双端恢复证据。
+evidence/shots/ 共 18 张。game-room 与 mobile 为首页，history-import 为历史导入，creator-approved 为审核结果，member-restored 为会员恢复，cross-game 为跨作品隔离。orbit、comet 和 lights 分别记录开局、断线、桌面和触控。冷启动、取消与撤销时间见浏览器日志及断言。
 
 ## 4. API 和数据证据
 
@@ -36,8 +48,8 @@ v0.1 · 2026-12-23 · 建立首轮可追踪需求和验收证据清单。
 
 ## 5. 失败和复验
 
-[基线风险](debug-report.md)待获准后验证。失败需保留首次结果和复验记录。
+[排查记录](debug-report.md)保留首轮失败原因及修复。跨标签使用显式浏览器上下文后，重新执行完整浏览器流程通过。
 
 ## 6. 未执行验证
 
-全部身份用例待审，旧版预发的星轨棋实测不包含新账号链路。
+真实授权、跨设备与云回退未验。旧版预发的星轨棋实测不包含新账号链路。

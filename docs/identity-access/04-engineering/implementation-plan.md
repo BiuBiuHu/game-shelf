@@ -3,14 +3,15 @@
 ## 0. 版本历史
 
 v0.1 · 2026-12-23 · 从最新主干起步，分步验证新身份与旧游戏契约。
+v0.2 · 2026-12-23 · 以 992bbaa 为审核保存点，恢复基线并实现本地账号和游戏闭环。
 
 ## 1. 当前决策
 
-manual-gated · awaiting-user-review。先完成本地离线闭环，再申请真实提供方与独立预发评审。未经批准不迁移或部署。
+implementation-loop · 仅本地实施。931aa2e 引入固定基线，2f8234e 为本地身份和审核中间保存点，e4c2f63 接通 UI 与游戏，b66ecf4 固定跨标签复测夹具。真实提供方与共享预发尚未获部署批准。
 
 ## 2. 项目发现
 
-BiuBiuHu/game-shelf 使用 Python 3.12、Pillow、静态 HTML 和原生 JS。目录用 python3 build.py 生成 _site，建议仅回环提供静态文件。测试见[策略](../05-testing/test-strategy.md)。当前 Node 24.22.3、npm，无全仓统一 lint 或 typecheck 入口。旧模块使用 Miniflare 5.20261217.1，示例端口 8787–8789。新入口拟用本地 HTTPS 8790、模拟提供方 8791。尚无账号服务或 OAuth 环境样例。
+BiuBiuHu/game-shelf 使用 Python 3.12、Pillow、静态 HTML 和原生 JS。目录用 python3 build.py 生成 _site，建议仅回环提供静态文件。测试见[策略](../05-testing/test-strategy.md)。当前 Node 24.22.3、npm，无全仓统一 lint 或 typecheck 入口。旧模块使用 Miniflare 5.20261217.1，示例端口 8787–8789。新入口使用本地 HTTPS 8790、模拟提供方 8791。本地入口 identity/local.mjs 使用临时测试提供方。实测命令见 [README](../../../identity/README.md)。
 
 ## 3. 保存点
 
@@ -18,7 +19,7 @@ BiuBiuHu/game-shelf 使用 Python 3.12、Pillow、静态 HTML 和原生 JS。目
 
 ## 4. 变更清单
 
-审核后仅从 050631f2c1a337f125a049c71caccd610849a253 提取 hosting/ 与 multiplayer/ 两个受控路径，复核清单和测试，不合并旧目录快照。从 identity/ 隔离账号与授权逻辑。候选差异逐路径复核，不修改 Pages 工作流。
+本轮仅从 050631f2c1a337f125a049c71caccd610849a253 提取 hosting/ 与 multiplayer/ 两个受控路径，复核清单和测试，不合并旧目录快照。从 identity/ 隔离账号与授权逻辑。候选差异逐路径复核，不修改 Pages 工作流。
 
 ## 5. 执行顺序
 

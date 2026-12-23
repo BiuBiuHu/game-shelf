@@ -4,6 +4,8 @@
 
 v0.1 · 2026-12-23 · 采用真实浏览器、受控提供方与数据断言，防止误判授权成功。
 
+v0.2 · 2026-12-23 · 记录本地复验使用的命令和真实环境缺口。
+
 ## 1. 当前决策
 
 首轮本地认证、所有权、游戏契约均按 P0。通过本地模拟只能进入预发评审。
@@ -20,7 +22,7 @@ v0.1 · 2026-12-23 · 采用真实浏览器、受控提供方与数据断言，�
 | REQ-IA-06 | 配额、防滥用与隐私清理 | IA-16、IA-17、IA-18 |
 | REQ-IA-07 | 真授权、兼容性及独立回退 | IA-19、IA-20 |
 
-所有用例均待执行，证据见[结构化索引](test-cases.json)。
+[用例定义](test-cases.json)与[本地实测结果](test-report.md)分别保留。
 
 ## 3. 测试范围
 
@@ -32,17 +34,18 @@ v0.1 · 2026-12-23 · 采用真实浏览器、受控提供方与数据断言，�
 
 ## 5. 测试命令和数据
 
-使用空库、两位作者、一位独立审核者、老玩家、新游客与自有样例。先验证目录，恢复获审运行基线后再测托管和联机。下列为拟执行命令，最后一项待实现。
+使用空库、两位作者、一位独立审核者、老玩家、新游客与自有样例。先验证目录，恢复获审运行基线后再测托管和联机。以下命令在完整仓库根目录分组运行。启动条件见[本地说明](../../../identity/README.md)。
 
 ```sh
 python3 build.py
-node --test tests/catalog.test.cjs tests/discovery.test.cjs tests/i18n.test.cjs
+node --test tests/*.test.cjs
+python3 -m unittest discover -s tests -p test_indexnow.py
 python3 -m unittest discover -s hosting/tests -v
 (cd multiplayer && npm ci && SHELF_TEST_EXPIRY=1 npm test && python3 tests/play.py)
-(cd identity && npm ci && npm test && npm run test:e2e)
+(cd identity && npm ci && npm test && python3 tests/limits.py && npm run test:e2e)
 ```
 
-随后执行提供方真实授权、账号数据对照、运维回退。若影响目录生成或通用身份组件，扩展到所有相关语言、角色、提供方与原站 CI。
+真实授权、账号数据对照与远端回退留待独立预发。若影响目录生成或通用身份组件，扩展到所有相关语言、角色、提供方与原站 CI。
 
 ## 6. 测试报告要求
 
