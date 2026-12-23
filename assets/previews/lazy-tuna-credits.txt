@@ -1,0 +1,4 @@
+LAZY TUNA: Sushi Puzzle Game — nilni
+Actual gameplay screenshot independently captured by Game Shelf from https://www.aigameshare.com/games/lazy-tuna-sushi-puzzle-game on 2026-12-24.
+Creator/model evidence: https://www.aigameshare.com/games/lazy-tuna-sushi-puzzle-game
+PC proof: clicked sushi ingredient lanes, Level 1 guest count changed from 0/6 to 2/6; chef, orders, conveyor and game board visible. Touch not independently tested. Cropped to the game canvas, no ads or third-party game files redistributed.
