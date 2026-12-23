@@ -29,3 +29,7 @@ When adding a model ID, add its provider prefix and verified release date to
 `model_filter.py` when available. The default is newest verified release first;
 undated models follow dated ones. Provider grouping uses the same model chips
 and order within a provider. This is discovery, not a cross-model quality ranking.
+
+### Creator prompts
+
+If a creator publishes a prompt, retain its first-party source and reviewed text in `creator_prompts.json` for the matching slug. Use `original` for an exact text you have permission to republish, including the applicable full license notice; use `template` for the creator's reusable, licensed template (not a claim that it is the actual generation prompt). Short quotations (up to 25 words total per source) use `quote`. Use `adapted` for an independently worded, useful reconstruction of a publicly documented brief when exact republication is not permitted; label it explicitly. If no actual prompt/brief is verified, keep the original source link and do not invent prompt text from gameplay. Content is displayed as escaped text, never run as code. The original link stays available for provenance; all 15 languages use localized headings and copy feedback.

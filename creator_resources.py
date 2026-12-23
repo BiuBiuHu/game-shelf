@@ -1,5 +1,6 @@
 """Optional links to source material published by a game's creator."""
 from html import escape
+from prompt_panel import prompt_panel
 
 COPY = {
     "en": ("From the creator", "Watch the game video", "Read the original prompt"),
@@ -27,7 +28,8 @@ def creator_resources(entry, lang):
             continue
         url = escape(entry[key], quote=True)
         links.append(f'<a class="btn" href="{url}" target="_blank" rel="external noopener noreferrer">{escape(label)}</a>')
+    panel = prompt_panel(entry, lang)
     if not links:
-        return ""
-    return (f'<section class="info" aria-labelledby="creator-resources">'
+        return panel
+    return panel + (f'<section class="info" aria-labelledby="creator-resources">'
             f'<h2 id="creator-resources">{escape(title)}</h2><div class="actions">{"".join(links)}</div></section>')

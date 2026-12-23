@@ -1000,3 +1000,23 @@
   apply();
   document.querySelector("[data-language-control]").hidden = false;
 })();
+
+// Copy only the visible, editorially identified prompt; never execute it.
+document.querySelectorAll('[data-copy-prompt]').forEach((button) => {
+  const panel = button.closest('.prompt-panel');
+  const content = panel?.querySelector('[data-prompt-text]');
+  const status = panel?.querySelector('.prompt-status');
+  if (!content || !status) return;
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    try {
+      if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
+      await navigator.clipboard.writeText(content.textContent);
+      status.textContent = button.dataset.done;
+    } catch {
+      const selection = window.getSelection();
+      if (selection) { const range = document.createRange(); range.selectNodeContents(content); selection.removeAllRanges(); selection.addRange(range); }
+      status.textContent = button.dataset.failure;
+    }
+  });
+});
