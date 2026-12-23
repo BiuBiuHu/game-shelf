@@ -1,0 +1,4 @@
+Creator: Matthew Berman
+Model attribution: https://www.youtube.com/watch?v=8uLH3ik23T0 (creator review, December 21, 2026)
+Original game: https://hazy-urchin-75d5.here.now/
+Real gameplay capture by Game Shelf on 2026-12-24 UTC+8: Enter started match, W/D and Space used, live day/night countdown changed and Digby scored against red base. PC only tested; not a complete match, multiplayer or touch validation. No game files mirrored.
