@@ -1,0 +1,37 @@
+{
+  "slug": "die-on-your-mark",
+  "title": "Die on Your Mark",
+  "description": "A felt detective-show actor cannot keep still. Drag his limbs into stitched outlines and release them for the camera, through 14 physical comedy scenes. One Long Night Games credits Claude Opus 5.6 for the implementation. Mouse interaction tested on PC.",
+  "url": "https://one-long-night-games.itch.io/die-on-your-mark",
+  "creator": "One Long Night Games",
+  "creator_url": "https://one-long-night-games.itch.io/",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://one-long-night-games.itch.io/die-on-your-mark",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Physics",
+    "Comedy",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Mouse drag",
+      "Position the actor"
+    ],
+    [
+      "Release",
+      "Let the camera capture the pose"
+    ],
+    [
+      "Esc",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://one-long-night-games.itch.io/die-on-your-mark"
+}
