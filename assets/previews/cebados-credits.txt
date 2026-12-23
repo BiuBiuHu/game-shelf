@@ -1,0 +1,6 @@
+Game: CEBADOS: Operación Última Yerba
+Creator: developerFer, https://github.com/developerFer/cebados
+Model evidence: https://github.com/developerFer/cebados
+Original game: https://developerfer.github.io/cebados/
+Gameplay capture: 2026-12-23 (PC, level 1).
+Game Shelf links to the original creator; no game files redistributed.

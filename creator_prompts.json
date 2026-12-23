@@ -46,5 +46,10 @@
     "kind": "adapted",
     "source": "https://github.com/ratelonai/opus56#komutlar",
     "text": "Build a fast Three.js platform game that runs smoothly in a browser on a midrange laptop. Send the player back and forth across the same course. On later passes, replay earlier movements as hostile doubles; the only opponents are the player's past selves. Choose the art, audio, rules and story freely, and include an unexpected idea. Open and play the finished game yourself, then fix anything that doesn’t work or feel right."
+  },
+  "cebados": {
+    "kind": "adapted",
+    "source": "https://github.com/developerFer/cebados/blob/main/odd/tasks/cebados.md",
+    "text": "Create an original side-scrolling browser action game for Gentleman Game Jam with ten distinct levels and three lives. Use 8- or 16-bit-inspired pixel art, at least three selectable characters with different abilities, movement, jumping, crouching, directional action, platforms, collision, checkpoints and temporary invulnerability. Add varied enemies and bosses, a title screen, selection and instructions, HUD, pause, game-over and victory screens, local records and retro music and sound. Use a consistent 480 × 270 pixel grid, parallax layers, crisp silhouettes and carefully limited colors. Add experience drops, selectable upgrades, combo rewards and impactful effects without weakening the three-life rule. Support local co-op, controller and landscape touch; test the campaign from beginning to end. This is an adaptation of the creator’s published task specifications and refinement notes, not a full prompt transcript."
   }
 }
