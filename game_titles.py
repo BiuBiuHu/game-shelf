@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+mannequin-night-astra|人偶之夜 · Astra 版|人偶之夜 · Astra 版
 moonslam|月球竞技场|月球競技場
 marble-mayhem-helium|弹珠狂飙 · Gemini 版|彈珠狂飆 · Gemini 版
 marble-mayhem-opus|弹珠狂飙 · Opus 版|彈珠狂飆 · Opus 版

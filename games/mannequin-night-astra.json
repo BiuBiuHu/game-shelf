@@ -1,0 +1,41 @@
+{
+  "slug": "mannequin-night-astra",
+  "title": "Mannequin Night",
+  "description": "Explore a closed department store, collect the brass key at Jewelry and escape while your flashlight freezes mannequins. CmdBench GPT-6.3 Astra Extra high; PC start, movement and turning verified, touch and full escape untested.",
+  "url": "https://cmdbench.com/gaming/mannequin-night/gpt-6-3-astra-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/mannequin-night/",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://cmdbench.com/gaming/mannequin-night/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Horror",
+    "Escape"
+  ],
+  "controls": [
+    [
+      "Enter / Start",
+      "Start"
+    ],
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "Left / Right or drag",
+      "Turn"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/mannequin-night/gpt-6-3-astra-xhigh/build/"
+}
