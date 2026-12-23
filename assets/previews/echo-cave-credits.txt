@@ -3,3 +3,5 @@ Original playable game: https://rgijerde.github.io/Smash-Alley/echo/
 Author and model evidence: https://github.com/rgijerde/Smash-Alley
 Game Shelf captured this editorial still during a desktop round on 22 December 2026.
 Card images are cropped for layout. No game files are redistributed.
+
+Author renamed repository to Arcade-Alley; replacement playable route verified 2026-12-23: https://rgijerde.github.io/Arcade-Alley/echo/ . Current evidence: https://github.com/rgijerde/Arcade-Alley .
