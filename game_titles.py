@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+blizzard-drift-astra|暴雪港湾漂移 · Astra 版|暴雪港灣漂移 · Astra 版
 planet-smasher-astra|彗星破冰 · Astra 版|彗星破冰 · Astra 版
 planet-smasher-muse|彗星破冰 · Muse 版|彗星破冰 · Muse 版
 planet-smasher-helium|彗星破冰 · Gemini Helium 版|彗星破冰 · Gemini Helium 版
