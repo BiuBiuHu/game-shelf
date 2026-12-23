@@ -1,0 +1,6 @@
+Game: Out in 480
+Creator: rgijerde, https://github.com/rgijerde/Arcade-Alley
+Model evidence: https://github.com/rgijerde/Arcade-Alley
+Original game: https://rgijerde.github.io/Arcade-Alley/out-in-480/
+Gameplay capture: 2026-12-23 (PC, test dive, steering and radio disabled).
+Game Shelf links to the original creator; no game files redistributed.
