@@ -243,3 +243,15 @@ test("Blizzard Drift Gemini Helium retains its original source and extra-instruc
   assert.ok(registry.find(r=>r.key==="blizzard-drift").slugs.includes(slug));
   for(const lang of locales) assert.ok(read(lang+"blizzard-drift-model-comparison/").includes('data-challenge-play="'+slug+'"'));
 });
+
+test("Marble Mayhem Astra and Sonnet share the original brief and independently verified screenshots", () => {
+  const slug="marble-mayhem-astra";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["gpt-6-3-astra"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/marble-mayhem/gpt-6-3-astra-xhigh/build/");
+  assert.deepEqual(registry.find(r=>r.key==="marble-mayhem").slugs,["marble-mayhem-sonnet",slug]);
+  for(const lang of locales) {
+    const html=read(lang+"marble-mayhem-model-comparison/");
+    for (const variant of ["marble-mayhem-sonnet",slug]) assert.ok(html.includes('data-challenge-play="'+variant+'"'));
+  }
+});
