@@ -8,7 +8,18 @@ v0.2 · 2026-12-23 · 归档本地回归结果与证据，版本 b66ecf4。
 
 v0.3 · 2026-12-23 · 增加 b523931 构建与复验证据。
 
+v0.3 执行补记 · 2026-12-23 · 用户已批准独立预发，候选和发布范围不变。
+
 ## 1. 证据摘要
+
+### 预发执行前核对
+
+- 本地起点 f14f950，运行代码 b523931。git ls-remote 和 git fetch origin main 确认远端 main 已更新至 5c069ea。按路径复核未改变本次部署模块或发布工作流。
+- 对 git archive 导出的同一候选执行 npm ci 与 npm run build:staging。首次仅导出 identity，联机和投稿测试缺少依赖。补齐同一提交的 hosting、multiplayer 与图标后，npm test 11/11，npm run test:pilot 在两种尺寸均通过。测试入口和模拟响应仅限本机。
+- Wrangler 4.177.0 执行 deploy --dry-run --no-bundle，关闭 workers.dev、预览、可观测和入口开关，D1 使用本地占位绑定。23.92 KiB gzip，输出与已审批模块逐字节相同。Wrangler d1 execute --local 实测 schema.sql，pilot_guard、pilot_sessions、pilot_quota 均已创建，初始保护记录 0 条。
+- Wrangler whoami 未登录。无 Cloudflare 运行凭据、Google 或 GitHub OAuth 客户端绑定。云浏览器无法连接。未执行外部账号注册、Access 配置、云 D1、部署或真实 OAuth 验收。独立 CR 和当期额度证据待核实。未改变原站、旧预发或账号级预算。
+
+### 本地测试基线
 
 本次评审包 evidence/ 下 suite.log 为 11 项测试和构建摘要，browser4.log 为两种屏幕，lab.log 为三款游戏回归。shots/ 中 Google 和 GitHub 各含 start、cancel、restored 和 logout 四张实际功能页。REQ-IA-02、03、06、07 对应 tests/staging.test.mjs 和 tests/pilot-browser.py，REQ-IA-01、04、05 对应 tests/browser.py。IA-19 的真实验证缺失。
 

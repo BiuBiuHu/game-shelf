@@ -13,7 +13,7 @@ v0.3 · 2026-12-23 · 冻结独立预发候选接口，避免复用本地模拟�
 
 ## 2. 环境和配置
 
-以下是待审批的配置顺序。当前云环境没有绑定本次 OAuth 客户端或 Cloudflare 部署密钥。已有 GitHub 仓库访问权限不能代替客户端凭据。先撤销或轮换曾在聊天中暴露的 Cloudflare API 令牌。不要把任何密钥粘贴到聊天、截图、前端或仓库。
+以下为 2026-12-23 已获批的 v0.3 预发配置顺序。当前云环境没有绑定本次 OAuth 客户端或 Cloudflare 部署密钥。已有 GitHub 仓库访问权限不能代替客户端凭据。先撤销或轮换曾在聊天中暴露的 Cloudflare API 令牌。不要把任何密钥粘贴到聊天、截图、前端或仓库。
 
 1. 根据私有清单核实新 Worker 名称 gs-id-stg 和 workers.dev 子域。确认别名无占用、无正式路由、无预览入口，独立 Access 应用只允许指定测试者，全路径均受保护。检查平台和 Access 的回调日志、真实跨站 GET 以及 SameSite 设置，禁止给 callback 配置 Bypass。
 2. 在 [Google Auth Platform](https://console.cloud.google.com/auth/clients) 选择独立测试项目，设置测试受众和测试用户，创建 Web 应用客户端。只登记清单的 Google 完整回调，无通配符。只要求 openid。域名若不被接受则停下重审。参照 [Google OIDC](https://developers.google.com/identity/openid-connect/openid-connect) 和[域名要求](https://developers.google.com/identity/protocols/oauth2/policies)。
@@ -35,7 +35,7 @@ v0.3 · 2026-12-23 · 冻结独立预发候选接口，避免复用本地模拟�
 
 ## 3. 发布门禁
 
-[发布计划](release-plan.md)必须单独获批。待证据齐备才可申请从本地进入预发。
+[发布计划](release-plan.md)已获用户批准。授权与预算、专属应用、隔离入口及独立审查需全部核实后才能上传。当前没有部署 ID 或已启用地址。
 
 ## 4. 日常巡检
 
