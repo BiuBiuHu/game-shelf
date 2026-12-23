@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+magnet-league-muse|磁力联赛 · Muse 版|磁力聯賽 · Muse 版
 magnet-league-astra|磁力联赛 · Astra 版|磁力聯賽 · Astra 版
 kiln-time|陶窑弹球：打砖块|陶窯彈球：打磚塊
 christmas-express-opus|圣诞特快列车 · Opus 版|聖誕特快列車 · Opus 版
