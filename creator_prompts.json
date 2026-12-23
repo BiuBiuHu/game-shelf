@@ -41,5 +41,10 @@
     "kind": "adapted",
     "source": "https://github.com/Isusun/RPG-5.6/blob/main/PROMPT.md",
     "text": "Build a polished top-down 2D pixel-art RPG in the browser, covering the title, a short introduction, free exploration of a seaside town and an ending at the town gate; no battles or world map. Use TypeScript and PixiJS v8, with an offline single-file HTML build and separately organized source and game data. Render 640×360 at integer scaling, 32-pixel tiles, crisp pixel art and 60 FPS. Generate original graphics using an image generator, establish a cohesive palette and proportions, and process sprites for clean edges and consistent animation. Create a late-afternoon harbor town with a memorable landmark, distinct streets, market, residential areas and waterfront, ambient motion, lighting and original music. Include at least ten distinct NPCs, three enterable buildings including an inn and a shop, a small town mystery, dialogue choices, inventory and at least ten inspectable objects. Support keyboard navigation; build and refine a single square first, then the whole town, using screenshots and repeated visual review. Test the final offline build from start to finish, including interactions, shops and lodging. Deliver screenshots, model and time details, test evidence and known limitations. All characters, names, text, sound and artwork must be original."
+  },
+  "gelgit": {
+    "kind": "adapted",
+    "source": "https://github.com/ratelonai/opus56#komutlar",
+    "text": "Build a fast Three.js platform game that runs smoothly in a browser on a midrange laptop. Send the player back and forth across the same course. On later passes, replay earlier movements as hostile doubles; the only opponents are the player's past selves. Choose the art, audio, rules and story freely, and include an unexpected idea. Open and play the finished game yourself, then fix anything that doesn’t work or feel right."
   }
 }

@@ -1,0 +1,51 @@
+{
+  "slug": "ramen-rush-muse",
+  "title": "Ramen Rush · Muse Glimmer 1.5",
+  "description": "Run a rainy late-night noodle stall for 60 seconds. Cook two pots, pull noodles in the green zone, match toppings and ring the bell. CmdBench ran Meta Muse Glimmer 1.5 extra high locally using the shared brief; PC tested.",
+  "url": "https://cmdbench.com/gaming/ramen-rush/muse-glimmer-1-5-xhigh/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/gaming/ramen-rush/muse-glimmer-1-5-xhigh/",
+  "genre": "simulation",
+  "models": [
+    "muse-glimmer-1-5"
+  ],
+  "coding_agent": "OpenCode 2.5.1",
+  "evidence_url": "https://cmdbench.com/gaming/ramen-rush/muse-glimmer-1-5-xhigh/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Cooking",
+    "Time Management",
+    "2D",
+    "Same brief"
+  ],
+  "controls": [
+    [
+      "Enter",
+      "Start"
+    ],
+    [
+      "1 / 2",
+      "Boil / pull / dump noodles"
+    ],
+    [
+      "A / S / D",
+      "Toggle toppings"
+    ],
+    [
+      "Space",
+      "Serve"
+    ],
+    [
+      "C",
+      "Clear bowl"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/gaming/ramen-rush/muse-glimmer-1-5-xhigh/build/"
+}

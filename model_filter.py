@@ -2,13 +2,14 @@
 
 # Dates come from provider/official platform announcements. Unverified dates
 # remain absent and are listed below known launches, never guessed from a name.
+# https://research.meta.ai/blog/muse-glimmer-1-5
 # https://openai.com/news/product-releases/
 # https://www.anthropic.com/news/models
 # https://deepmind.google/models/model-cards/
 # https://console.volcengine.com/ark/region:cn-beijing/docs/agent-plan-personal-model-release
 RELEASES = {
     "claude-opus-5-6": "2026-12-21", "claude-sonnet-5-6": "2026-12-21",
-    "gemini-helium": "2026-12-18", "deepseek-v4-1-flash-1214": "2026-12-15",
+    "gemini-helium": "2026-12-18", "muse-glimmer-1-5": "2026-12-18", "deepseek-v4-1-flash-1214": "2026-12-15",
     "gpt-6-3-astra": "2026-12-11", "minimax-m4": "2026-12-08",
     "gemini-4-neon": "2026-11-18", "gpt-6-2-astra": "2026-11-17",
     "gemini-4-hydrogen": "2026-11-12", "gemini-4-carbon": "2026-11-10",
@@ -18,7 +19,7 @@ RELEASES = {
     "claude-opus-4-8": "2026-05-28", "claude-opus-4-6": "2026-02-05",
 }
 VENDORS = {"gpt": "OpenAI", "claude": "Anthropic", "gemini": "Google",
-           "deepseek": "DeepSeek", "kimi": "Moonshot AI", "minimax": "MiniMax"}
+           "deepseek": "DeepSeek", "kimi": "Moonshot AI", "minimax": "MiniMax", "muse": "Meta"}
 ORDER_LABELS = {
     "en": ("Newest first", "By provider"),
     "zh-Hans": ("最新发布", "按厂商"),

@@ -140,7 +140,7 @@ OPUS_MARKET_PICKS = {
 
 
 def add_topics(catalog, models, genres, base, out, template, render, structured, versions):
-    exact={model_route(k):(name,(k,),None) for k,name in models.items() if any(k in e.get("models",[]) for e in catalog)}
+    exact={model_route(k):(name,(k,),("https://research.meta.ai/blog/muse-glimmer-1-5" if k=="muse-glimmer-1-5" else None)) for k,name in models.items() if any(k in e.get("models",[]) for e in catalog)}
     parts={e["slug"]:e for e in catalog}
     nights=[parts[s] for s in NIGHT_SLUGS if s in parts]
     has_night=len(nights)==len(NIGHT_SLUGS)
