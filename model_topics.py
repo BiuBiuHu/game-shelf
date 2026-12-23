@@ -15,6 +15,7 @@ from nightshift_comparison import COPY as NIGHT_COPY, ROUTE as NIGHT_ROUTE, SLUG
 
 from rockfield_comparison import COPY as ROCK_COPY, ROUTE as ROCK_ROUTE, SLUGS as ROCK_SLUGS, SOURCE as ROCK_SOURCE
 from same_brief_rounds import ROUNDS as EDITORIAL_ROUNDS, verified_rounds, route_for, title_for, round_copy
+from model_pairs import COPY as PAIR_COPY, ROUTE as PAIR_HUB, MIN_ROUNDS, pairs_from_rounds, pair_route, destination
 
 FAMILIES = {
     "gemini-4-games/": ("Google Gemini 4", ("gemini-4-neon","gemini-4-carbon","gemini-4-hydrogen"), "https://deepmind.google/models/gemini/"),
@@ -147,11 +148,22 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
     rocks=[parts[s] for s in ROCK_SLUGS if s in parts]
     has_rock=len(rocks)==len(ROCK_SLUGS)
     editorial_rounds=list(verified_rounds(catalog))
+    # Reuse the existing independent round registry and the four legacy verified rounds.
+    legacy = [(COMPARISON, COMPARED), (RACE_ROUTE, RACE_SLUGS), (NIGHT_ROUTE, NIGHT_SLUGS), (ROCK_ROUTE, ROCK_SLUGS)]
+    pair_rounds = [(route, [parts[s] for s in slugs], "same") for route, slugs in legacy
+                   if all(s in parts and parts[s].get("models") and parts[s].get("evidence_url")
+                          and has_gameplay_preview(parts[s]) for s in slugs)]
+    pair_rounds += [(route_for(round_), games, round_["mode"]) for round_, games in editorial_rounds]
+    model_pairs = pairs_from_rounds(pair_rounds)
     groupings={**exact, **FAMILIES}
     pages=[]
     for lang,prefix in LOCALES.items():
         d=MESSAGES[lang]; tx=TEXT[lang]
         directory_links=[]
+        def pair_links_for(round_route):
+            links=[(pair_route(pair), pair_name(pair,models)) for pair, rows in model_pairs.items()
+                   if len(rows)>=MIN_ROUNDS and any(r==round_route for r,_,_ in rows)]
+            return [(PAIR_HUB,PAIR_COPY[lang][0])]+links if model_pairs else []
         for route, (name, keys, origin) in groupings.items():
             games=[e for e in catalog if any(m in e.get("models",[]) for m in keys)]
             if not games:
@@ -204,30 +216,34 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
             for round_, round_games in editorial_rounds:
                 if any(any(m in e["models"] for m in keys) for e in round_games):
                     related.append((route_for(round_), round_copy(round_, round_games, lang, models)[0]))
+            if model_pairs:
+                related.insert(0, (PAIR_HUB, PAIR_COPY[lang][0]))
+                related[1:1] = [(pair_route(pair), pair_name(pair, models)) for pair, rows in model_pairs.items()
+                                if len(rows) >= MIN_ROUNDS and any(k in pair for k in keys)]
             pages.append(write_topic(base,out,prefix,lang,route,heading,desc,opener,extra,games,related,
                                      models,genres,template,render,structured,versions))
         compare=[parts[s] for s in COMPARED if s in parts]
         if len(compare)==len(COMPARED):
             pages.append(write_topic(base,out,prefix,lang,COMPARISON,COMPARE[lang],COMPARISON_NOTES[lang],COMPARISON_NOTES[lang],
-                         "",compare,[(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("gemini-4-games/","Google Gemini 4"),("gpt-6-3-astra-games/","GPT-6.3 Astra")],
+                         "",compare,[(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("gemini-4-games/","Google Gemini 4"),("gpt-6-3-astra-games/","GPT-6.3 Astra")]+pair_links_for(COMPARISON),
                          models,genres,template,render,structured,versions))
         racers=[parts[s] for s in RACE_SLUGS if s in parts]
         if len(racers)==len(RACE_SLUGS):
             raceheading,raceintro,requirements=RACE_COPY[lang]
             origin=f'<p>{escape(requirements)} · <a href="{RACE_SOURCE}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: ViktorKav</a></p>'
             pages.append(write_topic(base,out,prefix,lang,RACE_ROUTE,raceheading,raceintro,raceintro,origin,racers,
-                [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",tx["label"])],models,genres,template,render,structured,versions))
-        links=[(CHALLENGE_ROUTE,CHALLENGES[lang][0])]+[(r,n+" · "+str(len(g))) for r,n,g in directory_links]
+                [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",tx["label"])]+pair_links_for(RACE_ROUTE),models,genres,template,render,structured,versions))
+        links=[(PAIR_HUB,PAIR_COPY[lang][0]),(CHALLENGE_ROUTE,CHALLENGES[lang][0])]+[(r,n+" · "+str(len(g))) for r,n,g in directory_links]
         if has_night:
             nightheading,nightintro=NIGHT_COPY[lang]
             origin=f'<p><a href="{NIGHT_SOURCE}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: Ediz Ege Mercan</a></p>'
             pages.append(write_topic(base,out,prefix,lang,NIGHT_ROUTE,nightheading,nightintro,nightintro,origin,nights,
-                [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",tx["label"])],models,genres,template,render,structured,versions))
+                [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",tx["label"])]+pair_links_for(NIGHT_ROUTE),models,genres,template,render,structured,versions))
         if has_rock:
             heading, intro=ROCK_COPY[lang]
             origin=f'<p><a href="{ROCK_SOURCE}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: GameSlop</a></p>'
             pages.append(write_topic(base,out,prefix,lang,ROCK_ROUTE,heading,intro,intro,origin,rocks,
-                [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),(model_route("gpt-6-3-astra"),models["gpt-6-3-astra"]),(model_route("claude-opus-5-6"),models["claude-opus-5-6"])],
+                [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),(model_route("gpt-6-3-astra"),models["gpt-6-3-astra"]),(model_route("claude-opus-5-6"),models["claude-opus-5-6"])]+pair_links_for(ROCK_ROUTE),
                 models,genres,template,render,structured,versions))
         rounds = [
             (3, "rockfield-3d", ROCK_ROUTE, rocks, ROCK_SLUGS, "GameSlop", ROCK_COPY[lang][1]),
@@ -246,11 +262,13 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
             if guide_links:
                 source += '<p>' + " · ".join(f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: {escape(label)}</a>' for url,label in guide_links.items()) + '</p>'
             model_ids=list(dict.fromkeys(m for game in round_games for m in game["models"]))
-            related=[(CHALLENGE_ROUTE,CHALLENGES[lang][0])]+[(model_route(m),models[m]) for m in model_ids]
+            related=[(CHALLENGE_ROUTE,CHALLENGES[lang][0])]+[(model_route(m),models[m]) for m in model_ids]+pair_links_for(new_route)
             pages.append(write_topic(base,out,prefix,lang,new_route,heading,intro,intro,source,round_games,related,
                          models,genres,template,render,structured,versions))
             rounds.append((-1,round_["key"],new_route,round_games,round_["slugs"],round_["creator"],intro))
         pages.append(write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,render,structured,versions))
+        if model_pairs:
+            pages.extend(write_model_pairs(base,out,prefix,lang,model_pairs,rounds,models,genres,template,render,structured,versions))
         pages.append(write_topic(base,out,prefix,lang,"models/",tx["label"],tx["intro"],tx["intro"],"",[],links,
                                  models,genres,template,render,structured,versions))
     return pages
@@ -342,7 +360,7 @@ def write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,re
     html=render(template,**meta(base,CHALLENGE_ROUTE,lang,SEARCH_TITLES[lang]+" | Game Shelf",search_description),
                 HEADER=site_header(root,assets,versions["MARKVER"],"challenges"),
                 ASSETS=assets,ROOT=root,HEADING=escape(title),INTRO=escape(intro),
-                EXTRA=f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS="",
+                EXTRA=f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS=f'<a class="btn primary" href="../{PAIR_HUB}">{escape(PAIR_COPY[lang][5])}</a>',
                 CARDS="".join(sections),PROMPTSSECTION="",SCHEMA=schema,
                 SOCIAL=collection_social(base,SEARCH_TITLES[lang]+" | Game Shelf",search_description,
                                          [entry for group in rounds for entry in group[3]], display_title,lang), **versions)
@@ -350,3 +368,65 @@ def write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,re
     dest.mkdir(parents=True,exist_ok=True)
     (dest/"index.html").write_text(apply_static(html,lang))
     return location
+
+
+
+def pair_name(pair, models):
+    return " vs ".join(models[m] for m in pair)
+
+
+def write_model_pairs(base,out,prefix,lang,pairs,rounds,models,genres,template,render,structured,versions):
+    title,intro,count_label,open_label,view_label,cross_label=PAIR_COPY[lang]
+    disclosure=CHALLENGES[lang][2]
+    root="../"
+    assets="../"*(prefix+PAIR_HUB).count("/")
+    names={}
+    for index,anchor,route,games,required,creator,summary in rounds:
+        registered=next((r for r in EDITORIAL_ROUNDS if route_for(r)==route),None)
+        names[route]=title_for(registered,lang) if registered else ROCK_COPY[lang][0].split(" · ")[0] if route==ROCK_ROUTE else CHALLENGES[lang][3][index]
+
+    def emit(route, heading, desc, extra, links, cards, items, entries):
+        loc=base+prefix+route
+        schema=structured({"@type":"CollectionPage","url":loc,"inLanguage":lang,"name":heading,
+                           "mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i,"name":n,"url":base+prefix+r} for i,(r,n) in enumerate(items,1)]}})
+        html=render(template,**meta(base,route,lang,heading+" | Game Shelf",desc),
+                    HEADER=site_header(root,assets,versions["MARKVER"],"challenges","location"),
+                    ASSETS=assets,ROOT=root,HEADING=escape(heading),INTRO=escape(desc),EXTRA=extra,
+                    TOPICLINKS="".join(f'<a class="btn" href="{root+r}">{escape(n)}</a>' for r,n in links),
+                    CARDS=cards,PROMPTSSECTION="",SCHEMA=schema,
+                    SOCIAL=collection_social(base,heading+" | Game Shelf",desc,entries,display_title,lang),**versions)
+        dest=out/prefix/route
+        dest.mkdir(parents=True,exist_ok=True)
+        (dest/"index.html").write_text(apply_static(html,lang))
+        return loc
+
+    pages=[]; directory=[]; items=[]; previews=[]
+    for pair, rows in pairs.items():
+        label=pair_name(pair,models)
+        route=destination(pair,rows)
+        long=len(rows)>=MIN_ROUNDS
+        count=count_label.format(n=len(rows))
+        teasers=" · ".join(names[r] for r,_,_ in rows)
+        # A pair represented by one challenge links directly to that canonical round.
+        directory.append(f'<article class="challenge-index-card model-pair-card" data-model-pair="{escape(" ".join(pair))}">'
+                         f'<div class="challenge-index-copy"><h2><a href="{root+route}"><bdi>{escape(label)}</bdi></a></h2>'
+                         f'<p class="challenge-index-credit">{escape(count)}</p><p>{escape(teasers)}</p>'
+                         f'<a class="btn primary" href="{root+route}">{escape(view_label if long else ROUND_DETAILS[lang])}</a></div></article>')
+        items.append((route,label))
+        if not long:
+            continue
+        sections=[]; all_entries=[]
+        for round_route, entries, mode in rows:
+            all_entries.extend(entries)
+            label_round=names[round_route]
+            note=f'<p class="challenge-note">{escape(open_label)} · {escape(CHALLENGES[lang][2])}</p>' if mode=="open" else ""
+            cards="".join(topic_game_card(e,lang,root,assets,models,genres,challenge=True) for e in entries)
+            sections.append(f'<section class="challenge-group" data-pair-round="{escape(round_route)}"><div class="challenge-group-title"><h2><a href="{root+round_route}">{escape(label_round)}</a></h2></div>{note}<div class="challenge-game-grid">{cards}</div><p class="challenge-details"><a href="{root+round_route}">{escape(ROUND_DETAILS[lang])}</a></p></section>')
+        previews.extend(all_entries[:2])
+        description=f'{label} · {count}. {intro}'
+        pages.append(emit(route,f'{label} · {cross_label}',description,f'<p class="challenge-note">{escape(disclosure)}</p>',
+                          [(PAIR_HUB,title),(CHALLENGE_ROUTE,CHALLENGES[lang][0])]+[(model_route(m),models[m]) for m in pair],
+                          "".join(sections),[(r,names[r]) for r,_,_ in rows],all_entries))
+    pages.append(emit(PAIR_HUB,title,intro,f'<p class="challenge-note">{escape(disclosure)}</p>',
+                      [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",TEXT[lang]["label"])],"".join(directory),items,previews))
+    return pages
