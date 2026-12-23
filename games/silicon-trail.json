@@ -1,0 +1,34 @@
+{
+  "slug": "silicon-trail",
+  "title": "The Silicon Trail",
+  "description": "Take a startup west in a satirical Oregon Trail-inspired journey: manage cash, hire a team, pitch investors and navigate setbacks. Dan Willoughby credits Claude Opus 5.6 for code and jokes; other tools supplied artwork. Desktop play and 1985 graphics switch verified.",
+  "url": "https://danbuiltthis.com/silicon-trail/play",
+  "creator": "Dan Willoughby",
+  "creator_url": "https://danbuiltthis.com/",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1yqipxm/opus_56_megathread/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Startup",
+    "Management",
+    "Retro"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Choose actions and manage resources"
+    ],
+    [
+      "F",
+      "Switch graphic modes"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://danbuiltthis.com/silicon-trail/play"
+}
