@@ -1,0 +1,38 @@
+{
+  "slug": "origami",
+  "title": "Origami",
+  "description": "Guide a paper crane across ten folding puzzles. Drag the paper to conceal ink rivers, create paths and trap scissors in the creases. Collect blossoms and reach the pinwheel. An Arcade Alley game by rgijerde, made with Opus 5.6. First sheet completed on PC.",
+  "url": "https://rgijerde.github.io/Arcade-Alley/origami/",
+  "creator": "rgijerde",
+  "creator_url": "https://github.com/rgijerde/Arcade-Alley",
+  "creator_github": "rgijerde",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/rgijerde/Arcade-Alley",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Puzzle",
+    "Paper art",
+    "Folding"
+  ],
+  "controls": [
+    [
+      "Drag paper",
+      "Fold the world"
+    ],
+    [
+      "Arrow keys / tap a tile",
+      "Move to the blossom and exit"
+    ],
+    [
+      "Unfold",
+      "Undo the fold"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://rgijerde.github.io/Arcade-Alley/origami/"
+}

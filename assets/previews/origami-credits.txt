@@ -1,0 +1,6 @@
+Game: Origami
+Creator: rgijerde, https://github.com/rgijerde/Arcade-Alley
+Model evidence: https://github.com/rgijerde/Arcade-Alley
+Original game: https://rgijerde.github.io/Arcade-Alley/origami/
+Gameplay capture: 2026-12-23 (PC, collected blossom on sheet 1).
+Game Shelf links to the original creator; no game files redistributed.

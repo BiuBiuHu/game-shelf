@@ -2,15 +2,15 @@
   "slug": "echo-cave",
   "title": "Echo",
   "description": "Explore five dark caves as a small creature. Footsteps and chirps reveal nearby terrain for a moment, but they can also reveal your location to enemies. Collect chimes, glide over gaps and use pebbles to distract.",
-  "url": "https://rgijerde.github.io/Smash-Alley/echo/",
+  "url": "https://rgijerde.github.io/Arcade-Alley/echo/",
   "creator": "rgijerde",
-  "creator_url": "https://github.com/rgijerde/Smash-Alley",
+  "creator_url": "https://github.com/rgijerde/Arcade-Alley",
   "creator_github": "rgijerde",
   "genre": "platformer",
   "models": [
     "claude-opus-5-6"
   ],
-  "evidence_url": "https://github.com/rgijerde/Smash-Alley",
+  "evidence_url": "https://github.com/rgijerde/Arcade-Alley",
   "devices": [
     "pc"
   ],
@@ -42,5 +42,5 @@
     ]
   ],
   "preview_kind": "gameplay",
-  "preview_source": "https://rgijerde.github.io/Smash-Alley/echo/"
+  "preview_source": "https://rgijerde.github.io/Arcade-Alley/echo/"
 }
