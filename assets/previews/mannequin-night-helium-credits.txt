@@ -1,0 +1,4 @@
+Creator: CmdBench (CmdBrief)
+Model evidence and common prompt: https://cmdbench.com/gaming/mannequin-night/gemini-helium-xhigh/ (Gemini Helium Extra high, Antigravity CLI 1.6.0, 18 December 2026; one additional workspace-only instruction, one attempt)
+Original game: https://cmdbench.com/gaming/mannequin-night/gemini-helium-xhigh/build/
+Actual PC gameplay captured by Game Shelf 24 December 2026 UTC+8: Enter Store, W and Right changed viewpoint; timer 0.0 to 0.9 seconds. Full escape and touch not verified. No mirrored files.
