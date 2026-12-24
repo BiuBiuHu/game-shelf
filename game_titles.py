@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+slice-fair|公平分披萨：分数游戏|公平分披薩：分數遊戲
 pave|钻石画：宝石填色|鑽石畫：寶石填色
 cat-nap|猫咪午睡：木屋解谜|貓咪午睡：木屋解謎
 voxel-sandbox-opus|方块港湾 · Opus 版|方塊港灣 · Opus 版

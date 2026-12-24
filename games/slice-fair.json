@@ -1,0 +1,30 @@
+{
+  "slug": "slice-fair",
+  "title": "SLICE FAIR: Pizza Fractions Game",
+  "description": "Divide pizzas into fair portions for hungry animal guests, using a mouse drag to draw each cut. nilni made this fractions puzzle with Claude Opus 5.6 and Claude Code. PC cutting verified; touch support listed but untested. Original host has ads.",
+  "url": "https://www.aigameshare.com/games/slice-fair-pizza-fractions-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/slice-fair-pizza-fractions-game",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Education",
+    "Math",
+    "Cozy"
+  ],
+  "controls": [
+    [
+      "Mouse drag across pizza",
+      "Draw a cut"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/slice-fair-pizza-fractions-game"
+}
