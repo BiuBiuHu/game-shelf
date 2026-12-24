@@ -94,5 +94,17 @@
     "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/draw.txt",
     "text": "請做一款手機和電腦都能玩的網頁遊戲「畫什麼變什麼」。\r\n\r\n- 用手指在紙上畫一條線，那條線馬上變成真的東西掉下來，有重量、會滾、會卡住。目標是讓小球碰到旗子。\r\n- 至少 12 關，每一關都有不只一種解法，例如畫橋、畫槌子、畫勾子、畫輪子。\r\n- 畫面像筆記本上的塗鴉，線條有手繪感，過關的時候塗鴉會活起來。\r\n- 物理用自己寫的，要穩定，不可以抖動或爆開。每一關顯示用了多少墨水，用越少星星越多。\r\n",
     "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "jelly-blocks-emilyduet": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/block.txt",
+    "text": "請做一款手機和電腦都能玩的網頁遊戲「方塊塞滿滿」。\r\n\r\n- 8x8 的棋盤，下面每次給 3 個不同形狀的方塊，用手指拖上去，排滿一行或一列就消掉。放不下任何方塊就結束。\r\n- 方塊要有自己的特色：看起來像果凍糖，放下去會彈一下，消掉會碎成糖粒。\r\n- 拖的時候方塊要浮在手指上方，不要被手指擋住；快要能放的位置要有淡淡的預覽，會消掉的那幾行要先發亮。\r\n- 連續消除有連擊，分數越滾越大，畫面越來越熱鬧。發牌要公平：棋盤快滿的時候，給的形狀至少有一個放得下。\r\n",
+    "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "tangyuan-merge-emilyduet": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/tang.txt",
+    "text": "請做一款手機和電腦都能玩的網頁遊戲「湯圓合合看」。\r\n\r\n- 從上面丟湯圓到大碗裡，兩顆一樣的碰在一起就合成大一號的，總共 11 種大小，每一種都有自己的顏色和表情，最大的是一顆超大芝麻湯圓。\r\n- 要有真實的物理：會滾、會擠、會彈，壓扁一點點再彈回來。用自己寫的物理引擎，不可以抖動或穿過去。\r\n- 手指左右移動瞄準，放開就掉下去；要看得到下一顆是什麼。堆太高超過線 2 秒就結束。\r\n- 合成的時候碗裡會冒熱氣，連續合成有連擊音效和文字。\r\n",
+    "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
   }
 }
