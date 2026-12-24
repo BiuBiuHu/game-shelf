@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+tangyuan-merge-emilyduet|汤圆合合看|湯圓合合看
+jelly-blocks-emilyduet|方块塞满满|方塊塞滿滿
 tube-sort-emilyduet|彩色试管|彩色試管
 draw-world-emilyduet|画什么变什么|畫什麼變什麼
 arrow-escape-emilyduet|箭头逃出去|箭頭逃出去

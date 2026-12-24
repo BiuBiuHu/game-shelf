@@ -1,0 +1,36 @@
+{
+  "slug": "tangyuan-merge-emilyduet",
+  "title": "Tangyuan Merge (湯圓合合看)",
+  "description": "Drop colourful tangyuan into a bowl and merge identical ones into larger dumplings. EmilyDuet used Claude Opus 5.6 (high) and Claude Code. PC merge chain verified; author simulated mobile touch, no independent real phone test. Traditional Chinese UI.",
+  "url": "https://emilyduet.github.io/opus-games/games/tang/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-games",
+  "creator_github": "emilyduet",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/emilyduet/opus-games",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Merge",
+    "Physics",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Click / tap",
+      "Choose where to drop a tangyuan"
+    ],
+    [
+      "Join identical dumplings",
+      "Merge them into the next size"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-games/games/tang/"
+}
