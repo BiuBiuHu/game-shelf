@@ -1,5 +1,8 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+night-market-stack-opus|夜市叠叠乐 · Opus 5.6|夜市疊疊樂 · Opus 5.6
+night-market-stack-astra|夜市叠叠乐 · GPT-6.3 Astra|夜市疊疊樂 · GPT-6.3 Astra
+night-market-stack-fable|夜市叠叠乐 · Fable 5.2|夜市疊疊樂 · Fable 5.2
 pancake-emilyduet|松饼叠叠乐|鬆餅疊疊樂
 fishing-emilyduet|港边钓鱼|港邊釣魚
 hamster-crossing-emilyduet|仓鼠过马路|倉鼠過馬路

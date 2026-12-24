@@ -136,5 +136,23 @@
     "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/pancake.txt",
     "text": "請做一款手機和電腦都能玩的網頁遊戲「鬆餅疊疊樂」。\r\n\r\n- 3D 的鬆餅店。按住倒麵糊，放開就停，麵糊會自己攤開；看冒泡和顏色決定什麼時候翻面，往上滑就把鬆餅甩起來翻面。\r\n- 翻得好會漂亮地轉一圈，翻不好會折到。熟度要看得出來：生的、金黃、焦掉。\r\n- 煎好的疊在盤子上，越疊越高，會晃、會歪，最後放奶油、淋楓糖，奶油會慢慢融化滑下來。\r\n- 客人的訂單會指定幾片、多熟、什麼配料，給星星評分。\r\n",
     "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "night-market-stack-opus": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/ai-model-bench/blob/f05906dcb64a7c420ba3f20c8a5c872c80e68680/prompts/g2_2d.txt",
+    "text": "請做一款 2D 物理遊戲「夜市疊疊樂」。\n\n台灣夜市的攤位上，吊臂左右擺動，夾著各種小吃（臭豆腐、珍珠奶茶、大腸包小腸、刈包、雞排、糖葫蘆等，至少 6 種，形狀都不一樣）。按空白鍵或點滑鼠就放下，疊得越高分數越高。\n- 物理要自己寫，不能用函式庫：重力、碰撞、摩擦、旋轉、傾斜、倒塌都要合理，東西不可以互相穿過去或一直抖動。\n- 要有開始畫面、目前高度、最高紀錄、三次失誤機會、疊得準的連擊獎勵；塔變高時鏡頭跟著往上，背景從夜市攤位慢慢變成屋頂、夜空、月亮。\n- 夜市要有氣氛：燈籠、招牌、蒸氣、路過的人影。\n- 網址加上 ?demo=1 時，不用按任何鍵就自動開始，由程式自己玩至少 40 秒：先穩穩疊起至少 6 個，最後故意放歪，讓整座塔倒下來。\n\n【技術規定】\n- 成品只有一個檔案：目前資料夾裡的 index.html，HTML、CSS、JavaScript 全部寫在裡面。\n- 只能用瀏覽器內建功能（Canvas 2D、SVG、CSS、WebGL 都可以），不可以用任何函式庫。\n- 不可以連網，不可以用任何外部圖片、字型或音檔，所有圖案都用程式畫出來。\n- 畫面要填滿整個瀏覽器視窗，以 1920×1080 為準。不需要聲音。\n- 畫面上的文字一律用繁體中文。\n- 一次交卷：不要開瀏覽器、不要執行、不要請我測試，寫完 index.html 就結束。\n",
+    "license": "Original shared prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/ai-model-bench ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "night-market-stack-astra": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/ai-model-bench/blob/f05906dcb64a7c420ba3f20c8a5c872c80e68680/prompts/g2_2d.txt",
+    "text": "請做一款 2D 物理遊戲「夜市疊疊樂」。\n\n台灣夜市的攤位上，吊臂左右擺動，夾著各種小吃（臭豆腐、珍珠奶茶、大腸包小腸、刈包、雞排、糖葫蘆等，至少 6 種，形狀都不一樣）。按空白鍵或點滑鼠就放下，疊得越高分數越高。\n- 物理要自己寫，不能用函式庫：重力、碰撞、摩擦、旋轉、傾斜、倒塌都要合理，東西不可以互相穿過去或一直抖動。\n- 要有開始畫面、目前高度、最高紀錄、三次失誤機會、疊得準的連擊獎勵；塔變高時鏡頭跟著往上，背景從夜市攤位慢慢變成屋頂、夜空、月亮。\n- 夜市要有氣氛：燈籠、招牌、蒸氣、路過的人影。\n- 網址加上 ?demo=1 時，不用按任何鍵就自動開始，由程式自己玩至少 40 秒：先穩穩疊起至少 6 個，最後故意放歪，讓整座塔倒下來。\n\n【技術規定】\n- 成品只有一個檔案：目前資料夾裡的 index.html，HTML、CSS、JavaScript 全部寫在裡面。\n- 只能用瀏覽器內建功能（Canvas 2D、SVG、CSS、WebGL 都可以），不可以用任何函式庫。\n- 不可以連網，不可以用任何外部圖片、字型或音檔，所有圖案都用程式畫出來。\n- 畫面要填滿整個瀏覽器視窗，以 1920×1080 為準。不需要聲音。\n- 畫面上的文字一律用繁體中文。\n- 一次交卷：不要開瀏覽器、不要執行、不要請我測試，寫完 index.html 就結束。\n",
+    "license": "Original shared prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/ai-model-bench ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "night-market-stack-fable": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/ai-model-bench/blob/f05906dcb64a7c420ba3f20c8a5c872c80e68680/prompts/g2_2d.txt",
+    "text": "請做一款 2D 物理遊戲「夜市疊疊樂」。\n\n台灣夜市的攤位上，吊臂左右擺動，夾著各種小吃（臭豆腐、珍珠奶茶、大腸包小腸、刈包、雞排、糖葫蘆等，至少 6 種，形狀都不一樣）。按空白鍵或點滑鼠就放下，疊得越高分數越高。\n- 物理要自己寫，不能用函式庫：重力、碰撞、摩擦、旋轉、傾斜、倒塌都要合理，東西不可以互相穿過去或一直抖動。\n- 要有開始畫面、目前高度、最高紀錄、三次失誤機會、疊得準的連擊獎勵；塔變高時鏡頭跟著往上，背景從夜市攤位慢慢變成屋頂、夜空、月亮。\n- 夜市要有氣氛：燈籠、招牌、蒸氣、路過的人影。\n- 網址加上 ?demo=1 時，不用按任何鍵就自動開始，由程式自己玩至少 40 秒：先穩穩疊起至少 6 個，最後故意放歪，讓整座塔倒下來。\n\n【技術規定】\n- 成品只有一個檔案：目前資料夾裡的 index.html，HTML、CSS、JavaScript 全部寫在裡面。\n- 只能用瀏覽器內建功能（Canvas 2D、SVG、CSS、WebGL 都可以），不可以用任何函式庫。\n- 不可以連網，不可以用任何外部圖片、字型或音檔，所有圖案都用程式畫出來。\n- 畫面要填滿整個瀏覽器視窗，以 1920×1080 為準。不需要聲音。\n- 畫面上的文字一律用繁體中文。\n- 一次交卷：不要開瀏覽器、不要執行、不要請我測試，寫完 index.html 就結束。\n",
+    "license": "Original shared prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/ai-model-bench ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
   }
 }
