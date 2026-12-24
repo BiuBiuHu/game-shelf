@@ -1,0 +1,42 @@
+{
+  "slug": "elephant-in-the-room",
+  "title": "The Elephant in the Room",
+  "description": "Unwrap or swap gifts at a Christmas party, read guests’ reactions and try to end up happiest. The creator’s commit credits Claude Opus 5.6. PC tested: unwrapped a typewriter and received five hearts. Phone play untested.",
+  "url": "https://pandamantan0318.github.io/holiday-fun-2026/elephant-in-the-room/",
+  "creator": "PandamanTan0318",
+  "creator_url": "https://github.com/PandamanTan0318/holiday-fun-2026",
+  "creator_github": "PandamanTan0318",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/PandamanTan0318/holiday-fun-2026/commit/d907789c9c5dd637c6e2374bd85245756f310852",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Strategy",
+    "Christmas",
+    "Gift exchange"
+  ],
+  "controls": [
+    [
+      "Click / keyboard",
+      "Inspect guests and gifts"
+    ],
+    [
+      "Unwrap it",
+      "Open a parcel"
+    ],
+    [
+      "Give it a shake",
+      "Get a clue"
+    ],
+    [
+      "M / Escape",
+      "Toggle sound / put down selection"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://pandamantan0318.github.io/holiday-fun-2026/elephant-in-the-room/"
+}

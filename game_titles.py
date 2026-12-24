@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+elephant-in-the-room|圣诞礼物交换派对|聖誕禮物交換派對
 sevenflops|七只团子爬纸塔|七隻糰子爬紙塔
 par-three|圣诞雪地迷你高尔夫|聖誕雪地迷你高爾夫
 first-no-l|圣诞字母 L 解谜|聖誕字母 L 解謎
