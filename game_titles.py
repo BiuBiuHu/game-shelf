@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+arrow-escape-emilyduet|箭头逃出去|箭頭逃出去
 wobble-zoo|摇摆动物园：积木叠叠乐|搖擺動物園：積木疊疊樂
 slice-fair|公平分披萨：分数游戏|公平分披薩：分數遊戲
 pave|钻石画：宝石填色|鑽石畫：寶石填色

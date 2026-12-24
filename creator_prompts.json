@@ -76,5 +76,11 @@
     "kind": "adapted",
     "source": "https://cmdbench.com/one-prompt/voxel-sandbox/",
     "text": "Create a desktop browser exploration sandbox using a procedurally generated landscape of cubes. Include distinct ground, trees, water and a cave, collision-aware first-person movement and jumping, a material selector, removal and placement of blocks with mouse input, and changing daylight. Use the provided local 3D library only and keep assets procedural. Optimize for smooth laptop play. Include a brief start screen and make the playable area fill the window."
+  },
+  "arrow-escape-emilyduet": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/arrow.txt",
+    "text": "請做一款手機和電腦都能玩的網頁遊戲「箭頭逃出去」。\r\n\r\n- 畫面上是一堆互相卡住的箭頭，有直的、彎的。點一個箭頭，它會沿著自己的方向滑出去；前面被擋住就會撞一下、彈回來，扣一顆愛心。\r\n- 至少 12 關，一關比一關難，每一關都一定解得開（用程式從答案倒推產生，並且自動驗證）。\r\n- 箭頭滑出去要很滑順、像拉麵條一樣一節一節跟著走。全部清空要有很爽的過關畫面。\r\n- 有提示鍵（指出一個現在可以走的箭頭）和重來鍵。\r\n",
+    "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
   }
 }

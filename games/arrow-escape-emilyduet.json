@@ -1,0 +1,36 @@
+{
+  "slug": "arrow-escape-emilyduet",
+  "title": "Arrow Escape (箭頭逃出去)",
+  "description": "Release colourful arrows in the right order so none collide. EmilyDuet built this puzzle with Claude Opus 5.6 (high) in Claude Code. Level 1 cleared on PC; the creator tested simulated mobile touch, not independently verified on a real phone. Traditional Chinese game UI.",
+  "url": "https://emilyduet.github.io/opus-games/games/arrow/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-games",
+  "creator_github": "emilyduet",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/emilyduet/opus-games",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Logic",
+    "Casual",
+    "Arrows"
+  ],
+  "controls": [
+    [
+      "Click / tap an arrow",
+      "Release it when the path is clear"
+    ],
+    [
+      "Hint / Restart",
+      "Find a move or reset the level"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-games/games/arrow/"
+}
