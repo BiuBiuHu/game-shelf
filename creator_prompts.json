@@ -82,5 +82,17 @@
     "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/arrow.txt",
     "text": "請做一款手機和電腦都能玩的網頁遊戲「箭頭逃出去」。\r\n\r\n- 畫面上是一堆互相卡住的箭頭，有直的、彎的。點一個箭頭，它會沿著自己的方向滑出去；前面被擋住就會撞一下、彈回來，扣一顆愛心。\r\n- 至少 12 關，一關比一關難，每一關都一定解得開（用程式從答案倒推產生，並且自動驗證）。\r\n- 箭頭滑出去要很滑順、像拉麵條一樣一節一節跟著走。全部清空要有很爽的過關畫面。\r\n- 有提示鍵（指出一個現在可以走的箭頭）和重來鍵。\r\n",
     "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "tube-sort-emilyduet": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/tube.txt",
+    "text": "請做一款手機和電腦都能玩的網頁遊戲「彩色試管」。\r\n\r\n- 好幾支試管，裡面有一層一層不同顏色的液體。點一支再點另一支，把上面同色的倒過去，最後每一支都只有一種顏色。\r\n- 液體要好看：倒的時候試管會傾斜，水面保持水平，會有水流、氣泡和一點點晃動。\r\n- 至少 30 關，用程式產生，保證解得開。有返回上一步、加一支空試管、提示。\r\n- 每過 5 關解鎖一種新的液體，例如星空、岩漿、珍珠光。\r\n",
+    "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "draw-world-emilyduet": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/draw.txt",
+    "text": "請做一款手機和電腦都能玩的網頁遊戲「畫什麼變什麼」。\r\n\r\n- 用手指在紙上畫一條線，那條線馬上變成真的東西掉下來，有重量、會滾、會卡住。目標是讓小球碰到旗子。\r\n- 至少 12 關，每一關都有不只一種解法，例如畫橋、畫槌子、畫勾子、畫輪子。\r\n- 畫面像筆記本上的塗鴉，線條有手繪感，過關的時候塗鴉會活起來。\r\n- 物理用自己寫的，要穩定，不可以抖動或爆開。每一關顯示用了多少墨水，用越少星星越多。\r\n",
+    "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
   }
 }
