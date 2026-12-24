@@ -1,0 +1,4 @@
+Game: Sushi Conveyor Sort (迴轉壽司分色)
+Creator: EmilyDuet
+Source: https://emilyduet.github.io/opus-games/games/sushi/
+Game Shelf editorial screenshot captured 2026-12-24 (PC actual chef dispatch, customers fed, score 0 to 300). Source project CC BY-NC 4.0, non-commercial use only; attribution: https://github.com/emilyduet/opus-games and https://creativecommons.org/licenses/by-nc/4.0/.

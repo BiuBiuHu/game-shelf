@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+sushi-sort-emilyduet|回转寿司分色|迴轉壽司分色
 tangyuan-merge-emilyduet|汤圆合合看|湯圓合合看
 jelly-blocks-emilyduet|方块塞满满|方塊塞滿滿
 tube-sort-emilyduet|彩色试管|彩色試管

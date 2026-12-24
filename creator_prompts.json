@@ -106,5 +106,11 @@
     "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/tang.txt",
     "text": "請做一款手機和電腦都能玩的網頁遊戲「湯圓合合看」。\r\n\r\n- 從上面丟湯圓到大碗裡，兩顆一樣的碰在一起就合成大一號的，總共 11 種大小，每一種都有自己的顏色和表情，最大的是一顆超大芝麻湯圓。\r\n- 要有真實的物理：會滾、會擠、會彈，壓扁一點點再彈回來。用自己寫的物理引擎，不可以抖動或穿過去。\r\n- 手指左右移動瞄準，放開就掉下去；要看得到下一顆是什麼。堆太高超過線 2 秒就結束。\r\n- 合成的時候碗裡會冒熱氣，連續合成有連擊音效和文字。\r\n",
     "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "sushi-sort-emilyduet": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/sushi.txt",
+    "text": "請做一款手機和電腦都能玩的網頁遊戲「迴轉壽司分色」。\r\n\r\n- 畫面中間是一條一直在轉的迴轉壽司輸送帶，上面有不同顏色的盤子。下面坐著客人，每位客人只要一種顏色，要吃滿 3 盤才會開心離開，換下一位。\r\n- 玩家點下面排隊的壽司師傅，師傅會把同一種顏色的壽司一盤一盤放上輸送帶。輸送帶位子有限，放太多會塞住，塞滿就輸。\r\n- 樂趣在於先放哪一個、什麼時候放。至少 10 關，難度慢慢增加。\r\n- 客人是可愛的動物，等太久會不耐煩，吃飽會拍肚子。\r\n",
+    "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
   }
 }
