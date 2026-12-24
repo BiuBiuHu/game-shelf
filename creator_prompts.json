@@ -124,5 +124,11 @@
     "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/hamster.txt",
     "text": "請做一款手機和電腦都能玩的網頁遊戲「倉鼠過馬路」。\r\n\r\n- 3D 方塊感的可愛世界，主角是一隻倉鼠。點一下往前跳一格，滑動可以左右和後退。\r\n- 地形不斷往前產生：馬路、鐵軌、河流和浮木、菜園。車子、火車、腳踏車都有不同速度和提示。\r\n- 停太久，老鷹會飛下來。撞到要好笑、不要血腥，例如倉鼠變成扁扁的貼紙再飄走。\r\n- 有瓜子可以收集，可以解鎖至少 6 種造型。\r\n",
     "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "fishing-emilyduet": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/fishing.txt",
+    "text": "請做一款手機和電腦都能玩的網頁遊戲「港邊釣魚」。\r\n\r\n- 3D 的小漁港，有海浪、燈塔、停在旁邊的漁船，時間會從清晨慢慢走到晚上。\r\n- 按住蓄力、放開拋竿。魚咬餌的時候浮標會沉下去，馬上點一下；然後用按住和放開控制線的鬆緊，不要讓線斷掉。\r\n- 至少 15 種魚，不同時間和天氣出現的不一樣，有一種傳說中的魚。釣到會有近拍展示，告訴你幾公分。\r\n- 有一本圖鑑，會記住釣過的魚和最大紀錄。整體要安靜、舒服，讓人想一直坐在那裡。\r\n",
+    "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
   }
 }

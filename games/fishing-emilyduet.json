@@ -1,0 +1,45 @@
+{
+  "slug": "fishing-emilyduet",
+  "title": "Harbor Fishing (港邊釣魚)",
+  "description": "Relax on a 3D harbor pier, hold and release to cast, watch the float and collect fish in a guide. EmilyDuet made this with Claude Opus 5.6 (high) and Claude Code. PC casting verified; author simulated mobile touch, real phone untested. Traditional Chinese interface.",
+  "url": "https://emilyduet.github.io/opus-games/games/fishing/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-games",
+  "creator_github": "emilyduet",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/emilyduet/opus-games",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "3D",
+    "Fishing",
+    "Relaxing",
+    "Harbor"
+  ],
+  "controls": [
+    [
+      "Hold and release",
+      "Charge and cast the fishing line"
+    ],
+    [
+      "Tap",
+      "React when the float sinks"
+    ],
+    [
+      "Hold / release",
+      "Manage line tension"
+    ],
+    [
+      "Guide",
+      "View discovered fish"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-games/games/fishing/"
+}
