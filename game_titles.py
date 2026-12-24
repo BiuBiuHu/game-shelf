@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+maple-disc|枫木弹盘：克罗基诺棋|楓木彈盤：克羅基諾棋
 lantern-rock|灯塔孤岛|燈塔孤島
 glimmerie|璀璨宝石拼图|璀璨寶石拼圖
 nook-and-tidy|温馨小屋：房间收纳|溫馨小屋：房間收納
