@@ -118,5 +118,11 @@
     "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/pearl.txt",
     "text": "請做一款手機和電腦都能玩的網頁遊戲「一顆珍珠變一億」。\r\n\r\n- 3D 的長跑道，一開始只有一顆珍珠在滾，用手指左右移動。前面會出現兩個門，例如 ×3 和 ＋20，選一個穿過去，珍珠就變多，最後幾千顆一起滾。\r\n- 跑道上有障礙：吸管會吸走、湯匙會撥開、洞會掉下去。\r\n- 終點是一個超大的空杯子，珍珠全部倒進去，看你能裝到幾分滿，再換算成總數，可以到一億。\r\n- 幾千顆珍珠要用 InstancedMesh，手機也要順。要有真的一大群在流動的感覺。\r\n",
     "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "hamster-crossing-emilyduet": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/hamster.txt",
+    "text": "請做一款手機和電腦都能玩的網頁遊戲「倉鼠過馬路」。\r\n\r\n- 3D 方塊感的可愛世界，主角是一隻倉鼠。點一下往前跳一格，滑動可以左右和後退。\r\n- 地形不斷往前產生：馬路、鐵軌、河流和浮木、菜園。車子、火車、腳踏車都有不同速度和提示。\r\n- 停太久，老鷹會飛下來。撞到要好笑、不要血腥，例如倉鼠變成扁扁的貼紙再飄走。\r\n- 有瓜子可以收集，可以解鎖至少 6 種造型。\r\n",
+    "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
   }
 }

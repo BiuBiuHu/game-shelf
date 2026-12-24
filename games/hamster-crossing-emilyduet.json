@@ -1,0 +1,22 @@
+{
+  "slug": "hamster-crossing-emilyduet",
+  "title": "Hamster Crossing (倉鼠過馬路)",
+  "description": "Hop a tiny hamster through roads, rail tracks, rivers and gardens; avoid traffic and collect seeds to unlock looks. EmilyDuet used Claude Opus 5.6 (high) and Claude Code. PC verified: two tiles and one seed in cheek pouch. Author simulated mobile touch; real phone untested.",
+  "url": "https://emilyduet.github.io/opus-games/games/hamster/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-games",
+  "creator_github": "emilyduet",
+  "genre": "platformer",
+  "models": ["claude-opus-5-6"],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/emilyduet/opus-games",
+  "devices": ["pc", "mobile"],
+  "tags": ["3D", "Crossing", "Arcade", "Hamster"],
+  "controls": [
+    ["Arrow keys", "Move the hamster one tile at a time"],
+    ["Tap / swipe", "Hop forward or move sideways and back"],
+    ["Collect seeds", "Unlock additional appearances"]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-games/games/hamster/"
+}
