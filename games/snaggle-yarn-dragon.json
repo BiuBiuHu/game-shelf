@@ -1,0 +1,34 @@
+{
+  "slug": "snaggle-yarn-dragon",
+  "title": "SNAGGLE: Yarn Dragon Puzzle",
+  "description": "Solve directional yarn-block puzzles to unravel a knitted dragon before it reaches the kitten. nilni made this puzzle with Claude Opus 5.6 and Claude Code. PC clicks verified; touch is listed by the creator, not independently tested. Original host has ads.",
+  "url": "https://www.aigameshare.com/games/snaggle-yarn-dragon-puzzle",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/snaggle-yarn-dragon-puzzle",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Sorting",
+    "Casual",
+    "Color Match"
+  ],
+  "controls": [
+    [
+      "Click a yarn block",
+      "Slide it along its arrow if the path is clear"
+    ],
+    [
+      "?",
+      "Help"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/snaggle-yarn-dragon-puzzle"
+}

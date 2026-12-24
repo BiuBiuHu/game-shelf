@@ -233,3 +233,84 @@ test("Blizzard Drift Muse uses its original source and correct model", () => {
   assert.ok(registry.find(r=>r.key==="blizzard-drift").slugs.includes(slug));
   for(const lang of locales) assert.ok(read(lang+"blizzard-drift-model-comparison/").includes('data-challenge-play="'+slug+'"'));
 });
+
+test("Blizzard Drift Gemini Helium retains its original source and extra-instruction disclosure", () => {
+  const slug="blizzard-drift-helium";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["gemini-helium"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/blizzard-drift/gemini-helium-xhigh/build/");
+  assert.match(entry.description,/additional workspace-only instruction/);
+  assert.ok(registry.find(r=>r.key==="blizzard-drift").slugs.includes(slug));
+  for(const lang of locales) assert.ok(read(lang+"blizzard-drift-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
+
+test("Marble Mayhem Astra and Sonnet share the original brief and independently verified screenshots", () => {
+  const slug="marble-mayhem-astra";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["gpt-6-3-astra"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/marble-mayhem/gpt-6-3-astra-xhigh/build/");
+  assert.deepEqual(registry.find(r=>r.key==="marble-mayhem").slugs,["marble-mayhem-sonnet",slug,"marble-mayhem-opus","marble-mayhem-helium"]);
+  for(const lang of locales) {
+    const html=read(lang+"marble-mayhem-model-comparison/");
+    for (const variant of ["marble-mayhem-sonnet",slug]) assert.ok(html.includes('data-challenge-play="'+variant+'"'));
+  }
+});
+
+test("Marble Mayhem Opus retains its original model and author-reported flicker", () => {
+  const slug="marble-mayhem-opus";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["claude-opus-5-6"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/marble-mayhem/claude-opus-5-6-max/build/");
+  assert.match(entry.description,/author reports brief desktop rendering flicker/);
+  for(const lang of locales) assert.ok(read(lang+"marble-mayhem-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
+
+test("Marble Mayhem Gemini Helium has a distinct original, screenshot and extra-instruction disclosure", () => {
+  const slug="marble-mayhem-helium";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["gemini-helium"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/marble-mayhem/gemini-helium-xhigh/build/");
+  assert.match(entry.description,/additional workspace-only instruction/);
+  assert.equal(entry.preview_kind,"gameplay");
+  for(const lang of locales) assert.ok(read(lang+"marble-mayhem-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
+
+test("Mannequin Night Opus and Astra have a shared brief, independent playable links and real screenshots", () => {
+  const op="mannequin-night-opus", ast="mannequin-night-astra";
+  const entry=JSON.parse(readFileSync("games/"+op+".json","utf8"));
+  assert.deepEqual(entry.models,["claude-opus-5-6"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/mannequin-night/claude-opus-5-6-max/build/");
+  assert.deepEqual(registry.find(r=>r.key==="mannequin-night").slugs,[op,ast,"mannequin-night-sonnet","mannequin-night-helium","mannequin-night-muse"]);
+  for(const lang of locales) {
+    const html=read(lang+"mannequin-night-model-comparison/");
+    for(const slug of [op,ast,"mannequin-night-sonnet","mannequin-night-helium","mannequin-night-muse"]) assert.ok(html.includes('data-challenge-play="'+slug+'"'));
+  }
+});
+
+test("Mannequin Night Sonnet keeps its own original and verified model", () => {
+  const slug="mannequin-night-sonnet";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["claude-sonnet-5-6"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/mannequin-night/claude-sonnet-5-6-max/build/");
+  assert.equal(entry.preview_kind,"gameplay");
+});
+
+test("Mannequin Night Gemini preserves original model and workspace prompt caveat", () => {
+  const slug="mannequin-night-helium";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["gemini-helium"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/mannequin-night/gemini-helium-xhigh/build/");
+  assert.match(entry.description,/additional workspace-only instruction/);
+  assert.equal(entry.preview_kind,"gameplay");
+  for(const lang of locales) assert.ok(read(lang+"mannequin-night-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});
+
+test("Mannequin Night Muse keeps its independent model, gameplay and PC controls", () => {
+  const slug="mannequin-night-muse";
+  const entry=JSON.parse(readFileSync("games/"+slug+".json","utf8"));
+  assert.deepEqual(entry.models,["muse-glimmer-1-5"]);
+  assert.deepEqual(entry.devices,["pc"]);
+  assert.equal(entry.url,"https://cmdbench.com/gaming/mannequin-night/muse-glimmer-1-5-xhigh/build/");
+  assert.equal(entry.preview_kind,"gameplay");
+  for(const lang of locales) assert.ok(read(lang+"mannequin-night-model-comparison/").includes('data-challenge-play="'+slug+'"'));
+});

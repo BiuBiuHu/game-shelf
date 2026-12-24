@@ -1,0 +1,4 @@
+Creator: CmdBench (CmdBrief)
+Model evidence and common prompt: https://cmdbench.com/gaming/mannequin-night/claude-opus-5-6-max/ (Claude Opus 5.6 Max, Claude Code 2.1.354, 21 December 2026; identical prompt to Astra, one attempt each)
+Original game: https://cmdbench.com/gaming/mannequin-night/claude-opus-5-6-max/build/
+Actual PC gameplay captured by Game Shelf 24 December 2026 UTC+8: Enter started, W and Left shifted viewpoint, timer 0.0 to 2.1. Full escape and touch not verified. No mirrored files.

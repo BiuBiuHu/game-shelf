@@ -1,5 +1,20 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+glimmerie|璀璨宝石拼图|璀璨寶石拼圖
+nook-and-tidy|温馨小屋：房间收纳|溫馨小屋：房間收納
+snaggle-yarn-dragon|毛线龙：解救小猫|毛線龍：解救小貓
+lazy-tuna|懒懒金枪鱼：寿司消除|懶懶鮪魚：壽司消除
+cookie-hunter|饼干猎人|餅乾獵人
+mannequin-night-muse|人偶之夜 · Muse 版|人偶之夜 · Muse 版
+mannequin-night-helium|人偶之夜 · Gemini 版|人偶之夜 · Gemini 版
+mannequin-night-sonnet|人偶之夜 · Sonnet 版|人偶之夜 · Sonnet 版
+mannequin-night-opus|人偶之夜 · Opus 版|人偶之夜 · Opus 版
+mannequin-night-astra|人偶之夜 · Astra 版|人偶之夜 · Astra 版
+moonslam|月球竞技场|月球競技場
+marble-mayhem-helium|弹珠狂飙 · Gemini 版|彈珠狂飆 · Gemini 版
+marble-mayhem-opus|弹珠狂飙 · Opus 版|彈珠狂飆 · Opus 版
+marble-mayhem-astra|弹珠狂飙 · Astra 版|彈珠狂飆 · Astra 版
+blizzard-drift-helium|暴雪港湾漂移 · Gemini 版|暴雪港灣漂移 · Gemini 版
 blizzard-drift-muse|暴雪港湾漂移 · Muse 版|暴雪港灣漂移 · Muse 版
 blizzard-drift-astra|暴雪港湾漂移 · Astra 版|暴雪港灣漂移 · Astra 版
 planet-smasher-astra|彗星破冰 · Astra 版|彗星破冰 · Astra 版

@@ -1,0 +1,49 @@
+{
+  "slug": "cookie-hunter",
+  "title": "Cookie Hunter",
+  "description": "Ark’s Claude Opus 5.6 open-world 3D adventure: explore Heliotree Isle, collect cookies and sunseeds, jump and use spin attacks. PC movement and cookie collection verified on Low graphics; long loading and intermittent blank frames observed. Touch is advertised, not tested.",
+  "url": "https://quimmedes.github.io/tidebloom/",
+  "creator": "Ark (@quimedesu)",
+  "creator_url": "https://x.com/quimedesu",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://x.com/quimedesu/status/2135150686715465897",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Adventure",
+    "Collecting"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "Mouse / Arrows",
+      "Camera"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "E / Click",
+      "Spin / Talk"
+    ],
+    [
+      "F / Right click",
+      "Dive / Roll"
+    ],
+    [
+      "M",
+      "Map"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://quimmedes.github.io/tidebloom/"
+}

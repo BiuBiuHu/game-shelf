@@ -1,0 +1,38 @@
+{
+  "slug": "lazy-tuna",
+  "title": "LAZY TUNA: Sushi Puzzle Game",
+  "description": "Match sushi ingredients to waiting guests and keep the conveyor from filling up. nilni made this cozy puzzle with Claude Opus 5.6 and Claude Code. PC clicks verified; the creator lists touch support, not independently tested. Original host has ads.",
+  "url": "https://www.aigameshare.com/games/lazy-tuna-sushi-puzzle-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/lazy-tuna-sushi-puzzle-game",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Cooking",
+    "Sorting",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Click a lane",
+      "Send matching sushi to the belt"
+    ],
+    [
+      "1–5",
+      "Choose a lane"
+    ],
+    [
+      "?",
+      "How to play"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/lazy-tuna-sushi-puzzle-game"
+}

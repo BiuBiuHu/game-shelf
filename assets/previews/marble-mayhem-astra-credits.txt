@@ -1,0 +1,3 @@
+Actual gameplay screenshot captured on the original CmdBench build, credited to CmdBench.
+Source: https://cmdbench.com/gaming/marble-mayhem/gpt-6-3-astra-xhigh/build/
+PC Enter starts race; D selects fast chute; timer advanced to 1.40s and position changed to 2/16. Touch and full completion untested. No generated art or copied cover.
