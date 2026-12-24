@@ -1,0 +1,38 @@
+{
+  "slug": "night-market-stack-astra",
+  "title": "Night Market Stack · GPT-6.3 Astra",
+  "description": "Drop expressive snacks under a claw with a dotted aim line and height ruler. GPT-6.3 Astra high. PC: three misses led to a game-over screen; restart landed chicken at 16 cm, 103 points. One trial, not a ranking. Mobile documented, phone untested.",
+  "url": "https://emilyduet.github.io/ai-model-bench/projects/g2_2d/astra63_high/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/ai-model-bench",
+  "creator_github": "emilyduet",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/emilyduet/ai-model-bench/tree/f05906dcb64a7c420ba3f20c8a5c872c80e68680",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "2D",
+    "Physics",
+    "Stacking",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "Space / click",
+      "Drop the item from the moving crane"
+    ],
+    [
+      "Time your release",
+      "Stack snacks without falling"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/ai-model-bench/projects/g2_2d/astra63_high/",
+  "video_url": "https://youtu.be/mCc72DJf_do",
+  "prompt_url": "https://github.com/emilyduet/ai-model-bench/blob/f05906dcb64a7c420ba3f20c8a5c872c80e68680/prompts/g2_2d.txt"
+}

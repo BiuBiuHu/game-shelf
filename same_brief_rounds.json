@@ -146,5 +146,19 @@
       "last-blockbuster-opus55",
       "last-rewind-video"
     ]
+  },
+  {
+    "key": "night-market-stack",
+    "title": "Night Market Stack",
+    "title_zh": "夜市叠叠乐",
+    "title_zh_hant": "夜市疊疊樂",
+    "creator": "EmilyDuet",
+    "source": "https://github.com/emilyduet/ai-model-bench/tree/f05906dcb64a7c420ba3f20c8a5c872c80e68680",
+    "mode": "same",
+    "slugs": [
+      "night-market-stack-opus",
+      "night-market-stack-astra",
+      "night-market-stack-fable"
+    ]
   }
 ]

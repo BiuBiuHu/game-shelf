@@ -1,0 +1,38 @@
+{
+  "slug": "night-market-stack-fable",
+  "title": "Night Market Stack · Fable 5.2",
+  "description": "Drop snacks from a rail crane past crowds and market signs. Fable 5.2 high shows the stack count, combo and next food. PC: three drops, boba at 35 cm and 135 points, plus miss feedback. One trial, not a ranking. Mobile documented, phone untested.",
+  "url": "https://emilyduet.github.io/ai-model-bench/projects/g2_2d/fable52_high/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/ai-model-bench",
+  "creator_github": "emilyduet",
+  "genre": "puzzle",
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "evidence_url": "https://github.com/emilyduet/ai-model-bench/tree/f05906dcb64a7c420ba3f20c8a5c872c80e68680",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "2D",
+    "Physics",
+    "Stacking",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "Space / click",
+      "Drop the item from the moving crane"
+    ],
+    [
+      "Time your release",
+      "Stack snacks without falling"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/ai-model-bench/projects/g2_2d/fable52_high/",
+  "video_url": "https://youtu.be/mCc72DJf_do",
+  "prompt_url": "https://github.com/emilyduet/ai-model-bench/blob/f05906dcb64a7c420ba3f20c8a5c872c80e68680/prompts/g2_2d.txt"
+}

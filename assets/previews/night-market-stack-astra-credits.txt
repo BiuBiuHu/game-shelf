@@ -1,0 +1,4 @@
+Game and artwork: EmilyDuet
+Source: https://github.com/emilyduet/ai-model-bench/tree/f05906dcb64a7c420ba3f20c8a5c872c80e68680
+Original game: https://emilyduet.github.io/ai-model-bench/projects/g2_2d/astra63_high/
+Creator license: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Noncommercial editorial screenshot captured during manual desktop gameplay on 2026-12-25 Beijing time. Scaled with neutral padding; no generated cover. Original remains on author host.
