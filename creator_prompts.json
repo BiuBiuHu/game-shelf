@@ -160,5 +160,10 @@
     "source": "https://github.com/emilyduet/opus-games/blob/dac0dc1e9a2024cf2084f5b1c0428a7112cfc2ca/prompts/screw.txt",
     "text": "請做一款手機和電腦都能玩的網頁遊戲「木板拆螺絲」。\r\n\r\n- 3D 的木頭玩具，好幾塊彩色木板疊在一起，用不同顏色的螺絲鎖住。點螺絲，它會轉出來，飛到同顏色的工具盒；一盒收滿 3 顆就換下一盒。\r\n- 盒子顏色不對的螺絲，先放到 5 格暫存區，暫存區滿了就輸。被上面木板蓋住的螺絲不能拆。\r\n- 一塊木板的螺絲全部拆掉，木板會真的掉下去、撞到別塊、滾出畫面。\r\n- 可以拖曳旋轉模型，看背面。至少 6 個關卡造型，例如房子、貓、火箭。\r\n",
     "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "night-drift-helium": {
+    "kind": "adapted",
+    "source": "https://ddsboston.com/pages/dva-gemini-helium-six-things#mc126-p-game",
+    "text": "Build a self-contained browser arcade game in which a player guides a balloon upward through a nighttime urban landscape. Invent varied hazards, increase challenge over time, display an increasing score, and end the run on collision with an option to restart. Offer horizontal movement via keyboard, pointer and touch; start only on explicit play, avoid external resources and local storage, and honor reduced-motion preferences."
   }
 }
