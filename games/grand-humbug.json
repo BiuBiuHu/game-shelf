@@ -1,0 +1,39 @@
+{
+  "slug": "grand-humbug",
+  "title": "The Grand Humbug",
+  "description": "Solve a festive hotel mystery by comparing its guests’ statements: thieves lie and others usually tell the truth. The creator’s commit credits Claude Opus 5.6. PC tested: night one solved with a gold star; touch documented, real phones untested.",
+  "url": "https://pandamantan0318.github.io/holiday-fun-2026/grand-humbug/",
+  "creator": "PandamanTan0318",
+  "creator_url": "https://github.com/PandamanTan0318/holiday-fun-2026",
+  "creator_github": "PandamanTan0318",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/PandamanTan0318/holiday-fun-2026/commit/741b7a9f",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Logic",
+    "Deduction",
+    "Christmas"
+  ],
+  "controls": [
+    [
+      "Click / tap a guest",
+      "Mark or rule out suspects"
+    ],
+    [
+      "Accuse",
+      "Submit your deduction"
+    ],
+    [
+      "Ask the porter",
+      "Get a hint"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://pandamantan0318.github.io/holiday-fun-2026/grand-humbug/"
+}
