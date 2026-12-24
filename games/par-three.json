@@ -1,0 +1,40 @@
+{
+  "slug": "par-three",
+  "title": "A Partridge in a Par Three",
+  "description": "Play twelve snowy mini-golf holes inspired by Christmas, solo or with up to four local turn-taking players. The creator credits Claude Opus 5.6. First hole and a real putt verified on PC; touch controls documented, not tested.",
+  "url": "https://pandamantan0318.github.io/holiday-fun-2026/par-three/",
+  "creator": "PandamanTan0318",
+  "creator_url": "https://github.com/PandamanTan0318/holiday-fun-2026",
+  "creator_github": "PandamanTan0318",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/PandamanTan0318/holiday-fun-2026/commit/7d04c10acfd046b4418cf9cd7aa78ab60037e502",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Mini Golf",
+    "Sports",
+    "Christmas",
+    "Local Multiplayer"
+  ],
+  "controls": [
+    [
+      "Drag and release",
+      "Aim and putt"
+    ],
+    [
+      "Arrow keys",
+      "Aim and choose power"
+    ],
+    [
+      "Space",
+      "Putt"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://pandamantan0318.github.io/holiday-fun-2026/par-three/"
+}
