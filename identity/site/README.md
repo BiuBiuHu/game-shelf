@@ -29,7 +29,7 @@ wrangler deploy --config site/wrangler.json --dry-run
 
 ## 正式环境
 
-主站保留 GitHub Pages 和原有统计。主干构建完成后执行 `python3 identity/site/build.py --pages`，仅将静态 UI 加入 _site。设置仓库变量 GAMESHELF_ROOMS 为 off 并重新运行 Pages 工作流可隐藏入口。首次匿名访问普通目录不会调用账号 API。游戏室和登录弹窗使用带凭据的跨域请求，来源限定为 https://gameshelf.top 。
+主站保留 GitHub Pages 和原有统计。主干构建完成后执行 `python3 identity/site/build.py --pages`，仅将静态 UI 加入 _site。设置仓库变量 GAMESHELF_ROOMS 为 off 并重新运行 Pages 工作流可隐藏入口。首次匿名访问普通目录不会调用账号 API。2026-12-24 用户确认正式站不展示游客的玩家登录入口；保持游戏室、邀请与匹配可用，已有登录会话仍能管理/退出/删除账号。前端独立门禁 `playerLoginEnabled` 默认仅本地和预发开启，正式站不提供新登录操作；不要通过 GAMESHELF_ROOMS 关闭游客联机。本次只改变静态前端，不修改服务器 OAuth 配置、既有账号或预发。游戏室和已有账号管理使用带凭据的跨域请求，来源限定为 https://gameshelf.top 。
 
 独立 Worker gs-site-play 绑定 play.gameshelf.top，游戏文件来自 identity/.local/production-games，禁止上传整个 .local。使用独立 Google 和 GitHub 正式应用，回调为 https://play.gameshelf.top/v1/callback/google 和 https://play.gameshelf.top/v1/callback/github 。.local/production-secrets.json 权限 0600，仅包含独立的 SESSION_SECRET 和四个正式 OAuth 配置项。不可混入预发设置。不要把凭据放在 Pages 或仓库内。
 
