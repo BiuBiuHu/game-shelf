@@ -1,0 +1,42 @@
+{
+  "slug": "lantern-rock",
+  "title": "Lantern Rock",
+  "description": "Aim a lighthouse beam across the sea to disperse fog and protect three flames until sunrise. kochetkov-ma designed the game and used Claude Opus 5.6 with Claude Code to build it. PC mouse verified; touch documented but untested. Requires WebGL 2.",
+  "url": "https://kochetkov-ma.itch.io/lantern-rock",
+  "creator": "kochetkov-ma",
+  "creator_url": "https://kochetkov-ma.itch.io/",
+  "genre": "strategy",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://kochetkov-ma.itch.io/lantern-rock",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Lighthouse",
+    "Survival",
+    "Three.js"
+  ],
+  "controls": [
+    [
+      "Mouse or A / D",
+      "Rotate the lighthouse beam"
+    ],
+    [
+      "1 / 2 / 3",
+      "Select unlocked lamp"
+    ],
+    [
+      "Space",
+      "Release charged flare"
+    ],
+    [
+      "P",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://kochetkov-ma.itch.io/lantern-rock"
+}
