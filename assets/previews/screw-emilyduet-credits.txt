@@ -1,0 +1,4 @@
+Game and artwork: EmilyDuet
+Source and author: https://github.com/emilyduet/opus-games
+Original game: https://emilyduet.github.io/opus-games/games/screw/
+Creator license: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Noncommercial editorial screenshot, captured in desktop gameplay on 2026-12-25 Beijing time after two screws removed; audio muted. Resized and letterboxed; no generated cover. Original remains on author’s host.
