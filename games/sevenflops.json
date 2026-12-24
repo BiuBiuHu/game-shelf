@@ -1,0 +1,33 @@
+{
+  "slug": "sevenflops",
+  "title": "Sevenflops",
+  "description": "Charge jumps to climb a paper tower with seven Puffles; failed Puffles become steps. JaimeLanSister credits Claude Opus 5.6; game credits Puffle AI. PC jump and stepping on a stuck Puffle verified. Original site records runs; mobile untested.",
+  "url": "https://sevenflops.puffle.site/",
+  "creator": "Puffle AI / JaimeLanSister",
+  "creator_url": "https://www.reddit.com/user/JaimeLanSister/",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1ysjeb9/i_built_a_playable_browser_game_in_one_night/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Platformer",
+    "Precision Jump",
+    "Daily Challenge"
+  ],
+  "controls": [
+    [
+      "Hold Space",
+      "Charge a jump"
+    ],
+    [
+      "Release Space",
+      "Jump to a ledge"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://sevenflops.puffle.site/"
+}
