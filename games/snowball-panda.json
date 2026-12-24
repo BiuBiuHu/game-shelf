@@ -1,0 +1,35 @@
+{
+  "slug": "snowball-panda",
+  "title": "Snowball Panda",
+  "description": "Grow a snowball, burst to jump, crush rocks and score. The creator credits Claude Opus 5.6 as the main model for the holiday project, with Haiku and Sonnet subagents. PC tested: 538 points and bronze; touch documented, no real-phone test.",
+  "url": "https://pandamantan0318.github.io/holiday-fun-2026/panda/",
+  "creator": "PandamanTan0318",
+  "creator_url": "https://github.com/pandamantan0318/holiday-fun-2026",
+  "creator_github": "PandamanTan0318",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/claude/comments/1ysh417/i_let_claude_run_wild_for_the_holidays/",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Arcade",
+    "One-button",
+    "Winter"
+  ],
+  "controls": [
+    [
+      "Space / click / tap",
+      "Start, burst the snowball to jump, or retry"
+    ],
+    [
+      "M / sound button",
+      "Toggle audio"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://pandamantan0318.github.io/holiday-fun-2026/panda/"
+}
