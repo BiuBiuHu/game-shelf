@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+tube-sort-emilyduet|彩色试管|彩色試管
+draw-world-emilyduet|画什么变什么|畫什麼變什麼
 arrow-escape-emilyduet|箭头逃出去|箭頭逃出去
 wobble-zoo|摇摆动物园：积木叠叠乐|搖擺動物園：積木疊疊樂
 slice-fair|公平分披萨：分数游戏|公平分披薩：分數遊戲

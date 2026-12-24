@@ -1,0 +1,4 @@
+Game: Color Tubes (彩色試管)
+Creator: EmilyDuet
+Source: https://emilyduet.github.io/opus-games/games/tube/
+Game Shelf editorial screenshot captured 2026-12-24 (PC level 1 cleared in three pours, then opened level 2.). Cropped to gameplay only. Source project CC BY-NC 4.0, non-commercial use only; attribution: https://github.com/emilyduet/opus-games and https://creativecommons.org/licenses/by-nc/4.0/.

@@ -1,0 +1,36 @@
+{
+  "slug": "tube-sort-emilyduet",
+  "title": "Color Tubes (彩色試管)",
+  "description": "Pour coloured liquids between tubes until each filled tube holds one colour. EmilyDuet used Claude Opus 5.6 (high) and Claude Code. PC level 1 cleared in three moves; author simulated mobile touch, no independent real phone test. Traditional Chinese UI.",
+  "url": "https://emilyduet.github.io/opus-games/games/tube/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-games",
+  "creator_github": "emilyduet",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/emilyduet/opus-games",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Water sort",
+    "Logic",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Click / tap two tubes",
+      "Pour matching colour into a compatible tube"
+    ],
+    [
+      "Undo / Hint",
+      "Undo a move or get a hint"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-games/games/tube/"
+}

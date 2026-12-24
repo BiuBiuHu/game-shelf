@@ -1,0 +1,36 @@
+{
+  "slug": "draw-world-emilyduet",
+  "title": "Draw It to Life (畫什麼變什麼)",
+  "description": "Draw lines on a notebook to create physics objects and guide a ball to a flag. EmilyDuet used Claude Opus 5.6 (high) and Claude Code. PC levels 1–2 cleared with three stars; author simulated mobile touch, no independent real phone test. Traditional Chinese UI.",
+  "url": "https://emilyduet.github.io/opus-games/games/draw/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-games",
+  "creator_github": "emilyduet",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/emilyduet/opus-games",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Drawing",
+    "Physics",
+    "Logic"
+  ],
+  "controls": [
+    [
+      "Mouse drag / touch draw",
+      "Draw a physical object"
+    ],
+    [
+      "Undo / Restart",
+      "Undo or reset a level"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-games/games/draw/"
+}
