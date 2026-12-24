@@ -1,0 +1,32 @@
+{
+  "slug": "celery-leaf-lab",
+  "title": "Celery Leaf Lab",
+  "description": "18+ · Can you keep 250 ATK and reach 400 DEF without dropping below 300 SPD? Split 1,000 points in three free card puzzles. No wallet or rewards. An optional fee preview links to a separate game where random draws cost BNB and cannot be refunded once queued.",
+  "url": "https://celery-web.github.io/leaf-lab/",
+  "creator": "Celery Card Club",
+  "creator_url": "https://github.com/celery-web/leaf-lab",
+  "creator_github": "celery-web",
+  "coding_agent": "OpenAI Codex",
+  "genre": "puzzle",
+  "tags": [
+    "Card puzzle",
+    "Pixel art",
+    "Keyboard & touch"
+  ],
+  "language_note": "English and Simplified Chinese. Use the language switch at the top of the game.",
+  "controls": [
+    [
+      "Mouse or touch",
+      "Lock one stat and slide to split the remaining points. Use the −1 and +1 buttons to fine-tune your build, then choose Check my build."
+    ],
+    [
+      "Keyboard",
+      "Tab to a lock and press Enter. Focus the slider and use the arrow keys to move one point at a time."
+    ]
+  ],
+  "preview_source": "https://celery-web.github.io/leaf-lab/",
+  "devices": [
+    "pc",
+    "mobile"
+  ]
+}
