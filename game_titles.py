@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+tinsel-line|圣诞迷你火车|聖誕迷你火車
 some-assembly-required|圣诞机械玩具工坊|聖誕機械玩具工坊
 elephant-in-the-room|圣诞礼物交换派对|聖誕禮物交換派對
 sevenflops|七只团子爬纸塔|七隻糰子爬紙塔
