@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+not-even-a-mouse|圣诞小鼠送礼记|聖誕小鼠送禮記
 knot-before-christmas|圣诞灯串解结|聖誕燈串解結
 beacon-bay|灯塔海湾：逻辑谜题|燈塔海灣：邏輯謎題
 snowball-panda|雪球熊猫|雪球熊貓

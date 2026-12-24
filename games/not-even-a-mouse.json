@@ -1,0 +1,39 @@
+{
+  "slug": "not-even-a-mouse",
+  "title": "Not Even a Mouse",
+  "description": "Sneak through 15 rooms as a tiny Christmas mouse, deliver presents to lit mouse holes and return home unseen. The creator’s commit credits Claude Opus 5.6. PC tested: one gift delivered in three steps; touch documented, real phones untested.",
+  "url": "https://pandamantan0318.github.io/holiday-fun-2026/not-even-a-mouse/",
+  "creator": "PandamanTan0318",
+  "creator_url": "https://github.com/PandamanTan0318/holiday-fun-2026",
+  "creator_github": "PandamanTan0318",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/PandamanTan0318/holiday-fun-2026/commit/5d22a9ed",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Stealth",
+    "Logic",
+    "Christmas"
+  ],
+  "controls": [
+    [
+      "Arrow keys / WASD / swipe",
+      "Move one square"
+    ],
+    [
+      "Space",
+      "Wait one turn"
+    ],
+    [
+      "Z / R / H",
+      "Undo / restart / hint"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://pandamantan0318.github.io/holiday-fun-2026/not-even-a-mouse/"
+}
