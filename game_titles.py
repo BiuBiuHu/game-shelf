@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+pearl-runner-emilyduet|一颗珍珠变一亿|一顆珍珠變一億
 lummock|果冻山谷|果凍山谷
 more-of-gravy|圣诞幽灵：暖心卡牌|聖誕幽靈：暖心卡牌
 tinsel-line|圣诞迷你火车|聖誕迷你火車

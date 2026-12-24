@@ -112,5 +112,11 @@
     "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/sushi.txt",
     "text": "請做一款手機和電腦都能玩的網頁遊戲「迴轉壽司分色」。\r\n\r\n- 畫面中間是一條一直在轉的迴轉壽司輸送帶，上面有不同顏色的盤子。下面坐著客人，每位客人只要一種顏色，要吃滿 3 盤才會開心離開，換下一位。\r\n- 玩家點下面排隊的壽司師傅，師傅會把同一種顏色的壽司一盤一盤放上輸送帶。輸送帶位子有限，放太多會塞住，塞滿就輸。\r\n- 樂趣在於先放哪一個、什麼時候放。至少 10 關，難度慢慢增加。\r\n- 客人是可愛的動物，等太久會不耐煩，吃飽會拍肚子。\r\n",
     "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "pearl-runner-emilyduet": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/pearl.txt",
+    "text": "請做一款手機和電腦都能玩的網頁遊戲「一顆珍珠變一億」。\r\n\r\n- 3D 的長跑道，一開始只有一顆珍珠在滾，用手指左右移動。前面會出現兩個門，例如 ×3 和 ＋20，選一個穿過去，珍珠就變多，最後幾千顆一起滾。\r\n- 跑道上有障礙：吸管會吸走、湯匙會撥開、洞會掉下去。\r\n- 終點是一個超大的空杯子，珍珠全部倒進去，看你能裝到幾分滿，再換算成總數，可以到一億。\r\n- 幾千顆珍珠要用 InstancedMesh，手機也要順。要有真的一大群在流動的感覺。\r\n",
+    "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
   }
 }

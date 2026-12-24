@@ -1,0 +1,21 @@
+{
+  "slug": "pearl-runner-emilyduet",
+  "title": "Pearl Multiplier (一顆珍珠變一億)",
+  "description": "Steer rolling tapioca pearls through addition and multiplication gates, dodge holes, and fill a giant bubble tea cup. EmilyDuet used Claude Opus 5.6 (high) and Claude Code. PC verified: 39 pearls; author tested simulated touch, not a physical phone. Traditional Chinese UI.",
+  "url": "https://emilyduet.github.io/opus-games/games/pearl/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-games",
+  "creator_github": "emilyduet",
+  "genre": "other",
+  "models": ["claude-opus-5-6"],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/emilyduet/opus-games",
+  "devices": ["pc", "mobile"],
+  "tags": ["Runner", "Math", "Bubble tea", "3D"],
+  "controls": [
+    ["Drag / swipe left or right", "Steer rolling pearls into the gate you choose"],
+    ["Avoid obstacles", "Keep pearls away from holes and other hazards"]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-games/games/pearl/"
+}

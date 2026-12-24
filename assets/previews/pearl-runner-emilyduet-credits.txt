@@ -1,0 +1,4 @@
+Game and artwork: EmilyDuet
+Source and author: https://github.com/emilyduet/opus-games
+Original game: https://emilyduet.github.io/opus-games/games/pearl/
+Creator license: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Noncommercial editorial game screenshot, captured during a desktop browser play session on 2026-12-25 Beijing time, counter 39, with audio muted. Cropped and compressed; no generated cover. Original game remains on author's host.
