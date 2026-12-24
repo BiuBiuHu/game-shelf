@@ -1,5 +1,6 @@
 """Build an integrated preview or add the production client to Pages."""
 import argparse
+import hashlib
 import shutil
 import subprocess
 import sys
@@ -32,6 +33,10 @@ else:
 for file in ['account.js', 'account.css']:
     shutil.copyfile(HERE/file, out/file)
 shutil.copyfile(HERE.parent/'web/art.js', out/'art.js')
+client_version = hashlib.sha256((HERE/'account.js').read_bytes()).hexdigest()[:12]
+client_file = f'account.{client_version}.js' if args.pages else 'account.js'
+if args.pages:
+    shutil.copyfile(HERE/'account.js', out/client_file)
 # Keep Pages builds static. Only an explicitly integrated build loads the session client.
 for lang, prefix in LOCALES.items():
     room = out / prefix / 'rooms'
@@ -50,9 +55,9 @@ for page in out.rglob('index.html'):
     html = page.read_text()
     if '<header class="site-header">' not in html:
         raise ValueError(f'no shared header: {page}')
-    if 'src="/account.js"' in html:
+    if 'src="/account.' in html:
         continue
-    html = html.replace('<title>', '<link rel="stylesheet" href="/account.css"><script type="module" src="/account.js"></script><title>',1)
+    html = html.replace('<title>', f'<link rel="stylesheet" href="/account.css"><script type="module" src="/{client_file}"></script><title>',1)
     page.write_text(html)
 # Only repository-owned demos may be packaged here. No submissions or private state.
 if u.hostname != 'id.localhost':
