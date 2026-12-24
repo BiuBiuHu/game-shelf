@@ -1,0 +1,39 @@
+{
+  "slug": "knot-before-christmas",
+  "title": "Knot Before Christmas",
+  "description": "Untangle strings of festive lights by moving clips until no wires cross, then light the house. The creator’s commit credits Claude Sonnet 5.6. PC tested: first box solved in two moves; touch input in code, real phones untested.",
+  "url": "https://pandamantan0318.github.io/holiday-fun-2026/knot-before-christmas/",
+  "creator": "PandamanTan0318",
+  "creator_url": "https://github.com/PandamanTan0318/holiday-fun-2026",
+  "creator_github": "PandamanTan0318",
+  "genre": "puzzle",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "evidence_url": "https://github.com/PandamanTan0318/holiday-fun-2026/commit/65f511de",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Logic",
+    "Cozy",
+    "Christmas"
+  ],
+  "controls": [
+    [
+      "Drag a clip",
+      "Move the clip to untangle the wires"
+    ],
+    [
+      "Space / Enter + arrow keys",
+      "Select and move a clip"
+    ],
+    [
+      "H / Ask the cat",
+      "Ask for a hint"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://pandamantan0318.github.io/holiday-fun-2026/knot-before-christmas/"
+}
