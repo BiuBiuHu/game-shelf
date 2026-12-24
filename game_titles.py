@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+fishing-emilyduet|港边钓鱼|港邊釣魚
 hamster-crossing-emilyduet|仓鼠过马路|倉鼠過馬路
 pearl-runner-emilyduet|一颗珍珠变一亿|一顆珍珠變一億
 lummock|果冻山谷|果凍山谷
