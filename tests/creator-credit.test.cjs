@@ -46,3 +46,21 @@ test('new gameplay screenshots keep first-party source credit and separate light
     assert.ok(readFileSync(`_site/previews/${slug}.webp`).length < 50000);
   }
 });
+
+test('Snowball Panda preserves creator evidence and actual screenshot across locales', () => {
+  const slug='snowball-panda';
+  const game=JSON.parse(readFileSync(`games/${slug}.json`,'utf8'));
+  assert.equal(game.models[0], 'claude-opus-5-6');
+  assert.equal(game.preview_source,game.url);
+  assert.match(game.description,/538 points/);
+  assert.match(game.description,/no real-phone test/);
+  assert.ok(game.description.includes('Haiku and Sonnet subagents'));
+  const routes=[...sitemap.matchAll(new RegExp(`<loc>https://gameshelf.top/([^<]*?games/${slug}/)</loc>`,'g'))].map(match=>match[1]);
+  assert.equal(routes.length,15);
+  for(const route of routes) {
+    const page=readFileSync(`_site/${route}index.html`,'utf8');
+    assert.ok(page.includes(game.url) && page.includes(game.evidence_url) && page.includes(game.creator), route);
+    assert.ok(page.includes(`previews/detail/${slug}.webp`), route);
+    assert.equal([...page.matchAll(/hreflang=/g)].length,16);
+  }
+});

@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+snowball-panda|雪球熊猫|雪球熊貓
 blackout-protocol-sector9-m4|黑灯协议：第九区|黑燈協議：第九區
 sushi-sort-emilyduet|回转寿司分色|迴轉壽司分色
 tangyuan-merge-emilyduet|汤圆合合看|湯圓合合看
