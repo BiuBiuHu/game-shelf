@@ -1,0 +1,47 @@
+{
+  "slug": "voxel-sandbox-opus",
+  "title": "Blockhaven: Voxel Sandbox",
+  "description": "Explore a 256 × 256-block island, select materials, mine and build in a first-person world. CmdBench used Claude Opus 5.6 Max in a shared brief. PC start, movement and block selection verified; mining and full day cycle untested.",
+  "url": "https://cmdbench.com/one-prompt/voxel-sandbox/claude-opus-5-6-max/build/",
+  "creator": "CmdBench",
+  "creator_url": "https://cmdbench.com/one-prompt/voxel-sandbox/claude-opus-5-6-max/",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://cmdbench.com/one-prompt/voxel-sandbox/claude-opus-5-6-max/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Voxel",
+    "Sandbox",
+    "3D",
+    "Same Brief"
+  ],
+  "controls": [
+    [
+      "W / A / S / D",
+      "Walk"
+    ],
+    [
+      "Space",
+      "Jump or swim"
+    ],
+    [
+      "1–9 / wheel",
+      "Select material"
+    ],
+    [
+      "Left / right click",
+      "Mine / place block"
+    ],
+    [
+      "Esc",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cmdbench.com/one-prompt/voxel-sandbox/claude-opus-5-6-max/build/"
+}
