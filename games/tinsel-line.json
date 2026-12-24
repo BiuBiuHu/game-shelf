@@ -1,0 +1,42 @@
+{
+  "slug": "tinsel-line",
+  "title": "The Tinsel Line",
+  "description": "Build a snowy 3D toy railway around a Christmas tree, lay tracks, add scenery and ride the train. The creator’s commit credits Claude Opus 5.6. PC tested: added a fourth wagon and switched to ride mode. Phone play untested.",
+  "url": "https://pandamantan0318.github.io/holiday-fun-2026/tinsel-line/",
+  "creator": "PandamanTan0318",
+  "creator_url": "https://github.com/PandamanTan0318/holiday-fun-2026",
+  "creator_github": "PandamanTan0318",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/PandamanTan0318/holiday-fun-2026/commit/2e9f71b3f49bd39ea6cbbf8d94fc87e1f2b26dc3",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Sandbox",
+    "Railway",
+    "Christmas"
+  ],
+  "controls": [
+    [
+      "Drag / arrows and Enter",
+      "Lay track or place scenery"
+    ],
+    [
+      "R / drag",
+      "Ride along and look around"
+    ],
+    [
+      "0 / 1 / 2",
+      "Stop / slow / fast"
+    ],
+    [
+      "+ / − buttons",
+      "Change wagon count"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://pandamantan0318.github.io/holiday-fun-2026/tinsel-line/"
+}
