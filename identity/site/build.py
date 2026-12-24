@@ -1,4 +1,4 @@
-"""Build a separate publishable site with same-origin accounts and first-party games."""
+"""Build an integrated preview or add the production client to Pages."""
 import argparse
 import shutil
 import subprocess
@@ -13,23 +13,29 @@ from localization import LOCALES, apply_static
 from site_header import site_header
 
 parser = argparse.ArgumentParser()
+parser.add_argument('--pages',action='store_true',help='Add account UI to the freshly built GitHub Pages output')
 parser.add_argument('--origin', default='https://id.localhost:8790')
 args = parser.parse_args()
-origin = args.origin
+origin = 'https://gameshelf.top' if args.pages else args.origin
 u = urlsplit(origin)
 if u.scheme != 'https' or u.path or u.query or u.fragment or u.username or u.password:
     parser.error('Expected an HTTPS origin')
-out = HERE.parent / '.local' / ('site' if u.hostname=='id.localhost' else 'stage-site')
-if out.exists():
-    shutil.rmtree(out)
-subprocess.run([sys.executable, 'build.py', '--out', str(out), '--base-url', origin], cwd=ROOT, check=True)
+if args.pages:
+    out=ROOT/'_site'
+    if not (out/'zh/index.html').is_file():
+        parser.error("Build the catalog first")
+else:
+    out = HERE.parent / '.local' / ('site' if u.hostname=='id.localhost' else 'stage-site')
+    if out.exists():
+        shutil.rmtree(out)
+    subprocess.run([sys.executable, 'build.py', '--out', str(out), '--base-url', origin], cwd=ROOT, check=True)
 for file in ['account.js', 'account.css']:
     shutil.copyfile(HERE/file, out/file)
 shutil.copyfile(HERE.parent/'web/art.js', out/'art.js')
 # Keep Pages builds static. Only an explicitly integrated build loads the session client.
 for lang, prefix in LOCALES.items():
     room = out / prefix / 'rooms'
-    room.mkdir()
+    room.mkdir(exist_ok=True)
     variants = ''.join(f'<link rel="alternate" hreflang="{locale}" href="{origin}/{route}rooms/">' for locale, route in LOCALES.items())
     header = apply_static(site_header('../', '/', '1'), lang)
     title = '联机游戏室' if lang.startswith('zh') else 'Multiplayer'
@@ -44,21 +50,30 @@ for page in out.rglob('index.html'):
     html = page.read_text()
     if '<header class="site-header">' not in html:
         raise ValueError(f'no shared header: {page}')
+    if 'src="/account.js"' in html:
+        continue
     html = html.replace('<title>', '<link rel="stylesheet" href="/account.css"><script type="module" src="/account.js"></script><title>',1)
     page.write_text(html)
 # Only repository-owned demos may be packaged here. No submissions or private state.
 if u.hostname != 'id.localhost':
     sys.path.insert(0, str(ROOT/'multiplayer'))
     from fixtures import games
+    game_root = HERE.parent/'.local'/'production-games' if args.pages else out
+    if args.pages and game_root.exists():
+        shutil.rmtree(game_root)
+    if args.pages:
+        (game_root/'privacy').mkdir(parents=True)
+        shutil.copyfile(HERE/'privacy.html',game_root/'privacy/index.html')
+    back = (origin if args.pages else '')+'/zh/rooms/'
     demo = ROOT/'multiplayer/demo'
     for n, (game, title, rule) in enumerate(games, 1):
-        dest = out/'play'/game
+        dest = game_root/'play'/game
         dest.mkdir(parents=True)
         html = (demo/'index.html').read_text()
         for k,v in dict(game=game, title=title, rule=rule, number=str(n)).items():
             html=html.replace('{{'+k+'}}',v)
-        (dest/'index.html').write_text(html.replace('<span>本地联机测试</span>', '<a href="/zh/rooms/" style="color:inherit">返回游戏室</a>'))
+        (dest/'index.html').write_text(html.replace('<span>本地联机测试</span>', f'<a href="{back}" style="color:inherit">返回游戏室</a>'))
         for src in (demo/'style.css',demo/'play.mjs',demo.parent/'shelf.mjs'):
             shutil.copyfile(src,dest/src.name)
-    (out/'robots.txt').write_text("User-agent: *\nDisallow: /\n")
+    (game_root/'robots.txt').write_text("User-agent: *\nDisallow: /\n")
 print('Integrated site', origin, out)

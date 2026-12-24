@@ -1,4 +1,4 @@
-// Private integrated preview. Only the three first-party demos share the site origin.
+// The production game service is isolated from both Pages and the staging Worker.
 import { createHmac, timingSafeEqual } from 'node:crypto';
 import { Buffer } from 'node:buffer';
 import { Lobby } from '../../multiplayer/worker.mjs';
@@ -6,6 +6,11 @@ import { Store, Problem, requireThat, random, hash } from '../store.mjs';
 import { provider } from '../staging/providers.mjs';
 import schema from '../schema.sql';
 
+const site = 'https://gameshelf.top';
+const service = 'https://play.gameshelf.top';
+const live = (env) => env.MODE === 'gameshelf-production';
+const apiOrigin = (env) => (live(env) ? service : env.STAGING_ORIGIN);
+const clientOrigin = (env) => (live(env) ? site : env.STAGING_ORIGIN);
 const games = ['orbit', 'comet', 'lights'];
 const read = (req, name) =>
   req.headers
@@ -17,7 +22,7 @@ const cookie = (name, value) =>
   name + '=' + value + '; HttpOnly; Secure; Path=/; SameSite=Lax; Max-Age=' + (value ? 3600 : 0);
 const mac = (env, ...parts) =>
   createHmac('sha256', env.SESSION_SECRET)
-    .update(JSON.stringify([env.STAGING_ORIGIN, ...parts]))
+    .update(JSON.stringify([apiOrigin(env), ...parts]))
     .digest('base64url');
 const headers = {
   'Cache-Control': 'private, no-store',
@@ -37,12 +42,12 @@ const enabled = (env) =>
         (id) => env[id.toUpperCase() + '_CLIENT_ID'] && env[id.toUpperCase() + '_CLIENT_SECRET'],
       )
     : [];
-const scope = (game) => 'gs-site-stg/v1/' + game;
-const accounts = (env) => env.ACCOUNTS.getByName('preview-v1');
+const scope = (game, env) => (live(env) ? 'gs-site/v1/' : 'gs-site-stg/v1/') + game;
+const accounts = (env) => env.ACCOUNTS.getByName(live(env) ? 'production-v1' : 'preview-v1');
 const accessPage =
   '<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Game Shelf · 预发访问</title><style>body{margin:12vh auto;padding:24px;max-width:380px;background:#161321;color:white;font:16px system-ui}input,button{box-sizing:border-box;width:100%;padding:14px;margin:10px 0;border:0;border-radius:10px}button{background:#ffe090;font-weight:bold}</style><h1>Game Shelf · 预发</h1><form action="/_preview" method="post"><label>预发访问码<input type="password" autocomplete="off" name="key" required maxlength="43"></label><button>进入预发</button><p role="status"></p></form><script defer src="/_preview.js"></script></html>';
 
-async function handle(req, env) {
+async function previewGate(req, env) {
   const u = new URL(req.url);
   requireThat(
     u.origin === env.STAGING_ORIGIN && /^https:\/\/gs-site-stg\.[a-z0-9-]+\.workers\.dev$/.test(u.origin),
@@ -98,13 +103,57 @@ async function handle(req, env) {
       return reply(accessPage, 403, { 'Content-Type': 'text/html; charset=utf-8' });
     return reply(null, 403);
   }
+}
+
+async function handle(req, env) {
+  const u = new URL(req.url);
+  if (live(env)) {
+    requireThat(
+      u.origin === service &&
+        !env.PREVIEW_KEY &&
+        !env.STAGING_ORIGIN &&
+        /^[\w-]{43}$/.test(env.SESSION_SECRET || ''),
+      503,
+    );
+    if (u.pathname === '/health' && req.method === 'GET') return reply('ok', 200);
+    if (u.pathname === '/privacy/' && ['GET', 'HEAD'].includes(req.method)) return env.ASSETS.fetch(req);
+    requireThat(env.READY === '1', 503);
+    if (
+      !u.pathname.startsWith('/v1/') &&
+      !/^\/_shelf\/v1\//.test(u.pathname) &&
+      !/^\/play\/(orbit|comet|lights)\//.test(u.pathname)
+    )
+      return reply(null, 404);
+  } else {
+    const denied = await previewGate(req, env);
+    if (denied) return denied;
+  }
   if (u.pathname.startsWith('/v1/')) {
+    const origin = req.headers.get('origin');
+    if (live(env) && !u.pathname.startsWith('/v1/callback/')) {
+      requireThat(origin === site);
+      if (req.method === 'OPTIONS')
+        return reply(null, 204, {
+          'Access-Control-Allow-Origin': site,
+          'Access-Control-Allow-Credentials': 'true',
+          'Access-Control-Allow-Methods': 'GET, POST',
+          'Access-Control-Allow-Headers': 'Content-Type, X-CSRF-Token',
+          'Access-Control-Max-Age': '600',
+          Vary: 'Origin',
+        });
+    }
     requireThat(
       req.method === 'GET' ||
         (req.method === 'POST' && Number(req.headers.get('content-length') ?? Infinity) <= 1024),
       413,
     );
-    return accounts(env).fetch(req);
+    const r = await accounts(env).fetch(req);
+    if (!live(env) || origin !== site) return r;
+    const response = new Response(r.body, r);
+    response.headers.set('Access-Control-Allow-Origin', site);
+    response.headers.set('Access-Control-Allow-Credentials', 'true');
+    response.headers.set('Vary', 'Origin');
+    return response;
   }
   const ws = /^\/_shelf\/v1\/(orbit|comet|lights)$/.exec(u.pathname);
   if (ws) {
@@ -122,7 +171,7 @@ async function handle(req, env) {
     });
     if (!identity.ok) return reply(null, 401);
     const { player, lease } = await identity.json();
-    return env.LOBBY.getByName(scope(game)).fetch('https://internal/socket', {
+    return env.LOBBY.getByName(scope(game, env)).fetch('https://internal/socket', {
       headers: { Upgrade: 'websocket', 'X-Player': player, 'X-Lease': lease },
     });
   }
@@ -130,6 +179,11 @@ async function handle(req, env) {
   const file = await env.ASSETS.fetch(req);
   const response = new Response(file.body, file);
   for (const [key, value] of Object.entries(headers)) response.headers.set(key, value);
+  if (live(env))
+    response.headers.set(
+      'Content-Security-Policy',
+      "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' wss://play.gameshelf.top; frame-ancestors 'none'; form-action 'self'; base-uri 'none'; object-src 'none'",
+    );
   if (/^\/play\/(orbit|comet|lights)\/$/.test(u.pathname) && !read(req, '__Host-gs'))
     response.headers.append('Set-Cookie', cookie('__Host-gs', random()));
   return response;
@@ -180,7 +234,9 @@ export class Accounts {
     await this.s.exclusive(async () => {
       const now = Date.now();
       await this.s.cleanup();
-      await this.s.stmt('DELETE FROM people WHERE touched<?', now - 3600000).run();
+      await this.s
+        .stmt('DELETE FROM people WHERE touched<?', now - (live(this.env) ? 90 * 86400000 : 3600000))
+        .run();
       await this.s.stmt('DELETE FROM quota WHERE hour<?', Math.floor(now / 3600000)).run();
       if (await this.s.one('SELECT 1 FROM people LIMIT 1')) await this.ctx.storage.setAlarm(now + 3600000);
     });
@@ -201,14 +257,17 @@ export class Accounts {
               Date.now(),
             );
             requireThat(user);
-            return reply(hash(scope(game) + '|' + user.person), 200);
+            return reply(hash(scope(game, this.env) + '|' + user.person), 200);
           }
           requireThat(url.pathname === '/lease');
           const { game, key } = await req.json();
           requireThat(games.includes(game) && /^[\w-]{43}$/.test(key));
           const s = (await this.s.session(key)) || (await this.s.guest(key));
           if (!(await this.ctx.storage.getAlarm())) await this.ctx.storage.setAlarm(Date.now() + 3600000);
-          return Response.json({ player: hash(scope(game) + '|' + s.id), lease: game + ':' + s.hash });
+          return Response.json({
+            player: hash(scope(game, this.env) + '|' + s.id),
+            lease: game + ':' + s.hash,
+          });
         });
       return await this.api(req, url);
     } catch (e) {
@@ -220,7 +279,7 @@ export class Accounts {
       s = this.s,
       path = url.pathname,
       providers = enabled(env);
-    requireThat(url.origin === env.STAGING_ORIGIN);
+    requireThat(url.origin === apiOrigin(env));
     const raw = read(req, '__Host-gs');
     const key = raw || random();
     requireThat(/^[\w-]{43}$/.test(key));
@@ -232,7 +291,7 @@ export class Accounts {
       });
     const cb = /^\/v1\/callback\/(google|github)$/.exec(path);
     if (cb && req.method === 'GET') {
-      const back = '/rooms/?status=',
+      const back = (live(env) ? site : '') + '/rooms/?status=',
         id = cb[1];
       requireThat(providers.includes(id), 404);
       try {
@@ -270,7 +329,7 @@ export class Accounts {
       requireThat(
         req.method === 'POST' &&
           raw &&
-          req.headers.get('origin') === url.origin &&
+          req.headers.get('origin') === clientOrigin(env) &&
           req.headers.get('x-csrf-token') === csrf &&
           req.headers.get('content-type') === 'application/json',
       );
@@ -278,6 +337,11 @@ export class Accounts {
       const login = /^\/v1\/login\/(google|github)$/.exec(path);
       if (path === '/v1/logout') {
         if (user) await s.logout(user);
+        return json({ ok: true }, '');
+      }
+      if (live(env) && path === '/v1/delete') {
+        requireThat(user?.provider && body.confirm === true);
+        await s.stmt('DELETE FROM people WHERE id=?', user.id).run();
         return json({ ok: true }, '');
       }
       if (path === '/v1/imports') {
@@ -294,8 +358,9 @@ export class Accounts {
       if (login) {
         requireThat(
           await s.one(
-            'INSERT INTO quota VALUES(?,1) ON CONFLICT(hour) DO UPDATE SET used=used+1 WHERE used<40 RETURNING used',
+            'INSERT INTO quota VALUES(?,1) ON CONFLICT(hour) DO UPDATE SET used=used+1 WHERE used<? RETURNING used',
             Math.floor(Date.now() / 3600000),
+            live(env) ? 400 : 40,
           ),
           429,
         );

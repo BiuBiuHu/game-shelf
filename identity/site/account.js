@@ -1,6 +1,8 @@
 import { art } from './art.js';
 
 const $ = (s) => document.querySelector(s);
+const production = location.origin === 'https://gameshelf.top';
+const server = production ? 'https://play.gameshelf.top' : location.origin;
 const lang = document.documentElement.lang;
 const zh = lang.startsWith('zh');
 const t = (cn, en) => (zh ? cn : en);
@@ -62,7 +64,8 @@ const button = (action, label, primary = false) =>
   label +
   '</button>';
 async function request(path, body) {
-  const r = await fetch('/v1/' + path, {
+  const r = await fetch(server + '/v1/' + path, {
+    credentials: 'include',
     cache: 'no-store',
     signal: AbortSignal.timeout(15000),
     ...(body
@@ -77,6 +80,12 @@ async function request(path, body) {
   return r.json();
 }
 function render() {
+  if (production) {
+    try {
+      if (me.user) localStorage.setItem('gs-member', '1');
+      else localStorage.removeItem('gs-member');
+    } catch {}
+  }
   account.textContent = me.user?.name || t('登录', 'Sign in');
   if (!room) return;
   const games = me.games.filter((g) => Object.hasOwn(names, g.game));
@@ -122,6 +131,11 @@ async function refresh() {
     render();
   }
 }
+const privacy = production
+  ? '<p><a href="https://play.gameshelf.top/privacy/" target="_blank" rel="noopener">' +
+    t('账号和联机隐私说明', 'Privacy policy') +
+    '</a></p>'
+  : '';
 function profile() {
   if (me.user) {
     const provider = me.user.provider === 'google' ? 'Google' : 'GitHub';
@@ -135,7 +149,9 @@ function profile() {
         '">' +
         link.textContent +
         '</a>' +
-        button('logout', t('退出登录', 'Sign out')),
+        button('logout', t('退出登录', 'Sign out')) +
+        privacy +
+        (production ? button('delete', t('删除账号', 'Delete account')) : ''),
     );
   } else {
     const providers = me.providers || [];
@@ -157,7 +173,8 @@ function profile() {
             ),
           )
           .join('') +
-        button('close', t('暂不登录', 'Maybe later')),
+        button('close', t('暂不登录', 'Maybe later')) +
+        privacy,
     );
   }
 }
@@ -177,6 +194,26 @@ async function act(action) {
       location.assign(url);
       return;
     }
+    if (op === 'delete' && production && me.user) {
+      return panel(
+        t('删除 Game Shelf 账号？', 'Delete Game Shelf account?'),
+        '<p>' +
+          t(
+            '将永久删除当前账号及最近游戏记录，并退出所有设备。此操作无法撤销。',
+            'Your account and recent games will be permanently deleted. All devices will be signed out. This cannot be undone.',
+          ) +
+          '</p>' +
+          button('close', t('取消', 'Cancel'), true) +
+          button('confirm-delete', t('确认删除', 'Confirm deletion')),
+      );
+    }
+    if (op === 'confirm-delete' && production && me.user) {
+      await request('delete', { confirm: true });
+      modal.close();
+      await refresh();
+      say(t('账号已删除', 'Account deleted'));
+      return;
+    }
     if (op === 'logout' || op === 'import') {
       await request(op === 'logout' ? 'logout' : 'imports', { accept: id === 'yes' });
       modal.close();
@@ -186,7 +223,8 @@ async function act(action) {
     }
     if (op === 'play' || op === 'invite') {
       const { origin, ticket, path } = await request('launch', { game: id });
-      if (path === '/play/' + id + '/') return location.assign(path + (op === 'invite' ? '?invite=1' : ''));
+      if (path === '/play/' + id + '/')
+        return location.assign(server + path + (op === 'invite' ? '?invite=1' : ''));
       if (!me.local || !me.games.some((g) => g.game === id && g.origin === origin))
         throw Error('Invalid game');
       const form = document.createElement('form');
@@ -231,6 +269,7 @@ async function init() {
     status = sessionStorage.getItem('gs-status');
     sessionStorage.removeItem('gs-status');
   }
+  if (!status && !needsSession()) return;
   await refresh();
   if (status)
     say(
@@ -254,8 +293,16 @@ async function init() {
 window.addEventListener('pageshow', (e) => {
   if (e.persisted) location.reload();
 });
+function needsSession() {
+  if (!production || room || me?.user || modal.open) return true;
+  try {
+    return localStorage.getItem('gs-member') === '1';
+  } catch {
+    return true;
+  }
+}
 document.addEventListener('visibilitychange', () => {
-  if (!document.hidden && !busy) refresh().catch(() => {});
+  if (!document.hidden && !busy && needsSession()) refresh().catch(() => {});
 });
 init().catch(() => {
   if (room) room.textContent = t('游戏室暂不可用，请稍后刷新。', 'Multiplayer is temporarily unavailable.');

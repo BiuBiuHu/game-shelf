@@ -28,7 +28,10 @@ export function provider(env, name) {
     clientId,
     secret,
     oidc: name === 'google',
-    callback: env.STAGING_ORIGIN + '/v1/callback/' + name,
+    callback:
+      (env.MODE === 'gameshelf-production' ? 'https://play.gameshelf.top' : env.STAGING_ORIGIN) +
+      '/v1/callback/' +
+      name,
     transport: async (url, init) => {
       const { token, keys, user } = metadata.endpoints;
       requireThat(

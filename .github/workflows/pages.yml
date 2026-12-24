@@ -32,6 +32,9 @@ jobs:
           else
             python3 build.py --web-analytics
           fi
+      - name: Add sign-in and multiplayer rooms
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'BiuBiuHu/game-shelf' && vars.GAMESHELF_ROOMS != 'off'
+        run: python3 identity/site/build.py --pages
       - name: Publish IndexNow ownership proof (production only)
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'BiuBiuHu/game-shelf'
         env:
