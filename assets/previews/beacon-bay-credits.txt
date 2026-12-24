@@ -1,0 +1,5 @@
+Game: Beacon Bay: Lighthouse Logic
+Creator: Muhammad Haseeb
+Source: https://playgama.ai/play/mz2gbiwfgpufrz
+Model attribution: https://www.reddit.com/r/aigamedev/comments/1ys9z94/built_a_simple_sudokubased_puzzle_game_using_opus/
+Game Shelf editorial gameplay screenshot taken 2026-12-24. PC placement verified 2/5 lit with sound off. Original 1363x936 viewport cropped to the actual game (1055x880); thumbnails crop the board; no upscale. Ads excluded. Rights remain with the original creator.

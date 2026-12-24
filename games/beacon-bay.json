@@ -1,0 +1,34 @@
+{
+  "slug": "beacon-bay",
+  "title": "Beacon Bay: Lighthouse Logic",
+  "description": "Place lighthouses without touching: one per row, column and colored island. Muhammad Haseeb created it with Claude Opus 5.6 and Blender. PC tested: two legal placements; mobile support listed, no real-phone test. Original host has ads.",
+  "url": "https://playgama.ai/play/mz2gbiwfgpufrz",
+  "creator": "Muhammad Haseeb",
+  "creator_url": "https://www.reddit.com/r/aigamedev/comments/1ys9z94/built_a_simple_sudokubased_puzzle_game_using_opus/",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1ys9z94/built_a_simple_sudokubased_puzzle_game_using_opus/",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Logic",
+    "Sudoku",
+    "Relaxing"
+  ],
+  "controls": [
+    [
+      "Click / tap a tile",
+      "Place or remove a lighthouse"
+    ],
+    [
+      "Undo / Clear",
+      "Undo a move or reset the board"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://playgama.ai/play/mz2gbiwfgpufrz"
+}
