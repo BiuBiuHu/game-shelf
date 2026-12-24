@@ -1,0 +1,43 @@
+{
+  "slug": "more-of-gravy",
+  "title": "More of Gravy Than of Grave",
+  "description": "Play cards as Jacob Marley to melt the frost of seven misers before your candle goes out. The creator’s commit credits Claude Opus 5.6. PC tested: a Warm card reduced Frost from 50 to 45. English text; touch documented, phone untested.",
+  "url": "https://pandamantan0318.github.io/holiday-fun-2026/more-of-gravy/",
+  "creator": "PandamanTan0318",
+  "creator_url": "https://github.com/PandamanTan0318/holiday-fun-2026",
+  "creator_github": "PandamanTan0318",
+  "genre": "strategy",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/PandamanTan0318/holiday-fun-2026/commit/8f8540154af392c7ac08b07e80cc27588b5442eb",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Deckbuilder",
+    "Turn-based",
+    "Christmas"
+  ],
+  "controls": [
+    [
+      "Click / number key",
+      "Play a card"
+    ],
+    [
+      "E",
+      "End turn"
+    ],
+    [
+      "Touch twice",
+      "Read then play; documented"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://pandamantan0318.github.io/holiday-fun-2026/more-of-gravy/"
+}
