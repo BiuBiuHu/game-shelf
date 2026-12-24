@@ -1,0 +1,5 @@
+Game: Knot Before Christmas
+Creator: PandamanTan0318
+Source: https://pandamantan0318.github.io/holiday-fun-2026/knot-before-christmas/
+Model attribution: https://github.com/PandamanTan0318/holiday-fun-2026/commit/65f511de
+Game Shelf editorial gameplay screenshot taken 2026-12-24. PC mouse: box 1 cleared in two tugs; box 2 reduced from 7 to 5 crossings in one tug, captured with sound off. Viewport cropped to retain game board and HUD, no upscaling. Rights remain with the original creator.
