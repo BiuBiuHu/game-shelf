@@ -130,5 +130,11 @@
     "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/fishing.txt",
     "text": "請做一款手機和電腦都能玩的網頁遊戲「港邊釣魚」。\r\n\r\n- 3D 的小漁港，有海浪、燈塔、停在旁邊的漁船，時間會從清晨慢慢走到晚上。\r\n- 按住蓄力、放開拋竿。魚咬餌的時候浮標會沉下去，馬上點一下；然後用按住和放開控制線的鬆緊，不要讓線斷掉。\r\n- 至少 15 種魚，不同時間和天氣出現的不一樣，有一種傳說中的魚。釣到會有近拍展示，告訴你幾公分。\r\n- 有一本圖鑑，會記住釣過的魚和最大紀錄。整體要安靜、舒服，讓人想一直坐在那裡。\r\n",
     "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "pancake-emilyduet": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-games/blob/main/prompts/pancake.txt",
+    "text": "請做一款手機和電腦都能玩的網頁遊戲「鬆餅疊疊樂」。\r\n\r\n- 3D 的鬆餅店。按住倒麵糊，放開就停，麵糊會自己攤開；看冒泡和顏色決定什麼時候翻面，往上滑就把鬆餅甩起來翻面。\r\n- 翻得好會漂亮地轉一圈，翻不好會折到。熟度要看得出來：生的、金黃、焦掉。\r\n- 煎好的疊在盤子上，越疊越高，會晃、會歪，最後放奶油、淋楓糖，奶油會慢慢融化滑下來。\r\n- 客人的訂單會指定幾片、多熟、什麼配料，給星星評分。\r\n",
+    "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
   }
 }

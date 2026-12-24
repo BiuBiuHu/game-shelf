@@ -1,0 +1,41 @@
+{
+  "slug": "pancake-emilyduet",
+  "title": "Pancake Stack (鬆餅疊疊樂)",
+  "description": "Run a 3D pancake shop: pour batter, flip when golden, stack and add toppings for orders. EmilyDuet used Claude Opus 5.6 (high) and Claude Code. PC batter pouring verified; author simulated touch, real phone untested. Traditional Chinese UI.",
+  "url": "https://emilyduet.github.io/opus-games/games/pancake/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-games",
+  "creator_github": "emilyduet",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/emilyduet/opus-games",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "3D",
+    "Cooking",
+    "Pancakes",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Hold / release",
+      "Pour and stop pouring batter"
+    ],
+    [
+      "Swipe up",
+      "Flip the pancake"
+    ],
+    [
+      "Stack and top",
+      "Match the customer’s order"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-games/games/pancake/"
+}
