@@ -64,6 +64,7 @@ export async function pilot(overrides = {}) {
     const cb = new URL(p.get('redirect_uri'));
     assert.equal(cb.href, origin + '/v1/callback/' + name);
     cb.searchParams.set('state', p.get('state'));
+    if (!g) cb.searchParams.set('iss', 'https://github.com/login/oauth');
     if (mode === 'cancel') cb.searchParams.set('error', 'access_denied');
     else {
       const code = random();

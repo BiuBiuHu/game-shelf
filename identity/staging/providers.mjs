@@ -10,7 +10,7 @@ const google = {
   },
 };
 const github = {
-  issuer: 'https://github.com',
+  issuer: 'https://github.com/login/oauth',
   endpoints: {
     authorize: 'https://github.com/login/oauth/authorize',
     token: 'https://github.com/login/oauth/access_token',

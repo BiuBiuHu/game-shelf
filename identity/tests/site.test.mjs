@@ -96,10 +96,17 @@ test('private site GitHub exchange, session rotation, history, replay, logout', 
   const me = await r.json();
   const cookie = gate + '; ' + ck(r),
     h = { cookie, 'content-type': 'application/json', 'x-csrf-token': me.csrf };
+  const wrong = await f('/v1/login/github', h, '{}');
+  const first = new URL((await wrong.json()).url);
+  const bad =
+    '/v1/callback/github?code=fixture&iss=https%3A%2F%2Fgithub.com&state=' + first.searchParams.get('state');
+  assert.equal((await f(bad, { cookie })).headers.get('location'), '/rooms/?status=retry');
   const start = await f('/v1/login/github', h, '{}');
   assert.equal(start.status, 200);
   const u = new URL((await start.json()).url);
-  const cb = '/v1/callback/github?code=fixture&state=' + u.searchParams.get('state');
+  const cb =
+    '/v1/callback/github?code=fixture&iss=https%3A%2F%2Fgithub.com%2Flogin%2Foauth&state=' +
+    u.searchParams.get('state');
   const auth = await f(cb, { cookie });
   assert.equal(auth.headers.get('location'), '/rooms/?status=ok');
   assert.equal((await f(cb, { cookie })).headers.get('location'), '/rooms/?status=retry');
