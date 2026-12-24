@@ -1,0 +1,4 @@
+Game: Blockhaven
+Creator: CmdBench / CmdBrief
+Source: https://cmdbench.com/one-prompt/voxel-sandbox/claude-opus-5-6-max/build/
+Game Shelf editorial screenshot captured 2026-12-24 (PC started, movement and selected Oak log). Actual gameplay; original artwork belongs to its respective rights holders.

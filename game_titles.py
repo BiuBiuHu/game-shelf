@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+voxel-sandbox-opus|方块港湾 · Opus 版|方塊港灣 · Opus 版
+voxel-sandbox-sonnet|方块空谷 · Sonnet 版|方塊空谷 · Sonnet 版
 maple-disc|枫木弹盘：克罗基诺棋|楓木彈盤：克羅基諾棋
 lantern-rock|灯塔孤岛|燈塔孤島
 glimmerie|璀璨宝石拼图|璀璨寶石拼圖

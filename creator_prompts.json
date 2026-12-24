@@ -66,5 +66,15 @@
     "kind": "adapted",
     "source": "https://developers.openai.com/showcase/slopwater",
     "text": "Build an original browser-based submarine exploration game in a mysterious alien ocean. Begin deep underwater in a tiny sub with minimal interface. Create beautiful, immersive environments, giant curious but non-hostile marine creatures, varied places to explore and an atmospheric visual style. Prioritize rendering performance and polished gameplay, and iteratively test and share visual progress until the exploration feels complete."
+  },
+  "voxel-sandbox-opus": {
+    "kind": "adapted",
+    "source": "https://cmdbench.com/one-prompt/voxel-sandbox/",
+    "text": "Create a desktop browser exploration sandbox using a procedurally generated landscape of cubes. Include distinct ground, trees, water and a cave, collision-aware first-person movement and jumping, a material selector, removal and placement of blocks with mouse input, and changing daylight. Use the provided local 3D library only and keep assets procedural. Optimize for smooth laptop play. Include a brief start screen and make the playable area fill the window."
+  },
+  "voxel-sandbox-sonnet": {
+    "kind": "adapted",
+    "source": "https://cmdbench.com/one-prompt/voxel-sandbox/",
+    "text": "Create a desktop browser exploration sandbox using a procedurally generated landscape of cubes. Include distinct ground, trees, water and a cave, collision-aware first-person movement and jumping, a material selector, removal and placement of blocks with mouse input, and changing daylight. Use the provided local 3D library only and keep assets procedural. Optimize for smooth laptop play. Include a brief start screen and make the playable area fill the window."
   }
 }

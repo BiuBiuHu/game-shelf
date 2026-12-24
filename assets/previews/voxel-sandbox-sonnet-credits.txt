@@ -1,0 +1,4 @@
+Game: Blockhollow
+Creator: CmdBench / CmdBrief
+Source: https://cmdbench.com/one-prompt/voxel-sandbox/claude-sonnet-5-6-max/build/
+Game Shelf editorial screenshot captured 2026-12-24 (PC started, movement and selected Stone). Actual gameplay; original artwork belongs to its respective rights holders.
