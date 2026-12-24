@@ -29,7 +29,20 @@ nav.lastElementChild.before(link);
 const account = document.createElement('button');
 account.type = 'button';
 account.className = 'gs-account';
-account.textContent = t('登录', 'Sign in');
+function showAccount(user) {
+  account.classList.toggle('gs-guest', !user);
+  if (user) {
+    account.removeAttribute('aria-label');
+    account.title = account.textContent = user.name;
+    return;
+  }
+  account.title = t('账号 · 无需登录即可玩', 'Account · No sign-in required to play');
+  account.setAttribute('aria-label', t('账号，登录可选', 'Account, sign-in optional'));
+  account.innerHTML =
+    '<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">' +
+    '<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="9" r="3"/><path d="M5.5 18.8a7.2 7.2 0 0 1 13 0"/></svg>';
+}
+showAccount(null);
 account.setAttribute('aria-haspopup', 'dialog');
 $('.header-actions').append(account);
 const modal = document.createElement('dialog');
@@ -86,15 +99,13 @@ function render() {
       else localStorage.removeItem('gs-member');
     } catch {}
   }
-  account.textContent = me.user?.name || t('登录', 'Sign in');
+  showAccount(me.user);
   if (!room) return;
   const games = me.games.filter((g) => Object.hasOwn(names, g.game));
   room.innerHTML =
     '<p>' +
-    t(
-      '两人一局。发房间码邀请好友，或直接随机匹配。游客也能玩。',
-      'Play as a guest or sign in. Share a room code or find a match.',
-    ) +
+    (me.user ? '' : t('无需登录，直接开玩。', 'No sign-in required. ')) +
+    t('邀请好友或随机匹配。', 'Invite a friend or find a match.') +
     '</p>' +
     '<section class="gs-grid">' +
     games
@@ -156,24 +167,27 @@ function profile() {
   } else {
     const providers = me.providers || [];
     panel(
-      t('登录 Game Shelf', 'Sign in to Game Shelf'),
+      t('我的账号', 'My account'),
       '<p>' +
         (!providers.length
           ? t('当前环境尚未配置登录。游客可继续联机。', 'Sign-in is unavailable. Guest play is open.')
-          : me.local
-            ? t('本地模拟授权，请使用测试身份。', 'Local simulation. Use a test identity.')
-            : t('登录后可保留最近启动的联机游戏。', 'Sign in to keep your recent multiplayer games.')) +
+          : t(
+              '无需登录就能玩。登录后，可在其他设备查看最近玩过的联机游戏。',
+              'Play without signing in. Sign in to see your recent multiplayer games on other devices.',
+            )) +
         '</p>' +
+        (me.local
+          ? '<p>' + t('本地模拟授权，请使用测试身份。', 'Local simulation. Use a test identity.') + '</p>'
+          : '') +
         providers
-          .map((id, i) =>
+          .map((id) =>
             button(
               'login:' + id,
               t('使用 ', 'Continue with ') + (id === 'google' ? 'Google' : 'GitHub') + t(' 登录', ''),
-              !i,
             ),
           )
           .join('') +
-        button('close', t('暂不登录', 'Maybe later')) +
+        button('close', t('继续以游客身份玩', 'Continue as guest'), true) +
         privacy,
     );
   }
