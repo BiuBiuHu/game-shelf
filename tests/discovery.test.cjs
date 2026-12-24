@@ -46,3 +46,15 @@ test('detail screenshots retain gameplay framing and keep the catalog lightweigh
   assert.match(home, /previews\/wickfall\.webp/);
   assert.match(read('style.css'), /\.detail-shot img\{[^}]*object-fit:contain/);
 });
+
+test('Russian Astra landing has playable device guidance and stable canonical', () => {
+  const page = read('ru/gpt-6-3-astra-games/index.html');
+  assert.match(page, /Игры GPT-6\.3 Astra: играть онлайн в браузере/);
+  assert.match(page, /Во что сыграть на телефоне или компьютере\?/);
+  assert.match(page, /Поддержка сенсорного управления не гарантирует одинаковую производительность/);
+  for (const slug of ['the-bell-pond','flinch','metro-paris','slopwater']) {
+    assert.ok(page.includes('href="../games/'+slug+'/"'));
+  }
+  assert.ok(page.includes('rel="canonical" href="https://gameshelf.top/ru/gpt-6-3-astra-games/"'));
+  assert.ok(page.includes('hreflang="en"'));
+});
