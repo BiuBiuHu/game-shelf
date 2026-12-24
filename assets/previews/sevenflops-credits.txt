@@ -1,0 +1,5 @@
+Game: Sevenflops
+Creator: Puffle AI / JaimeLanSister
+Source: https://sevenflops.puffle.site/
+Model attribution: https://www.reddit.com/r/aigamedev/comments/1ysjeb9/i_built_a_playable_browser_game_in_one_night/
+Game Shelf editorial gameplay screenshot taken 2026-12-24. PC Space hold/release verified a failed jump reducing Puffles from 7 to 6, then standing on the stuck Puffle. Sound off. Actual gameplay crop; no upscaling. Rights remain with the original creator.
