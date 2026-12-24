@@ -1,0 +1,41 @@
+{
+  "slug": "blackout-protocol-sector9-m4",
+  "title": "Blackout Protocol: Sector-9",
+  "description": "A neon pixel-art action platformer with seven rooms, according to creator Alexey Fateev. Built with MiniMax M4. Enter to leave the autonomous demo; PC movement and jumping verified. Mobile controls unverified.",
+  "url": "https://bench-portal.pages.dev/games/blackout-protocol-sector9-minimax-m4/",
+  "creator": "Alexey Fateev (@superalesha)",
+  "creator_url": "https://x.com/superalesha",
+  "genre": "platformer",
+  "models": [
+    "minimax-m4"
+  ],
+  "evidence_url": "https://x.com/superalesha/status/2133733310845354067",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Pixel Art",
+    "Action",
+    "Platformer"
+  ],
+  "controls": [
+    [
+      "Enter",
+      "Deploy from the attract demo"
+    ],
+    [
+      "WASD / arrow keys",
+      "Move and aim"
+    ],
+    [
+      "Space",
+      "Jump / wall jump"
+    ],
+    [
+      "M",
+      "Mute"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://bench-portal.pages.dev/games/blackout-protocol-sector9-minimax-m4/"
+}

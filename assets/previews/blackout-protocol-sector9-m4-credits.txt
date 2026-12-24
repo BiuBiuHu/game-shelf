@@ -1,0 +1,5 @@
+Game: Blackout Protocol: Sector-9
+Creator: Alexey Fateev (@superalesha)
+Source: https://bench-portal.pages.dev/games/blackout-protocol-sector9-minimax-m4/
+Model attribution: https://x.com/superalesha/status/2133733310845354067
+Game Shelf editorial gameplay screenshot taken 2026-12-24; entered player mode and verified movement/jump; native canvas cropped to 960×540, not upscaled. Game rights retained by the original creator.
