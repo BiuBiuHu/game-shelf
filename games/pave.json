@@ -1,0 +1,38 @@
+{
+  "slug": "pave",
+  "title": "PAVÉ: Diamond Painting Game",
+  "description": "Pick colors from trays and fill matching spaces in a bead-by-bead mosaic at your own pace. nilni created this relaxing puzzle with Claude Opus 5.6 and Claude Code. PC click and drag verified; touch listed but untested. Original host has ads.",
+  "url": "https://www.aigameshare.com/games/pave-diamond-painting-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/pave-diamond-painting-game",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Coloring",
+    "Cozy",
+    "Pixel Art"
+  ],
+  "controls": [
+    [
+      "Click a color tray",
+      "Choose a gem color"
+    ],
+    [
+      "Click or drag matching spaces",
+      "Place gems"
+    ],
+    [
+      "Mouse wheel",
+      "Zoom"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/pave-diamond-painting-game"
+}
