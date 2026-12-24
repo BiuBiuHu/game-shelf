@@ -1,0 +1,34 @@
+{
+  "slug": "cat-nap",
+  "title": "CAT NAP: Cat Puzzle Game",
+  "description": "Arrange sleepy cats in a miniature wooden room according to their favorite napping spots, from sunny floorboards to cozy boxes. nilni created it with Claude Opus 5.6 and Claude Code. PC mouse dragging verified; touch listed but untested. Original host has ads.",
+  "url": "https://www.aigameshare.com/games/cat-nap-cat-puzzle-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/cat-nap-cat-puzzle-game",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Cats",
+    "Cozy",
+    "Logic Puzzle"
+  ],
+  "controls": [
+    [
+      "Drag and drop",
+      "Move a cat or swap two cats"
+    ],
+    [
+      "Light bulb",
+      "Show a hint"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/cat-nap-cat-puzzle-game"
+}
