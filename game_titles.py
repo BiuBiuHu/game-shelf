@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+hamster-crossing-emilyduet|仓鼠过马路|倉鼠過馬路
 pearl-runner-emilyduet|一颗珍珠变一亿|一顆珍珠變一億
 lummock|果冻山谷|果凍山谷
 more-of-gravy|圣诞幽灵：暖心卡牌|聖誕幽靈：暖心卡牌
