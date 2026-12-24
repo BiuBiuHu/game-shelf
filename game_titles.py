@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+cat-nap|猫咪午睡：木屋解谜|貓咪午睡：木屋解謎
 voxel-sandbox-opus|方块港湾 · Opus 版|方塊港灣 · Opus 版
 voxel-sandbox-sonnet|方块空谷 · Sonnet 版|方塊空谷 · Sonnet 版
 maple-disc|枫木弹盘：克罗基诺棋|楓木彈盤：克羅基諾棋
