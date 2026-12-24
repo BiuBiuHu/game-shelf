@@ -1,0 +1,23 @@
+{
+  "slug": "lummock",
+  "title": "Lummock",
+  "description": "Tilt a lush valley to roll a jelly creature, eat berries, grow, and split or gather to reach the flag across 12 levels. Creator ololo-dev credits Claude Opus 5.6 and Blender. PC tested: collected three berries; touch documented, phone not tested.",
+  "url": "https://ololo-dev.github.io/jelly-tilt-opus-5-6-blender/",
+  "creator": "ololo-dev",
+  "creator_url": "https://github.com/ololo-dev/jelly-tilt-opus-5-6-blender",
+  "creator_github": "ololo-dev",
+  "genre": "puzzle",
+  "models": ["claude-opus-5-6"],
+  "evidence_url": "https://github.com/ololo-dev/jelly-tilt-opus-5-6-blender",
+  "devices": ["pc"],
+  "tags": ["Physics", "Jelly", "Puzzle", "Blender"],
+  "controls": [
+    ["Left / Right", "Tilt the valley"],
+    ["Both directions, release", "Bump"],
+    ["Down", "Split"],
+    ["Up", "Gather"],
+    ["Space", "Pause"]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ololo-dev.github.io/jelly-tilt-opus-5-6-blender/"
+}

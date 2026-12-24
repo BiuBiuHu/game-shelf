@@ -1,0 +1,4 @@
+Game and artwork: ololo-dev
+Original playable source: https://ololo-dev.github.io/jelly-tilt-opus-5-6-blender/
+Creator evidence: https://github.com/ololo-dev/jelly-tilt-opus-5-6-blender
+Editorial screenshot captured during actual desktop browser play on 2026-12-24; First Dip level, three berries collected, music and sounds muted. Not a generated cover. Original game remains on author's site.
