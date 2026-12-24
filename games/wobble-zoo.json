@@ -1,0 +1,34 @@
+{
+  "slug": "wobble-zoo",
+  "title": "WOBBLE ZOO: Animal Stacking Game",
+  "description": "Stack wooden animal shapes on a stand and aim for the star without toppling the tower. nilni made this balance puzzle with Claude Opus 5.6 and Claude Code. PC mouse stacking verified; touch support listed but untested. Original host has ads.",
+  "url": "https://www.aigameshare.com/games/wobble-zoo-animal-stacking-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/wobble-zoo-animal-stacking-game",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Physics",
+    "Skill",
+    "Cozy"
+  ],
+  "controls": [
+    [
+      "Mouse drag",
+      "Move animals onto the stand"
+    ],
+    [
+      "R / Turn",
+      "Rotate held animal"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/wobble-zoo-animal-stacking-game"
+}
