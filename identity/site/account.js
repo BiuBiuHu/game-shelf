@@ -2,6 +2,8 @@ import { art } from './art.js';
 
 const $ = (s) => document.querySelector(s);
 const production = location.origin === 'https://gameshelf.top';
+// The public catalog prioritizes guest play; staging continues to expose the OAuth UI.
+const playerLoginEnabled = !production;
 const server = production ? 'https://play.gameshelf.top' : location.origin;
 const lang = document.documentElement.lang;
 const zh = lang.startsWith('zh');
@@ -30,6 +32,13 @@ const account = document.createElement('button');
 account.type = 'button';
 account.className = 'gs-account';
 function showAccount(user) {
+  // Do not insert an anonymous sign-in control on production pages. Keep existing
+  // signed-in users' logout and deletion controls accessible.
+  if (!playerLoginEnabled && !user) {
+    account.remove();
+    return;
+  }
+  if (!account.isConnected) $('.header-actions').append(account);
   account.classList.toggle('gs-guest', !user);
   if (user) {
     account.removeAttribute('aria-label');
@@ -44,7 +53,6 @@ function showAccount(user) {
 }
 showAccount(null);
 account.setAttribute('aria-haspopup', 'dialog');
-$('.header-actions').append(account);
 const modal = document.createElement('dialog');
 modal.className = 'gs-modal';
 modal.setAttribute('aria-labelledby', 'gs-title');
@@ -148,6 +156,7 @@ const privacy = production
     '</a></p>'
   : '';
 function profile() {
+  if (!playerLoginEnabled && !me.user) return modal.close();
   if (me.user) {
     const provider = me.user.provider === 'google' ? 'Google' : 'GitHub';
     panel(
@@ -203,6 +212,7 @@ async function act(action) {
       return profile();
     }
     if (op === 'login') {
+      if (!playerLoginEnabled) return;
       const { url } = await request('login/' + id, {});
       sessionStorage.setItem('gs-return', location.pathname + location.search + location.hash);
       location.assign(url);
