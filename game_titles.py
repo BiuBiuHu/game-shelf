@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+lummock|果冻山谷|果凍山谷
 more-of-gravy|圣诞幽灵：暖心卡牌|聖誕幽靈：暖心卡牌
 tinsel-line|圣诞迷你火车|聖誕迷你火車
 some-assembly-required|圣诞机械玩具工坊|聖誕機械玩具工坊
