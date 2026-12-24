@@ -1,0 +1,39 @@
+{
+  "slug": "night-drift-helium",
+  "title": "Night Drift",
+  "description": "Guide a glowing balloon up a nighttime city, dodge obstacles and build your score. Robert McCullock’s Gemini Helium demo: select Start, Open bigger, then Play. PC steering verified; touch documented in emulation, no physical phone test.",
+  "url": "https://ddsboston.com/pages/dva-gemini-helium-six-things#m01",
+  "creator": "Robert McCullock / Design Delight Studio",
+  "creator_url": "https://ddsboston.com/pages/dva-gemini-helium-six-things",
+  "genre": "other",
+  "models": [
+    "gemini-helium"
+  ],
+  "evidence_url": "https://ddsboston.com/pages/dva-gemini-helium-six-things#m01",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Arcade",
+    "Balloon",
+    "Dodge"
+  ],
+  "controls": [
+    [
+      "Start → Open bigger → Play",
+      "Launch the game on the original page"
+    ],
+    [
+      "Arrow keys / mouse",
+      "Steer horizontally"
+    ],
+    [
+      "Touch (author-documented)",
+      "Steer horizontally"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ddsboston.com/pages/dva-gemini-helium-six-things#m01",
+  "prompt_url": "https://ddsboston.com/pages/dva-gemini-helium-six-things#mc126-p-game"
+}
