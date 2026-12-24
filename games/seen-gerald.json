@@ -1,0 +1,39 @@
+{
+  "slug": "seen-gerald",
+  "title": "Has Anybody Seen Gerald?",
+  "description": "Find lost visitors in a crowded Christmas market using clues about clothes and objects, then look for Gerald the dachshund. The creator’s commit credits Claude Opus 5.6. PC tested: first visitor found; touch documented, real phones untested.",
+  "url": "https://pandamantan0318.github.io/holiday-fun-2026/seen-gerald/",
+  "creator": "PandamanTan0318",
+  "creator_url": "https://github.com/PandamanTan0318/holiday-fun-2026",
+  "creator_github": "PandamanTan0318",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/PandamanTan0318/holiday-fun-2026/commit/d8da2e00d3b0d3f87dc72f0bb3d2af0c94d84566",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Hidden Object",
+    "Cozy",
+    "Christmas"
+  ],
+  "controls": [
+    [
+      "Drag / arrow keys",
+      "Pan the market"
+    ],
+    [
+      "Scroll / pinch",
+      "Zoom in or out"
+    ],
+    [
+      "Click / tap",
+      "Find a matching visitor"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://pandamantan0318.github.io/holiday-fun-2026/seen-gerald/"
+}

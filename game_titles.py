@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+seen-gerald|圣诞集市寻人记|聖誕集市尋人記
 grand-humbug|圣诞旅馆：谁偷吃了甜点|聖誕旅館：誰偷吃了甜點
 not-even-a-mouse|圣诞小鼠送礼记|聖誕小鼠送禮記
 knot-before-christmas|圣诞灯串解结|聖誕燈串解結
