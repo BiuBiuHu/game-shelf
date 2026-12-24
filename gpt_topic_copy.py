@@ -43,10 +43,22 @@ COPY["tr"] = dict(
     PICKS="Telefonda The Bell Pond’da aynaları çevirin veya FLINCH’te kapılardan uçun. Bilgisayarda Métro Paris’te tren sürün veya Slopwater’da su altını keşfedin.",
     SOURCE="Model ve kontrol bilgileri oyunun kendi kaynaklarına dayanır. Oyun dosyalarını Game Shelf barındırmaz.",
 )
+# Search Console (2026-12-16–22 PT): Russian Astra landing page
+# 134 impressions, 4 clicks; visible queries are mostly Latin model-name variants.
+# Keep the same URL and give visitors clear Russian play and device guidance.
+COPY["ru"] = dict(
+    HEADING="Игры GPT-6.3 Astra: играть онлайн в браузере",
+    DESCRIPTION="Попробуйте игры, созданные с помощью GPT-6.3 Astra: головоломку с зеркалами The Bell Pond, гонки FLINCH и симулятор метро Парижа. Ссылки на оригиналы и управление на ПК или телефоне.",
+    INTRO="Здесь собраны браузерные игры, созданные с помощью GPT-6.3 Astra: официальные примеры OpenAI и работы независимых авторов. Открывайте оригинальные версии и проверяйте, какие устройства и способы управления поддерживаются.",
+    PICKTITLE="Во что сыграть на телефоне или компьютере?",
+    PICKS="У The Bell Pond есть сенсорное управление: поворачивайте зеркала, чтобы осветить лотосы. Для быстрой гонки попробуйте FLINCH — пролетайте через ворота на время. На компьютере можно управлять поездом в Métro Paris или исследовать подводный мир в Slopwater.",
+    SOURCE="Название модели подтверждается публикацией автора или официальным источником. Поддержка сенсорного управления не гарантирует одинаковую производительность на всех телефонах. Игры открываются на оригинальных сайтах авторов.",
+)
 PICK_LINKS = {
     "en": ("Touch puzzle", "Flight time trial", "Desktop train simulator", "Desktop underwater exploration"),
     "zh-Hans": ("触屏镜面解谜", "飞行计时挑战", "电脑版地铁模拟", "电脑版水下探索"),
     "es": ("Puzle táctil", "Contrarreloj aérea", "Simulador de metro para PC", "Exploración submarina para PC"),
     "tr": ("Dokunmatik bulmaca", "Süreli uçuş yarışı", "Bilgisayar için metro simülasyonu", "Bilgisayar için su altı keşfi"),
+    "ru": ("Головоломка с зеркалами и сенсорным управлением", "Гонка на время", "Симулятор метро для ПК", "Подводное исследование для ПК"),
 }
 PICK_SLUGS = ("the-bell-pond", "flinch", "metro-paris", "slopwater")
