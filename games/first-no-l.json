@@ -1,0 +1,38 @@
+{
+  "slug": "first-no-l",
+  "title": "The First No L",
+  "description": "Change objects in an English picture-book puzzle by removing or inserting the letter L. The creator’s commit credits Claude Opus 5.6. PC tested: COLD became COD and the word counter rose to 4. English wordplay; phones untested.",
+  "url": "https://pandamantan0318.github.io/holiday-fun-2026/first-no-l/",
+  "creator": "PandamanTan0318",
+  "creator_url": "https://github.com/PandamanTan0318/holiday-fun-2026",
+  "creator_github": "PandamanTan0318",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/PandamanTan0318/holiday-fun-2026/commit/99e3cca56cf47da14cdff77428c6f1dbcdeeb613",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Word Puzzle",
+    "Logic",
+    "Christmas"
+  ],
+  "controls": [
+    [
+      "Click an object",
+      "Choose its word"
+    ],
+    [
+      "Click L / a gap",
+      "Remove or insert the letter L"
+    ],
+    [
+      "Ask Poor",
+      "Get a hint"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://pandamantan0318.github.io/holiday-fun-2026/first-no-l/"
+}
