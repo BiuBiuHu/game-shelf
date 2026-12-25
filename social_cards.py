@@ -2,7 +2,7 @@
 from html import escape
 from urllib.parse import urlsplit
 from PIL import Image, ImageDraw, ImageOps
-from quick_art import ROOT, has_gameplay_preview
+from quick_art import ROOT, has_gameplay_preview, preview_variant
 
 SIZE = (1200, 630)
 COMPACT_SIZE = (600, 600)
@@ -78,8 +78,8 @@ def render_social_cards(catalog, out):
             continue
         slug = entry["slug"]
         thumb = ROOT / f"{slug}.webp"
-        detail = ROOT / "detail" / thumb.name
-        with Image.open(detail if detail.is_file() else thumb) as source:
+        detail = preview_variant(slug, "detail")
+        with Image.open(detail if detail is not None else thumb) as source:
             # Leave the screenshot intact instead of cropping off the HUD.
             canvas = Image.new("RGB", SIZE, "#1c1435")
             shot = ImageOps.contain(source.convert("RGB"), SIZE, Image.Resampling.LANCZOS)
