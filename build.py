@@ -312,7 +312,7 @@ def main():
     out = args.out
     versions = {key: sha256((HERE/"assets"/name).read_bytes()).hexdigest()[:10]
                 for key,name in {"STYLEVER":"style.css", "SCRIPTVER":"i18n.js", "CATALOGVER":"catalog.js",
-                                 "MARKVER":"game-shelf-mark.svg"}.items()}
+                                 "MARKVER":"game-shelf-mark.svg", "CHRISTMASVER":"christmas-theme.css"}.items()}
     home, game = [(HERE/"templates"/f"{n}.html").read_text() for n in ("index", "game")]
     catalog = []
     for path in sorted((HERE/"games").glob("*.json")):

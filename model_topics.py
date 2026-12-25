@@ -329,6 +329,12 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     section = "challenges" if is_round else "browse" if route==HOLIDAY_ROUTE else "models"
     current = "page" if route=="models/" else "location"
     candidates = sorted(entries, key=lambda entry: entry["slug"] != "tire-money") if route == model_route("claude-opus-5-6") else entries
+    if route == HOLIDAY_ROUTE:
+        # Route-local static theme: no additional JS, external asset, or global layout change.
+        template=template.replace("</head>",'<link rel="stylesheet" href="{{ASSETS}}christmas-theme.css?v={{CHRISTMASVER}}"></head>',1)
+        template=template.replace("<body>",'<body data-topic-theme="christmas">',1)
+        template=template.replace('<h1>{{HEADING}}</h1><p class="topic-intro">{{INTRO}}</p>',
+                                  '<section class="seasonal-hero" aria-labelledby="seasonal-title"><h1 id="seasonal-title">{{HEADING}}</h1><p class="topic-intro">{{INTRO}}</p></section>',1)
     page=render(template,**meta(base,route,lang,heading+" | Game Shelf",description),
                 HEADER=site_header(root,assets,versions["MARKVER"],section,current),
                 ASSETS=assets, ROOT=root, HEADING=escape(heading), INTRO=escape(intro), EXTRA=extra,
