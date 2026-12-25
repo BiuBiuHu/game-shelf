@@ -190,5 +190,10 @@
     "kind": "adapted",
     "source": "https://github.com/ololo-dev/jelly-tilt-gemini-4-neon#readme",
     "text": "Build a browser game where the player tilts the terrain to move a jelly creature rather than steering it directly. Use a bump to jump, collectible berries and split-and-recombine mechanics. Add obstacles, twelve levels, a map and a leaderboard. Support computer and touch controls. This is a summary of the shared seven-round project, not a reproduction of its individual prompts."
+  },
+  "dollop-fable52": {
+    "kind": "adapted",
+    "source": "https://github.com/ololo-dev/jelly-tilt-fable-5-2#readme",
+    "text": "Design a physics-based web puzzle where a jam creature rolls as the player rotates the terrain. Include a bump to jump, berry collection, splitting and gathering, obstacles, a world map, twelve levels, and a score table. This adaptation summarizes the shared seven-round brief rather than quoting the individual tasks. The live Fable version was finished after the timed session."
   }
 }

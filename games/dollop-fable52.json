@@ -1,0 +1,49 @@
+{
+  "slug": "dollop-fable52",
+  "title": "Dollop — Claude Fable 5.2",
+  "description": "Tilt the world to roll pink jam, collect berries, split and gather across 12 levels. PC tested: 3/5 berries and split. This Fable 5.2 build was finished after the timed Jelly Tilt session, so its earlier session score does not rate this version. Touch documented; phone untested.",
+  "url": "https://ololo-dev.github.io/jelly-tilt-fable-5-2/",
+  "creator": "ololo-dev",
+  "creator_url": "https://github.com/ololo-dev/jelly-tilt-fable-5-2",
+  "creator_github": "ololo-dev",
+  "genre": "puzzle",
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/ololo-dev/jelly-tilt-fable-5-2",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Physics",
+    "Jelly",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Left / Right or A / D",
+      "Tilt"
+    ],
+    [
+      "Both directions, release",
+      "Bump"
+    ],
+    [
+      "S / Down",
+      "Split"
+    ],
+    [
+      "G / Shift",
+      "Gather"
+    ],
+    [
+      "K / R",
+      "Pause / restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ololo-dev.github.io/jelly-tilt-fable-5-2/",
+  "prompt_url": "https://github.com/ololo-dev/jelly-tilt-fable-5-2#readme"
+}
