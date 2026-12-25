@@ -1,5 +1,19 @@
 [
   {
+    "key": "ember-crown",
+    "title": "Ember Crown",
+    "title_zh": "烬火王冠",
+    "title_zh_hant": "燼火王冠",
+    "creator": "Ludo.ai",
+    "source": "https://ludo.ai/blog/claude-opus-5-5-vs-gemini-4-neon-godot-games",
+    "mode": "same",
+    "slugs": [
+      "ember-crown-opus56",
+      "ember-crown-neon",
+      "ember-crown-opus55"
+    ]
+  },
+  {
     "key": "voxel-sandbox",
     "title": "Voxel Sandbox",
     "title_zh": "方块世界：体素沙盒",

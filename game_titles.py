@@ -1,5 +1,8 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+ember-crown-opus56|烬火王冠 · Opus 5.6|燼火王冠 · Opus 5.6
+ember-crown-neon|烬火王冠 · Gemini 4 Neon|燼火王冠 · Gemini 4 Neon
+ember-crown-opus55|烬火王冠 · Opus 5.5|燼火王冠 · Opus 5.5
 candlewake|烛夜：惊悚卡牌冒险|燭夜：驚悚卡牌冒險
 let-go|放手吧：星际摆荡|放手吧：星際擺盪
 keep-the-moon|守住月亮：鲸鱼跃星|守住月亮：鯨魚躍星

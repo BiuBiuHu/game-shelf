@@ -238,5 +238,20 @@
     "kind": "adapted",
     "source": "https://nitzan.games/OneShotGTA.html",
     "text": "Create an original browser-based 3D coastal city where the player can explore on foot and drive vehicles. Provide responsive steering and braking, a map, traffic and clear controls. Use your own fictional setting and assets; make the game playable directly in a browser."
+  },
+  "ember-crown-opus56": {
+    "kind": "adapted",
+    "source": "https://ludo.ai/blog/claude-opus-5-5-vs-gemini-4-neon-godot-games",
+    "text": "Create a polished overhead 2D action arena in Godot 4.7.2. A hero clears two waves of foes, then fights a guardian with distinct phases. Include responsive movement, invulnerable dash, readable enemy warnings, impactful melee or ranged combat, atmospheric layered lighting and a clear health and cooldown HUD. Add start, victory and retry flows. Generate original art and animation with Ludo CLI. Provide a repeatable automated showcase and verify the playable build. This is a paraphrase of Ludo.ai’s published shared brief, not its exact wording."
+  },
+  "ember-crown-neon": {
+    "kind": "adapted",
+    "source": "https://ludo.ai/blog/claude-opus-5-5-vs-gemini-4-neon-godot-games",
+    "text": "Create a polished overhead 2D action arena in Godot 4.7.2. A hero clears two waves of foes, then fights a guardian with distinct phases. Include responsive movement, invulnerable dash, readable enemy warnings, impactful melee or ranged combat, atmospheric layered lighting and a clear health and cooldown HUD. Add start, victory and retry flows. Generate original art and animation with Ludo CLI. Provide a repeatable automated showcase and verify the playable build. This is a paraphrase of Ludo.ai’s published shared brief, not its exact wording."
+  },
+  "ember-crown-opus55": {
+    "kind": "adapted",
+    "source": "https://ludo.ai/blog/claude-opus-5-5-vs-gemini-4-neon-godot-games",
+    "text": "Create a polished overhead 2D action arena in Godot 4.7.2. A hero clears two waves of foes, then fights a guardian with distinct phases. Include responsive movement, invulnerable dash, readable enemy warnings, impactful melee or ranged combat, atmospheric layered lighting and a clear health and cooldown HUD. Add start, victory and retry flows. Generate original art and animation with Ludo CLI. Provide a repeatable automated showcase and verify the playable build. This is a paraphrase of Ludo.ai’s published shared brief, not its exact wording."
   }
 }
