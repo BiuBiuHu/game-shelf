@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+dollop-sonnet56|果冻翻滚：倾斜山丘|果凍翻滾：傾斜山丘
 penguin-post-opus55|企鹅送信 · Opus 5.5|企鵝送信 · Opus 5.5
 penguin-post-opus56|企鹅送信 · Opus 5.6|企鵝送信 · Opus 5.6
 night-drift-helium|夜城气球|夜城氣球

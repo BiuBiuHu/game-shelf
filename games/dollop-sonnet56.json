@@ -1,0 +1,45 @@
+{
+  "slug": "dollop-sonnet56",
+  "title": "Dollop and the Tipping Hills",
+  "description": "Tilt the hills to roll a raspberry jelly, collect berries, split and gather. Cartoon scenery and 12 stages; three of five berries collected on PC. Sonnet 5.6 shares the Jelly Tilt challenge with Lummock, whose Opus entry also used Blender. Touch documented; phone untested.",
+  "url": "https://ololo-dev.github.io/jelly-tilt-sonnet-5-6/",
+  "creator": "ololo-dev",
+  "creator_url": "https://github.com/ololo-dev/jelly-tilt-sonnet-5-6",
+  "creator_github": "ololo-dev",
+  "genre": "puzzle",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/ololo-dev/jelly-tilt-sonnet-5-6",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Physics",
+    "Jelly",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Left / Right",
+      "Tilt the hills"
+    ],
+    [
+      "Both directions, release",
+      "Bump"
+    ],
+    [
+      "S / W",
+      "Split / gather (hold W)"
+    ],
+    [
+      "R / Esc",
+      "Restart / pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ololo-dev.github.io/jelly-tilt-sonnet-5-6/",
+  "prompt_url": "https://github.com/ololo-dev/jelly-tilt-sonnet-5-6#readme"
+}
