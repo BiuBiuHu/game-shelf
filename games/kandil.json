@@ -1,0 +1,45 @@
+{
+  "slug": "kandil",
+  "title": "Kandil: Colours from the Deep",
+  "description": "Guide Elif into a pixel-art mine, gather colored gems by digging and return before the oil lamp runs dry. Weave discoveries into a kilim to upgrade future trips. PC verified: descended to 5 m and collected 2 amber. English/Turkish; touch and gamepad documented, not tested.",
+  "url": "https://press-any-bell.meenic.workers.dev/games/kandil/",
+  "genre": "exploration",
+  "tags": [
+    "Pixel art",
+    "Mining",
+    "Resource management",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "Arrow keys",
+      "Move and dig into stone"
+    ],
+    [
+      "Down at well",
+      "Descend"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "R",
+      "Return using rope"
+    ]
+  ],
+  "creator": "Meenic (AcanthisittaNo249)",
+  "creator_url": "https://github.com/Meenic",
+  "creator_github": "Meenic",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeAI/comments/1ythzim/i_cant_stop_making_games_with_opus_56_now/",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "guide_url": "https://github.com/Meenic/press-any-bell",
+  "preview_kind": "gameplay",
+  "preview_source": "https://press-any-bell.meenic.workers.dev/#kandil"
+}

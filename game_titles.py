@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+secondhand-legends|二手传奇：山谷杂货铺|二手傳奇：山谷雜貨舖
+kandil|Kandil：矿洞提灯人|Kandil：礦洞提燈人
 wicktock|Wicktock：提灯时空|Wicktock：提燈時空
 neon-voxel-mech-arena|霓虹体素机甲竞技场|霓虹體素機甲競技場
 plus-one|Plus One：奇点增量游戏|Plus One：奇點增量遊戲
