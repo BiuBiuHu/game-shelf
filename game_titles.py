@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+era-rally|时代拉力赛：赛车五十年|時代拉力賽：賽車五十年
 sloshi|Sloshi：滚动小水滴（试玩）|Sloshi：滾動小水滴（試玩）
 concourse-divide-sonnet|车站分流 · Claude Sonnet 5.6|車站分流 · Claude Sonnet 5.6
 concourse-divide-opus|车站分流 · Claude Opus 5.6|車站分流 · Claude Opus 5.6
