@@ -1,0 +1,4 @@
+Creator: Superbash.
+Original: https://www.superbash.ai/benchmarks/concourse-divide/kimi-k3-2-flash/2026-12-23-high/
+Model and brief: https://www.superbash.ai/benchmarks/concourse-divide/
+Actual PC capture 2026-12-26 BJT. North and Center closed, South open; crowds routed through South and inspector shows route. Screenshot cropped/resized only.

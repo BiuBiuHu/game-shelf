@@ -1,0 +1,44 @@
+{
+  "slug": "skyhook-cargo-helium",
+  "title": "Skyhook Cargo · Gemini 4 Helium",
+  "description": "Hoist a swinging crate over a striped tower, then lower it and stabilize on the pad for two seconds. Wide golden crane, top telemetry and clear control bar. PC keyboard lift and trolley movement verified: cable 6.60 → 4.09 u, angle −29.3°; mobile untested.",
+  "url": "https://www.superbash.ai/benchmarks/skyhook-cargo/gemini-4-helium/2026-12-21-high/",
+  "creator": "Superbash",
+  "creator_url": "https://www.superbash.ai/",
+  "genre": "simulation",
+  "models": [
+    "gemini-helium"
+  ],
+  "evidence_url": "https://www.superbash.ai/benchmarks/skyhook-cargo/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Physics",
+    "Crane",
+    "Puzzle",
+    "Same brief"
+  ],
+  "controls": [
+    [
+      "↑ / ↓ or W / S",
+      "Hoist / lower cable"
+    ],
+    [
+      "← / → or A / D",
+      "Move trolley"
+    ],
+    [
+      "P or Pause",
+      "Pause simulation"
+    ],
+    [
+      "R",
+      "Reset"
+    ]
+  ],
+  "prompt_url": "https://www.superbash.ai/benchmarks/prompts/21-skyhook-cargo/",
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.superbash.ai/benchmarks/skyhook-cargo/gemini-4-helium/2026-12-21-high/"
+}

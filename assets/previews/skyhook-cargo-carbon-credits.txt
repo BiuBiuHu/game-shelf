@@ -1,0 +1,4 @@
+Creator: Superbash.
+Original: https://www.superbash.ai/benchmarks/skyhook-cargo/gemini-4-carbon/2026-12-15-high/
+Shared brief and model run: https://www.superbash.ai/benchmarks/skyhook-cargo/
+Actual desktop capture, 2026-12-26 BJT: lift and move; cable 4.60 → 2.76 m; angle −37.6°. Screenshot crop/resizing only; no game code/media mirrored.

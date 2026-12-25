@@ -288,5 +288,35 @@
     "kind": "quote",
     "source": "https://www.riskyrecipe.com/en/posts/rally-simulator/",
     "text": "make me a rally"
+  },
+  "skyhook-cargo-kimi": {
+    "kind": "adapted",
+    "source": "https://www.superbash.ai/benchmarks/prompts/21-skyhook-cargo/",
+    "text": "Design a self-contained browser challenge set at a cargo pier. Control the moving crane and the winch separately, and make the hanging box swing with believable inertia. Raise it over a solid obstruction, move it to the delivery area, then lower it and hold it steady there. Provide live motion and contact indicators, keyboard controls and a reset."
+  },
+  "skyhook-cargo-opus": {
+    "kind": "adapted",
+    "source": "https://www.superbash.ai/benchmarks/prompts/21-skyhook-cargo/",
+    "text": "Design a self-contained browser challenge set at a cargo pier. Control the moving crane and the winch separately, and make the hanging box swing with believable inertia. Raise it over a solid obstruction, move it to the delivery area, then lower it and hold it steady there. Provide live motion and contact indicators, keyboard controls and a reset."
+  },
+  "skyhook-cargo-sonnet": {
+    "kind": "adapted",
+    "source": "https://www.superbash.ai/benchmarks/prompts/21-skyhook-cargo/",
+    "text": "Design a self-contained browser challenge set at a cargo pier. Control the moving crane and the winch separately, and make the hanging box swing with believable inertia. Raise it over a solid obstruction, move it to the delivery area, then lower it and hold it steady there. Provide live motion and contact indicators, keyboard controls and a reset."
+  },
+  "skyhook-cargo-helium": {
+    "kind": "adapted",
+    "source": "https://www.superbash.ai/benchmarks/prompts/21-skyhook-cargo/",
+    "text": "Design a self-contained browser challenge set at a cargo pier. Control the moving crane and the winch separately, and make the hanging box swing with believable inertia. Raise it over a solid obstruction, move it to the delivery area, then lower it and hold it steady there. Provide live motion and contact indicators, keyboard controls and a reset."
+  },
+  "skyhook-cargo-carbon": {
+    "kind": "adapted",
+    "source": "https://www.superbash.ai/benchmarks/prompts/21-skyhook-cargo/",
+    "text": "Design a self-contained browser challenge set at a cargo pier. Control the moving crane and the winch separately, and make the hanging box swing with believable inertia. Raise it over a solid obstruction, move it to the delivery area, then lower it and hold it steady there. Provide live motion and contact indicators, keyboard controls and a reset."
+  },
+  "concourse-divide-kimi": {
+    "kind": "adapted",
+    "source": "https://www.superbash.ai/benchmarks/prompts/22-concourse-divide/",
+    "text": "Build a small interactive station scene with two groups of pedestrians crossing between opposite ends. Give the operator three controllable passages. People should find available routes, avoid barriers and each other, wait when blocked and resume movement when a passage opens. Let the operator examine an individual route, crowd counts and simulation state."
   }
 }

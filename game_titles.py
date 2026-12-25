@@ -1,5 +1,11 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+concourse-divide-kimi|车站分流 · Kimi K3.2 Flash|車站分流 · Kimi K3.2 Flash
+skyhook-cargo-carbon|港口吊装 · Gemini 4 Carbon|港口吊裝 · Gemini 4 Carbon
+skyhook-cargo-helium|港口吊装 · Gemini 4 Helium|港口吊裝 · Gemini 4 Helium
+skyhook-cargo-sonnet|港口吊装 · Claude Sonnet 5.6|港口吊裝 · Claude Sonnet 5.6
+skyhook-cargo-opus|港口吊装 · Claude Opus 5.6|港口吊裝 · Claude Opus 5.6
+skyhook-cargo-kimi|港口吊装 · Kimi K3.2 Flash|港口吊裝 · Kimi K3.2 Flash
 low-poly-tower-defense-kimi|浮岛塔防 · Kimi K3.2 Flash|浮島塔防 · Kimi K3.2 Flash
 ember-glider-kimi|余烬滑翔 · Kimi K3.2 Flash|餘燼滑翔 · Kimi K3.2 Flash
 rainy-forest-rally|雨林拉力赛|雨林拉力賽

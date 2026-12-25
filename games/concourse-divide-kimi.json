@@ -1,0 +1,43 @@
+{
+  "slug": "concourse-divide-kimi",
+  "title": "Concourse Divide · Kimi K3.2 Flash",
+  "description": "Toggle three station passages and reroute 48 travelers in opposing groups. Inspect a traveler’s current path and waiting state. PC verified: North and Center closed, South open, crowds rerouted toward South. Mobile untested.",
+  "url": "https://www.superbash.ai/benchmarks/concourse-divide/kimi-k3-2-flash/2026-12-23-high/",
+  "creator": "Superbash",
+  "creator_url": "https://www.superbash.ai/",
+  "genre": "simulation",
+  "models": [
+    "kimi-k3-2-flash"
+  ],
+  "evidence_url": "https://www.superbash.ai/benchmarks/concourse-divide/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Simulation",
+    "Pathfinding",
+    "Crowd",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "1 / 2 / 3",
+      "Toggle North / Center / South gates"
+    ],
+    [
+      "Click traveler",
+      "Inspect route and waiting state"
+    ],
+    [
+      "P",
+      "Pause"
+    ],
+    [
+      "R",
+      "Reset"
+    ]
+  ],
+  "prompt_url": "https://www.superbash.ai/benchmarks/prompts/22-concourse-divide/",
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.superbash.ai/benchmarks/concourse-divide/kimi-k3-2-flash/2026-12-23-high/"
+}

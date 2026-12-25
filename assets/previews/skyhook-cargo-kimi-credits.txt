@@ -1,0 +1,4 @@
+Creator: Superbash.
+Original: https://www.superbash.ai/benchmarks/skyhook-cargo/kimi-k3-2-flash/2026-12-23-high/
+Shared brief and model run: https://www.superbash.ai/benchmarks/skyhook-cargo/
+Actual desktop capture, 2026-12-26 BJT: lift and move; cable 10.00 → 6.98 u; angle −41.0°. Screenshot crop/resizing only; no game code/media mirrored.
