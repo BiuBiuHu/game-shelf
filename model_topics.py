@@ -3,7 +3,7 @@ from html import escape
 from localization import LOCALES, MESSAGES, TEXT, apply_static, meta
 from game_translations import DESCRIPTIONS
 from game_titles import display_title
-from discovery import LABELS, prompt_section
+from discovery import LABELS, prompt_entries, prompt_section
 from challenge_column import COPY as CHALLENGES, ROUTE as CHALLENGE_ROUTE, ROUND_DETAILS, SEARCH_TITLES
 from quick_art import has_gameplay_preview
 from site_header import site_header
@@ -322,7 +322,7 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     mark=''.join(f'<a class="btn" href="{escape(root+r)}">{escape(n)}</a>' for r,n in related)
     prompts=prompt_section(entries,lang,root)
     if prompts:
-        mark+=f'<a class="btn" href="#creator-prompts">{escape(LABELS[lang][1])} ({sum(e.get("prompt_url") is not None for e in entries)})</a>'
+        mark+=f'<a class="btn" href="#creator-prompts">{escape(LABELS[lang][1])} ({len(prompt_entries(entries))})</a>'
     schema=structured({"@type":"CollectionPage","url":base+prefix+route,"inLanguage":lang,"name":heading,
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
     loc=base+prefix+route
