@@ -1,0 +1,44 @@
+{
+  "slug": "skyhook-cargo-opus",
+  "title": "Skyhook Cargo · Claude Opus 5.6",
+  "description": "Hoist a swinging crate over a striped tower, then lower it and stabilize on the pad for two seconds. Dusk harbor, slate gantry, contact clearance indicator. PC keyboard lift and trolley movement verified: cable 7.20 → 5.17 u, angle −22.1°; mobile untested.",
+  "url": "https://www.superbash.ai/benchmarks/skyhook-cargo/claude-opus-5-6/2026-12-22-high/",
+  "creator": "Superbash",
+  "creator_url": "https://www.superbash.ai/",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.superbash.ai/benchmarks/skyhook-cargo/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Physics",
+    "Crane",
+    "Puzzle",
+    "Same brief"
+  ],
+  "controls": [
+    [
+      "↑ / ↓ or W / S",
+      "Hoist / lower cable"
+    ],
+    [
+      "← / → or A / D",
+      "Move trolley"
+    ],
+    [
+      "P or Pause",
+      "Pause simulation"
+    ],
+    [
+      "R",
+      "Reset"
+    ]
+  ],
+  "prompt_url": "https://www.superbash.ai/benchmarks/prompts/21-skyhook-cargo/",
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.superbash.ai/benchmarks/skyhook-cargo/claude-opus-5-6/2026-12-22-high/"
+}

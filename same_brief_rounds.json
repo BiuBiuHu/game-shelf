@@ -1,5 +1,21 @@
 [
   {
+    "key": "skyhook-cargo",
+    "title": "Skyhook Cargo",
+    "title_zh": "港口吊装",
+    "title_zh_hant": "港口吊裝",
+    "creator": "Superbash",
+    "source": "https://www.superbash.ai/benchmarks/skyhook-cargo/",
+    "mode": "same",
+    "slugs": [
+      "skyhook-cargo-kimi",
+      "skyhook-cargo-opus",
+      "skyhook-cargo-sonnet",
+      "skyhook-cargo-helium",
+      "skyhook-cargo-carbon"
+    ]
+  },
+  {
     "key": "domino-cathedral",
     "title": "Domino Cathedral",
     "title_zh": "多米诺大教堂",
