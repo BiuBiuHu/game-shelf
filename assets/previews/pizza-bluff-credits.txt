@@ -1,0 +1,6 @@
+Game: Pizza Bluff
+Creator: JP Caparas (Sulat)
+Model evidence: https://opus5-6.demos.sulat.com/
+Prompt: https://pizza-bluff.opus5-6.demos.sulat.com/PROMPT.md
+Original playable URL: https://pizza-bluff.opus5-6.demos.sulat.com/
+Screenshot: editorial capture from the original game, December 26 2026. PC: clicked Lift lid to expose false topping claim, dealt new local round and selected mushroom and olive. Original artwork remains with rights holders. No game rehosting.
