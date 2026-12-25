@@ -1,0 +1,22 @@
+{
+  "slug": "suneater",
+  "title": "SUNEATER — Run while there is light",
+  "description": "Pilot a ship across lunar or desert terrain, dodge giant sandworms and collect cores before the four-minute sundown timer. huutrandev credits Claude Opus 5.6. PC steering, boost and climb verified to 0.33 km in the opening tutorial; landscape touch documented, phone untested.",
+  "url": "https://suneater.huutran.dev/",
+  "creator": "huutrandev",
+  "creator_url": "https://huutrandev.itch.io/",
+  "genre": "shooter",
+  "models": ["claude-opus-5-6"],
+  "evidence_url": "https://itch.io/t/7909015/suneater-free-3d-webgl-arcade-game-where-you-outrun-giant-sandworms-before-sundown-pc-mobile",
+  "devices": ["pc", "mobile"],
+  "tags": ["Sci-Fi", "Flight", "Survival", "Arcade"],
+  "controls": [
+    ["A / D or arrow keys", "Steer"],
+    ["Space", "Boost"],
+    ["E / Q", "Climb / dive"],
+    ["Mouse", "Aim and fire in the game"],
+    ["Touch (landscape)", "Mobile controls documented by creator"]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://suneater.huutran.dev/"
+}

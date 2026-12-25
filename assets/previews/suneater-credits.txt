@@ -1,0 +1,5 @@
+Game: SUNEATER
+Creator: huutrandev
+Original: https://suneater.huutran.dev/
+Author/model evidence: https://itch.io/t/7909015/suneater-free-3d-webgl-arcade-game-where-you-outrun-giant-sandworms-before-sundown-pc-mobile
+Image: Game Shelf editorial screenshot of original live gameplay, 2026-12-25; resized only. Original link only; no game source or media mirrored.
