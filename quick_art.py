@@ -18,8 +18,22 @@ def quick_bg(slug):
         return ""
     return f' style="background-image:url(data:image/webp;base64,{tiny})"'
 
+def preview_variant(slug, kind):
+    """Return the canonical variant, or an existing suffix-named variant.
+
+    Keep prior URLs usable while including all verified image sizes.
+    """
+    if kind not in ("small", "detail"):
+        raise ValueError("Unsupported screenshot variant")
+    preferred = ROOT / kind / f"{slug}.webp"
+    legacy = ROOT / f"{slug}-{kind}.webp"
+    return next((path for path in (preferred, legacy) if path.is_file()), None)
+
+
 def responsive_preview(slug, assets, sizes):
-    if not (ROOT / "small" / f"{slug}.webp").is_file():
+    small = preview_variant(slug, "small")
+    if small is None:
         return ""
-    return (f' srcset="{assets}previews/small/{slug}.webp 360w, {assets}previews/{slug}.webp 480w"'
+    path = small.relative_to(ROOT).as_posix()
+    return (f' srcset="{assets}previews/{path} 360w, {assets}previews/{slug}.webp 480w"'
             f' sizes="{sizes}"')

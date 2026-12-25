@@ -23,7 +23,7 @@ from social_cards import GENERIC, collection_social, game_image, render_social_c
 from pagination import PAGE_SIZE, page_label, page_route, pagination
 from editor_picks import editor_picks
 from site_header import REPOSITORY, site_header
-from quick_art import quick_bg, responsive_preview, CATALOG_SIZES, has_gameplay_preview
+from quick_art import quick_bg, responsive_preview, CATALOG_SIZES, has_gameplay_preview, preview_variant
 from racing_comparison import RACE_COPY, RACE_LABEL, ROUTE as RACE_ROUTE
 
 
@@ -230,9 +230,9 @@ def detail_cover(entry, root):
     small = f"{root}previews/{image}"
     small_width, small_height = webp_size(folder / image)
     url, width, height, sources = small, small_width, small_height, ""
-    detail_file = folder / "detail" / image
-    if detail_file.is_file():
-        large = f"{root}previews/detail/{image}"
+    detail_file = preview_variant(slug, "detail")
+    if detail_file is not None:
+        large = f"{root}previews/{detail_file.relative_to(folder).as_posix()}"
         width, height = webp_size(detail_file)
         # Do not swap differently framed images or give a misleading srcset width.
         similar = abs(small_width / small_height - width / height) < 0.02
