@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+slapstitch|毛线冰球：茶壶杯|毛線冰球：茶壺盃
 ember-crown-opus56|烬火王冠 · Opus 5.6|燼火王冠 · Opus 5.6
 ember-crown-neon|烬火王冠 · Gemini 4 Neon|燼火王冠 · Gemini 4 Neon
 ember-crown-opus55|烬火王冠 · Opus 5.5|燼火王冠 · Opus 5.5

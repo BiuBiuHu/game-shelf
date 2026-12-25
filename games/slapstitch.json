@@ -1,0 +1,47 @@
+{
+  "slug": "slapstitch",
+  "title": "Slapstitch: Wool Hockey",
+  "description": "Choose a country and four knitted skaters for an arcade hockey cup. Fownzy credits Claude Opus 5.6. PC: entered a group match and switched players; rendering was slow. Touch and up to four local players are creator-documented, not tested.",
+  "url": "https://fownzy.itch.io/slapstitch",
+  "creator": "Fownzy",
+  "creator_url": "https://fownzy.itch.io/",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yszjkw/i_wanted_to_use_my_tokens_before_tonight_anyone/",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Sports",
+    "Ice Hockey",
+    "Winter",
+    "Local Multiplayer"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Skate"
+    ],
+    [
+      "J",
+      "Pass or switch player"
+    ],
+    [
+      "Hold / release K",
+      "Shoot; tap to check"
+    ],
+    [
+      "L / Shift",
+      "Deke or poke / hustle"
+    ],
+    [
+      "Controller / touch",
+      "Creator-documented, not tested"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://fownzy.itch.io/slapstitch"
+}
