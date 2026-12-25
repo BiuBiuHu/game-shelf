@@ -42,7 +42,7 @@ for lang, prefix in LOCALES.items():
     room = out / prefix / 'rooms'
     room.mkdir(exist_ok=True)
     variants = ''.join(f'<link rel="alternate" hreflang="{locale}" href="{origin}/{route}rooms/">' for locale, route in LOCALES.items())
-    header = apply_static(site_header('../', '/', '1'), lang)
+    header = apply_static(site_header('../', '/', '1', lang=lang, seasonal=(out/prefix/'christmas-games/index.html').is_file()), lang)
     title = '联机游戏室' if lang.startswith('zh') else 'Multiplayer'
     (room/'index.html').write_text(f'''<!doctype html>
 <html lang="{lang}" data-localized="{lang}" dir="{'rtl' if lang=='ar' else 'ltr'}">
