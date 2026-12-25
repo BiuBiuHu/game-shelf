@@ -1,0 +1,42 @@
+{
+  "slug": "ember-glider-kimi",
+  "title": "Ember Glider · Kimi K3.2 Flash",
+  "description": "Fly a glider through 18 rings above floating islands at sunset. Ride thermals and aim for the beacon before the four-minute par time. PC verified: launch, pitch controls and changing altitude and airspeed; mobile untested.",
+  "url": "https://www.superbash.ai/benchmarks/ember-glider/kimi-k3-2-flash/2026-12-23-high/",
+  "creator": "Superbash",
+  "creator_url": "https://www.superbash.ai/",
+  "genre": "simulation",
+  "models": [
+    "kimi-k3-2-flash"
+  ],
+  "evidence_url": "https://www.superbash.ai/benchmarks/kimi-k3-2-flash/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Flight",
+    "Glider",
+    "Sunset"
+  ],
+  "controls": [
+    [
+      "W / S or ↑ / ↓",
+      "Pitch up / down"
+    ],
+    [
+      "A / D or ← / →",
+      "Bank left / right"
+    ],
+    [
+      "R",
+      "Relaunch from last ring"
+    ],
+    [
+      "P / Esc",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.superbash.ai/benchmarks/ember-glider/kimi-k3-2-flash/2026-12-23-high/"
+}

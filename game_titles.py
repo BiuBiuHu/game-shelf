@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+low-poly-tower-defense-kimi|浮岛塔防 · Kimi K3.2 Flash|浮島塔防 · Kimi K3.2 Flash
+ember-glider-kimi|余烬滑翔 · Kimi K3.2 Flash|餘燼滑翔 · Kimi K3.2 Flash
 rainy-forest-rally|雨林拉力赛|雨林拉力賽
 domino-cathedral-mistral-5-flash|多米诺大教堂 · Mistral 5 Flash (Preview)|多米諾大教堂 · Mistral 5 Flash (Preview)
 domino-cathedral-mistral-5-nano|多米诺大教堂 · Mistral 5 Nano (Preview)|多米諾大教堂 · Mistral 5 Nano (Preview)

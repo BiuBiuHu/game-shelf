@@ -1,0 +1,5 @@
+Original game: https://www.superbash.ai/benchmarks/ember-glider/kimi-k3-2-flash/2026-12-23-high/
+Creator: Superbash
+Model evidence: https://www.superbash.ai/benchmarks/kimi-k3-2-flash/
+Screenshot: Game Shelf actual PC gameplay, 2026-12-25. Fly a glider through 18 rings above floating islands at sunset. Ride thermals and aim for the beacon before the four-minute par time. PC verified: launch, pitch controls and changing altitude and airspeed; mobile untested.
+Game rights remain with the creator; only a screenshot and link are included.
