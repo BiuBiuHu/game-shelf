@@ -1,0 +1,45 @@
+{
+  "slug": "domino-cathedral-qwen4",
+  "title": "Domino Cathedral · Qwen4-35B-A3B",
+  "description": "Explore a 3D spiral of colorful dominoes from the same creator prompt. Switch to bridges or a tower, start cascades and use shockwaves. PC: preset switch and shockwave knocked blocks down. Mobile untested.",
+  "url": "https://demos.0xbakeer.com/demos/domino-cathedral/app/index.html",
+  "creator": "0xBakeer",
+  "creator_url": "https://github.com/0xBakeer/llm-demos",
+  "creator_github": "0xBakeer",
+  "genre": "simulation",
+  "models": [
+    "qwen4-35b-a3b"
+  ],
+  "coding_agent": "OpenCode",
+  "evidence_url": "https://github.com/0xBakeer/llm-demos/blob/main/demos/domino-cathedral/meta.json",
+  "prompt_url": "https://github.com/0xBakeer/llm-demos/blob/main/demos/domino-cathedral/prompt.txt",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Physics",
+    "3D",
+    "Dominoes",
+    "Sandbox"
+  ],
+  "controls": [
+    [
+      "Space",
+      "Trigger cascade"
+    ],
+    [
+      "X",
+      "Shockwave"
+    ],
+    [
+      "R / B",
+      "Rebuild / slow motion"
+    ],
+    [
+      "Mouse",
+      "Switch monuments, orbit or draw paths"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://demos.0xbakeer.com/demos/domino-cathedral/app/index.html"
+}

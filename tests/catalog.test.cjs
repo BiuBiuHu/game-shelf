@@ -381,7 +381,12 @@ test("model filters default to verified release order in generated HTML", () => 
   assert.match(zh, /data-order="provider" aria-pressed="false">按厂商/);
   const group = zh.match(/data-facet="model">([^]*?)<\/div>/)[1];
   const order = Array.from(group.matchAll(/data-value="([^"]*)"/g), m => m[1]);
-  assert.deepEqual(order.slice(0,4), ["","claude-opus-5-6","claude-sonnet-5-6","gemini-helium"]);
+  const releaseSource = fs.readFileSync("model_filter.py", "utf8");
+  const releases = new Map([...releaseSource.matchAll(/"([a-z0-9-]+)": "(\d{4}-\d{2}-\d{2})"/g)].map(m => [m[1],m[2]]));
+  assert.equal(order[0], "");
+  const known = order.slice(1,-1).map(slug => releases.get(slug) ?? "");
+  assert.deepEqual(known, [...known].sort().reverse(), "known dated models must precede undated models in newest-first order");
+  assert.ok(releases.has("hunyuan-hy4-1-flash") && order.includes("hunyuan-hy4-1-flash"));
   assert.equal(order.at(-1), "unknown");
   assert.equal(order.length, new Set(order).size);
 });

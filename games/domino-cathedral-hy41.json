@@ -1,0 +1,45 @@
+{
+  "slug": "domino-cathedral-hy41",
+  "title": "Domino Cathedral · HY4.1 Flash",
+  "description": "Trigger a domino chain inside a gilded 3D monument; experiment with paths, gravity, spheres and reverse rebuild. The creator credits Tencent Hunyuan HY4.1 Flash. PC: cascade responded and tiles fell; rendering was slow. Mobile untested.",
+  "url": "https://demos.0xbakeer.com/demos/domino-cathedral-hy4-1-flash/app/index.html",
+  "creator": "0xBakeer",
+  "creator_url": "https://github.com/0xBakeer/llm-demos",
+  "creator_github": "0xBakeer",
+  "genre": "simulation",
+  "models": [
+    "hunyuan-hy4-1-flash"
+  ],
+  "coding_agent": "omp CLI",
+  "evidence_url": "https://github.com/0xBakeer/llm-demos/blob/main/demos/domino-cathedral-hy4-1-flash/meta.json",
+  "prompt_url": "https://github.com/0xBakeer/llm-demos/blob/main/demos/domino-cathedral-hy4-1-flash/prompt.txt",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Physics",
+    "3D",
+    "Dominoes",
+    "Sandbox"
+  ],
+  "controls": [
+    [
+      "Click / drag / scroll",
+      "Nudge blocks / orbit / zoom"
+    ],
+    [
+      "Trigger Cascade",
+      "Start the chain reaction"
+    ],
+    [
+      "Draw Path / Launch Sphere",
+      "Experiment with domino placement and spheres"
+    ],
+    [
+      "Reverse Rebuild",
+      "Rebuild the monument"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://demos.0xbakeer.com/demos/domino-cathedral-hy4-1-flash/app/index.html"
+}

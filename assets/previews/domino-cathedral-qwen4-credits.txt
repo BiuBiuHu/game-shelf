@@ -1,0 +1,5 @@
+Game: Domino Cathedral · Qwen4-35B-A3B
+Creator: 0xBakeer.
+Original: https://demos.0xbakeer.com/demos/domino-cathedral/app/index.html
+Model evidence: https://github.com/0xBakeer/llm-demos/blob/main/demos/domino-cathedral/meta.json
+Image: Game Shelf editorial capture of the actual interactive physics sandbox, 2026-12-25; bridge preset and shockwave response. Cropped and resized only. No source code or audio mirrored.

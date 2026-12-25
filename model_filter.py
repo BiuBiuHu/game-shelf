@@ -8,6 +8,8 @@
 # https://deepmind.google/models/model-cards/
 # https://console.volcengine.com/ark/region:cn-beijing/docs/agent-plan-personal-model-release
 RELEASES = {
+    # https://github.com/Tencent-Hunyuan/Hy4.1-flash
+    "hunyuan-hy4-1-flash": "2026-12-24",
     "claude-opus-5-6": "2026-12-21", "claude-sonnet-5-6": "2026-12-21",
     "gemini-helium": "2026-12-18", "muse-glimmer-1-5": "2026-12-18", "deepseek-v4-1-flash-1214": "2026-12-15",
     "gpt-6-3-astra": "2026-12-11", "minimax-m4": "2026-12-08",
@@ -18,7 +20,7 @@ RELEASES = {
     "gpt-6-astra": "2026-09-03", "claude-opus-5": "2026-07-24",
     "claude-opus-4-8": "2026-05-28", "claude-opus-4-6": "2026-02-05",
 }
-VENDORS = {"gpt": "OpenAI", "claude": "Anthropic", "gemini": "Google",
+VENDORS = {"hunyuan": "Tencent Hunyuan", "qwen4": "Qwen", "gpt": "OpenAI", "claude": "Anthropic", "gemini": "Google",
            "deepseek": "DeepSeek", "kimi": "Moonshot AI", "minimax": "MiniMax", "muse": "Meta"}
 ORDER_LABELS = {
     "en": ("Newest first", "By provider"),
