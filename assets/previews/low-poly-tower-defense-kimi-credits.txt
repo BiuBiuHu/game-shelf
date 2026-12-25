@@ -1,0 +1,5 @@
+Original game: https://www.superbash.ai/benchmarks/low-poly-tower-defense/kimi-k3-2-flash/2026-12-23-high/
+Creator: Superbash
+Model evidence: https://www.superbash.ai/benchmarks/kimi-k3-2-flash/
+Screenshot: Game Shelf actual PC gameplay, 2026-12-25. Defend a floating island against ten waves. Place arrow, cannon and frost towers, upgrade them and manage gold. PC verified: two arrow towers built, gold fell from 135 to 15, and wave one began; mobile untested.
+Game rights remain with the creator; only a screenshot and link are included.

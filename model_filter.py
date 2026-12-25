@@ -8,6 +8,8 @@
 # https://deepmind.google/models/model-cards/
 # https://console.volcengine.com/ark/region:cn-beijing/docs/agent-plan-personal-model-release
 RELEASES = {
+    # https://www.kimi.com/en/blog/kimi-k3-2-flash
+    "kimi-k3-2-flash": "2026-12-22",
     # https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview
     "mistral-5-flash": "2026-12-17", "mistral-5-nano": "2026-12-17",
     # https://github.com/Tencent-Hunyuan/Hy4.1-flash

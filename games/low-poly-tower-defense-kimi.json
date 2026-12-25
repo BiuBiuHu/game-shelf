@@ -1,0 +1,46 @@
+{
+  "slug": "low-poly-tower-defense-kimi",
+  "title": "Low-Poly Tower Defense · Kimi K3.2 Flash",
+  "description": "Defend a floating island against ten waves. Place arrow, cannon and frost towers, upgrade them and manage gold. PC verified: two arrow towers built, gold fell from 135 to 15, and wave one began; mobile untested.",
+  "url": "https://www.superbash.ai/benchmarks/low-poly-tower-defense/kimi-k3-2-flash/2026-12-23-high/",
+  "creator": "Superbash",
+  "creator_url": "https://www.superbash.ai/",
+  "genre": "strategy",
+  "models": [
+    "kimi-k3-2-flash"
+  ],
+  "evidence_url": "https://www.superbash.ai/benchmarks/kimi-k3-2-flash/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "3D",
+    "Tower Defense",
+    "Strategy",
+    "Low Poly"
+  ],
+  "controls": [
+    [
+      "1 / 2 / 3",
+      "Select arrow / cannon / frost"
+    ],
+    [
+      "Click build pad",
+      "Build selected tower"
+    ],
+    [
+      "Space",
+      "Start next wave"
+    ],
+    [
+      "F",
+      "Toggle speed"
+    ],
+    [
+      "P / Esc",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.superbash.ai/benchmarks/low-poly-tower-defense/kimi-k3-2-flash/2026-12-23-high/"
+}
