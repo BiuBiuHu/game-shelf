@@ -165,5 +165,15 @@
     "kind": "adapted",
     "source": "https://ddsboston.com/pages/dva-gemini-helium-six-things#mc126-p-game",
     "text": "Build a self-contained browser arcade game in which a player guides a balloon upward through a nighttime urban landscape. Invent varied hazards, increase challenge over time, display an increasing score, and end the run on collision with an option to restart. Offer horizontal movement via keyboard, pointer and touch; start only on explicit play, avoid external resources and local storage, and honor reduced-motion preferences."
+  },
+  "penguin-post-opus56": {
+    "kind": "adapted",
+    "source": "https://ddsboston.com/pages/dva-claude-opus-5-6-masterclass#mc125-p-spec",
+    "text": "Design a browser puzzle where a penguin glides across icy grids, collecting all letters before returning home. Rocks and boundaries halt motion; snow stops the penguin on contact; unsafe slides into water are rejected. Provide 30 progressively harder distinct puzzles with verified minimum move counts, a shortest-path hint, undo, restart, level picker and editable levels. Use a self-contained HTML build with accessible keyboard and touch controls and test the puzzle rules and solver."
+  },
+  "penguin-post-opus55": {
+    "kind": "adapted",
+    "source": "https://ddsboston.com/pages/dva-claude-opus-5-6-masterclass#mc125-p-spec",
+    "text": "Design a browser puzzle where a penguin glides across icy grids, collecting all letters before returning home. Rocks and boundaries halt motion; snow stops the penguin on contact; unsafe slides into water are rejected. Provide 30 progressively harder distinct puzzles with verified minimum move counts, a shortest-path hint, undo, restart, level picker and editable levels. Use a self-contained HTML build with accessible keyboard and touch controls and test the puzzle rules and solver."
   }
 }

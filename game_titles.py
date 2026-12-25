@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+penguin-post-opus55|企鹅送信 · Opus 5.5|企鵝送信 · Opus 5.5
+penguin-post-opus56|企鹅送信 · Opus 5.6|企鵝送信 · Opus 5.6
 night-drift-helium|夜城气球|夜城氣球
 screw-emilyduet|木板拆螺丝|木板拆螺絲
 night-market-stack-opus|夜市叠叠乐 · Opus 5.6|夜市疊疊樂 · Opus 5.6
