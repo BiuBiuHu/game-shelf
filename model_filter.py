@@ -8,6 +8,8 @@
 # https://deepmind.google/models/model-cards/
 # https://console.volcengine.com/ark/region:cn-beijing/docs/agent-plan-personal-model-release
 RELEASES = {
+    # https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview
+    "mistral-5-flash": "2026-12-17", "mistral-5-nano": "2026-12-17",
     # https://github.com/Tencent-Hunyuan/Hy4.1-flash
     "hunyuan-hy4-1-flash": "2026-12-24",
     "claude-opus-5-6": "2026-12-21", "claude-sonnet-5-6": "2026-12-21",
@@ -20,7 +22,7 @@ RELEASES = {
     "gpt-6-astra": "2026-09-03", "claude-opus-5": "2026-07-24",
     "claude-opus-4-8": "2026-05-28", "claude-opus-4-6": "2026-02-05",
 }
-VENDORS = {"hunyuan": "Tencent Hunyuan", "qwen4": "Qwen", "gpt": "OpenAI", "claude": "Anthropic", "gemini": "Google",
+VENDORS = {"mistral": "Mistral AI", "hunyuan": "Tencent Hunyuan", "qwen4": "Qwen", "gpt": "OpenAI", "claude": "Anthropic", "gemini": "Google",
            "deepseek": "DeepSeek", "kimi": "Moonshot AI", "minimax": "MiniMax", "muse": "Meta"}
 ORDER_LABELS = {
     "en": ("Newest first", "By provider"),

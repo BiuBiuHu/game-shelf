@@ -1,0 +1,5 @@
+Game: Domino Cathedral · Mistral 5 Flash (Preview)
+Creator: 0xBakeer.
+Original: https://demos.0xbakeer.com/demos/domino-cathedral-mistral-5-flash/app/index.html
+Model evidence: https://github.com/0xBakeer/llm-demos/blob/main/demos/domino-cathedral-mistral-5-flash/meta.json
+Image: Game Shelf editorial capture from actual author-hosted game on 2026-12-25. Marble spiral: shockwave toppled tiles. Cropped and resized only. No game code or audio mirrored.

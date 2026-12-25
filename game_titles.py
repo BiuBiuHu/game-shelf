@@ -1,5 +1,8 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+domino-cathedral-mistral-5-flash|多米诺大教堂 · Mistral 5 Flash (Preview)|多米諾大教堂 · Mistral 5 Flash (Preview)
+domino-cathedral-mistral-5-nano|多米诺大教堂 · Mistral 5 Nano (Preview)|多米諾大教堂 · Mistral 5 Nano (Preview)
+domino-cathedral-gemini-helium|多米诺大教堂 · Gemini 4 Helium|多米諾大教堂 · Gemini 4 Helium
 domino-cathedral-hy41|多米诺大教堂 · 混元 HY4.1 Flash|多米諾大教堂 · 混元 HY4.1 Flash
 domino-cathedral-qwen4|多米诺大教堂 · Qwen4|多米諾大教堂 · Qwen4
 slapstitch|毛线冰球：茶壶杯|毛線冰球：茶壺盃

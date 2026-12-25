@@ -1,0 +1,45 @@
+{
+  "slug": "domino-cathedral-mistral-5-flash",
+  "title": "Domino Cathedral · Mistral 5 Flash (Preview)",
+  "description": "Same creator prompt, 3D domino physics sandbox. Pale marble spiral with bridges and spheres; trigger chains or shockwaves. PC: shockwave visibly knocked down many tiles; mobile untested.",
+  "url": "https://demos.0xbakeer.com/demos/domino-cathedral-mistral-5-flash/app/index.html",
+  "creator": "0xBakeer",
+  "creator_url": "https://github.com/0xBakeer/llm-demos",
+  "creator_github": "0xBakeer",
+  "genre": "simulation",
+  "models": [
+    "mistral-5-flash"
+  ],
+  "coding_agent": "Mistral Vibe CLI",
+  "evidence_url": "https://github.com/0xBakeer/llm-demos/blob/main/demos/domino-cathedral-mistral-5-flash/meta.json",
+  "prompt_url": "https://github.com/0xBakeer/llm-demos/blob/main/demos/domino-cathedral-mistral-5-flash/prompt.txt",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Physics",
+    "3D",
+    "Dominoes",
+    "Sandbox"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Orbit, zoom or nudge a domino"
+    ],
+    [
+      "Trigger / Cascade",
+      "Start the chain reaction"
+    ],
+    [
+      "Shockwave / Blast",
+      "Knock down dominoes with a radial effect"
+    ],
+    [
+      "Reverse Rebuild",
+      "Restore the monument"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://demos.0xbakeer.com/demos/domino-cathedral-mistral-5-flash/app/index.html"
+}
