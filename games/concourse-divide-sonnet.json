@@ -1,0 +1,43 @@
+{
+  "slug": "concourse-divide-sonnet",
+  "title": "Concourse Divide · Claude Sonnet 5.6",
+  "description": "Control three station gates to reroute 48 travelers. Dark grid with inspector and waiting-agent control; C01 yielded to C09 en route via South. PC verified: North/Center closed, South open, travelers redirected. Mobile untested.",
+  "url": "https://www.superbash.ai/benchmarks/concourse-divide/claude-sonnet-5-6/2026-12-22-high/",
+  "creator": "Superbash",
+  "creator_url": "https://www.superbash.ai/",
+  "genre": "simulation",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "evidence_url": "https://www.superbash.ai/benchmarks/concourse-divide/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Simulation",
+    "Pathfinding",
+    "Crowd",
+    "Same brief"
+  ],
+  "controls": [
+    [
+      "1 / 2 / 3",
+      "Toggle North / Center / South gates"
+    ],
+    [
+      "Click traveler or inspect select",
+      "Inspect route"
+    ],
+    [
+      "P",
+      "Pause"
+    ],
+    [
+      "R",
+      "Reset"
+    ]
+  ],
+  "prompt_url": "https://www.superbash.ai/benchmarks/prompts/22-concourse-divide/",
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.superbash.ai/benchmarks/concourse-divide/claude-sonnet-5-6/2026-12-22-high/"
+}

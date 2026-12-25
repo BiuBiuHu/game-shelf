@@ -318,5 +318,25 @@
     "kind": "adapted",
     "source": "https://www.superbash.ai/benchmarks/prompts/22-concourse-divide/",
     "text": "Build a small interactive station scene with two groups of pedestrians crossing between opposite ends. Give the operator three controllable passages. People should find available routes, avoid barriers and each other, wait when blocked and resume movement when a passage opens. Let the operator examine an individual route, crowd counts and simulation state."
+  },
+  "concourse-divide-helium": {
+    "kind": "adapted",
+    "source": "https://www.superbash.ai/benchmarks/prompts/22-concourse-divide/",
+    "text": "Build a small interactive station scene with two groups of pedestrians crossing between opposite ends. Give the operator three controllable passages. People should find available routes, avoid barriers and each other, wait when blocked and resume movement when a passage opens. Let the operator examine an individual route, crowd counts and simulation state."
+  },
+  "concourse-divide-carbon": {
+    "kind": "adapted",
+    "source": "https://www.superbash.ai/benchmarks/prompts/22-concourse-divide/",
+    "text": "Build a small interactive station scene with two groups of pedestrians crossing between opposite ends. Give the operator three controllable passages. People should find available routes, avoid barriers and each other, wait when blocked and resume movement when a passage opens. Let the operator examine an individual route, crowd counts and simulation state."
+  },
+  "concourse-divide-opus": {
+    "kind": "adapted",
+    "source": "https://www.superbash.ai/benchmarks/prompts/22-concourse-divide/",
+    "text": "Build a small interactive station scene with two groups of pedestrians crossing between opposite ends. Give the operator three controllable passages. People should find available routes, avoid barriers and each other, wait when blocked and resume movement when a passage opens. Let the operator examine an individual route, crowd counts and simulation state."
+  },
+  "concourse-divide-sonnet": {
+    "kind": "adapted",
+    "source": "https://www.superbash.ai/benchmarks/prompts/22-concourse-divide/",
+    "text": "Build a small interactive station scene with two groups of pedestrians crossing between opposite ends. Give the operator three controllable passages. People should find available routes, avoid barriers and each other, wait when blocked and resume movement when a passage opens. Let the operator examine an individual route, crowd counts and simulation state."
   }
 }

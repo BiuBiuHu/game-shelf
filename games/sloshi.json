@@ -1,0 +1,35 @@
+{
+  "slug": "sloshi",
+  "title": "Sloshi · Browser Demo",
+  "description": "Roll and jump as a glassy water drop in an interactive browser demo. Tilt the scene to collect droplets and guide the character back into its name. PC verified: arrow keys, click/space jump, counter reached 22. Full 48-level mobile game is not yet released; touch untested.",
+  "url": "https://sloshi.rocks/",
+  "creator": "Intrepid-Ad4494",
+  "creator_url": "https://www.reddit.com/user/Intrepid-Ad4494/",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeAI/comments/1yte181/claude_built_my_game_48_levels_in_34_minutes_on/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Physics",
+    "Platformer",
+    "Water",
+    "Playable demo"
+  ],
+  "controls": [
+    [
+      "← / → or mouse",
+      "Tilt and roll"
+    ],
+    [
+      "Space or click",
+      "Jump"
+    ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=II3ut_gojOQ",
+  "preview_kind": "gameplay",
+  "preview_source": "https://sloshi.rocks/"
+}

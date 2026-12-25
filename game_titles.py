@@ -1,5 +1,10 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+sloshi|Sloshi：滚动小水滴（试玩）|Sloshi：滾動小水滴（試玩）
+concourse-divide-sonnet|车站分流 · Claude Sonnet 5.6|車站分流 · Claude Sonnet 5.6
+concourse-divide-opus|车站分流 · Claude Opus 5.6|車站分流 · Claude Opus 5.6
+concourse-divide-carbon|车站分流 · Gemini 4 Carbon|車站分流 · Gemini 4 Carbon
+concourse-divide-helium|车站分流 · Gemini 4 Helium|車站分流 · Gemini 4 Helium
 concourse-divide-kimi|车站分流 · Kimi K3.2 Flash|車站分流 · Kimi K3.2 Flash
 skyhook-cargo-carbon|港口吊装 · Gemini 4 Carbon|港口吊裝 · Gemini 4 Carbon
 skyhook-cargo-helium|港口吊装 · Gemini 4 Helium|港口吊裝 · Gemini 4 Helium

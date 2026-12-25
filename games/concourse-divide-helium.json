@@ -1,0 +1,43 @@
+{
+  "slug": "concourse-divide-helium",
+  "title": "Concourse Divide · Gemini 4 Helium",
+  "description": "Control three station gates to reroute 48 travelers. Bright flat station, clear gate badges; two arrivals and 46 active at 9.1 s. PC verified: North/Center closed, South open, travelers redirected. Mobile untested.",
+  "url": "https://www.superbash.ai/benchmarks/concourse-divide/gemini-4-helium/2026-12-21-high/",
+  "creator": "Superbash",
+  "creator_url": "https://www.superbash.ai/",
+  "genre": "simulation",
+  "models": [
+    "gemini-helium"
+  ],
+  "evidence_url": "https://www.superbash.ai/benchmarks/concourse-divide/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Simulation",
+    "Pathfinding",
+    "Crowd",
+    "Same brief"
+  ],
+  "controls": [
+    [
+      "1 / 2 / 3",
+      "Toggle North / Center / South gates"
+    ],
+    [
+      "Click traveler or inspect select",
+      "Inspect route"
+    ],
+    [
+      "Space",
+      "Pause"
+    ],
+    [
+      "R",
+      "Reset"
+    ]
+  ],
+  "prompt_url": "https://www.superbash.ai/benchmarks/prompts/22-concourse-divide/",
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.superbash.ai/benchmarks/concourse-divide/gemini-4-helium/2026-12-21-high/"
+}
