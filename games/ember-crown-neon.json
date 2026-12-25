@@ -1,0 +1,47 @@
+{
+  "slug": "ember-crown-neon",
+  "title": "Ember Crown · Gemini 4 Neon",
+  "description": "A high-angle rune-marked arena, molten greatsword chains and a separate ranged Ember Lance skill. Survive two waves before the Ashen Sovereign. PC: entered Wave I, moved and triggered an attack animation. Mobile untested.",
+  "url": "https://ludoaigames.itch.io/ember-crown-gemini",
+  "creator": "Ludo.ai",
+  "creator_url": "https://ludoaigames.itch.io/",
+  "genre": "other",
+  "models": [
+    "gemini-4-neon"
+  ],
+  "evidence_url": "https://ludoaigames.itch.io/ember-crown-gemini",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Action",
+    "Boss Rush",
+    "Godot",
+    "Same Prompt"
+  ],
+  "controls": [
+    [
+      "Run game / Enter the courtyard",
+      "Start"
+    ],
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "J / left click",
+      "Greatsword combo"
+    ],
+    [
+      "K / right click",
+      "Ember Lance"
+    ],
+    [
+      "Space",
+      "Dash"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ludoaigames.itch.io/ember-crown-gemini",
+  "prompt_url": "https://ludo.ai/blog/claude-opus-5-5-vs-gemini-4-neon-godot-games"
+}

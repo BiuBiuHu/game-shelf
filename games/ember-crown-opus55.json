@@ -1,0 +1,47 @@
+{
+  "slug": "ember-crown-opus55",
+  "title": "Ember Crown · Opus 5.5",
+  "description": "A torchlit gothic courtyard, fiery three-strike sword chain and dash. Face two waves before the stone Ember Guardian wakes. PC: entered Wave I with four foes and verified movement and a visible sword attack. Mobile untested.",
+  "url": "https://ludoaigames.itch.io/ember-crown-opus",
+  "creator": "Ludo.ai",
+  "creator_url": "https://ludoaigames.itch.io/",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "evidence_url": "https://ludoaigames.itch.io/ember-crown-opus",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Action",
+    "Boss Rush",
+    "Godot",
+    "Same Prompt"
+  ],
+  "controls": [
+    [
+      "Run game / Enter",
+      "Start"
+    ],
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "J / left click",
+      "Sword combo"
+    ],
+    [
+      "Space / right click",
+      "Dash"
+    ],
+    [
+      "R",
+      "Retry after win or loss"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ludoaigames.itch.io/ember-crown-opus",
+  "prompt_url": "https://ludo.ai/blog/claude-opus-5-5-vs-gemini-4-neon-godot-games"
+}

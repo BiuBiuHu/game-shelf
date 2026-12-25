@@ -1,0 +1,47 @@
+{
+  "slug": "ember-crown-opus56",
+  "title": "Ember Crown · Opus 5.6",
+  "description": "A crowned knight battles two waves and a stone guardian in a bright, outlined courtyard. Charge a fire-ring special with hits. PC: entered Wave I, moved, struck for 14 damage and saw a two-hit counter. Mobile untested.",
+  "url": "https://ludoaigames.itch.io/ember-crown-opus-5-6",
+  "creator": "Ludo.ai",
+  "creator_url": "https://ludoaigames.itch.io/",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://ludoaigames.itch.io/ember-crown-opus-5-6",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Action",
+    "Boss Rush",
+    "Godot",
+    "Same Prompt"
+  ],
+  "controls": [
+    [
+      "Run game / Enter",
+      "Start"
+    ],
+    [
+      "WASD / arrows",
+      "Move"
+    ],
+    [
+      "J / left click",
+      "Strike"
+    ],
+    [
+      "Space / K",
+      "Dash"
+    ],
+    [
+      "L / Q / right click",
+      "Crown Flare when charged"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ludoaigames.itch.io/ember-crown-opus-5-6",
+  "prompt_url": "https://ludo.ai/blog/claude-opus-5-5-vs-gemini-4-neon-godot-games"
+}
