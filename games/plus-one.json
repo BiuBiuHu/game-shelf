@@ -1,0 +1,37 @@
+{
+  "slug": "plus-one",
+  "title": "plus one",
+  "description": "Click a glowing core to create dots in a singularity-themed incremental game. Spend game points on tools and watch production grow. PC verified: Hammer upgrades clicks, Wheel adds passive output (53 to 57 without clicks). Creator estimates ten minutes; touch untested.",
+  "url": "https://plus-one.cantem.fr/",
+  "creator": "InterestingPolicy464 / cantem-org",
+  "creator_url": "https://www.reddit.com/user/InterestingPolicy464/",
+  "creator_github": "cantem-org",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/claude/comments/1ytef7q/10min_incremental_game_made_by_opus_56/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Incremental",
+    "Clicker",
+    "Singularity",
+    "Simulation",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "Click the glowing core",
+      "Generate dots"
+    ],
+    [
+      "Click tool cards",
+      "Spend in-game points on upgrades"
+    ]
+  ],
+  "guide_url": "https://github.com/cantem-org/plus-one",
+  "preview_kind": "gameplay",
+  "preview_source": "https://plus-one.cantem.fr/"
+}
