@@ -1,5 +1,21 @@
 [
   {
+    "key": "concourse-divide",
+    "title": "Concourse Divide",
+    "title_zh": "车站分流",
+    "title_zh_hant": "車站分流",
+    "creator": "Superbash",
+    "source": "https://www.superbash.ai/benchmarks/concourse-divide/",
+    "mode": "same",
+    "slugs": [
+      "concourse-divide-kimi",
+      "concourse-divide-helium",
+      "concourse-divide-carbon",
+      "concourse-divide-opus",
+      "concourse-divide-sonnet"
+    ]
+  },
+  {
     "key": "skyhook-cargo",
     "title": "Skyhook Cargo",
     "title_zh": "港口吊装",

@@ -1,0 +1,4 @@
+Creator: Superbash. Model and shared brief: https://www.superbash.ai/benchmarks/concourse-divide/
+Elevated station with top gate controls and bottom inspector; C01 via South, 38 m left at 5.1 s.
+Original: https://www.superbash.ai/benchmarks/concourse-divide/claude-opus-5-6/2026-12-22-high/
+Actual PC gameplay captured 2026-12-26 BJT, cropped/resized only; creator retains all game rights. No game code/audio copied.

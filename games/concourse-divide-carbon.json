@@ -1,0 +1,43 @@
+{
+  "slug": "concourse-divide-carbon",
+  "title": "Concourse Divide · Gemini 4 Carbon",
+  "description": "Control three station gates to reroute 48 travelers. Dark perspective station with route inspector; C-01 via South lane (35.7 m). PC verified: North/Center closed, South open, travelers redirected. Mobile untested.",
+  "url": "https://www.superbash.ai/benchmarks/concourse-divide/gemini-4-carbon/2026-12-15-high/",
+  "creator": "Superbash",
+  "creator_url": "https://www.superbash.ai/",
+  "genre": "simulation",
+  "models": [
+    "gemini-4-carbon"
+  ],
+  "evidence_url": "https://www.superbash.ai/benchmarks/concourse-divide/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Simulation",
+    "Pathfinding",
+    "Crowd",
+    "Same brief"
+  ],
+  "controls": [
+    [
+      "1 / 2 / 3",
+      "Toggle North / Center / South gates"
+    ],
+    [
+      "Click traveler or inspect select",
+      "Inspect route"
+    ],
+    [
+      "P / Space",
+      "Pause"
+    ],
+    [
+      "R",
+      "Reset"
+    ]
+  ],
+  "prompt_url": "https://www.superbash.ai/benchmarks/prompts/22-concourse-divide/",
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.superbash.ai/benchmarks/concourse-divide/gemini-4-carbon/2026-12-15-high/"
+}

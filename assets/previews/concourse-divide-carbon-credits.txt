@@ -1,0 +1,4 @@
+Creator: Superbash. Model and shared brief: https://www.superbash.ai/benchmarks/concourse-divide/
+Dark perspective station with route inspector; C-01 via South lane (35.7 m).
+Original: https://www.superbash.ai/benchmarks/concourse-divide/gemini-4-carbon/2026-12-15-high/
+Actual PC gameplay captured 2026-12-26 BJT, cropped/resized only; creator retains all game rights. No game code/audio copied.

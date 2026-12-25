@@ -1,0 +1,4 @@
+Creator: Superbash. Model and shared brief: https://www.superbash.ai/benchmarks/concourse-divide/
+Bright flat station, clear gate badges; two arrivals and 46 active at 9.1 s.
+Original: https://www.superbash.ai/benchmarks/concourse-divide/gemini-4-helium/2026-12-21-high/
+Actual PC gameplay captured 2026-12-26 BJT, cropped/resized only; creator retains all game rights. No game code/audio copied.
