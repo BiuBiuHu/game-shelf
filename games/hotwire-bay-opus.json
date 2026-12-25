@@ -1,0 +1,45 @@
+{
+  "slug": "hotwire-bay-opus",
+  "title": "Hotwire Bay",
+  "description": "Walk around a colorful seaside city and drive the Blade sports car. Nitzan’s shared brief used Opus 5.6 as director and 19 Sonnet 5.6 implementers, plus reviewers. PC walking, vehicle entry and acceleration verified; mobile untested.",
+  "url": "https://nitzan.games/experiments/one-shot-gta/opus-5-6/index.html",
+  "creator": "Nitzan",
+  "creator_url": "https://nitzan.games/",
+  "genre": "exploration",
+  "evidence_url": "https://nitzan.games/OneShotGTA.html",
+  "tags": [
+    "Driving",
+    "Open world",
+    "3D",
+    "Same prompt"
+  ],
+  "prompt_url": "https://nitzan.games/OneShotGTA.html",
+  "preview_kind": "gameplay",
+  "models": [
+    "claude-opus-5-6",
+    "claude-sonnet-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "devices": [
+    "pc"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Walk or drive"
+    ],
+    [
+      "E",
+      "Enter or leave vehicle"
+    ],
+    [
+      "Space",
+      "Handbrake"
+    ],
+    [
+      "M",
+      "Mute"
+    ]
+  ],
+  "preview_source": "https://nitzan.games/experiments/one-shot-gta/opus-5-6/index.html"
+}

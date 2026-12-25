@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+hotwire-bay-opus|Hotwire Bay：珊瑚海滩驾驶|Hotwire Bay：珊瑚海灘駕駛
+costa-verde-astra|Costa Verde：海滨自由驾驶|Costa Verde：海濱自由駕駛
 suneater|吞日者：日落前逃生|吞日者：日落前逃生
 fireworks-for-nian|烟花炸年兽|煙花炸年獸
 maze-munch-opus|迷宫吞食 3D：立体花园|迷宮吞食 3D：立體花園

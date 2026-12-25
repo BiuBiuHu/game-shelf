@@ -1,0 +1,45 @@
+{
+  "slug": "costa-verde-astra",
+  "title": "Costa Verde: Free Drive",
+  "description": "Drive the red Veloce sports car along a sunny coastal city street past the Ferris wheel and traffic. Nitzan used one Astra 6.3 agent on the shared brief. PC vehicle entry and acceleration verified to 17 mph; author documents touch tests, physical phone untested.",
+  "url": "https://nitzan.games/experiments/one-shot-gta/astra-6-3/index.html",
+  "creator": "Nitzan",
+  "creator_url": "https://nitzan.games/",
+  "genre": "exploration",
+  "evidence_url": "https://nitzan.games/OneShotGTA.html",
+  "tags": [
+    "Driving",
+    "Open world",
+    "3D",
+    "Same prompt"
+  ],
+  "prompt_url": "https://nitzan.games/OneShotGTA.html",
+  "preview_kind": "gameplay",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "controls": [
+    [
+      "E",
+      "Enter or exit the car"
+    ],
+    [
+      "WASD",
+      "Drive"
+    ],
+    [
+      "M",
+      "Mute"
+    ],
+    [
+      "Esc",
+      "Controls"
+    ]
+  ],
+  "preview_source": "https://nitzan.games/experiments/one-shot-gta/astra-6-3/index.html"
+}

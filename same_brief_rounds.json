@@ -203,5 +203,18 @@
       "maze-munch-opus",
       "maze-munch-astra"
     ]
+  },
+  {
+    "key": "open-world-coastal-driving",
+    "title": "Open-world Coastal Driving",
+    "title_zh": "开放世界海滨驾驶",
+    "title_zh_hant": "開放世界海濱駕駛",
+    "creator": "Nitzan",
+    "source": "https://nitzan.games/OneShotGTA.html",
+    "mode": "same",
+    "slugs": [
+      "hotwire-bay-opus",
+      "costa-verde-astra"
+    ]
   }
 ]
