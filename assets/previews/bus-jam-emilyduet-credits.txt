@@ -1,0 +1,4 @@
+Game: Bus Station Jam (公車站大塞車)
+Creator: EmilyDuet
+Source: https://emilyduet.github.io/opus-games/games/bus/
+Game Shelf editorial screenshot captured 2026-12-25 (PC actual first-level dispatch, score 140 and waiting passengers 20 to 16). Source project CC BY-NC 4.0, non-commercial use only; attribution: https://github.com/emilyduet/opus-games and https://creativecommons.org/licenses/by-nc/4.0/.
