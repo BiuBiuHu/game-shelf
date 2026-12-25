@@ -1,0 +1,44 @@
+{
+  "slug": "marmalade-bay-sonnet",
+  "title": "Marmalade Bay",
+  "description": "Explore a colorful low-poly seaside city on foot and drive the red Dart GT. Nitzan used Sonnet 5.6 to direct 14 Sonnet 5.6 implementers and 10 reviewers. PC walking, vehicle entry and acceleration to 16 mph verified; mobile untested.",
+  "url": "https://nitzan.games/experiments/one-shot-gta/sonnet-5-6/index.html",
+  "creator": "Nitzan",
+  "creator_url": "https://nitzan.games/",
+  "genre": "exploration",
+  "evidence_url": "https://nitzan.games/OneShotGTA.html",
+  "tags": [
+    "Driving",
+    "Open world",
+    "3D",
+    "Same prompt"
+  ],
+  "prompt_url": "https://nitzan.games/OneShotGTA.html",
+  "preview_kind": "gameplay",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "devices": [
+    "pc"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Walk or drive"
+    ],
+    [
+      "E",
+      "Enter or leave vehicle"
+    ],
+    [
+      "Space",
+      "Handbrake"
+    ],
+    [
+      "M",
+      "Mute"
+    ]
+  ],
+  "preview_source": "https://nitzan.games/experiments/one-shot-gta/sonnet-5-6/index.html"
+}
