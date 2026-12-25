@@ -1,0 +1,44 @@
+{
+  "slug": "candlewake",
+  "title": "CANDLEWAKE: Horror Roguelike Deckbuilder",
+  "description": "Spend candles to play illustrated attack and ward cards, or risk drawing Night cards when your candles run out. nilni credits Claude Opus 5.6 and Claude Code. PC tested: first attack reduced foe HP from 30 to 24. Touch documented, phone untested; original host has ads.",
+  "url": "https://www.aigameshare.com/games/candlewake-horror-roguelike-deckbuilder",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "strategy",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/candlewake-horror-roguelike-deckbuilder",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Card",
+    "Roguelike",
+    "Horror",
+    "Single Player"
+  ],
+  "controls": [
+    [
+      "1–9 / click a card",
+      "Select a card"
+    ],
+    [
+      "Enter / click again",
+      "Play a selected card"
+    ],
+    [
+      "E",
+      "End turn"
+    ],
+    [
+      "Tap a card twice",
+      "Creator-documented touch control"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/candlewake-horror-roguelike-deckbuilder"
+}
