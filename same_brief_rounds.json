@@ -190,5 +190,18 @@
       "plip-neon",
       "dollop-fable52"
     ]
+  },
+  {
+    "key": "maze-munch-3d",
+    "title": "MAZE MUNCH 3D",
+    "title_zh": "迷宫吞食 3D",
+    "title_zh_hant": "迷宮吞食 3D",
+    "creator": "GameSlop",
+    "source": "https://gameslop.live/astra-6-3-vs-opus-5-6/",
+    "mode": "same",
+    "slugs": [
+      "maze-munch-opus",
+      "maze-munch-astra"
+    ]
   }
 ]
