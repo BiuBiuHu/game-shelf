@@ -1,0 +1,5 @@
+Game: Find Santa in Korea
+Creator: @ystory84
+Model and prompt evidence: https://astra-games.ycombinator.com/g/find-santa-in-korea-1wp
+Original playable URL: https://santa.ystory.co/?site=21&seed=1225&lang=en
+Screenshot: editorial capture of the original game December 26 2026; PC Starfield Library hint located target area, camera moved, returned to first view. Collection unfinished; mobile and multiplayer not tested. Original artwork belongs to rights holders, map credits remain on original. No rehosting.

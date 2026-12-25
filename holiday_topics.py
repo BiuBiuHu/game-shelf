@@ -7,7 +7,7 @@ ROUTE = "christmas-games/"
 # Distinct builds of Christmas Express remain individually labeled and link to their
 # existing shared-brief comparison. Do not claim each build is a different game.
 SLUGS = (
-    "tinsel-line", "christmas-express-opus", "knot-before-christmas",
+    "find-santa-in-korea", "tinsel-line", "christmas-express-opus", "knot-before-christmas",
     "not-even-a-mouse", "par-three", "seen-gerald", "grand-humbug",
     "christmas-express-sonnet", "christmas-express-helium", "snowball-panda",
     "elephant-in-the-room", "some-assembly-required", "more-of-gravy",
