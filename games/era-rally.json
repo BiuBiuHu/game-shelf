@@ -1,0 +1,47 @@
+{
+  "slug": "era-rally",
+  "title": "Era Rally",
+  "description": "Drive a fox up a mountain road that traces fifty years of racing graphics, from monochrome outlines in 1976 to modern 3D. PC verified: accelerating, steering, restarting and the running race timer. Rendering was slow in our environment; touch controls are reported but untested.",
+  "url": "https://era-rally.vercel.app/",
+  "creator": "Nyxera",
+  "creator_url": "https://x.com/Nyxera0x",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://x.com/Nyxera0x/status/2135777267502473507",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Rally",
+    "3D",
+    "Retro",
+    "Racing",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "W / S",
+      "Accelerate and brake"
+    ],
+    [
+      "A / D",
+      "Steer"
+    ],
+    [
+      "Space",
+      "Handbrake"
+    ],
+    [
+      "R",
+      "Restart"
+    ],
+    [
+      "C",
+      "Camera"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://era-rally.vercel.app/"
+}
