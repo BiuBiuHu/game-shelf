@@ -223,5 +223,15 @@
     "kind": "adapted",
     "source": "https://gameslop.live/astra-6-3-vs-opus-5-6/",
     "text": "Design an original 3D maze chase for the browser. Have the player collect all the items while four opponents pursue them; temporary power-ups let the player turn the tables. Include a score, lives, clear and restart states, and keyboard movement. Use an original visual identity and self-contained assets."
+  },
+  "hotwire-bay-opus": {
+    "kind": "adapted",
+    "source": "https://nitzan.games/OneShotGTA.html",
+    "text": "Create an original browser-based 3D coastal city where the player can explore on foot and drive vehicles. Provide responsive steering and braking, a map, traffic and clear controls. Use your own fictional setting and assets; make the game playable directly in a browser."
+  },
+  "costa-verde-astra": {
+    "kind": "adapted",
+    "source": "https://nitzan.games/OneShotGTA.html",
+    "text": "Create an original browser-based 3D coastal city where the player can explore on foot and drive vehicles. Provide responsive steering and braking, a map, traffic and clear controls. Use your own fictional setting and assets; make the game playable directly in a browser."
   }
 }
