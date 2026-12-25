@@ -207,5 +207,11 @@
     "source": "https://github.com/emilyduet/opus-games/blob/dac0dc1e9a2024cf2084f5b1c0428a7112cfc2ca/prompts/bus.txt",
     "text": "請做一款手機和電腦都能玩的網頁遊戲「公車站大塞車」。\r\n\r\n- 3D 俯視的停車場，很多不同顏色的公車互相卡住，每台公車有箭頭。點公車，前面沒擋到就開出去，停到上面的 5 個站牌；擋到就會輕輕撞一下退回來。\r\n- 排隊的乘客照顏色上車，坐滿就開走，空出站牌。站牌都停滿又沒有人能上車，就輸了。\r\n- 至少 8 關，每一關都一定解得開，用程式驗證。\r\n- 乘客是可愛的小人，會一個一個跑上車，公車會被坐得往下沉一下。\r\n",
     "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "hole-market-emilyduet": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-games/blob/dac0dc1e9a2024cf2084f5b1c0428a7112cfc2ca/prompts/hole.txt",
+    "text": "請做一款手機和電腦都能玩的網頁遊戲「黑洞吃夜市」。\r\n\r\n- 3D 的台灣夜市，玩家控制地上的一個黑洞，用手指拖著移動。比洞小的東西會真的歪掉、掉進去，吃越多洞越大。\r\n- 從竹籤、飲料杯開始吃，然後是椅子、招牌、攤車，最後把整棟樓吃掉。至少 25 種東西，物理要好看：先傾斜、再滑進去。\r\n- 限時 90 秒，看你能吃掉夜市的百分之幾。旁邊有其他小黑洞在搶。\r\n- 洞變大的時候，鏡頭會慢慢拉高，讓人覺得自己變巨大。\r\n",
+    "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
   }
 }

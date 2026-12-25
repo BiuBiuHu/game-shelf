@@ -1,0 +1,39 @@
+{
+  "slug": "hole-market-emilyduet",
+  "title": "Black Hole Night Market (黑洞吃夜市)",
+  "description": "Grow a black hole in a 3D Taiwan night market, swallowing small objects against four CPU opponents in 90 seconds. EmilyDuet used Claude Opus 5.6 (high). PC movement and swallowing verified; touch documented, phone untested. Traditional Chinese UI.",
+  "url": "https://emilyduet.github.io/opus-games/games/hole/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-games",
+  "creator_github": "emilyduet",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/emilyduet/opus-games",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "3D",
+    "Physics",
+    "Night market",
+    "Casual",
+    "Growth"
+  ],
+  "controls": [
+    [
+      "Arrow keys / drag",
+      "Move your black hole"
+    ],
+    [
+      "Swallow smaller objects",
+      "Grow your hole before the 90-second timer ends"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-games/games/hole/",
+  "prompt_url": "https://github.com/emilyduet/opus-games/blob/dac0dc1e9a2024cf2084f5b1c0428a7112cfc2ca/prompts/hole.txt"
+}
