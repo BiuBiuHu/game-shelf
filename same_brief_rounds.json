@@ -9,7 +9,10 @@
     "mode": "same",
     "slugs": [
       "domino-cathedral-hy41",
-      "domino-cathedral-qwen4"
+      "domino-cathedral-qwen4",
+      "domino-cathedral-mistral-5-flash",
+      "domino-cathedral-mistral-5-nano",
+      "domino-cathedral-gemini-helium"
     ]
   },
   {

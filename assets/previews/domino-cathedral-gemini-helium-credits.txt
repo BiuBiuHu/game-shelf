@@ -1,0 +1,5 @@
+Game: Domino Cathedral · Gemini 4 Helium
+Creator: 0xBakeer.
+Original: https://demos.0xbakeer.com/demos/domino-cathedral-gemini-helium/app/index.html
+Model evidence: https://github.com/0xBakeer/llm-demos/blob/main/demos/domino-cathedral-gemini-helium/meta.json
+Image: Game Shelf editorial capture from actual author-hosted game on 2026-12-25. Tower switch and blast toppled golden tiles and shattered crystals. Cropped and resized only. No game code or audio mirrored.
