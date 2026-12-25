@@ -202,6 +202,17 @@ DESCRIPTIONS["tire-money"] = {
     "zh-Hans": "Danteboiz420 用 Claude Opus 5.6 制作的网页漂移游戏。在三个环岛和一个集装箱堆场练习漂移，WASD 驾驶，空格拉手刹。",
     "zh-Hant": "Danteboiz420 用 Claude Opus 5.6 製作的網頁甩尾遊戲。在三座圓環和一處貨櫃場練習甩尾，WASD 駕駛，空白鍵拉手煞車。",
     "es": "Juego de derrapes para navegador de Danteboiz420, creado con Claude Opus 5.6. Recorre tres rotondas y un patio de contenedores; pulsa Espacio para usar el freno de mano.",
+    "pt": "Jogo de drift no navegador de Danteboiz420, feito com Claude Opus 5.6. Percorra três rotundas e um pátio de contentores; use a barra de espaço para puxar o travão de mão.",
+    "fr": "Jeu de drift sur navigateur de Danteboiz420, créé avec Claude Opus 5.6. Traversez trois ronds-points et un parc à conteneurs ; utilisez la barre espace pour le frein à main.",
+    "de": "Browser-Driftspiel von Danteboiz420, erstellt mit Claude Opus 5.6. Drifte durch drei Kreisverkehre und einen Containerhof; nutze die Leertaste für die Handbremse.",
+    "ja": "Danteboiz420 が Claude Opus 5.6 で制作したブラウザドリフトゲーム。3つのラウンドアバウトとコンテナヤードを走り、スペースキーでハンドブレーキをかけよう。",
+    "ko": "Danteboiz420이 Claude Opus 5.6으로 만든 브라우저 드리프트 게임. 회전교차로 세 곳과 컨테이너 야적장을 달리며 스페이스바로 핸드브레이크를 사용하세요.",
+    "ar": "لعبة انجراف على المتصفح من Danteboiz420 أُنشئت باستخدام Claude Opus 5.6. قُد عبر ثلاث دوارات وساحة حاويات، واستخدم مفتاح المسافة لتفعيل فرامل اليد.",
+    "hi": "Danteboiz420 का Claude Opus 5.6 से बनाया ब्राउज़र ड्रिफ्ट गेम। तीन गोल चक्करों और कंटेनर यार्ड में गाड़ी चलाएँ और स्पेसबार से हैंडब्रेक लगाएँ।",
+    "id": "Game drift browser dari Danteboiz420 yang dibuat dengan Claude Opus 5.6. Melajulah melalui tiga bundaran dan lapangan kontainer; tekan spasi untuk menggunakan rem tangan.",
+    "ru": "Браузерная игра про дрифт от Danteboiz420, созданная с Claude Opus 5.6. Пройдите три кольцевые развязки и контейнерную площадку; пробел включает ручной тормоз.",
+    "it": "Gioco di derapate nel browser di Danteboiz420, realizzato con Claude Opus 5.6. Attraversa tre rotatorie e un piazzale container; usa la barra spaziatrice per il freno a mano.",
+    "tr": "Danteboiz420 tarafından Claude Opus 5.6 ile yapılan tarayıcı drift oyunu. Üç dönel kavşakta ve konteyner sahasında sür; el frenini boşluk tuşuyla kullan.",
 }
 
 DESCRIPTIONS["christmas-express-helium"] = {
@@ -209,6 +220,16 @@ DESCRIPTIONS["christmas-express-helium"] = {
     "zh-Hant": "CmdBench 公布的 Gemini Helium 瀏覽器列車遊戲。挑選裝滿禮物的車廂，控制油門和煞車駛過冰雪高架橋，再在車站標記區停穩。",
     "es": "Simulador de tren de CmdBench hecho con Gemini Helium. Lleva vagones con regalos por un viaducto helado y frena dentro de la zona de la estación.",
     "pt": "Simulador de trem da CmdBench feito com Gemini Helium. Leve vagões com presentes por um viaduto congelado e pare dentro da área da estação.",
+    "fr": "Jeu de train sur navigateur de CmdBench, créé avec Gemini Helium. Choisissez des wagons de cadeaux, traversez un viaduc enneigé et freinez dans la zone de la gare.",
+    "de": "Browser-Zugspiel von CmdBench mit Gemini Helium. Wähle Waggons voller Geschenke, fahre über eine verschneite Brücke und bremse im markierten Bahnhofsbereich.",
+    "ja": "CmdBench が Gemini Helium で制作したブラウザ鉄道ゲーム。プレゼントを積んだ車両を選び、雪の高架橋を走り、駅の指定エリアに停車しよう。",
+    "ko": "CmdBench가 Gemini Helium으로 만든 브라우저 기차 게임. 선물 가득한 객차를 선택하고 눈 덮인 고가교를 지나 역의 표시 구역에 정차하세요.",
+    "ar": "لعبة قطار على المتصفح من CmdBench باستخدام Gemini Helium. اختر عربات مليئة بالهدايا واعبر جسراً ثلجياً واستخدم المكابح للتوقف في المنطقة المحددة بالمحطة.",
+    "hi": "CmdBench का Gemini Helium से बनाया ब्राउज़र ट्रेन गेम। उपहारों से भरे डिब्बे चुनें, बर्फ़ीले पुल को पार करें और स्टेशन के चिह्नित क्षेत्र में ब्रेक लगाएँ।",
+    "id": "Game kereta browser dari CmdBench yang dibuat dengan Gemini Helium. Pilih gerbong berisi hadiah, lintasi jembatan bersalju, dan rem hingga berhenti di zona stasiun.",
+    "ru": "Браузерная игра про поезд от CmdBench, созданная с Gemini Helium. Выберите вагоны с подарками, проедьте по заснежённому мосту и остановитесь в отмеченной зоне станции.",
+    "it": "Gioco ferroviario nel browser di CmdBench, creato con Gemini Helium. Scegli vagoni pieni di regali, attraversa il viadotto innevato e frena nella zona della stazione.",
+    "tr": "CmdBench tarafından Gemini Helium ile yapılan tarayıcı tren oyunu. Hediye dolu vagonları seç, karlı viyadüğü geç ve istasyonun işaretli alanında dur.",
 }
 
 DESCRIPTIONS["rockfield-3d"] = dict(zip(LANGS, (
