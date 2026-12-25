@@ -1,5 +1,8 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+quillan-bay|奎兰湾2007：网络谜案|奎蘭灣2007：網絡謎案
+small-hours|凌晨三点：房间谜局|凌晨三點：房間謎局
+domino-sandbox|多米诺骨牌沙盒|多米諾骨牌沙盒
 secondhand-legends|二手传奇：山谷杂货铺|二手傳奇：山谷雜貨舖
 kandil|Kandil：矿洞提灯人|Kandil：礦洞提燈人
 wicktock|Wicktock：提灯时空|Wicktock：提燈時空
