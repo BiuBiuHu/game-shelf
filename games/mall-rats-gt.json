@@ -1,0 +1,43 @@
+{
+  "slug": "mall-rats-gt",
+  "title": "Mall Rats GT",
+  "description": "A colorful 3D arcade racer through a closed shopping mall. Steer a tiny hatchback past kiosks and rivals; boost and take risky shortcuts. PC tested: started a race, steered left and right and saw the race position change from fourth to third. Phone touch not tested.",
+  "url": "https://mall-rats-gt.opus5-6.demos.sulat.com/",
+  "creator": "JP Caparas (Sulat)",
+  "creator_url": "https://opus5-6.demos.sulat.com/",
+  "creator_github": "jpcaparas",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://opus5-6.demos.sulat.com/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Arcade racing",
+    "Shopping mall",
+    "Shortcuts"
+  ],
+  "controls": [
+    [
+      "A / D",
+      "Steer"
+    ],
+    [
+      "Shift",
+      "Boost"
+    ],
+    [
+      "Space",
+      "Drift / turn"
+    ]
+  ],
+  "prompt_url": "https://mall-rats-gt.opus5-6.demos.sulat.com/PROMPT.md",
+  "preview_kind": "gameplay",
+  "preview_source": "https://mall-rats-gt.opus5-6.demos.sulat.com/"
+}

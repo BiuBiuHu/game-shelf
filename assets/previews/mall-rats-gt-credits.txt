@@ -1,0 +1,6 @@
+Game: Mall Rats GT
+Creator: JP Caparas (Sulat)
+Model evidence: https://opus5-6.demos.sulat.com/
+Prompt: https://mall-rats-gt.opus5-6.demos.sulat.com/PROMPT.md
+Original playable URL: https://mall-rats-gt.opus5-6.demos.sulat.com/
+Screenshot: editorial capture from the original game, December 26 2026. PC race started, steered left/right, race position changed from fourth to third. Mobile not tested. Original artwork remains with rights holders. No game rehosting.

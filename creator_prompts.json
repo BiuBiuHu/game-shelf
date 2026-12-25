@@ -348,5 +348,10 @@
     "kind": "adapted",
     "source": "https://pizza-bluff.opus5-6.demos.sulat.com/PROMPT.md",
     "text": "Create an illustrated, easy-to-learn local tabletop bluffing game around unusual pizza toppings. Let players secretly pack slices and claim a topping; others can accept the offer or challenge it by revealing the box. Start with a computer-opponent example and support several people sharing one device, with private hands and expressive reveal animations. The objective is to shed unwanted slices, with visual cues carrying most of the explanation."
+  },
+  "mall-rats-gt": {
+    "kind": "adapted",
+    "source": "https://mall-rats-gt.opus5-6.demos.sulat.com/PROMPT.md",
+    "text": "Create a fast, retro-styled 3D racing game inside a shopping mall after closing. Put the player in a quirky compact car competing with distinctive rivals, with an indoor route through shops and the food court, moving obstacles, tempting shortcuts and a rooftop destination. Make the controls immediately understandable, offer car customization, and encourage repeat races with minimal written instructions."
   }
 }
