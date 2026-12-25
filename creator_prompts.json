@@ -343,5 +343,10 @@
     "kind": "adapted",
     "source": "https://news.sulat.com/2026/12/23/kanto-hoops-agent-team/#the-prompt",
     "text": "Design a polished, browser-based 3D street basketball game set in a Filipino neighborhood. Use a lead model to coordinate Claude Opus 5.6 workers, divide the scene and mechanics, visually review the work, and test and revise the integrated game. Produce an offline static build that works on keyboard/mouse and touch, using original or appropriately licensed assets. Prioritize enjoyable ball physics, varied game modes, and visual detail; document each agent’s changes and checks."
+  },
+  "pizza-bluff": {
+    "kind": "adapted",
+    "source": "https://pizza-bluff.opus5-6.demos.sulat.com/PROMPT.md",
+    "text": "Create an illustrated, easy-to-learn local tabletop bluffing game around unusual pizza toppings. Let players secretly pack slices and claim a topping; others can accept the offer or challenge it by revealing the box. Start with a computer-opponent example and support several people sharing one device, with private hands and expressive reveal animations. The objective is to shed unwanted slices, with visual cues carrying most of the explanation."
   }
 }
