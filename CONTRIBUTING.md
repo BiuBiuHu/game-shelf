@@ -19,7 +19,7 @@ For large detail views, preserve the original 16:9 gameplay framing and use a se
 
 You can also use the [public submission form](https://github.com/BiuBiuHu/game-shelf/issues/new?template=submit-game.yml). GitHub sign-in is required to submit; submissions are reviewed before being added. See our [rights and removal page](https://biubiuhu.github.io/game-shelf/rights/).
 
-For the card’s device badge, set `devices` to `["pc"]`, `["mobile"]`, or `["pc", "mobile"]`. Record only platforms supported by the creator’s documentation or verified play controls. A game loading on a phone does not establish touch support.
+For the card’s device badge, set `devices` to `["pc"]`, `["mobile"]`, or `["pc", "mobile"]`. Record only platforms supported by the creator’s documentation or verified play controls. A game loading on a phone does not establish touch support. For editorial intake, record structured `device_verification` (e.g. `{"pc": "verified_browser", "mobile": "creator_documented_unverified"}`). When present, only verified devices enter the badge and filter; keep creator-documented but untested support in the description. Emulated and physical-device checks must be labeled separately.
 
 If the author’s GitHub account is public and confirmed, add their handle (without `@`) as `creator_github`. Keep `creator_url` for the original project or creator site, and do not guess an account.
 
