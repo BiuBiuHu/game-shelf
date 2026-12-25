@@ -201,5 +201,11 @@
     "source": "https://github.com/emilyduet/opus-games/blob/dac0dc1e9a2024cf2084f5b1c0428a7112cfc2ca/prompts/boba.txt",
     "text": "請做一款手機和電腦都能玩的網頁遊戲「珍奶丟給你」。\r\n\r\n- 3D 的捷運站出口，路人一直走過來。玩家站在飲料攤後面，用手指往上滑，把珍珠奶茶丟給想喝的路人；頭上冒出泡泡的才是想喝的。\r\n- 路人有上班族、學生、阿嬤、遛狗的人、低頭滑手機的人，走路速度和接法都不一樣。丟到不想喝的人會打翻，他會嚇一跳。\r\n- 接到要有誇張又可愛的反應。連續丟中會進入狂熱時間，路人排隊來接。\r\n- 60 秒一局，最後給一張營業報告。拋物線要好瞄準，新手第 3 杯就要能丟中。\r\n",
     "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "bus-jam-emilyduet": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-games/blob/dac0dc1e9a2024cf2084f5b1c0428a7112cfc2ca/prompts/bus.txt",
+    "text": "請做一款手機和電腦都能玩的網頁遊戲「公車站大塞車」。\r\n\r\n- 3D 俯視的停車場，很多不同顏色的公車互相卡住，每台公車有箭頭。點公車，前面沒擋到就開出去，停到上面的 5 個站牌；擋到就會輕輕撞一下退回來。\r\n- 排隊的乘客照顏色上車，坐滿就開走，空出站牌。站牌都停滿又沒有人能上車，就輸了。\r\n- 至少 8 關，每一關都一定解得開，用程式驗證。\r\n- 乘客是可愛的小人，會一個一個跑上車，公車會被坐得往下沉一下。\r\n",
+    "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
   }
 }

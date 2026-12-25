@@ -1,0 +1,38 @@
+{
+  "slug": "bus-jam-emilyduet",
+  "title": "Bus Station Jam (公車站大塞車)",
+  "description": "Unblock color-coded buses and send them to five bays to collect matching passengers. EmilyDuet used Claude Opus 5.6 (high) and Claude Code. PC verified: 140 points, waiting passengers fell from 20 to 16. Touch documented; phone untested. Traditional Chinese UI.",
+  "url": "https://emilyduet.github.io/opus-games/games/bus/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-games",
+  "creator_github": "emilyduet",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/emilyduet/opus-games",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "3D",
+    "Bus",
+    "Traffic puzzle",
+    "Color matching"
+  ],
+  "controls": [
+    [
+      "Click / tap a bus",
+      "Move it in the arrow direction if the path is clear"
+    ],
+    [
+      "Match passengers",
+      "Fill the bus with the correct color to free a bay"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-games/games/bus/",
+  "prompt_url": "https://github.com/emilyduet/opus-games/blob/dac0dc1e9a2024cf2084f5b1c0428a7112cfc2ca/prompts/bus.txt"
+}
