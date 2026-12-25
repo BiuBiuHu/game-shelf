@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+rainy-forest-rally|雨林拉力赛|雨林拉力賽
 domino-cathedral-mistral-5-flash|多米诺大教堂 · Mistral 5 Flash (Preview)|多米諾大教堂 · Mistral 5 Flash (Preview)
 domino-cathedral-mistral-5-nano|多米诺大教堂 · Mistral 5 Nano (Preview)|多米諾大教堂 · Mistral 5 Nano (Preview)
 domino-cathedral-gemini-helium|多米诺大教堂 · Gemini 4 Helium|多米諾大教堂 · Gemini 4 Helium

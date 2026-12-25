@@ -1,0 +1,5 @@
+Game: Rainy Forest Rally.
+Creator: The World, Engineered.
+Original: https://www.riskyrecipe.com/play/rally/?lang=en
+Model and creation evidence: https://www.riskyrecipe.com/en/posts/rally-simulator/
+Image: Game Shelf editorial capture from actual creator-hosted game on 2026-12-25 BJT; PC arrow-key input, outside camera, cockpit camera and autopilot verified, speed 15 km/h. Actual screenshot cropped/resized only; no code, game assets or audio mirrored.

@@ -1,0 +1,53 @@
+{
+  "slug": "rainy-forest-rally",
+  "title": "Rainy Forest Rally",
+  "description": "Drive a 1.66 km rainy forest road in cockpit or exterior view. The World, Engineered used Claude Opus 5.6 and Three.js, with GPT Image and Tripo assisting assets. PC verified: keyboard, camera and autopilot at 15 km/h. First load about 26 MB; phones show only video.",
+  "url": "https://www.riskyrecipe.com/play/rally/?lang=en",
+  "creator": "The World, Engineered",
+  "creator_url": "https://www.riskyrecipe.com/en/about/",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.riskyrecipe.com/en/posts/rally-simulator/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Rally",
+    "3D",
+    "Driving",
+    "Simulation",
+    "Rain"
+  ],
+  "controls": [
+    [
+      "Arrow keys",
+      "Accelerate, brake and steer"
+    ],
+    [
+      "Space",
+      "Handbrake"
+    ],
+    [
+      "C / 1–5",
+      "Change camera"
+    ],
+    [
+      "P",
+      "Autopilot / manual drive"
+    ],
+    [
+      "Q",
+      "Quality"
+    ],
+    [
+      "R",
+      "Return to road"
+    ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=PfIYN7TU894",
+  "prompt_url": "https://www.riskyrecipe.com/en/posts/rally-simulator/",
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.riskyrecipe.com/play/rally/?lang=en"
+}
