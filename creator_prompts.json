@@ -338,5 +338,10 @@
     "kind": "adapted",
     "source": "https://www.superbash.ai/benchmarks/prompts/22-concourse-divide/",
     "text": "Build a small interactive station scene with two groups of pedestrians crossing between opposite ends. Give the operator three controllable passages. People should find available routes, avoid barriers and each other, wait when blocked and resume movement when a passage opens. Let the operator examine an individual route, crowd counts and simulation state."
+  },
+  "kanto-hoops": {
+    "kind": "adapted",
+    "source": "https://news.sulat.com/2026/12/23/kanto-hoops-agent-team/#the-prompt",
+    "text": "Design a polished, browser-based 3D street basketball game set in a Filipino neighborhood. Use a lead model to coordinate Claude Opus 5.6 workers, divide the scene and mechanics, visually review the work, and test and revise the integrated game. Produce an offline static build that works on keyboard/mouse and touch, using original or appropriately licensed assets. Prioritize enjoyable ball physics, varied game modes, and visual detail; document each agent’s changes and checks."
   }
 }

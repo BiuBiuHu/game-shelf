@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+kanto-hoops|街角篮球：Kanto Hoops|街角籃球：Kanto Hoops
 quillan-bay|奎兰湾2007：网络谜案|奎蘭灣2007：網絡謎案
 small-hours|凌晨三点：房间谜局|凌晨三點：房間謎局
 domino-sandbox|多米诺骨牌沙盒|多米諾骨牌沙盒

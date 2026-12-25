@@ -1,0 +1,5 @@
+Game: Kanto Hoops
+Creator: JP Caparas (Sulat)
+Model evidence and prompt: https://news.sulat.com/2026/12/23/kanto-hoops-agent-team/
+Original playable URL: https://kanto-hoops.gpt-6-3-astra.demos.sulat.com/
+Screenshot: editorial capture from the original game, December 26 2026. PC 60s Rush: after hold/release Space, score 2 and best 2; timer 0:55. Original artwork remains with rights holders. No game rehosting.

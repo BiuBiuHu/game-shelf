@@ -1,0 +1,46 @@
+{
+  "slug": "kanto-hoops",
+  "title": "Kanto Hoops",
+  "description": "Shoot hoops in a colorful Philippine side street, with timed and free-play modes. GPT-6.3 Astra led seven Claude Opus 5.6 agents for JP Caparas (Sulat). PC verified: held and released Space to score 2 points; author reports emulated touch, not real phones.",
+  "url": "https://kanto-hoops.gpt-6-3-astra.demos.sulat.com/",
+  "creator": "JP Caparas (Sulat)",
+  "creator_url": "https://news.sulat.com/2026/12/23/kanto-hoops-agent-team/",
+  "creator_github": "jpcaparas",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra",
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://news.sulat.com/2026/12/23/kanto-hoops-agent-team/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "coding_agent": "T3 Code",
+  "tags": [
+    "Basketball",
+    "Sports",
+    "3D",
+    "Local two-player"
+  ],
+  "controls": [
+    [
+      "Space",
+      "Hold to aim; release when green"
+    ],
+    [
+      "Mouse drag",
+      "Drag upward toward the rim and release"
+    ],
+    [
+      "Game modes",
+      "60s Rush, Last Stand, Shootout, Free Play"
+    ]
+  ],
+  "guide_url": "https://news.sulat.com/2026/12/23/kanto-hoops-agent-team/",
+  "preview_kind": "gameplay",
+  "preview_source": "https://kanto-hoops.gpt-6-3-astra.demos.sulat.com/"
+}
