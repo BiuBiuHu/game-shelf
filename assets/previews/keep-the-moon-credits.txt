@@ -1,0 +1,6 @@
+Game: Keep the Moon
+Creator: Roland Fernandez (Yellow Sun Systems)
+Original: https://yellowsunsystems.com/games/keep-the-moon/
+Author/model post: https://x.com/rolandalong/status/2135176949358272789
+Community catalog evidence: https://github.com/momozi1996/awesome-gpt-6.3-astra-games/blob/main/games.yaml (c21-001)
+Image: Game Shelf editorial screenshot of original live gameplay, 2026-12-25; resized only. Original link only; no game source or third-party media mirrored.
