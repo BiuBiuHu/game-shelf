@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+domino-cathedral-hy41|多米诺大教堂 · 混元 HY4.1 Flash|多米諾大教堂 · 混元 HY4.1 Flash
+domino-cathedral-qwen4|多米诺大教堂 · Qwen4|多米諾大教堂 · Qwen4
 slapstitch|毛线冰球：茶壶杯|毛線冰球：茶壺盃
 ember-crown-opus56|烬火王冠 · Opus 5.6|燼火王冠 · Opus 5.6
 ember-crown-neon|烬火王冠 · Gemini 4 Neon|燼火王冠 · Gemini 4 Neon

@@ -1,5 +1,18 @@
 [
   {
+    "key": "domino-cathedral",
+    "title": "Domino Cathedral",
+    "title_zh": "多米诺大教堂",
+    "title_zh_hant": "多米諾大教堂",
+    "creator": "0xBakeer",
+    "source": "https://demos.0xbakeer.com/#compare=domino-cathedral-hy4-1-flash,domino-cathedral",
+    "mode": "same",
+    "slugs": [
+      "domino-cathedral-hy41",
+      "domino-cathedral-qwen4"
+    ]
+  },
+  {
     "key": "ember-crown",
     "title": "Ember Crown",
     "title_zh": "烬火王冠",

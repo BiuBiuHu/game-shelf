@@ -1,0 +1,5 @@
+Game: Domino Cathedral · HY4.1 Flash
+Creator: 0xBakeer.
+Original: https://demos.0xbakeer.com/demos/domino-cathedral-hy4-1-flash/app/index.html
+Model evidence: https://github.com/0xBakeer/llm-demos/blob/main/demos/domino-cathedral-hy4-1-flash/meta.json
+Image: Game Shelf editorial capture of the actual interactive physics sandbox, 2026-12-25; domino cascade response. Cropped and resized only. No source code or audio mirrored.
