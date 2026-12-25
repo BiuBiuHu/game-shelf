@@ -174,5 +174,18 @@
       "penguin-post-opus56",
       "penguin-post-opus55"
     ]
+  },
+  {
+    "key": "jelly-tilt",
+    "title": "Jelly Tilt",
+    "title_zh": "果冻倾斜挑战",
+    "title_zh_hant": "果凍傾斜挑戰",
+    "creator": "ololo-dev",
+    "source": "https://github.com/ololo-dev/jelly-tilt-sonnet-5-6#readme",
+    "mode": "same",
+    "slugs": [
+      "dollop-sonnet56",
+      "lummock"
+    ]
   }
 ]

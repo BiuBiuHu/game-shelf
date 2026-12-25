@@ -7,17 +7,43 @@
   "creator_url": "https://github.com/ololo-dev/jelly-tilt-opus-5-6-blender",
   "creator_github": "ololo-dev",
   "genre": "puzzle",
-  "models": ["claude-opus-5-6"],
+  "models": [
+    "claude-opus-5-6"
+  ],
   "evidence_url": "https://github.com/ololo-dev/jelly-tilt-opus-5-6-blender",
-  "devices": ["pc"],
-  "tags": ["Physics", "Jelly", "Puzzle", "Blender"],
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Physics",
+    "Jelly",
+    "Puzzle",
+    "Blender"
+  ],
   "controls": [
-    ["Left / Right", "Tilt the valley"],
-    ["Both directions, release", "Bump"],
-    ["Down", "Split"],
-    ["Up", "Gather"],
-    ["Space", "Pause"]
+    [
+      "Left / Right",
+      "Tilt the valley"
+    ],
+    [
+      "Both directions, release",
+      "Bump"
+    ],
+    [
+      "Down",
+      "Split"
+    ],
+    [
+      "Up",
+      "Gather"
+    ],
+    [
+      "Space",
+      "Pause"
+    ]
   ],
   "preview_kind": "gameplay",
-  "preview_source": "https://ololo-dev.github.io/jelly-tilt-opus-5-6-blender/"
+  "preview_source": "https://ololo-dev.github.io/jelly-tilt-opus-5-6-blender/",
+  "prompt_url": "https://github.com/ololo-dev/jelly-tilt-opus-5-6-blender#readme",
+  "coding_agent": "Claude Code"
 }
