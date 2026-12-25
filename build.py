@@ -36,7 +36,7 @@ WEB_ANALYTICS = (
 )
 
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
-OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent", "video_url", "prompt_url", "preview_kind", "launch_variant"}
+OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent", "video_url", "prompt_url", "preview_kind", "launch_variant", "device_verification"}
 
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
           "shooter": "Shooter", "puzzle": "Puzzle", "strategy": "Strategy", "simulation": "Simulation", "other": "Other"}
@@ -79,6 +79,15 @@ def verify(entry, filename):
     devices = entry.get("devices", [])
     if not isinstance(devices, list) or any(d not in ("pc", "mobile") for d in devices) or len(set(devices)) != len(devices):
         raise ValueError("Device tags must be pc or mobile, without duplicates")
+    if "device_verification" in entry:
+        evidence = entry["device_verification"]
+        verified = {"verified_browser", "verified_emulated", "verified_physical"}
+        if (not isinstance(evidence, dict) or not evidence
+                or any(d not in ("pc", "mobile") or status not in verified | {"creator_documented_unverified"}
+                       for d, status in evidence.items())):
+            raise ValueError("Invalid structured device verification")
+        if set(devices) != {d for d, status in evidence.items() if status in verified}:
+            raise ValueError("Device tags must match verified devices")
     if "preview_kind" in entry and (entry["preview_kind"] not in ("gameplay", "cover") or not entry.get("preview_source")):
         raise ValueError("preview_kind must be gameplay or cover and requires preview_source")
     if "preview_source" in entry and not (HERE/"assets"/"previews"/f"{filename}.webp").is_file():

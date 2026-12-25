@@ -32,10 +32,13 @@
   ],
   "evidence_url": "https://www.reddit.com/r/ClaudeAI/comments/1ythzim/i_cant_stop_making_games_with_opus_56_now/",
   "devices": [
-    "pc",
-    "mobile"
+    "pc"
   ],
   "guide_url": "https://github.com/Meenic/press-any-bell",
   "preview_kind": "gameplay",
-  "preview_source": "https://press-any-bell.meenic.workers.dev/games/quillan-bay/"
+  "preview_source": "https://press-any-bell.meenic.workers.dev/games/quillan-bay/",
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  }
 }
