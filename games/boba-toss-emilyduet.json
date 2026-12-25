@@ -1,0 +1,38 @@
+{
+  "slug": "boba-toss-emilyduet",
+  "title": "Bubble Tea Toss (珍奶丟給你)",
+  "description": "Run a 3D bubble-tea stall outside a metro station. Swipe to toss drinks to waiting customers in a 60-second round. EmilyDuet used Claude Opus 5.6 (high) and Claude Code. PC throws and spill feedback verified; touch documented, phone untested. Traditional Chinese UI.",
+  "url": "https://emilyduet.github.io/opus-games/games/boba/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-games",
+  "creator_github": "emilyduet",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/emilyduet/opus-games",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "3D",
+    "Bubble tea",
+    "Timing",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Drag / swipe up",
+      "Toss the drink toward a customer"
+    ],
+    [
+      "Aim for a drink bubble",
+      "Deliver to a customer who wants bubble tea"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-games/games/boba/",
+  "prompt_url": "https://github.com/emilyduet/opus-games/blob/dac0dc1e9a2024cf2084f5b1c0428a7112cfc2ca/prompts/boba.txt"
+}

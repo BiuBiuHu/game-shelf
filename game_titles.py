@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+boba-toss-emilyduet|珍珠奶茶投递|珍奶丟給你
 dollop-fable52|果冻翻滚 · Fable 5.2|果凍翻滾 · Fable 5.2
 plip-neon|Plip：倾斜草甸|Plip：傾斜草甸
 dollop-sonnet56|果冻翻滚：倾斜山丘|果凍翻滾：傾斜山丘
