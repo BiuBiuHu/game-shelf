@@ -1,0 +1,45 @@
+{
+  "slug": "secondhand-legends",
+  "title": "Secondhand Legends",
+  "description": "Run a pixel-art shop near a dangerous valley, appraise, trade and repair adventurers' items, and pay rent on day seven. PC verified: chose a shop emblem, began day one, opened the ledger and moved inside the shop. English/Turkish; touch documented, not tested.",
+  "url": "https://press-any-bell.meenic.workers.dev/games/secondhand-legends/",
+  "genre": "simulation",
+  "tags": [
+    "Shopkeeping",
+    "Pixel art",
+    "Story",
+    "Management"
+  ],
+  "controls": [
+    [
+      "A / D or click",
+      "Move"
+    ],
+    [
+      "E",
+      "Interact"
+    ],
+    [
+      "L",
+      "Open ledger"
+    ],
+    [
+      "Mouse / touch",
+      "Interact with inventory and menus"
+    ]
+  ],
+  "creator": "Meenic (AcanthisittaNo249)",
+  "creator_url": "https://github.com/Meenic",
+  "creator_github": "Meenic",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeAI/comments/1ythzim/i_cant_stop_making_games_with_opus_56_now/",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "guide_url": "https://github.com/Meenic/press-any-bell",
+  "preview_kind": "gameplay",
+  "preview_source": "https://press-any-bell.meenic.workers.dev/#secondhand-legends"
+}
