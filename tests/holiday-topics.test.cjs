@@ -53,3 +53,19 @@ test('Christmas theme is local to its 15 routes, static and accessible',()=>{
   }
  }
 });
+
+test('seasonal navigation remains available after leaving the theme in all 15 languages',()=>{
+ for(const l of locales){
+  const base='https://gameshelf.top/'+l;
+  for(const path of ['', 'models/', 'games/tinsel-line/', 'games/frog-ferry/', 'same-brief-challenges/', 'page/2/', 'rights/', route]){
+   const html=read(l,path);
+   const nav=html.match(/<nav class="header-nav"[^>]*>[^]*?<\/nav>/)[0];
+   const entries=[...nav.matchAll(/<a class="seasonal-nav" href="([^"]+)"( aria-current="page")?>/g)];
+   assert.equal(entries.length,1,l+path);
+   assert.equal(new URL(entries[0][1],base+path).href,base+route);
+   assert.equal(Boolean(entries[0][2]),path===route);
+   if(path===route)assert.equal((nav.match(/aria-current=/g)||[]).length,1);
+   if(l==='zh/')assert.ok(nav.includes('圣诞游戏'));
+  }
+ }
+});

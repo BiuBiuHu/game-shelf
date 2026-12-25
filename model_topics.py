@@ -326,7 +326,7 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     schema=structured({"@type":"CollectionPage","url":base+prefix+route,"inLanguage":lang,"name":heading,
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
     loc=base+prefix+route
-    section = "challenges" if is_round else "browse" if route==HOLIDAY_ROUTE else "models"
+    section = "challenges" if is_round else "seasonal" if route==HOLIDAY_ROUTE else "models"
     current = "page" if route=="models/" else "location"
     candidates = sorted(entries, key=lambda entry: entry["slug"] != "tire-money") if route == model_route("claude-opus-5-6") else entries
     if route == HOLIDAY_ROUTE:
@@ -336,7 +336,7 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
         template=template.replace('<h1>{{HEADING}}</h1><p class="topic-intro">{{INTRO}}</p>',
                                   '<section class="seasonal-hero" aria-labelledby="seasonal-title"><h1 id="seasonal-title">{{HEADING}}</h1><p class="topic-intro">{{INTRO}}</p></section>',1)
     page=render(template,**meta(base,route,lang,heading+" | Game Shelf",description),
-                HEADER=site_header(root,assets,versions["MARKVER"],section,current),
+                HEADER=site_header(root,assets,versions["MARKVER"],section,current,lang=lang,seasonal=versions["SEASONAL_NAV"]),
                 ASSETS=assets, ROOT=root, HEADING=escape(heading), INTRO=escape(intro), EXTRA=extra,
                 SOCIAL=collection_social(base,heading+" | Game Shelf",description,candidates,display_title,lang),
                 TOPICLINKS=mark, CARDS="".join(cards), PROMPTSSECTION=prompts, SCHEMA=schema, **versions)
@@ -410,7 +410,7 @@ def write_challenge_column(base,out,prefix,lang,rounds,models,genres,template,re
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
     search_description = intro + (" " + " · ".join(item["name"] for item in items[:4]) if items else "")
     html=render(template,**meta(base,CHALLENGE_ROUTE,lang,SEARCH_TITLES[lang]+" | Game Shelf",search_description),
-                HEADER=site_header(root,assets,versions["MARKVER"],"challenges"),
+                HEADER=site_header(root,assets,versions["MARKVER"],"challenges",lang=lang,seasonal=versions["SEASONAL_NAV"]),
                 ASSETS=assets,ROOT=root,HEADING=escape(title),INTRO=escape(intro),
                 EXTRA=compare_view_switch(lang,"game")+f'<p class="challenge-note">{escape(disclosure)}</p>',TOPICLINKS="",
                 CARDS="".join(sections),PROMPTSSECTION="",SCHEMA=schema,
@@ -442,7 +442,7 @@ def write_model_pairs(base,out,prefix,lang,pairs,rounds,models,genres,template,r
         schema=structured({"@type":"CollectionPage","url":loc,"inLanguage":lang,"name":heading,
                            "mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i,"name":n,"url":base+prefix+r} for i,(r,n) in enumerate(items,1)]}})
         html=render(template,**meta(base,route,lang,heading+" | Game Shelf",desc),
-                    HEADER=site_header(root,assets,versions["MARKVER"],"challenges","location"),
+                    HEADER=site_header(root,assets,versions["MARKVER"],"challenges","location",lang=lang,seasonal=versions["SEASONAL_NAV"]),
                     ASSETS=assets,ROOT=root,HEADING=escape(display_heading or heading),INTRO=escape(visible_intro or desc),EXTRA=extra,
                     TOPICLINKS="".join(f'<a class="btn" href="{root+r}">{escape(n)}</a>' for r,n in links),
                     CARDS=cards,PROMPTSSECTION="",SCHEMA=schema,

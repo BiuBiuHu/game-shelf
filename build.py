@@ -331,6 +331,7 @@ def main():
             raise SystemExit(f"Missing game or detail screenshot: {slug}")
     comparisons_by_game = challenge_links(catalog)
     seasonal = holiday_entries(catalog)
+    versions["SEASONAL_NAV"] = bool(seasonal)
     seasonal_slugs = {e["slug"] for e in seasonal}
     catalog.sort(key=lambda e: (not has_gameplay_preview(e), e["slug"] != "cloudtail", e["title"].casefold()))
     out.mkdir(parents=True, exist_ok=True)
@@ -355,7 +356,7 @@ def main():
             folder.mkdir(parents=True,exist_ok=True)
             loc=base+prefix+route
             section = "browse" if not route or route.startswith("page/") else ""
-            header = site_header(kwargs["ROOT"],kwargs["ASSETS"],versions["MARKVER"],section)
+            header = site_header(kwargs["ROOT"],kwargs["ASSETS"],versions["MARKVER"],section,lang=lang,seasonal=versions["SEASONAL_NAV"])
             (folder/"index.html").write_text(apply_static(render(template, HEADER=header, **kwargs, **versions),lang))
             locations.append(loc)
             if tracking and (route.startswith("games/") or not route):

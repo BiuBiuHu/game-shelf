@@ -61,3 +61,19 @@ def holiday_home_link(lang, root, entries):
         return ""
     return (f'<section class="topic-links" aria-label="{escape(COPY[lang][0])}">'
             f'<a class="btn" data-seasonal-collection href="{escape(root+ROUTE)}">🎄 {escape(COPY[lang][0])}</a></section>')
+
+# Single reusable seasonal navigation slot. Rotate the featured campaign here
+# without deleting the previous collection or changing its canonical route.
+NAV_LABELS = {
+    "en": "Christmas", "zh-Hans": "圣诞游戏", "zh-Hant": "聖誕遊戲",
+    "es": "Navidad", "pt": "Natal", "fr": "Noël", "de": "Weihnachten",
+    "ja": "クリスマス", "ko": "크리스마스", "ar": "عيد الميلاد",
+    "hi": "क्रिसमस गेम", "id": "Natal", "ru": "Рождество",
+    "it": "Natale", "tr": "Noel",
+}
+
+def seasonal_nav_link(root, lang, active):
+    label = NAV_LABELS[lang]
+    current = ' aria-current="page"' if active else ""
+    return (f'<a class="seasonal-nav" href="{escape(root+ROUTE)}"{current}>'
+            f'<span aria-hidden="true">🎄</span><span>{escape(label)}</span></a>')
