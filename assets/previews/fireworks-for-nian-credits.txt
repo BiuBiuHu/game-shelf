@@ -1,0 +1,5 @@
+Game: 烟花炸年兽 · 回声游戏厅 (Fireworks for Nian)
+Creator: zhgarylu / contributor initial concept as documented by creator
+Original: https://zhgarylu.github.io/everyday-game/nian/
+Source and model attribution: https://github.com/zhgarylu/everyday-game
+Image: Game Shelf editorial screenshot of original live gameplay, 2026-12-25; resized only. No game files or source mirrored.

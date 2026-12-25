@@ -1,0 +1,45 @@
+{
+  "slug": "fireworks-for-nian",
+  "title": "Fireworks for Nian (烟花炸年兽)",
+  "description": "Defend a rooftop with fireworks against Nian and collect coins for upgrades. zhgarylu credits Claude Fable 5.2; original release Nov 28. PC drag aiming and hits verified; portrait touch documented, phone untested. Chinese interface.",
+  "url": "https://zhgarylu.github.io/everyday-game/nian/",
+  "creator": "zhgarylu · 回声游戏厅",
+  "creator_url": "https://github.com/zhgarylu/everyday-game",
+  "creator_github": "zhgarylu",
+  "genre": "shooter",
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/zhgarylu/everyday-game",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Lunar New Year",
+    "Fireworks",
+    "Arcade",
+    "Portrait"
+  ],
+  "controls": [
+    [
+      "Click and drag / touch",
+      "Aim the fireworks"
+    ],
+    [
+      "Collect coins",
+      "Choose upgrades"
+    ],
+    [
+      "Space / special button",
+      "Launch a charged grand firework"
+    ],
+    [
+      "M",
+      "Mute"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://zhgarylu.github.io/everyday-game/nian/"
+}

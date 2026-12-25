@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+fireworks-for-nian|烟花炸年兽|煙花炸年獸
 maze-munch-opus|迷宫吞食 3D：立体花园|迷宮吞食 3D：立體花園
 maze-munch-astra|迷宫吞食 3D：霓虹迷宫|迷宮吞食 3D：霓虹迷宮
 hole-market-emilyduet|黑洞吃夜市|黑洞吃夜市
