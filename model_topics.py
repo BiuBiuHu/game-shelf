@@ -8,6 +8,7 @@ from challenge_column import COPY as CHALLENGES, ROUTE as CHALLENGE_ROUTE, ROUND
 from quick_art import has_gameplay_preview
 from site_header import site_header
 from social_cards import collection_social
+from holiday_topics import ROUTE as HOLIDAY_ROUTE, COPY as HOLIDAY_COPY, holiday_entries
 from gpt_topic_copy import COPY as GPT_COPY, PICK_LINKS, PICK_SLUGS
 from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY
 
@@ -155,6 +156,8 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
                           and has_gameplay_preview(parts[s]) for s in slugs)]
     pair_rounds += [(route_for(round_), games, round_["mode"]) for round_, games in editorial_rounds]
     model_pairs = pairs_from_rounds(pair_rounds)
+    seasonal_games = holiday_entries(catalog)
+    seasonal_slugs = {e["slug"] for e in seasonal_games}
     groupings={**exact, **FAMILIES}
     pages=[]
     for lang,prefix in LOCALES.items():
@@ -216,6 +219,8 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
             for round_, round_games in editorial_rounds:
                 if any(any(m in e["models"] for m in keys) for e in round_games):
                     related.append((route_for(round_), round_copy(round_, round_games, lang, models)[0]))
+            if any(e["slug"] in seasonal_slugs for e in games):
+                related.append((HOLIDAY_ROUTE, HOLIDAY_COPY[lang][0]))
             if model_pairs:
                 related.insert(0, (PAIR_HUB, PAIR_COPY[lang][0]))
                 related[1:1] = [(pair_route(pair), pair_name(pair, models)) for pair, rows in model_pairs.items()
@@ -234,6 +239,17 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
             pages.append(write_topic(base,out,prefix,lang,RACE_ROUTE,raceheading,raceintro,raceintro,origin,racers,
                 [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",tx["label"])]+pair_links_for(RACE_ROUTE),models,genres,template,render,structured,versions))
         links=[(PAIR_HUB,PAIR_COPY[lang][0]),(CHALLENGE_ROUTE,CHALLENGES[lang][0])]+[(r,n+" · "+str(len(g))) for r,n,g in directory_links]
+        if seasonal_games:
+            holiday_title, holiday_intro = HOLIDAY_COPY[lang]
+            holiday_models = list(dict.fromkeys(m for e in seasonal_games for m in e["models"]))
+            related = [(model_route(m), models[m]) for m in holiday_models]
+            related.append(("models/", tx["label"]))
+            holiday_round = next((r for r, _ in editorial_rounds if r["key"] == "christmas-express"), None)
+            if holiday_round:
+                related.insert(0, (route_for(holiday_round), title_for(holiday_round, lang)))
+            pages.append(write_topic(base,out,prefix,lang,HOLIDAY_ROUTE,holiday_title,holiday_intro,holiday_intro,"",
+                         seasonal_games,related,models,genres,template,render,structured,versions))
+            links.insert(0, (HOLIDAY_ROUTE, holiday_title))
         if has_night:
             nightheading,nightintro=NIGHT_COPY[lang]
             origin=f'<p><a href="{NIGHT_SOURCE}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: Ediz Ege Mercan</a></p>'
@@ -310,7 +326,7 @@ def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entri
     schema=structured({"@type":"CollectionPage","url":base+prefix+route,"inLanguage":lang,"name":heading,
                        "mainEntity":{"@type":"ItemList","itemListElement":items}})
     loc=base+prefix+route
-    section = "challenges" if is_round else "models"
+    section = "challenges" if is_round else "browse" if route==HOLIDAY_ROUTE else "models"
     current = "page" if route=="models/" else "location"
     candidates = sorted(entries, key=lambda entry: entry["slug"] != "tire-money") if route == model_route("claude-opus-5-6") else entries
     page=render(template,**meta(base,route,lang,heading+" | Game Shelf",description),

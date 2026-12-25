@@ -8,6 +8,7 @@ import re
 import shutil
 from urllib.parse import urlsplit
 from model_filter import ORDER_LABELS, VENDORS, newest_models
+from holiday_topics import ROUTE as HOLIDAY_ROUTE, COPY as HOLIDAY_COPY, holiday_entries, holiday_home_link
 from model_topics import add_topics, model_route, challenge_links, localized_challenge_link
 from localization import CONTROL, LOCALES, MESSAGES, TEXT, RIGHTS_TEXT, apply_static, meta
 from game_translations import DESCRIPTIONS
@@ -245,7 +246,7 @@ def detail_cover(entry, root):
             ' alt="" decoding="async" fetchpriority="high"></div>')
 
 
-def detail(entry, assets="../../", lang="en", compare_links=()):
+def detail(entry, assets="../../", lang="en", compare_links=(), seasonal=False):
     creator = escape(entry["creator"])
     if "creator_url" in entry:
         creator = f'<a href="{escape(entry["creator_url"])}" target="_blank" rel="external noopener noreferrer">{creator}</a>'
@@ -271,6 +272,8 @@ def detail(entry, assets="../../", lang="en", compare_links=()):
     for route, index in compare_links:
         label = localized_challenge_link(route, index, lang)
         model_links += f'<a class="btn" data-game-round href="../../{route}">{escape(label)}</a>'
+    if seasonal:
+        model_links += f'<a class="btn" data-seasonal-collection href="../../{HOLIDAY_ROUTE}">{escape(HOLIDAY_COPY[lang][0])}</a>'
     linked = f'<div class="detail-model-links">{model_links}</div>' if model_links else ""
     shown_title = display_title(entry, lang)
     original = (f'<p class="original-title"><bdi>{escape(entry["title"])}</bdi></p>'
@@ -327,6 +330,8 @@ def main():
         if slug not in {entry["slug"] for entry in catalog} or not (HERE/"assets"/"previews"/"detail"/f"{slug}.webp").is_file():
             raise SystemExit(f"Missing game or detail screenshot: {slug}")
     comparisons_by_game = challenge_links(catalog)
+    seasonal = holiday_entries(catalog)
+    seasonal_slugs = {e["slug"] for e in seasonal}
     catalog.sort(key=lambda e: (not has_gameplay_preview(e), e["slug"] != "cloudtail", e["title"].casefold()))
     out.mkdir(parents=True, exist_ok=True)
     for asset in (HERE/"assets").iterdir():
@@ -384,7 +389,7 @@ def main():
                  FILTERS=filters(catalog,lang), TOTAL=str(len(catalog)),
                  FILTERTITLE=escape(CATALOG_COPY[lang][0]), SEARCHLABEL=escape(CATALOG_COPY[lang][1]),
                  EDITOR=editor_picks(catalog,lang,catalog_assets,d,MODELS) if page==1 else "",
-                 NEWEST=newest(catalog,lang) if page==1 else "",
+                 NEWEST=(newest(catalog,lang)+holiday_home_link(lang, relative_root, seasonal)) if page==1 else "",
                  RACES=escape(RACE_LABEL.get(lang,["AI racing comparison"])[0]), RACEURL=RACE_ROUTE)
         emit("rights/",rights_template, **meta(base,"rights/",lang,d["rightsLink"]+" | Game Shelf",RIGHTS_TEXT[lang]),
              ROOT="../", ASSETS="../"+preview_path, REPOSITORY=REPOSITORY, RIGHTS=escape(RIGHTS_TEXT[lang]),
@@ -407,7 +412,7 @@ def main():
                  ROOT="../../", ASSETS=assets, SCHEMA=schema,
                  SOCIAL=social_meta(base, name+" | Game Shelf", game_share_description(entry, lang, MODELS), game_image(raw),
                                     name if has_gameplay_preview(raw) else "Game Shelf"),
-                 ARTICLE=detail(entry,assets,lang,comparisons_by_game.get(entry["slug"], ())))
+                 ARTICLE=detail(entry,assets,lang,comparisons_by_game.get(entry["slug"], ()), entry["slug"] in seasonal_slugs))
     locations.extend(add_topics(catalog, MODELS, GENRES, base, out, (HERE/"templates"/"model-topic.html").read_text(),
                                 render, structured_data, versions))
     if tracking:
