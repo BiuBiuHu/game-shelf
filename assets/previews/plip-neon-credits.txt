@@ -1,0 +1,4 @@
+Game and artwork: ololo-dev
+Original playable source: https://ololo-dev.github.io/jelly-tilt-gemini-4-neon/
+Creator evidence: https://github.com/ololo-dev/jelly-tilt-gemini-4-neon
+Editorial screenshot captured during desktop browser gameplay on 2026-12-25; Meadow 01, 3/5 berries, music/SFX muted. Not a generated cover; game remains at creator source.

@@ -15,7 +15,9 @@ test('Astra topic points to the original prompt without copying it or altering c
   assert.match(page, /https:\/\/x\.com\/TokenGremlin\/status\/2131657235101045177/);
   assert.match(page, /rel="canonical" href="https:\/\/gameshelf\.top\/es\/gpt-6-3-astra-games\/"/);
   assert.doesNotMatch(page, /Build a beautiful third-person 3D cycling game/);
-  assert.doesNotMatch(read('gemini-4-games/index.html'), /id="creator-prompts"/);
+  assert.match(read('gemini-4-games/index.html'), /id="creator-prompts"/);
+  assert.match(read('gemini-4-games/index.html'), /https:\/\/github\.com\/ololo-dev\/jelly-tilt-gemini-4-neon#readme/);
+  assert.doesNotMatch(read('gemini-4-hydrogen-games/index.html'), /id="creator-prompts"/);
 });
 
 test('featured creator sources are optional, localized links without media auto-loading', () => {

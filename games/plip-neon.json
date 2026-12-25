@@ -1,0 +1,49 @@
+{
+  "slug": "plip-neon",
+  "title": "Plip — Tilt the Meadow",
+  "description": "Roll a soft orange jelly by tilting the meadow, collect berries, split and gather to reach the flag. Twelve levels; 3/5 berries collected on PC. Gemini 4 Neon used eight public skills in the Jelly Tilt project. Mobile documented; phone untested.",
+  "url": "https://ololo-dev.github.io/jelly-tilt-gemini-4-neon/",
+  "creator": "ololo-dev",
+  "creator_url": "https://github.com/ololo-dev/jelly-tilt-gemini-4-neon",
+  "creator_github": "ololo-dev",
+  "genre": "puzzle",
+  "models": [
+    "gemini-4-neon"
+  ],
+  "coding_agent": "Antigravity CLI",
+  "evidence_url": "https://github.com/ololo-dev/jelly-tilt-gemini-4-neon",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Physics",
+    "Jelly",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Left / Right or A / D",
+      "Tilt"
+    ],
+    [
+      "Both directions",
+      "Bump"
+    ],
+    [
+      "S",
+      "Split"
+    ],
+    [
+      "G / Shift",
+      "Gather"
+    ],
+    [
+      "Esc / R",
+      "Pause / restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ololo-dev.github.io/jelly-tilt-gemini-4-neon/",
+  "prompt_url": "https://github.com/ololo-dev/jelly-tilt-gemini-4-neon#readme"
+}
