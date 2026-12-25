@@ -1,0 +1,2 @@
+MAZE MUNCH 3D (Opus 5.6), benchmark build by GameSlop. Original game: https://gameslop.live/lab/retro-3d/claude-opus-5-6-maze-1/
+Game Shelf editorial screenshot captured 2026-12-25; PC gameplay verified (30 points, seeds 177→174, camera change). Source and shared brief: https://gameslop.live/astra-6-3-vs-opus-5-6/. Author attribution retained; no game files or third-party media redistributed. Thumbnails cropped; detail preserves original framing.

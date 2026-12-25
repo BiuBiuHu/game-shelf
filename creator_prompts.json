@@ -213,5 +213,15 @@
     "source": "https://github.com/emilyduet/opus-games/blob/dac0dc1e9a2024cf2084f5b1c0428a7112cfc2ca/prompts/hole.txt",
     "text": "請做一款手機和電腦都能玩的網頁遊戲「黑洞吃夜市」。\r\n\r\n- 3D 的台灣夜市，玩家控制地上的一個黑洞，用手指拖著移動。比洞小的東西會真的歪掉、掉進去，吃越多洞越大。\r\n- 從竹籤、飲料杯開始吃，然後是椅子、招牌、攤車，最後把整棟樓吃掉。至少 25 種東西，物理要好看：先傾斜、再滑進去。\r\n- 限時 90 秒，看你能吃掉夜市的百分之幾。旁邊有其他小黑洞在搶。\r\n- 洞變大的時候，鏡頭會慢慢拉高，讓人覺得自己變巨大。\r\n",
     "license": "Original prompt by EmilyDuet; CC BY-NC 4.0 (non-commercial use only). Source: https://github.com/emilyduet/opus-games ; license: https://creativecommons.org/licenses/by-nc/4.0/ . Text unchanged; not covered by any general Game Shelf repository license. Remove or seek separate permission before commercial reuse."
+  },
+  "maze-munch-opus": {
+    "kind": "adapted",
+    "source": "https://gameslop.live/astra-6-3-vs-opus-5-6/",
+    "text": "Design an original 3D maze chase for the browser. Have the player collect all the items while four opponents pursue them; temporary power-ups let the player turn the tables. Include a score, lives, clear and restart states, and keyboard movement. Use an original visual identity and self-contained assets."
+  },
+  "maze-munch-astra": {
+    "kind": "adapted",
+    "source": "https://gameslop.live/astra-6-3-vs-opus-5-6/",
+    "text": "Design an original 3D maze chase for the browser. Have the player collect all the items while four opponents pursue them; temporary power-ups let the player turn the tables. Include a score, lives, clear and restart states, and keyboard movement. Use an original visual identity and self-contained assets."
   }
 }

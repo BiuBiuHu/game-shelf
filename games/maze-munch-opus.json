@@ -1,0 +1,44 @@
+{
+  "slug": "maze-munch-opus",
+  "title": "MAZE MUNCH 3D (Opus 5.6)",
+  "description": "Guide a pink creature through a 3D garden maze. Collect seeds and dodge four rivals; moonberries let you bite back. PC verified: 30 points, seeds left 177→174, camera change. Touch documented; phone untested.",
+  "url": "https://gameslop.live/lab/retro-3d/claude-opus-5-6-maze-1/",
+  "creator": "GameSlop",
+  "creator_url": "https://gameslop.live/",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://gameslop.live/astra-6-3-vs-opus-5-6/",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "preview_source": "https://gameslop.live/lab/retro-3d/claude-opus-5-6-maze-1/",
+  "preview_kind": "gameplay",
+  "tags": [
+    "3D",
+    "Maze",
+    "Arcade",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "Enter / click",
+      "Start the game"
+    ],
+    [
+      "Arrow keys / WASD",
+      "Move through the maze"
+    ],
+    [
+      "C",
+      "Change camera"
+    ],
+    [
+      "Power item",
+      "Temporarily turn the tables on rivals"
+    ]
+  ],
+  "prompt_url": "https://gameslop.live/astra-6-3-vs-opus-5-6/"
+}

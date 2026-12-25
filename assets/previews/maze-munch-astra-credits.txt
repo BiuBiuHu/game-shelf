@@ -1,0 +1,2 @@
+MAZE MUNCH 3D (GPT-6.3 Astra), benchmark build by GameSlop. Original game: https://gameslop.live/lab/retro-3d/gpt-6-3-astra-maze-1/
+Game Shelf editorial screenshot captured 2026-12-25; PC gameplay verified (40 points, dots 208→204). Source and shared brief: https://gameslop.live/astra-6-3-vs-opus-5-6/. Author attribution retained; no game files or third-party media redistributed. Thumbnails cropped; detail preserves original framing.
