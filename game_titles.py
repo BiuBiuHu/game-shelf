@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+mall-rats-gt|商场狂飙：Mall Rats GT|商場狂飆：Mall Rats GT
 pizza-bluff|披萨大忽悠：Pizza Bluff|披薩大忽悠：Pizza Bluff
 kanto-hoops|街角篮球：Kanto Hoops|街角籃球：Kanto Hoops
 quillan-bay|奎兰湾2007：网络谜案|奎蘭灣2007：網絡謎案
