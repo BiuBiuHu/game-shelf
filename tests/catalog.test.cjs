@@ -154,7 +154,7 @@ test("GPT-6.3 collection is crawlable in English and Simplified Chinese", () => 
     assert.match(html, /hreflang="en"/);
     assert.match(html, /hreflang="zh-Hans"/);
     for (const game of modelGames) {
-      assert.ok(html.includes(`href="${game.url}" target="_blank"`));
+      assert.ok(html.includes(`href="${game.url.replace(/&/g, "&amp;")}" target="_blank"`));
       assert.ok(html.includes(game.evidence_url));
       assert.ok(html.includes(`games/${game.slug}/`));
     }
