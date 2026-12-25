@@ -60,3 +60,25 @@ test('Russian Astra landing has playable device guidance and stable canonical', 
   assert.ok(page.includes('rel="canonical" href="https://gameshelf.top/ru/gpt-6-3-astra-games/"'));
   assert.ok(page.includes('hreflang="en"'));
 });
+
+test('Opus 5.6 model topic discovers all verified prompt records and links to their detail panel', () => {
+  const { readdirSync } = require('node:fs');
+  const records = JSON.parse(readFileSync('creator_prompts.json','utf8'));
+  const games = readdirSync('games').filter(p=>p.endsWith('.json')).map(p=>JSON.parse(readFileSync('games/'+p,'utf8')));
+  const picks = games.filter(g=>(g.models||[]).includes('claude-opus-5-6') && (g.prompt_url || records[g.slug]));
+  assert.ok(picks.some(g=>records[g.slug]&&!g.prompt_url));
+  for (const locale of ['', 'zh/', 'zh-hant/', 'es/', 'pt/', 'fr/', 'de/', 'ja/', 'ko/', 'ar/', 'hi/', 'id/', 'ru/', 'it/', 'tr/']) {
+    const page=read(locale+'claude-opus-5-6-games/index.html');
+    const section=page.match(/<section id="creator-prompts"[^>]*>[\s\S]*?<\/section>/)[0];
+    assert.equal((section.match(/<li>/g)||[]).length,picks.length,locale);
+    assert.ok(section.includes('<small>('+picks.length+')</small>'));
+    assert.match(page,new RegExp('href="#creator-prompts"[^>]*>[^<]*\\('+picks.length+'\\)'));
+    for(const game of picks) {
+      const anchor=records[game.slug]?'#creation-prompt':'';
+      assert.ok(section.includes('href="../games/'+game.slug+'/'+anchor+'"'),locale+game.slug);
+      if(records[game.slug]) assert.match(read(locale+'games/'+game.slug+'/index.html'),/id="creation-prompt"/);
+      if(game.prompt_url) assert.ok(section.includes(game.prompt_url.replaceAll('&','&amp;')));
+    }
+    assert.ok(page.includes('rel="canonical" href="https://gameshelf.top/'+locale+'claude-opus-5-6-games/"'));
+  }
+});
