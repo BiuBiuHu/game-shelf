@@ -1,0 +1,52 @@
+{
+  "slug": "find-santa-in-korea",
+  "title": "Find Santa in Korea",
+  "description": "Explore Korean landmarks in 3D and hunt for six hidden treasures per location, including Santa in a traditional gat. PC tested in Seoul Starfield Library: hints moved the camera to the target area; collection unfinished. Phone touch and multiplayer not tested.",
+  "url": "https://santa.ystory.co/?site=21&seed=1225&lang=en",
+  "creator": "@ystory84",
+  "creator_url": "https://astra-games.ycombinator.com/u/ystory84",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/find-santa-in-korea-1wp",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Hidden object",
+    "Christmas",
+    "Korea",
+    "Travel"
+  ],
+  "controls": [
+    [
+      "Mouse drag / arrow keys",
+      "Move view"
+    ],
+    [
+      "Scroll / + / −",
+      "Zoom"
+    ],
+    [
+      "Q / E",
+      "Rotate"
+    ],
+    [
+      "Click / Enter",
+      "Pick a visible target"
+    ],
+    [
+      "H / Hint",
+      "Show a clue"
+    ]
+  ],
+  "prompt_url": "https://astra-games.ycombinator.com/g/find-santa-in-korea-1wp",
+  "preview_kind": "gameplay",
+  "preview_source": "https://santa.ystory.co/?site=21&seed=1225&lang=en"
+}

@@ -16,14 +16,16 @@ test('Christmas games collection is localized, discoverable and has real creator
   assert.ok(read(l,'models/').includes('href="../'+route+'"'));
   assert.ok(read(l,'claude-opus-5-6-games/').includes('href="../'+route+'"'));
   const items=JSON.parse(page.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]).mainEntity.itemListElement;
-  assert.equal(items.length,17);
+  const curated=[...readFileSync("holiday_topics.py","utf8").match(/SLUGS = \(([\s\S]*?)\)/)[1].matchAll(/"([^"]+)"/g)].map(m=>m[1]);
+  assert.deepEqual(items.map(item=>item.url.split("/").at(-2)),curated);
+  assert.ok(items.some(item=>item.url.endsWith("/games/find-santa-in-korea/")));
   for(const {url} of items){
    const slug=url.split('/').at(-2);
    const game=JSON.parse(readFileSync('games/'+slug+'.json','utf8'));
    assert.ok(game.preview_source);
    assert.ok(existsSync('_site/previews/'+slug+'.webp'));
    assert.ok(page.includes('previews/'+slug+'.webp'));
-   assert.ok(page.includes(game.url));
+   assert.ok(page.includes(game.url.replace(/&/g,"&amp;")));
    assert.ok(page.includes(game.evidence_url));
    assert.ok(read(l,'games/'+slug+'/').includes('data-seasonal-collection href="../../'+route+'"'));
   }

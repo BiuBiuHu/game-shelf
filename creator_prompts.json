@@ -353,5 +353,10 @@
     "kind": "adapted",
     "source": "https://mall-rats-gt.opus5-6.demos.sulat.com/PROMPT.md",
     "text": "Create a fast, retro-styled 3D racing game inside a shopping mall after closing. Put the player in a quirky compact car competing with distinctive rivals, with an indoor route through shops and the food court, moving obstacles, tempting shortcuts and a rooftop destination. Make the controls immediately understandable, offer car customization, and encourage repeat races with minimal written instructions."
+  },
+  "find-santa-in-korea": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/find-santa-in-korea-1wp",
+    "text": "Build a browser hidden-object game around recognizable Korean destinations. Recreate their characteristic views in Three.js, including the Starfield Library escalator, and allow players to explore by moving the camera. Each scene contains six collectible objects with six possible positions each; a shareable seed reproduces the layout. Make the icons correspond to the objects, supply progressive hints, prevent selection through occluding geometry, and count each find once. Validate all hiding locations through ordinary browser interaction and let a replay generate a fresh layout."
   }
 }
