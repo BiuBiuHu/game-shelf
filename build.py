@@ -13,6 +13,7 @@ from localization import CONTROL, LOCALES, MESSAGES, TEXT, RIGHTS_TEXT, apply_st
 from game_translations import DESCRIPTIONS
 from game_titles import display_title
 from discovery import newest
+from same_brief_rounds import validate_launch_sources
 from creator_resources import creator_resources
 from prompt_panel import validate_prompts
 from catalog_copy import COPY as CATALOG_COPY
@@ -34,7 +35,7 @@ WEB_ANALYTICS = (
 )
 
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
-OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent", "video_url", "prompt_url", "preview_kind"}
+OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent", "video_url", "prompt_url", "preview_kind", "launch_variant"}
 
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
           "shooter": "Shooter", "puzzle": "Puzzle", "strategy": "Strategy", "simulation": "Simulation", "other": "Other"}
@@ -62,7 +63,7 @@ def verify(entry, filename):
     for key in ("url", "creator_url", "guide_url", "evidence_url", "preview_source", "mobile_url", "video_url", "prompt_url"):
         if key in entry:
             verify_url(entry[key])
-    for key, limit in {"title": 80, "description": 280, "creator": 80, "subtitle": 100, "language_note": 180, "coding_agent": 60}.items():
+    for key, limit in {"title": 80, "description": 280, "creator": 80, "subtitle": 100, "language_note": 180, "coding_agent": 60, "launch_variant": 36}.items():
         if key in entry:
             verify_text(entry[key], limit)
     handle = entry.get("creator_github")
@@ -122,7 +123,8 @@ def tags(entry):
     return '<div class="tags">' + "".join(f'<span class="tag"{translation(entry, keys[t]) if t in keys else ""}>{escape(t)}</span>' for t in entry["tags"]) + '</div>'
 
 def play(entry):
-    return f'<a class="btn primary" data-original-play="{entry["slug"]}" href="{escape(entry["url"])}" target="_blank" rel="external noopener noreferrer"> <span data-i18n="play">Play on original site</span></a>'
+    variant = f' · <bdi>{escape(entry["launch_variant"])}</bdi>' if entry.get("launch_variant") else ""
+    return f'<a class="btn primary" data-original-play="{entry["slug"]}" href="{escape(entry["url"])}" target="_blank" rel="external noopener noreferrer"> <span data-i18n="play">Play on original site</span>{variant}</a>'
 
 def facets(entry):
     genre = entry["genre"]
@@ -309,20 +311,17 @@ def main():
                 for key,name in {"STYLEVER":"style.css", "SCRIPTVER":"i18n.js", "CATALOGVER":"catalog.js",
                                  "MARKVER":"game-shelf-mark.svg"}.items()}
     home, game = [(HERE/"templates"/f"{n}.html").read_text() for n in ("index", "game")]
-    catalog, urls = [], set()
+    catalog = []
     for path in sorted((HERE/"games").glob("*.json")):
         try:
             entry = json.loads(path.read_text())
             verify(entry, path.stem)
-            url = entry["url"].split("#", 1)[0].rstrip("/")
-            if url in urls:
-                raise ValueError("Duplicate game URL")
-            urls.add(url)
         except ValueError as exc:
             raise SystemExit(f"{path.name}: {exc}") from exc
         catalog.append(entry)
     if not catalog:
         raise SystemExit("Catalog must contain at least one game")
+    validate_launch_sources(catalog)
     validate_prompts(catalog)
     for slug in PIXEL_ART:
         if slug not in {entry["slug"] for entry in catalog} or not (HERE/"assets"/"previews"/"detail"/f"{slug}.webp").is_file():

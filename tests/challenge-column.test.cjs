@@ -144,17 +144,30 @@ test("registered rounds link model pages, source, distinct original games and re
       assert.match(page, /property="og:image"/);
       const ids = new Set();
       const urls = new Set();
+      const selectors = new Set();
       for (const slug of round.slugs) {
         const entry = JSON.parse(readFileSync("games/"+slug+".json","utf8"));
         ids.add(entry.models[0]);
         urls.add(entry.url);
+        if (round.shared_launch === true) {
+          assert.equal(entry.url, round.source);
+          assert.equal(entry.creator, round.creator);
+          assert.ok(entry.launch_variant);
+          selectors.add(entry.launch_variant);
+          assert.ok(page.includes('<bdi>'+entry.launch_variant+'</bdi></a>'));
+        }
         assert.ok(entry.creator && entry.evidence_url,slug);
         assert.ok(page.includes(entry.url), lang+slug);
         assert.ok(page.includes('/previews/'+slug+'.webp"'), lang+slug);
         assert.ok(read(lang+entry.models[0]+"-games/").includes('href="../'+pageRoute+'"'),lang+slug);
       }
       assert.ok(ids.size>=2);
-      assert.equal(urls.size,round.slugs.length);
+      if (round.shared_launch === true) {
+        assert.equal(urls.size,1);
+        assert.equal(selectors.size,round.slugs.length);
+      } else {
+        assert.equal(urls.size,round.slugs.length);
+      }
       assert.equal(schema(page).mainEntity.itemListElement.length,round.slugs.length);
     }
   }

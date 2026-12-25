@@ -160,5 +160,19 @@
       "night-market-stack-astra",
       "night-market-stack-fable"
     ]
+  },
+  {
+    "key": "penguin-post",
+    "title": "Penguin Post",
+    "title_zh": "企鹅送信",
+    "title_zh_hant": "企鵝送信",
+    "creator": "Robert McCullock / Design Delight Studio",
+    "source": "https://ddsboston.com/pages/dva-claude-opus-5-6-masterclass#m05",
+    "mode": "same",
+    "shared_launch": true,
+    "slugs": [
+      "penguin-post-opus56",
+      "penguin-post-opus55"
+    ]
   }
 ]

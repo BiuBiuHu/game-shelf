@@ -286,9 +286,10 @@ def topic_game_card(e, lang, root, assets, models, genres, *, challenge=False):
     img=f'<img src="{assets}previews/{slug}.webp" width="480" height="270" loading="lazy" alt="">' if image_ok else ""
     mobile = f'<a class="btn" href="{escape(e["mobile_url"])}" target="_blank" rel="noopener noreferrer">{escape(d["deviceMobile"])}</a>' if e.get("mobile_url") else ""
     play_marker = f' data-challenge-play="{slug}"' if challenge else ""
+    variant = f' · <bdi>{escape(e["launch_variant"])}</bdi>' if e.get("launch_variant") else ""
     return (f'<article class="topic-card">{img}<div class="topic-copy"><h3><a href="{detail}" target="_blank" rel="noopener">{name}</a></h3><p>{escape(desc)}</p>'
                  f'<p class="topic-credit"><bdi>{escape(model)}</bdi> · {escape(typ)} · {escape(support)} · <bdi>{escape(e["creator"])}</bdi></p>'
-                 f'<div class="topic-links"><a class="btn primary"{play_marker} href="{escape(e["url"])}" target="_blank" rel="noopener noreferrer">{escape(d["play"])}</a>{mobile}'
+                 f'<div class="topic-links"><a class="btn primary"{play_marker} href="{escape(e["url"])}" target="_blank" rel="noopener noreferrer">{escape(d["play"])}{variant}</a>{mobile}'
                  f'<a href="{escape(e["evidence_url"])}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}</a></div></div></article>')
 
 def write_topic(base,out,prefix,lang,route,heading,description,intro,extra,entries,related,models,genres,template,render,structured,versions):

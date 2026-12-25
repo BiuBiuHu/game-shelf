@@ -1,0 +1,4 @@
+Game and artwork: Robert McCullock / Design Delight Studio; Claude Opus 5.5 / Claude Code.
+Original playable shared page and author evidence: https://ddsboston.com/pages/dva-claude-opus-5-6-masterclass#m05
+Original brief: https://ddsboston.com/pages/dva-claude-opus-5-6-masterclass#mc125-p-spec
+Select Opus 5.5, then Start the game. Desktop gameplay captured 2026-12-25 Beijing time; first level solved in two moves, no sound APIs in published standalone exhibit. Cropped outer toolbar and resized/letterboxed; no copied game code or external artwork.

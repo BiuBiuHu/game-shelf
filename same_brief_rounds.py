@@ -39,6 +39,42 @@ def route_for(round_):
     return round_["key"] + "-model-comparison/"
 
 
+def shared_launch_group(games, rounds=None):
+    """Allow shared creator pages only for explicitly attested model editions.
+
+    A fragment or tracking parameter is not an edition. All entries must use
+    the exact same real launch page, creator, and model evidence, specify
+    distinct visible selectors, and belong to an explicit same-brief round.
+    """
+    if len(games) < 2:
+        return False
+    selectors = [g.get("launch_variant") for g in games]
+    models = [tuple(g.get("models", [])) for g in games]
+    if (not all(isinstance(v, str) and v.strip() for v in selectors)
+            or len(set(selectors)) != len(games)
+            or not all(len(m) == 1 for m in models)
+            or len(set(models)) != len(games)
+            or len({g["url"] for g in games}) != 1
+            or len({g.get("creator") for g in games}) != 1
+            or not all(g.get("creator") and g.get("evidence_url") == g["url"]
+                       and has_gameplay_preview(g) for g in games)):
+        return False
+    slugs = {g["slug"] for g in games}
+    return any(r.get("shared_launch") is True and r["mode"] == "same"
+               and r["source"] == games[0]["url"]
+               and r["creator"] == games[0]["creator"]
+               and set(r["slugs"]) == slugs for r in (ROUNDS if rounds is None else rounds))
+
+
+def validate_launch_sources(catalog):
+    groups = {}
+    for game in catalog:
+        key = game["url"].split("#", 1)[0].rstrip("/")
+        groups.setdefault(key, []).append(game)
+    for games in groups.values():
+        if len(games) > 1 and not shared_launch_group(games):
+            raise ValueError("Duplicate game URL: " + ", ".join(g["slug"] for g in games))
+
 def verified_rounds(catalog):
     """Fail closed if a registered round loses a game, evidence or real image."""
     by_slug = {g["slug"]: g for g in catalog}
@@ -60,7 +96,9 @@ def verified_rounds(catalog):
         # Each edition needs its own documented primary model, original URL
         # and tested screenshot. Never group solely by title.
         primary_ids = {tuple(g.get("models", [])[:1]) for g in games}
-        if len(primary_ids) < 2 or () in primary_ids or len({g["url"] for g in games}) != len(games):
+        if len(primary_ids) < 2 or () in primary_ids:
+            continue
+        if len({g["url"] for g in games}) != len(games) and not shared_launch_group(games, [round_]):
             continue
         if not all(g.get("evidence_url") and g.get("creator") and has_gameplay_preview(g) for g in games):
             continue
