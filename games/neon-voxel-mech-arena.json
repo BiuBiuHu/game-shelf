@@ -1,0 +1,44 @@
+{
+  "slug": "neon-voxel-mech-arena",
+  "title": "Neon Voxel Mech Arena",
+  "description": "Pilot a blocky mech in a neon arcade arena, with destructible voxel towers, escalating waves and an autopilot mode. PC demo opened in a live round; key 2 changed the arena theme and the HUD score progressed. Mobile untested.",
+  "url": "https://bench-portal.pages.dev/games/neon-voxel-mech-arena-ling-33-flash/",
+  "creator": "Alexey Fateev (@superalesha)",
+  "creator_url": "https://x.com/superalesha",
+  "genre": "shooter",
+  "models": [
+    "ling-3-3-flash"
+  ],
+  "evidence_url": "https://bench-portal.pages.dev/",
+  "devices": [
+    "pc"
+  ],
+  "tags": [
+    "Arcade",
+    "Voxel",
+    "3D",
+    "Mech",
+    "Sandbox"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "Mouse / Space",
+      "Aim / action"
+    ],
+    [
+      "Shift",
+      "Dash"
+    ],
+    [
+      "1 / 2 / 3",
+      "Switch arena theme"
+    ]
+  ],
+  "guide_url": "https://bench-portal.pages.dev/",
+  "preview_kind": "gameplay",
+  "preview_source": "https://bench-portal.pages.dev/games/neon-voxel-mech-arena-ling-33-flash/"
+}
