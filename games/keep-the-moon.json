@@ -1,0 +1,48 @@
+{
+  "slug": "keep-the-moon",
+  "title": "Keep the Moon",
+  "description": "Hold to dive and release to leap as a whale; catch stars to restore the fading moon and avoid jellyfish. Roland Fernandez credits Claude Opus 5.6. PC hold/release and 9 points verified; touch documented, phone untested.",
+  "url": "https://yellowsunsystems.com/games/keep-the-moon/",
+  "creator": "Roland Fernandez (Yellow Sun Systems)",
+  "creator_url": "https://yellowsunsystems.com/",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://x.com/rolandalong/status/2135176949358272789",
+  "guide_url": "https://yellowsunsystems.com/keep-the-moon.html",
+  "devices": [
+    "pc",
+    "mobile"
+  ],
+  "tags": [
+    "Ocean",
+    "Whale",
+    "Arcade",
+    "Collecting"
+  ],
+  "controls": [
+    [
+      "Hold mouse / Space / Down",
+      "Dive"
+    ],
+    [
+      "Release",
+      "Leap and catch stars"
+    ],
+    [
+      "P / Esc",
+      "Pause"
+    ],
+    [
+      "M",
+      "Mute"
+    ],
+    [
+      "Hold / release touch",
+      "Creator-documented mobile control"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://yellowsunsystems.com/games/keep-the-moon/"
+}

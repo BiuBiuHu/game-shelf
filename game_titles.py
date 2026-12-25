@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+keep-the-moon|守住月亮：鲸鱼跃星|守住月亮：鯨魚躍星
 marmalade-bay-sonnet|Marmalade Bay：橘色海湾驾驶|Marmalade Bay：橘色海灣駕駛
 hotwire-bay-opus|Hotwire Bay：珊瑚海滩驾驶|Hotwire Bay：珊瑚海灘駕駛
 costa-verde-astra|Costa Verde：海滨自由驾驶|Costa Verde：海濱自由駕駛
