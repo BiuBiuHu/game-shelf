@@ -1,0 +1,86 @@
+/* Lightweight, route-scoped seasonal presentation; never changes game screenshots. */
+body[data-topic-theme="christmas"] {
+  --bg:#0d211f;
+  --panel:#152e2b;
+  --ink:#fff5df;
+  --muted:#d3e5db;
+  --line:#3d5a4f;
+  --accent:#ffd78e;
+  background:radial-gradient(ellipse at 50% 15%,#243e33 0,transparent 52%),var(--bg);
+}
+body[data-topic-theme="christmas"] .model-topic {
+  padding-block:clamp(.85rem,2.5vw,2rem) 3rem;
+}
+body[data-topic-theme="christmas"] .seasonal-hero {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  min-block-size:clamp(13.5rem,23vw,19rem);
+  border:1px solid #819269;
+  border-radius:1rem;
+  padding:clamp(1.25rem,3vw,2.7rem);
+  background:#102e2b;
+  box-shadow:0 .65rem 2rem #020b083f;
+}
+body[data-topic-theme="christmas"] .seasonal-hero::before{
+  content:"";
+  z-index:-1;
+  position:absolute;
+  inset:0;
+  background-image:linear-gradient(90deg,#102c29 0%,#102c29 33%,#102c29e5 50%,#102c2920 78%,#102c2900 100%),url("christmas-scene.svg?v=1");
+  background-position:center,right center;
+  background-size:cover,auto 100%;
+  background-repeat:no-repeat;
+}
+body[data-topic-theme="christmas"] .seasonal-hero::after{
+  content:"";
+  position:absolute;
+  inset-block-start:0;
+  inset-inline:0;
+  block-size:3px;
+  background:repeating-linear-gradient(90deg,#cf9866 0 14px,#ffe5a8 14px 21px,#476557 21px 41px,#b45d4c 41px 54px,#476557 54px 62px);
+  pointer-events:none;
+}
+body[data-topic-theme="christmas"] .seasonal-hero h1{
+  max-inline-size:19ch;
+  color:#fff6df;
+  font-size:clamp(2rem,4.2vw,3.25rem);
+  letter-spacing:-.04em;
+  text-wrap:balance;
+  text-shadow:0 2px 18px #071c18;
+}
+body[data-topic-theme="christmas"] .seasonal-hero .topic-intro{
+  max-inline-size:52ch;
+  color:#e1eee1;
+  margin-block-end:0;
+  text-shadow:0 2px 12px #071c18;
+}
+body[data-topic-theme="christmas"] .topic-card{
+  box-shadow:0 .3rem .8rem #0716133f;
+}
+body[data-topic-theme="christmas"] .topic-card .primary{
+  color:#1a2b22;
+  background:#ffd78e;
+  border-color:#ffd78e;
+}
+[dir="rtl"] body[data-topic-theme="christmas"] .seasonal-hero::before{
+  background-image:linear-gradient(270deg,#102c29 0%,#102c29 33%,#102c29e5 50%,#102c2920 78%,#102c2900 100%),url("christmas-scene.svg?v=1");
+  background-position:center,left center;
+}
+@media(max-width:640px){
+  body[data-topic-theme="christmas"] .seasonal-hero{
+    min-block-size:unset;
+    padding:1.15rem;
+  }
+  body[data-topic-theme="christmas"] .seasonal-hero::before,
+  [dir="rtl"] body[data-topic-theme="christmas"] .seasonal-hero::before{
+    background-image:linear-gradient(90deg,#102c29ed,#102c29bd),url("christmas-scene.svg?v=1");
+    background-size:cover,cover;
+    background-position:center,70% center;
+  }
+  body[data-topic-theme="christmas"] .seasonal-hero h1{font-size:clamp(1.8rem,7vw,2.45rem)}
+  body[data-topic-theme="christmas"] .seasonal-hero .topic-intro{font-size:.95rem}
+}

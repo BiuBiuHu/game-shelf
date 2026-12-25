@@ -31,3 +31,25 @@ test('Christmas games collection is localized, discoverable and has real creator
   assert.ok(!page.includes('{{HEADING}}'));
  }
 });
+
+test('Christmas theme is local to its 15 routes, static and accessible',()=>{
+ const css=readFileSync('_site/christmas-theme.css','utf8');
+ const art=readFileSync('_site/christmas-scene.svg','utf8');
+ assert.ok(css.includes('body[data-topic-theme="christmas"]'));
+ assert.ok(css.includes('@media(max-width:640px)'));
+ assert.ok(css.includes('[dir="rtl"]'));
+ assert.ok(!css.includes('@keyframes'));
+ assert.ok(!/https?:\/\//.test(css));
+ assert.ok(art.startsWith('<svg'));
+ assert.ok(Buffer.byteLength(css)+Buffer.byteLength(art)<12000);
+ for(const l of locales){
+  const html=read(l,route);
+  assert.match(html,/data-topic-theme="christmas"/);
+  assert.match(html,/christmas-theme\.css\?v=[a-f0-9]+/);
+  assert.match(html,/<section class="seasonal-hero" aria-labelledby="seasonal-title"><h1 id="seasonal-title">/);
+  for(const other of ['', 'models/', 'games/tinsel-line/', 'christmas-express-model-comparison/']){
+   assert.ok(!read(l,other).includes('data-topic-theme="christmas"'));
+   assert.ok(!read(l,other).includes('christmas-theme.css'));
+  }
+ }
+});
