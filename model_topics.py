@@ -142,7 +142,7 @@ OPUS_MARKET_PICKS = {
 
 
 def add_topics(catalog, models, genres, base, out, template, render, structured, versions):
-    exact={model_route(k):(name,(k,),({"kimi-k3-2-flash": "https://www.kimi.com/en/blog/kimi-k3-2-flash", "mistral-5-flash": "https://mistral.ai/news/mistral-5/", "mistral-5-nano": "https://mistral.ai/news/mistral-5/", "muse-glimmer-1-5": "https://research.meta.ai/blog/muse-glimmer-1-5", "hunyuan-hy4-1-flash": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"}.get(k))) for k,name in models.items() if any(k in e.get("models",[]) for e in catalog)}
+    exact={model_route(k):(name,(k,),({"ling-3-3-flash": "https://huggingface.co/inclusionAI/Ling-3.3-flash", "kimi-k3-2-flash": "https://www.kimi.com/en/blog/kimi-k3-2-flash", "mistral-5-flash": "https://mistral.ai/news/mistral-5/", "mistral-5-nano": "https://mistral.ai/news/mistral-5/", "muse-glimmer-1-5": "https://research.meta.ai/blog/muse-glimmer-1-5", "hunyuan-hy4-1-flash": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"}.get(k))) for k,name in models.items() if any(k in e.get("models",[]) for e in catalog)}
     parts={e["slug"]:e for e in catalog}
     nights=[parts[s] for s in NIGHT_SLUGS if s in parts]
     has_night=len(nights)==len(NIGHT_SLUGS)
