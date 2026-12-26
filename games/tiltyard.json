@@ -1,0 +1,54 @@
+{
+  "slug": "tiltyard",
+  "title": "Tiltyard",
+  "description": "In a cartoon castle arena, your weight tilts the floor and rolls a pumpkin toward the rival edge. Pick one of six animal heroes and join two AI teammates against three bots. PC tested: Haymarket Yard, movement and stomp; slow rendering in test. Touch untested.",
+  "url": "https://az9713.github.io/opus-5.6-one-shot-game/",
+  "creator": "az9713",
+  "creator_url": "https://github.com/az9713",
+  "creator_github": "az9713",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/az9713/opus-5.6-one-shot-game",
+  "prompt_url": "https://github.com/az9713/opus-5.6-one-shot-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Physics",
+    "Arena",
+    "Bots",
+    "Sports"
+  ],
+  "controls": [
+    [
+      "WASD / Arrows",
+      "Move"
+    ],
+    [
+      "Mouse / J",
+      "Aim and shove"
+    ],
+    [
+      "Space",
+      "Jump and stomp"
+    ],
+    [
+      "E / K / Right click",
+      "Hero ability"
+    ],
+    [
+      "Esc / M",
+      "Pause / mute"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://az9713.github.io/opus-5.6-one-shot-game/"
+}

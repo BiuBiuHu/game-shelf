@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+tiltyard|南瓜倾斜竞技场：Tiltyard|南瓜傾斜競技場：Tiltyard
 too-many-presents|雪橇礼物大作战|雪橇禮物大作戰
 sundive|逐日飞驰：Sundive|逐日飛馳：Sundive
 box-starlight-town|盒里有个镇 · 星夜长卷|盒裡有個鎮 · 星夜長卷
