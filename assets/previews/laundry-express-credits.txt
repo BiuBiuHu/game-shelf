@@ -1,0 +1,6 @@
+Game: Laundry Express
+Creator: JP Caparas (Sulat)
+Model: Claude Opus 5.6; original one-shot demo title and author directory https://opus5-6.demos.sulat.com/
+Prompt: https://laundry-express.opus5-6.demos.sulat.com/PROMPT.md
+Original playable URL: https://laundry-express.opus5-6.demos.sulat.com/
+Screenshot: editorial capture from original game, December 26 2026. PC start, release and steering visibly changed the scene; timer advanced from 4:00 to 3:57. No win or phone touch verified. The game and art remain with the original rights holders; no rehosting.
