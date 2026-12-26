@@ -1,0 +1,50 @@
+{
+  "slug": "aurora-dash",
+  "title": "Aurora Dash",
+  "description": "Slide a penguin through a snowy aurora-lit world, collect 30 fish and pass 10 star gates. PC verified: opening run, timer and belly-slide motion; rendering was very slow in our test, no fish collected. Mobile untested.",
+  "url": "https://aurora-dash-play.vercel.app/",
+  "creator": "Elvar (@elvar_official)",
+  "creator_url": "https://x.com/elvar_official",
+  "genre": "other",
+  "models": [
+    "ling-3-3-flash"
+  ],
+  "evidence_url": "https://teapawt.net/elvar_official",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Penguin",
+    "Ice",
+    "Collecting",
+    "Aurora"
+  ],
+  "controls": [
+    [
+      "Any key",
+      "Start"
+    ],
+    [
+      "A / D",
+      "Steer"
+    ],
+    [
+      "W / S",
+      "Adjust speed"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "R",
+      "Reset"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://aurora-dash-play.vercel.app/"
+}
