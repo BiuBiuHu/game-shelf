@@ -1,0 +1,49 @@
+{
+  "slug": "monsternum",
+  "title": "MONSTERNUM: Anatomy Game",
+  "description": "Repair a cartoon monster by dragging bones and organs into their correct positions. PC verified: placed the skull, revealed its face and advanced from 0/3 to 1/3. Touch documented, not tested; original host has ads.",
+  "url": "https://www.aigameshare.com/games/monsternum-anatomy-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/monsternum-anatomy-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Anatomy",
+    "Science",
+    "Educational",
+    "Puzzle",
+    "3D"
+  ],
+  "controls": [
+    [
+      "Mouse drag",
+      "Place a body part on the patient"
+    ],
+    [
+      "Space / lever",
+      "Check your placements"
+    ],
+    [
+      "Arrow keys / turn button",
+      "Rotate the patient"
+    ],
+    [
+      "H / X-ray hint",
+      "Show a hint"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/monsternum-anatomy-game",
+  "language_note": "English and Simplified Chinese in original game"
+}
