@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+foldwing|折翼纸飞机|折翼紙飛機
 riviera-rush|里维埃拉极速赛|里維埃拉極速賽
 city-days|城市日常：City Days|城市日常：City Days
 bogazin-ejderi|海峡飞龙：伊斯坦布尔|海峽飛龍：伊斯坦堡
