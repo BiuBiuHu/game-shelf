@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+tome-sweet-tome|魔法图书馆：书籍整理|魔法圖書館：書籍整理
 soil|泥土：山体谜题|泥土：山體謎題
 aurora-dash|极光企鹅滑行|極光企鵝滑行
 primal-dungeon|原初地牢：Primal Dungeon|原初地牢：Primal Dungeon
