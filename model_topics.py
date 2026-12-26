@@ -183,6 +183,8 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
                 available = {e["slug"]: e for e in games}
                 links = "".join(f'<li><a href="../games/{slug}/">{escape(display_title(available[slug], lang))}</a>: {escape(label)}</li>'
                                 for slug,label in zip(PICK_SLUGS,PICK_LINKS[lang]) if slug in available)
+                if lang == "tr" and "city-days" in available:
+                    links = '<li><a href="../games/city-days/">City Days</a>: Türkçe görev rehberli şehir yaşamı (PC)</li>' + links
                 if lang == "tr" and "bogazin-ejderi" in available:
                     links = '<li><a href="../games/bogazin-ejderi/">Boğazın Ejderi</a>: İstanbul üzerinde 3D ejderha uçuşu (PC)</li>' + links
                 extra=f'<h2>{escape(copy["PICKTITLE"])}</h2><p>{escape(copy["PICKS"])}</p><ul>{links}</ul><p>{escape(copy["SOURCE"])}</p>'

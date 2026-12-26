@@ -37,10 +37,10 @@ COPY["es"] = dict(
 )
 COPY["tr"] = dict(
     HEADING="Tarayıcıda oynanabilen GPT-6.3 Astra oyunları",
-    DESCRIPTION="GPT-6.3 Astra ile yapılan tarayıcı oyunlarını deneyin: Boğazın Ejderi, dokunmatik bulmaca ve Paris metrosu. Cihaz desteğini ve yapımcı kaynaklarını görün.",
+    DESCRIPTION="GPT-6.3 Astra ile yapılan tarayıcı oyunlarını deneyin: Boğazın Ejderi, Türkçe görev rehberli City Days, bulmaca ve Paris metrosu. Cihaz desteğini ve yapımcı kaynaklarını görün.",
     INTRO="GPT-6.3 Astra ile yapılan tarayıcı oyunlarını keşfedin. Her oyunda yapımcının orijinal bağlantısı ve modelin belirtildiği kaynak bulunur.",
     PICKTITLE="Telefonda veya bilgisayarda ne oynanır?",
-    PICKS="Telefonda The Bell Pond’da aynaları çevirin veya FLINCH’te kapılardan uçun. Bilgisayarda Boğazın Ejderi ile İstanbul üzerinde uçun, Métro Paris’te tren sürün veya Slopwater’da su altını keşfedin.",
+    PICKS="Telefonda The Bell Pond’da aynaları çevirin veya FLINCH’te kapılardan uçun. Bilgisayarda Boğazın Ejderi ile İstanbul üzerinde uçun veya City Days’in Türkçe görev rehberiyle şehir yaşamını keşfedin. Métro Paris ve Slopwater da bilgisayarda denenebilir.",
     SOURCE="Model ve kontrol bilgileri oyunun kendi kaynaklarına dayanır. Oyun dosyalarını Game Shelf barındırmaz.",
 )
 # Search Console (2026-12-16–22 PT): Russian Astra landing page
