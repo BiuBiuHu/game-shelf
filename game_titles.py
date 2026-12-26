@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+laundry-express|袜子大逃亡：Laundry Express|襪子大逃亡：Laundry Express
 prisma-escape|棱镜逃脱：Prisma Escape|稜鏡逃脫：Prisma Escape
 core-breach|地心突破：Core Breach|地心突破：Core Breach
 find-santa-in-korea|韩国寻圣诞老人：Find Santa in Korea|韓國尋聖誕老人：Find Santa in Korea

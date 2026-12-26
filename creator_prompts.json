@@ -368,5 +368,10 @@
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/prisma-escape-1wu",
     "text": "Design a three-dimensional puzzle game inspired by the spatial mechanics of a Rubik’s cube."
+  },
+  "laundry-express": {
+    "kind": "adapted",
+    "source": "https://laundry-express.opus5-6.demos.sulat.com/PROMPT.md",
+    "text": "Design a colorful three-dimensional platforming adventure where a runaway sock uses a wooden clothespin to swing among rooftop laundry lines in a seaside town. Holding and releasing should make airborne movement feel playful; add alternate routes past rooftop pools and kites, with a goal of finding its matching sock before the ferry leaves. Offer untimed exploration and readable visual controls."
   }
 }

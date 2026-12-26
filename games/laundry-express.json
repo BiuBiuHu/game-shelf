@@ -1,0 +1,47 @@
+{
+  "slug": "laundry-express",
+  "title": "Laundry Express",
+  "description": "Play as a runaway sock swinging between clotheslines above a colorful seaside town. Find your matching sock before the last ferry departs, or explore without a clock. PC tested: started, released and steered the sock as the clock ran. Mobile not tested.",
+  "url": "https://laundry-express.opus5-6.demos.sulat.com/",
+  "creator": "JP Caparas (Sulat)",
+  "creator_url": "https://opus5-6.demos.sulat.com/",
+  "creator_github": "jpcaparas",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://laundry-express.opus5-6.demos.sulat.com/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Swinging",
+    "Arcade",
+    "Seaside"
+  ],
+  "controls": [
+    [
+      "Space / Mouse",
+      "Hold to grip the line and release to swing"
+    ],
+    [
+      "A / D",
+      "Turn"
+    ],
+    [
+      "W / S",
+      "Swing harder or slow down"
+    ],
+    [
+      "R",
+      "Call a gull for recovery"
+    ]
+  ],
+  "prompt_url": "https://laundry-express.opus5-6.demos.sulat.com/PROMPT.md",
+  "preview_kind": "gameplay",
+  "preview_source": "https://laundry-express.opus5-6.demos.sulat.com/"
+}
