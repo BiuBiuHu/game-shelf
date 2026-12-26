@@ -1,0 +1,60 @@
+{
+  "slug": "riviera-rush",
+  "title": "Riviera Rush",
+  "description": "Choose a sports car and race seven opponents through a colorful seaside town, mountain bends or the countryside. Drift and save nitro for fast straights. PC tested: started Porto Sole, timer ran and W accelerated the car to 33 km/h; touch documented but untested.",
+  "url": "https://riviera-rush.vercel.app/",
+  "creator": "codemircan",
+  "creator_url": "https://github.com/codemircan",
+  "creator_github": "codemircan",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/codemircan/My-GPT6.3-Astra-Demos",
+  "guide_url": "https://github.com/codemircan/My-GPT6.3-Astra-Demos/blob/main/riviera-rush/README.md",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Racing",
+    "Drift",
+    "Coastal",
+    "Nitro"
+  ],
+  "controls": [
+    [
+      "W / Up",
+      "Accelerate"
+    ],
+    [
+      "S / Down",
+      "Brake or reverse"
+    ],
+    [
+      "A / D",
+      "Steer"
+    ],
+    [
+      "Space",
+      "Drift"
+    ],
+    [
+      "Shift",
+      "Nitro"
+    ],
+    [
+      "C",
+      "Camera"
+    ],
+    [
+      "R",
+      "Reset car"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://riviera-rush.vercel.app/"
+}
