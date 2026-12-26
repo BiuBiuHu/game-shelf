@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+tenfold|十代人生：家族模拟|十代人生：家族模擬
 clear-house|清场行动：限时挑战|清場行動：限時挑戰
 scrawlmancer|绘魔师：画笔施法|繪魔師：畫筆施法
 history-repeats|历史重演：旅馆谜案|歷史重演：旅館謎案
