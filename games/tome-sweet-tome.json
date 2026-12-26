@@ -1,0 +1,45 @@
+{
+  "slug": "tome-sweet-tome",
+  "title": "Tome Sweet Tome: Library Sorting Game",
+  "description": "Sort magical books by their matching sets and shelves in a lively library. PC verified: picked up whale books, moved them to the Sea shelf and reached 7/8 collected. Mobile controls are documented by the creator, not independently tested. Original host has ads.",
+  "url": "https://www.aigameshare.com/games/tome-sweet-tome-library-sorting-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/tome-sweet-tome-library-sorting-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Sorting",
+    "Library",
+    "Cozy",
+    "3D",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Mouse drag / swipe",
+      "Collect books of the same set"
+    ],
+    [
+      "Click / tap shelf",
+      "Put books on matching shelf"
+    ],
+    [
+      "Arrow keys",
+      "Turn the camera"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/tome-sweet-tome-library-sorting-game",
+  "language_note": "English and Simplified Chinese in the original game"
+}
