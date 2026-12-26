@@ -1,0 +1,46 @@
+{
+  "slug": "soil",
+  "title": "Soil",
+  "description": "Become the mountain and reshape earth to guide Kuno toward the gate in a cave physics puzzle. PC verified: entered In the Way, opened hints and removed a piece of soil; the hole visibly appeared. Mobile untested.",
+  "url": "https://pfedan.github.io/soil/",
+  "creator": "pfedan",
+  "creator_url": "https://github.com/pfedan",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1ytg7f0/soil_a_physics_puzzle_game/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Physics",
+    "Puzzle",
+    "Pixel art",
+    "Terrain",
+    "Cave"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Manipulate soil"
+    ],
+    [
+      "H",
+      "Hint"
+    ],
+    [
+      "Z",
+      "Rewind"
+    ],
+    [
+      "F",
+      "Faster"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://pfedan.github.io/soil/"
+}

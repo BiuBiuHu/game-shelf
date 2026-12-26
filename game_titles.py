@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+soil|泥土：山体谜题|泥土：山體謎題
 aurora-dash|极光企鹅滑行|極光企鵝滑行
 primal-dungeon|原初地牢：Primal Dungeon|原初地牢：Primal Dungeon
 ember-island|余烬岛：火山矿车|餘燼島：火山礦車

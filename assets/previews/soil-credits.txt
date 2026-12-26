@@ -1,0 +1,5 @@
+Game: Soil
+Creator: pfedan
+First-party model evidence: https://www.reddit.com/r/ClaudeGameDev/comments/1ytg7f0/soil_a_physics_puzzle_game/
+Original: https://pfedan.github.io/soil/
+Actual screenshot 2026-12-26: first level In the Way, visible removal of soil after mouse click, hints opened. No level completion claimed; mobile untested. No author prompt located. Original game remains hosted by creator.
