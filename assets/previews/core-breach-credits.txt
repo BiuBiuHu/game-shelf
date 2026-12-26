@@ -1,0 +1,5 @@
+Game: Core Breach
+Creator: Tiantian Xiao
+Model and prompt evidence: https://astra-games.ycombinator.com/g/core-breach-1wq
+Original playable URL: https://core-breach-hanshou101s-projects.vercel.app/
+Screenshot: editorial capture of the original browser game on December 26, 2026. PC launch, flight speed and drill heat verified; no deep mining or mobile verification. No rehosting. Original artwork belongs to its rights holders.

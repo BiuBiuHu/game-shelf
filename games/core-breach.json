@@ -1,0 +1,51 @@
+{
+  "slug": "core-breach",
+  "title": "Core Breach",
+  "description": "Pilot a mining craft into a destructible voxel planet, gather ore, upgrade your rig and aim for the molten core 500 m down. PC tested: launch, flight speed and drill heat responded to input. Deep mining and mobile not tested.",
+  "url": "https://core-breach-hanshou101s-projects.vercel.app/",
+  "creator": "Tiantian Xiao",
+  "creator_url": "https://astra-games.ycombinator.com/m/2sn8x",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/core-breach-1wq",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Voxel",
+    "Mining",
+    "Sci-fi",
+    "Exploration"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Fly"
+    ],
+    [
+      "Mouse",
+      "Aim"
+    ],
+    [
+      "Left mouse",
+      "Drill"
+    ],
+    [
+      "Space",
+      "Boost"
+    ],
+    [
+      "Tab",
+      "Upgrade rig"
+    ]
+  ],
+  "prompt_url": "https://astra-games.ycombinator.com/g/core-breach-1wq",
+  "preview_kind": "gameplay",
+  "preview_source": "https://core-breach-hanshou101s-projects.vercel.app/"
+}
