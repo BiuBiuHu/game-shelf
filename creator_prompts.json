@@ -378,5 +378,10 @@
     "kind": "adapted",
     "source": "https://hush-orbit.opus5-6.demos.sulat.com/PROMPT.md",
     "text": "Design a tense, atmospheric 3D rescue adventure set on a flooded aquarium spacecraft above a stormy world. Give a diver the task of finding crew escape pods and restoring propulsion while an enormous unknown creature reacts to activated systems. Use environmental visual signals and optional sound cues to reveal approaching danger, allow recovery after mistakes, and make the rescue and mystery understandable without long explanations."
+  },
+  "bogazin-ejderi": {
+    "kind": "adapted",
+    "source": "https://www.maymunakli.com/videolar/gpt-6-3-astra-yi-butun-gece-zorladim-felaket-iyi",
+    "text": "Build a single-file browser game where the player flies a dragon over Istanbul’s Bosphorus. Aim for convincing water, sky, lighting and recognizable city scenery, with weighty flight and expressive wing movement."
   }
 }

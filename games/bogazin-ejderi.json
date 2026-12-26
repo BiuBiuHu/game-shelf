@@ -1,0 +1,51 @@
+{
+  "slug": "bogazin-ejderi",
+  "title": "Boğazın Ejderi",
+  "description": "Ride a dragon over the Istanbul Bosphorus, racing through 29 golden rings or taking a free flight past bridges, the Maiden’s Tower and ferries. Turkish interface. PC verified: started the race, flapped and climbed; mobile untested.",
+  "url": "https://www.maymunakli.com/oyunlar/astra/bogazin-ejderi/oyna.html",
+  "creator": "Maymun Aklı",
+  "creator_url": "https://www.maymunakli.com/",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://www.maymunakli.com/oyunlar/bogazin-ejderi",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Flight",
+    "Dragon",
+    "Istanbul",
+    "Turkish"
+  ],
+  "controls": [
+    [
+      "W / S",
+      "Climb or dive"
+    ],
+    [
+      "A / D",
+      "Bank and turn"
+    ],
+    [
+      "Space",
+      "Flap wings"
+    ],
+    [
+      "C",
+      "Change camera"
+    ],
+    [
+      "R",
+      "Return to course"
+    ]
+  ],
+  "prompt_url": "https://www.maymunakli.com/videolar/gpt-6-3-astra-yi-butun-gece-zorladim-felaket-iyi",
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.maymunakli.com/oyunlar/astra/bogazin-ejderi/oyna.html"
+}
