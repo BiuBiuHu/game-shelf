@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+history-repeats|历史重演：旅馆谜案|歷史重演：旅館謎案
 monsternum|怪兽解剖实验室|怪獸解剖實驗室
 furlong|长长狗：尺子救援|長長狗：尺子救援
 towel-for-one|独享沙滩：每日地理问答|獨享沙灘：每日地理問答
