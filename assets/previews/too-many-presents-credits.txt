@@ -1,0 +1,5 @@
+Game: Too Many Presents
+Creator: AIGameLib
+Creation model and original source: https://aigamelib.com/games/too-many-presents
+Original play: https://too-many-presents.pages.dev/
+Actual gameplay capture on December 26 2026: chose 2 players, disabled timer, muted sound, rotated and dropped the first toy train, placed a drum on the second turn; progress 2/12, Red and Green both 3 stars. The source documents touch and keyboard; touch not independently tested. Local shared-screen play, not internet multiplayer. No original prompt published on the creator page. Artwork remains with respective holders; game not rehosted.
