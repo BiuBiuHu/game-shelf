@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+city-days|城市日常：City Days|城市日常：City Days
 bogazin-ejderi|海峡飞龙：伊斯坦布尔|海峽飛龍：伊斯坦堡
 hush-orbit|寂静轨道：Hush Orbit|寂靜軌道：Hush Orbit
 laundry-express|袜子大逃亡：Laundry Express|襪子大逃亡：Laundry Express

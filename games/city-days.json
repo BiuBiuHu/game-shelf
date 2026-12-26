@@ -1,0 +1,56 @@
+{
+  "slug": "city-days",
+  "title": "City Days",
+  "description": "Explore four cheerful city districts on foot or by car, meet residents, work shifts, deliver parcels and furnish a home. PC tested: bought a virtual latte, completed milestone 1/7 and switched the mission guide to Turkish. Touch controls documented but untested.",
+  "url": "https://city-days-eight.vercel.app/",
+  "creator": "codemircan",
+  "creator_url": "https://github.com/codemircan",
+  "creator_github": "codemircan",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/codemircan/My-GPT6.3-Astra-Demos",
+  "guide_url": "https://github.com/codemircan/My-GPT6.3-Astra-Demos/blob/main/city-days/README.md",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "City",
+    "Life Sim",
+    "Driving",
+    "Turkish guide"
+  ],
+  "controls": [
+    [
+      "W / A / S / D",
+      "Walk or drive"
+    ],
+    [
+      "Shift / Space",
+      "Run or jump"
+    ],
+    [
+      "E",
+      "Interact"
+    ],
+    [
+      "M",
+      "Map"
+    ],
+    [
+      "J / L",
+      "Jobs or mission guide"
+    ],
+    [
+      "Tab",
+      "Inventory"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://city-days-eight.vercel.app/"
+}

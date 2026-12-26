@@ -1,0 +1,6 @@
+Game: City Days
+Creator: codemircan
+Original exact model evidence: https://github.com/codemircan/My-GPT6.3-Astra-Demos
+Creator guide: https://github.com/codemircan/My-GPT6.3-Astra-Demos/blob/main/city-days/README.md
+Original playable URL: https://city-days-eight.vercel.app/
+Screenshot: editorial capture from original game, December 26 2026. PC started, interacted with cafe, bought in-game latte and completed milestone 1/7 (wallet $140 to $158, virtual only); next mission and Turkish guide confirmed. Mobile not tested. Art remains with its rights holders; no rehosting. No original creation prompt found.
