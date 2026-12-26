@@ -1,0 +1,6 @@
+Game: 盒里有个镇 · 星夜长卷 (Starlight Town in a Music Box)
+Creator: AYi (@AYi_AInotes), ayi-ai
+Exact model evidence: https://github.com/ayi-ai/box-starlight-town (repository About: GPT-6.3 Astra with Meshy 7.5 and Three.js)
+Creator tutorial: https://x.com/AYi_AInotes/status/2135582193573679614 (public mirror https://zetaknow.com/post/x-2135591794809479252); adapted world assembly prompt.
+Original playable URL: https://ayi-ai.github.io/box-starlight-town/
+Screenshot: editorial capture of original browser game 2026-12-26, PC. Opened music box, muted audio, pressed E to speak to Clara and E to receive first letter; counter 0/4 to 1/4, next destination market. Mobile touch documented, not tested. Chinese UI; completion not verified. Artwork remains with respective rights holders; no game mirrored.

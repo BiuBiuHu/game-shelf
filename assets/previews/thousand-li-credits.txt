@@ -1,5 +1,5 @@
 Game: Thousand Li 千里
-Creator: AIGameLib
+Creator: 猫老哥 (@ztacts) / AIGameLib
 Exact creation-model attribution: https://aigamelib.com/games/thousand-li (creator identifies own original as Claude Opus 5.6)
 Original playable URL: https://thousand-li.pages.dev/
-Screenshot: editorial capture of original game, December 26 2026. PC: switched to Chinese interface, clicked sun to begin, moved with A, threw and recalled sword. Score 0 to 988, longest line five. Touch and gamepad documented by creator, not tested; no completion or boss-clear claimed. Artwork remains with respective rights holders. Original links only, no mirrored game. No original creation prompt published.
+Screenshot: editorial capture of original game, December 26 2026. PC: switched to Chinese interface, clicked sun to begin, moved with A, threw and recalled sword. Score 0 to 988, longest line five. Touch and gamepad documented by creator, not tested; no completion or boss-clear claimed. Artwork remains with respective rights holders. Original links only, no mirrored game. Creator post and prompt: https://x.com/ztacts/status/2135239828237353133 (public mirror https://teapawt.net/ztacts/status/2135239828237353133 links exact original AIGameLib game page). Adapted design goal, not proof of a model benchmark.

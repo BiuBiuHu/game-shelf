@@ -1,0 +1,56 @@
+{
+  "slug": "box-starlight-town",
+  "title": "Starlight Town in a Music Box (盒里有个镇 · 星夜长卷)",
+  "description": "Explore a snow-covered miniature town inside a music box and deliver four letters before New Year’s midnight. Built with GPT-6.3 Astra and Meshy 7.5 assets. PC tested: station dialogue and first letter completed (1/4). Chinese interface; touch untested.",
+  "url": "https://ayi-ai.github.io/box-starlight-town/",
+  "creator": "AYi (@AYi_AInotes)",
+  "creator_url": "https://github.com/ayi-ai",
+  "creator_github": "ayi-ai",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://github.com/ayi-ai/box-starlight-town",
+  "guide_url": "https://x.com/AYi_AInotes/status/2135582193573679614",
+  "prompt_url": "https://x.com/AYi_AInotes/status/2135582193573679614",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Cozy",
+    "New Year",
+    "Exploration",
+    "Storybook"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Move"
+    ],
+    [
+      "Shift",
+      "Run"
+    ],
+    [
+      "Mouse drag",
+      "Rotate view"
+    ],
+    [
+      "E",
+      "Talk or enter"
+    ],
+    [
+      "E / Space",
+      "Advance dialogue"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ayi-ai.github.io/box-starlight-town/",
+  "language_note": "Original game interface in Simplified Chinese; mobile touch documented by creator, not tested."
+}

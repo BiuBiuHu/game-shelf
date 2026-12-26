@@ -3,13 +3,13 @@
   "title": "Thousand Li 千里",
   "description": "Ride a sword through Chinese ink landscapes, throw it at spirits and recall it before you fall. PC tested: Chinese interface, sun-cut start, flight and sword throw/recall; score 988, longest line five. Touch and gamepad documented, not tested.",
   "url": "https://thousand-li.pages.dev/",
-  "creator": "AIGameLib",
+  "creator": "猫老哥 (@ztacts) / AIGameLib",
   "creator_url": "https://aigamelib.com/games/thousand-li",
   "genre": "other",
   "models": [
     "claude-opus-5-6"
   ],
-  "evidence_url": "https://aigamelib.com/games/thousand-li",
+  "evidence_url": "https://x.com/ztacts/status/2135239828237353133",
   "devices": [
     "pc"
   ],
@@ -43,5 +43,6 @@
   ],
   "preview_kind": "gameplay",
   "preview_source": "https://thousand-li.pages.dev/",
-  "language_note": "English and Simplified Chinese in the original game"
+  "language_note": "English and Simplified Chinese in the original game",
+  "prompt_url": "https://x.com/ztacts/status/2135239828237353133"
 }
