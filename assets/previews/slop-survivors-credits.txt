@@ -1,0 +1,5 @@
+Game: Slop Survivors
+Creator: CreativLLC / Andrew
+Original: https://creativllc.github.io/slop-survivors/
+Model and prompt source: https://github.com/CreativLLC/slop-survivors
+Actual gameplay screenshot 2026-12-26: PC opened game, D/W moved scene, timer reached 18 seconds, Slop counter 5. Mobile and controller documented, not independently tested; no rehosting. Source license MIT.

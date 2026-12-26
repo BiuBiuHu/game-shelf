@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+slop-survivors|涂鸦怪物生存|塗鴉怪物生存
 odd-duck|谁是内鬼：动物聚会|誰是內鬼：動物聚會
 tome-sweet-tome|魔法图书馆：书籍整理|魔法圖書館：書籍整理
 soil|泥土：山体谜题|泥土：山體謎題

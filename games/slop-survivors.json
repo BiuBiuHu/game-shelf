@@ -1,0 +1,42 @@
+{
+  "slug": "slop-survivors",
+  "title": "Slop Survivors",
+  "description": "Survive waves of doodle monsters on notebook paper while attacks fire automatically. PC verified: moved with D and W, timer reached 18 seconds and Slop counter rose to 5. Creator documents phone and controller inputs; not independently tested.",
+  "url": "https://creativllc.github.io/slop-survivors/",
+  "creator": "CreativLLC / Andrew",
+  "creator_url": "https://github.com/CreativLLC",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/CreativLLC/slop-survivors",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Survival",
+    "Arcade",
+    "Doodle",
+    "Single Prompt"
+  ],
+  "controls": [
+    [
+      "WASD / Arrow keys",
+      "Move"
+    ],
+    [
+      "P",
+      "Pause"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://creativllc.github.io/slop-survivors/"
+}
