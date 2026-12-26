@@ -1,0 +1,42 @@
+{
+  "slug": "prisma-escape",
+  "title": "Prisma Escape",
+  "description": "Guide a small robot across a three-dimensional cube to the checkered exit. Classic mode offers 12 levels; the site also has Sides and Twist variants. PC tested: Classic level 1 completed in two arrow-key moves, and Twist level 1 completed in one turn. Mobile not tested.",
+  "url": "https://prisma.paty-img.workers.dev/classic/",
+  "creator": "Bernardo Campos",
+  "creator_url": "https://astra-games.ycombinator.com/m/drsm",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/prisma-escape-1wu",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Cube",
+    "Logic",
+    "Robot"
+  ],
+  "controls": [
+    [
+      "Arrow keys",
+      "Move the robot"
+    ],
+    [
+      "R",
+      "Restart"
+    ],
+    [
+      "Hint / Undo",
+      "Get a hint or undo a move"
+    ]
+  ],
+  "prompt_url": "https://astra-games.ycombinator.com/g/prisma-escape-1wu",
+  "preview_kind": "gameplay",
+  "preview_source": "https://prisma.paty-img.workers.dev/classic/"
+}
