@@ -1,0 +1,43 @@
+{
+  "slug": "too-many-presents",
+  "title": "Too Many Presents",
+  "description": "Balance toys on a sleigh perched on a snowy roof. Play solo or take turns with up to eight people sharing one screen; a falling toy costs a star. PC verified: two local players rotated and dropped a train and drum, reaching 2/12. Touch documented but untested.",
+  "url": "https://too-many-presents.pages.dev/",
+  "creator": "AIGameLib",
+  "creator_url": "https://aigamelib.com/",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://aigamelib.com/games/too-many-presents",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Physics",
+    "Stacking",
+    "Local multiplayer",
+    "Christmas",
+    "Party"
+  ],
+  "controls": [
+    [
+      "Mouse / Turn / Drop",
+      "Position, rotate and lower the next toy"
+    ],
+    [
+      "Left / Right / Up / Space",
+      "Move, rotate or drop (creator documented)"
+    ],
+    [
+      "Player count",
+      "Choose 1–8 on one shared screen; optionally disable timer"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://too-many-presents.pages.dev/"
+}
