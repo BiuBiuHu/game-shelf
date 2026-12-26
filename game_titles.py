@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+hush-orbit|寂静轨道：Hush Orbit|寂靜軌道：Hush Orbit
 laundry-express|袜子大逃亡：Laundry Express|襪子大逃亡：Laundry Express
 prisma-escape|棱镜逃脱：Prisma Escape|稜鏡逃脫：Prisma Escape
 core-breach|地心突破：Core Breach|地心突破：Core Breach

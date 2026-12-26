@@ -1,0 +1,56 @@
+{
+  "slug": "hush-orbit",
+  "title": "Hush Orbit",
+  "description": "Swim through a dark, flooded aquarium ship above a stormy planet. Locate five crew members, restore ship systems and escape without drawing the mysterious creature. PC tested: entered the ship, swam and called out to reveal navigation markers. Mobile not tested.",
+  "url": "https://hush-orbit.opus5-6.demos.sulat.com/",
+  "creator": "JP Caparas (Sulat)",
+  "creator_url": "https://opus5-6.demos.sulat.com/",
+  "creator_github": "jpcaparas",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://hush-orbit.opus5-6.demos.sulat.com/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Space",
+    "Rescue",
+    "Underwater",
+    "Suspense"
+  ],
+  "controls": [
+    [
+      "W / A / S / D",
+      "Swim"
+    ],
+    [
+      "Mouse",
+      "Look around"
+    ],
+    [
+      "Space / C",
+      "Rise or sink"
+    ],
+    [
+      "E",
+      "Hold to turn"
+    ],
+    [
+      "Q",
+      "Hold breath"
+    ],
+    [
+      "F",
+      "Call out"
+    ]
+  ],
+  "prompt_url": "https://hush-orbit.opus5-6.demos.sulat.com/PROMPT.md",
+  "preview_kind": "gameplay",
+  "preview_source": "https://hush-orbit.opus5-6.demos.sulat.com/"
+}
