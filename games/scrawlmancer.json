@@ -1,0 +1,48 @@
+{
+  "slug": "scrawlmancer",
+  "title": "SCRAWLMANCER: Draw Magic Wizard Game",
+  "description": "Draw spells in a moonlit 3D fantasy world. Lines summon ice walls, circles conjure fire, and taps spark magic. PC verified: drew a line and watched ice rise. Touch documented, not tested; original host has ads.",
+  "url": "https://www.aigameshare.com/games/scrawlmancer-wizard-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/scrawlmancer-wizard-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Magic",
+    "Drawing",
+    "3D",
+    "Fantasy"
+  ],
+  "controls": [
+    [
+      "Mouse drag",
+      "Draw a stroke on the ground"
+    ],
+    [
+      "Circle",
+      "Summon a ring of fire"
+    ],
+    [
+      "Tap",
+      "Cast a spark"
+    ],
+    [
+      "?",
+      "Show spells, sound and language"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/scrawlmancer-wizard-game",
+  "language_note": "English and Simplified Chinese in original game"
+}
