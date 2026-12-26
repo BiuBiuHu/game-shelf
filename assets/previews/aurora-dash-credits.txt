@@ -1,0 +1,5 @@
+Game: Aurora Dash
+Creator: Elvar (@elvar_official)
+First-party model evidence and playable link: https://teapawt.net/elvar_official
+Original: https://aurora-dash-play.vercel.app/
+Actual opening gameplay screenshot captured 2026-12-26. PC start, timer advancing from 0:00.1 to 0:00.8 and penguin belly-slide visible. W/D/Space attempted; independent jump or fish collection not confirmed. Rendering extremely slow in cloud test. Mobile untested. Creator owns game; no rehosting. Full original prompt not found.
