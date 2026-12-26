@@ -1,0 +1,44 @@
+{
+  "slug": "wool-over",
+  "title": "WOOL OVER: River Crossing Puzzle",
+  "description": "Guide a farmer, sheep and a wolf across a river with a small raft. PC verified: loaded the wolf and a sheep, crossed and saw Trips advance to 1. Touch documented, not independently tested; original host has ads.",
+  "url": "https://www.aigameshare.com/games/wool-over-river-crossing-puzzle",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/wool-over-river-crossing-puzzle",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Logic",
+    "River Crossing",
+    "Animals",
+    "Daily Puzzle"
+  ],
+  "controls": [
+    [
+      "Mouse / tap",
+      "Select an animal to board the raft"
+    ],
+    [
+      "Go / Enter",
+      "Cross the river"
+    ],
+    [
+      "Z / R / H",
+      "Undo / restart / hint"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/wool-over-river-crossing-puzzle",
+  "language_note": "English and Simplified Chinese in original game"
+}

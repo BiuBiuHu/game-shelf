@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+wool-over|狼羊渡河：逻辑谜题|狼羊渡河：邏輯謎題
 dark-o-clock|熄灯时刻：每日推理|熄燈時刻：每日推理
 slop-survivors|涂鸦怪物生存|塗鴉怪物生存
 odd-duck|谁是内鬼：动物聚会|誰是內鬼：動物聚會
