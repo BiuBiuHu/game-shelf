@@ -1,0 +1,43 @@
+{
+  "slug": "tenfold",
+  "title": "TENFOLD: Life Simulator",
+  "description": "Follow a fictional harbor family across ten generations, make life choices and trace inherited faces on the family wall. PC guest play verified: advanced to the harbor gathering and selected Ida. Touch documented, not tested; original host has ads.",
+  "url": "https://www.aigameshare.com/games/tenfold-life-simulator-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.aigameshare.com/games/tenfold-life-simulator-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Life Simulation",
+    "Family",
+    "Choices",
+    "Story"
+  ],
+  "controls": [
+    [
+      "Hold mouse / Space",
+      "Advance time"
+    ],
+    [
+      "Click a character / 1–4",
+      "Choose a story branch"
+    ],
+    [
+      "W",
+      "Open family wall"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/tenfold-life-simulator-game",
+  "language_note": "English and Simplified Chinese in original game"
+}
