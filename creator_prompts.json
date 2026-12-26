@@ -358,5 +358,10 @@
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/find-santa-in-korea-1wp",
     "text": "Build a browser hidden-object game around recognizable Korean destinations. Recreate their characteristic views in Three.js, including the Starfield Library escalator, and allow players to explore by moving the camera. Each scene contains six collectible objects with six possible positions each; a shareable seed reproduces the layout. Make the icons correspond to the objects, supply progressive hints, prevent selection through occluding geometry, and count each find once. Validate all hiding locations through ordinary browser interaction and let a replay generate a fresh layout."
+  },
+  "core-breach": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/core-breach-1wq",
+    "text": "Create a complete single-file Three.js mining adventure in a destructible planet. Stream voxel terrain in chunks, with caverns and ore becoming rarer at depth, and update only the changed visible geometry. Give the player a flying mining craft and a continuous drill, manage heat and hull integrity, and let collected materials unlock upgrades. Change the atmosphere and lighting as the craft descends, add creatures and a goal at 500 metres, and save local progress. Optimize the browser rendering and deliver a playable game without a build step."
   }
 }
