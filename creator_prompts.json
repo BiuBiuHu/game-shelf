@@ -383,5 +383,15 @@
     "kind": "adapted",
     "source": "https://www.maymunakli.com/videolar/gpt-6-3-astra-yi-butun-gece-zorladim-felaket-iyi",
     "text": "Build a single-file browser game where the player flies a dragon over Istanbul’s Bosphorus. Aim for convincing water, sky, lighting and recognizable city scenery, with weighty flight and expressive wing movement."
+  },
+  "box-starlight-town": {
+    "kind": "adapted",
+    "source": "https://zetaknow.com/post/x-2135591794809479252",
+    "text": "Build a 3D third-person storybook town from 26 prepared low-poly Meshy assets. Conceive five outdoor districts and two enterable interiors, with the railway, market, observatory, clockworks and airship dock as distinctive landmarks. Create the playable characters and villagers procedurally in code. Include walk/run controls, conversations, four letters to deliver before midnight, eight collectible keepsakes and indoor transitions. Keep the baked normal maps and UVs of the imported assets intact. Adapted from AYi's published world-assembly and character prompt, not the complete prompt transcript."
+  },
+  "thousand-li": {
+    "kind": "adapted",
+    "source": "https://x.com/ztacts/status/2135239828237353133",
+    "text": "Ask Opus 5.6 to design a playable web game that showcases its own strengths, aiming to exceed Astra 6.3 in interpreting the game concept, enjoyable gameplay, responsiveness of controls and artistic presentation. This is an adapted summary of the creator's one-line design goal, not a verified benchmark result."
   }
 }
