@@ -1,0 +1,41 @@
+{
+  "slug": "dark-o-clock",
+  "title": "DARK O'CLOCK: Daily Detective Game",
+  "description": "Solve fictional daily mysteries by matching witnesses, rooms and moments. PC verified: selected Ruby, placed her in the Kitchen and unlocked a new clue in the warm-up cookie mystery. Mobile is documented, not tested. Original host has ads.",
+  "url": "https://www.aigameshare.com/games/dark-o-clock-detective-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/dark-o-clock-detective-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Logic",
+    "Detective",
+    "Daily Puzzle",
+    "Mystery",
+    "Point and Click"
+  ],
+  "controls": [
+    [
+      "Mouse / tap",
+      "Select a person, moment and room"
+    ],
+    [
+      "Hint",
+      "Highlight related clues"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/dark-o-clock-detective-game",
+  "language_note": "English and Simplified Chinese in original game"
+}
