@@ -1,0 +1,47 @@
+{
+  "slug": "ember-island",
+  "title": "Ember Island",
+  "description": "Ride a raccoon’s minecart through a lush volcanic island. Lean along the rails, choose forks and try to jump four lava barriers while collecting gold. PC verified: opening ride and R reset; rendering was very slow in our test. No jump cleared; mobile untested.",
+  "url": "https://ember-island-play.vercel.app/?v=2",
+  "creator": "Nyxera (@Nyxera0x)",
+  "creator_url": "https://x.com/Nyxera0x",
+  "genre": "other",
+  "models": [
+    "ling-3-3-flash"
+  ],
+  "evidence_url": "https://www.sotwe.com/Nyxera0x",
+  "prompt_url": "https://www.sotwe.com/Nyxera0x",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Minecart",
+    "Volcano",
+    "Roller coaster",
+    "Adventure"
+  ],
+  "controls": [
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "A / D",
+      "Lean or choose fork"
+    ],
+    [
+      "W / S",
+      "Control speed"
+    ],
+    [
+      "R",
+      "Reset ride"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ember-island-play.vercel.app/?v=2"
+}

@@ -403,5 +403,10 @@
     "kind": "adapted",
     "source": "https://github.com/az9713/opus-5.6-one-shot-game",
     "text": "Review the prior Undertow project and use its documented design and development notes as context. Then invent a distinct game of your own. Adapted from the author’s published one-prompt project description; no exact full prompt is asserted."
+  },
+  "ember-island": {
+    "kind": "adapted",
+    "source": "https://www.sotwe.com/Nyxera0x",
+    "text": "Design a playful roller-coaster ride starring a raccoon in a minecart on a volcanic island. Build a coherent track through lava gaps, crystal caverns and sunlit terrain with convincing camera movement and jump physics. Adapted from the creator’s description, not a published verbatim prompt."
   }
 }
