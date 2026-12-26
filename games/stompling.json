@@ -1,0 +1,43 @@
+{
+  "slug": "stompling",
+  "title": "STOMPLING: Virtual Pet Monster Game",
+  "description": "Hatch and raise a tiny monster inside a retro pocket machine. Roll the wheel, feed the creature and discover its journeys. PC guest play verified: rolled the wheel until the egg cracked and a pet emerged. Touch documented, not tested; original host has ads.",
+  "url": "https://www.aigameshare.com/games/stompling-virtual-pet-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.aigameshare.com/games/stompling-virtual-pet-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Virtual Pet",
+    "Retro",
+    "Monsters",
+    "Relaxing"
+  ],
+  "controls": [
+    [
+      "Drag the rubber wheel / Space / Up",
+      "Roll the wheel"
+    ],
+    [
+      "Click the screen or buttons",
+      "Interact with the pet"
+    ],
+    [
+      "Left / Right / Enter / Esc",
+      "Select and return"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/stompling-virtual-pet-game",
+  "language_note": "English and Simplified Chinese in original game"
+}

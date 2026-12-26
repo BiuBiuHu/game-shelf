@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+stompling|掌上小怪兽：电子宠物|掌上小怪獸：電子寵物
 dig-day|恐龙化石挖掘日|恐龍化石挖掘日
 tenfold|十代人生：家族模拟|十代人生：家族模擬
 clear-house|清场行动：限时挑战|清場行動：限時挑戰
