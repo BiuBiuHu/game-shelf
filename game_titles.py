@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+furlong|长长狗：尺子救援|長長狗：尺子救援
 towel-for-one|独享沙滩：每日地理问答|獨享沙灘：每日地理問答
 wool-over|狼羊渡河：逻辑谜题|狼羊渡河：邏輯謎題
 dark-o-clock|熄灯时刻：每日推理|熄燈時刻：每日推理
