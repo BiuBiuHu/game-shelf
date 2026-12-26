@@ -1,0 +1,41 @@
+{
+  "slug": "foldwing",
+  "title": "Foldwing",
+  "description": "Launch a paper airplane from a sling and glide through a colorful origami landscape toward the gate, collecting stars. Creator credits Claude Opus 5.6. PC tested: launched in Origami Valley, reached 6 m at 62 km/h and collected six stars; mobile claimed by creator, not tested.",
+  "url": "https://flyfoldwing.com/",
+  "creator": "lifecircle888",
+  "creator_url": "https://www.reddit.com/user/lifecircle888/",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1ythr39/opus56_made_me_this_on_christmas_eve/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Flight",
+    "Paper art",
+    "Physics"
+  ],
+  "controls": [
+    [
+      "Drag back and release",
+      "Launch the paper plane"
+    ],
+    [
+      "Hold Space",
+      "Charge launch"
+    ],
+    [
+      "Ramp angle",
+      "Adjust launch angle"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://flyfoldwing.com/"
+}

@@ -1,0 +1,5 @@
+Game: Foldwing
+Creator: lifecircle888
+Original exact model evidence: https://www.reddit.com/r/ClaudeGameDev/comments/1ythr39/opus56_made_me_this_on_christmas_eve/
+Original playable URL: https://flyfoldwing.com/
+Screenshot: editorial capture from original game, December 26 2026. PC: Origami Valley level 1 launched by dragging and releasing; HUD showed 6 m distance, 4 m height, 62 km/h, six stars. No claims of level completion or mobile verification. Creator states mobile support. Art remains with respective rights holders; no rehosting. No exact creation prompt published in the source.
