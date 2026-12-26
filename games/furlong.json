@@ -1,0 +1,45 @@
+{
+  "slug": "furlong",
+  "title": "FURLONG: Ruler Game",
+  "description": "Stretch a long dog to the right ruler marking to rescue stranded animals while practicing inches or centimeters. PC verified: reached 6 inches, rescued a duck and advanced to the next question. Touch documented, not tested; original host has ads.",
+  "url": "https://www.aigameshare.com/games/furlong-ruler-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/furlong-ruler-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Measurement",
+    "Math",
+    "Animals",
+    "Educational",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Mouse / arrow buttons",
+      "Stretch or shorten the dog"
+    ],
+    [
+      "Paws down / Enter",
+      "Confirm the ruler mark"
+    ],
+    [
+      "Inches / Metric",
+      "Change measurement units"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/furlong-ruler-game",
+  "language_note": "English and Simplified Chinese in original game"
+}
