@@ -1,0 +1,6 @@
+Game: Hush Orbit
+Creator: JP Caparas (Sulat)
+Model: Claude Opus 5.6; original one-shot demo title and creator directory https://opus5-6.demos.sulat.com/
+Prompt: https://hush-orbit.opus5-6.demos.sulat.com/PROMPT.md
+Original playable URL: https://hush-orbit.opus5-6.demos.sulat.com/
+Screenshot: editorial capture from the original game, December 26 2026. PC entered a playable flooded ship, moved with WASD; F call produced multiple distance markers. Rescue completion and mobile touch not verified. Original art remains with its rights holders; no rehosting.

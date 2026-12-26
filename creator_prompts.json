@@ -373,5 +373,10 @@
     "kind": "adapted",
     "source": "https://laundry-express.opus5-6.demos.sulat.com/PROMPT.md",
     "text": "Design a colorful three-dimensional platforming adventure where a runaway sock uses a wooden clothespin to swing among rooftop laundry lines in a seaside town. Holding and releasing should make airborne movement feel playful; add alternate routes past rooftop pools and kites, with a goal of finding its matching sock before the ferry leaves. Offer untimed exploration and readable visual controls."
+  },
+  "hush-orbit": {
+    "kind": "adapted",
+    "source": "https://hush-orbit.opus5-6.demos.sulat.com/PROMPT.md",
+    "text": "Design a tense, atmospheric 3D rescue adventure set on a flooded aquarium spacecraft above a stormy world. Give a diver the task of finding crew escape pods and restoring propulsion while an enormous unknown creature reacts to activated systems. Use environmental visual signals and optional sound cues to reveal approaching danger, allow recovery after mistakes, and make the rescue and mystery understandable without long explanations."
   }
 }
