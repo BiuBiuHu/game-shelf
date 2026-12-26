@@ -1,0 +1,5 @@
+Game: Tiltyard
+Creator: az9713
+Exact model, creator brief and original source: https://github.com/az9713/opus-5.6-one-shot-game
+Original play: https://az9713.github.io/opus-5.6-one-shot-game/
+Actual screenshot from original Haymarket Yard gameplay on December 26 2026. Muted, chose Brindle, selected arena; countdown was slow in cloud browser. Held D; player marker moved near pumpkin, Space stomp displayed orange effect and cooldown 3 then 2. Tilt meter and bot positions changed. No complete round or score verified. Touch creator documented, not independently tested. Local single-player with bots, not network multiplayer. Artwork belongs to respective holders; game not rehosted. Prompt panel is an adapted author brief.

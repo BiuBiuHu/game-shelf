@@ -398,5 +398,10 @@
     "kind": "adapted",
     "source": "https://www.reddit.com/r/ClaudeAI/comments/1ytmk1w/i_told_claude_any_game_ideas_are_on_your_side_it/",
     "text": "Create a fun, striking-looking 3D game. Choose the concept and gameplay ideas independently. Adapted from the author's short description of the initial creative brief; the full prompt was not provided."
+  },
+  "tiltyard": {
+    "kind": "adapted",
+    "source": "https://github.com/az9713/opus-5.6-one-shot-game",
+    "text": "Review the prior Undertow project and use its documented design and development notes as context. Then invent a distinct game of your own. Adapted from the author’s published one-prompt project description; no exact full prompt is asserted."
   }
 }
