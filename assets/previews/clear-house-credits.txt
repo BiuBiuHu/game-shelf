@@ -1,0 +1,5 @@
+Game: Clear House
+Creator: Heathy
+Creator model evidence and original: https://heathydev.itch.io/clear-house
+Creator post: https://www.reddit.com/r/aigamedev/comments/1yu0wy0/made_a_small_game_with_claude_over_christmas/
+Actual gameplay screenshot 2026-12-27: PC public demo mission started, timer advanced from 0.00, sound muted. Android touch creator documented but not independently tested. Gameplay crop only; no rehosting; no original prompt found.

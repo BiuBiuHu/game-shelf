@@ -1,0 +1,42 @@
+{
+  "slug": "clear-house",
+  "title": "Clear House",
+  "description": "Top-down 3D action time-trial demo with one fictional mission, medal times and a replay ghost. PC launch and timer tested; Android touch documented by the creator, not independently tested. Work in progress.",
+  "url": "https://heathydev.itch.io/clear-house",
+  "creator": "Heathy",
+  "creator_url": "https://heathydev.itch.io/",
+  "genre": "shooter",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://heathydev.itch.io/clear-house",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Time Trial",
+    "Demo"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move character"
+    ],
+    [
+      "Esc",
+      "Pause or menu"
+    ],
+    [
+      "M",
+      "Mute sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://heathydev.itch.io/clear-house",
+  "language_note": "Original game interface in English"
+}

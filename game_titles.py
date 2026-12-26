@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+clear-house|清场行动：限时挑战|清場行動：限時挑戰
 scrawlmancer|绘魔师：画笔施法|繪魔師：畫筆施法
 history-repeats|历史重演：旅馆谜案|歷史重演：旅館謎案
 monsternum|怪兽解剖实验室|怪獸解剖實驗室
