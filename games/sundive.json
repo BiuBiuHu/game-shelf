@@ -1,0 +1,57 @@
+{
+  "slug": "sundive",
+  "title": "Sundive",
+  "description": "Roll a glowing orb down sunlit dunes, dive for speed, leap and collect sparks. The creator describes 18 distinct worlds and bosses, made with Claude Opus 5.6. PC tested: First Light, steering, diving and jumping; collected two sparks. Touch untested.",
+  "url": "https://claude.ai/artifact/WuEWY2AtJZC3B1BLq9JULH",
+  "creator": "semiward / @saltandsolder",
+  "creator_url": "https://claude.ai/u/saltandsolder",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.reddit.com/r/ClaudeAI/comments/1ytmk1w/i_told_claude_any_game_ideas_are_on_your_side_it/",
+  "prompt_url": "https://www.reddit.com/r/ClaudeAI/comments/1ytmk1w/i_told_claude_any_game_ideas_are_on_your_side_it/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Physics",
+    "Rolling",
+    "Fantasy",
+    "Adventure"
+  ],
+  "controls": [
+    [
+      "A / D / Left / Right",
+      "Steer"
+    ],
+    [
+      "Down",
+      "Dive for speed"
+    ],
+    [
+      "Space",
+      "Jump or dive in air"
+    ],
+    [
+      "Up / Shift",
+      "Dash"
+    ],
+    [
+      "Esc",
+      "Pause"
+    ],
+    [
+      "M",
+      "Mute"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://claude.ai/artifact/WuEWY2AtJZC3B1BLq9JULH"
+}

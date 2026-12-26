@@ -393,5 +393,10 @@
     "kind": "adapted",
     "source": "https://x.com/ztacts/status/2135239828237353133",
     "text": "Ask Opus 5.6 to design a playable web game that showcases its own strengths, aiming to exceed Astra 6.3 in interpreting the game concept, enjoyable gameplay, responsiveness of controls and artistic presentation. This is an adapted summary of the creator's one-line design goal, not a verified benchmark result."
+  },
+  "sundive": {
+    "kind": "adapted",
+    "source": "https://www.reddit.com/r/ClaudeAI/comments/1ytmk1w/i_told_claude_any_game_ideas_are_on_your_side_it/",
+    "text": "Create a fun, striking-looking 3D game. Choose the concept and gameplay ideas independently. Adapted from the author's short description of the initial creative brief; the full prompt was not provided."
   }
 }

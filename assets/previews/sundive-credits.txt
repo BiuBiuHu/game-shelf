@@ -1,0 +1,5 @@
+Game: Sundive
+Creator: semiward (Reddit) / @saltandsolder (artifact byline)
+Exact creation model evidence and published design brief: https://www.reddit.com/r/ClaudeAI/comments/1ytmk1w/i_told_claude_any_game_ideas_are_on_your_side_it/
+Original play: https://claude.ai/artifact/WuEWY2AtJZC3B1BLq9JULH
+Screenshot: actual original First Light gameplay on December 26 2026. Opened game, skipped intro, used Escape/Space to pause and resume, M mute, held Down, A/D and Space, HUD score 11 to 43 (46 after capture) and sparks 0 to 2. First objective not completed; 18 worlds and bosses and mobile are creator reported, not independently tested. Artifact header excluded from crop; no game rehosted. Artwork remains with respective holders. Prompt panel is an adapted summary, not a verbatim prompt.
