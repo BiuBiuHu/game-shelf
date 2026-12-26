@@ -1,0 +1,42 @@
+{
+  "slug": "primal-dungeon",
+  "title": "Primal Dungeon",
+  "description": "Explore a torchlit dungeon, roll hero stats, collect scrolls and use a grid-based movement system. Creator used Claude Opus 5.6 for the low-poly 3D upgrade of an existing 2D game. PC guest practice verified: first floor, collecting a scroll and moving; mobile untested.",
+  "url": "https://www.reddit.com/r/gatuno_games/comments/1ytlzky/primal_dungeon_day_2_how_deep_can_you_go/",
+  "creator": "gholias",
+  "creator_url": "https://www.reddit.com/user/gholias/",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1ytpr6d/i_used_opus_56_to_turn_my_reddit_dungeon_crawler/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Dungeon crawler",
+    "RPG",
+    "Dice",
+    "Low poly"
+  ],
+  "controls": [
+    [
+      "On-screen arrows",
+      "Move and turn"
+    ],
+    [
+      "Take / Attack / Smash",
+      "Interact with items or obstacles"
+    ],
+    [
+      "Spells / Pack / Map",
+      "Open menus"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.reddit.com/r/gatuno_games/comments/1ytlzky/primal_dungeon_day_2_how_deep_can_you_go/"
+}

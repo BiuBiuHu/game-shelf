@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+primal-dungeon|原初地牢：Primal Dungeon|原初地牢：Primal Dungeon
 ember-island|余烬岛：火山矿车|餘燼島：火山礦車
 tiltyard|南瓜倾斜竞技场：Tiltyard|南瓜傾斜競技場：Tiltyard
 too-many-presents|雪橇礼物大作战|雪橇禮物大作戰

@@ -1,0 +1,5 @@
+Game: Primal Dungeon
+Creator: gholias
+First-party model evidence: https://www.reddit.com/r/ClaudeGameDev/comments/1ytpr6d/i_used_opus_56_to_turn_my_reddit_dungeon_crawler/
+Original free Reddit game: https://www.reddit.com/r/gatuno_games/comments/1ytlzky/primal_dungeon_day_2_how_deep_can_you_go/
+Actual gameplay screenshot captured on 2026-12-26, cropped to exclude unrelated Reddit UI. PC guest practice: rolled hero stats, entered floor 01, picked up Scroll of Spark (confirmed by game message), stepped forward and reached a barrel. Model attribution applies to the 3D upgrade, not the original game creation. Mobile untested; no login, leaderboard or public activity. Creator owns game and artwork; not rehosted.
