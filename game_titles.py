@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+prisma-escape|棱镜逃脱：Prisma Escape|稜鏡逃脫：Prisma Escape
 core-breach|地心突破：Core Breach|地心突破：Core Breach
 find-santa-in-korea|韩国寻圣诞老人：Find Santa in Korea|韓國尋聖誕老人：Find Santa in Korea
 mall-rats-gt|商场狂飙：Mall Rats GT|商場狂飆：Mall Rats GT

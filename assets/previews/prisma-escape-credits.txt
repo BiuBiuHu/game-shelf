@@ -1,0 +1,5 @@
+Game: Prisma Escape
+Creator: Bernardo Campos
+Model attribution and prompt: creator listing in Astra Games, which identifies entries as made with Astra 6.3: https://astra-games.ycombinator.com/g/prisma-escape-1wu
+Original playable URL: https://prisma.paty-img.workers.dev/classic/
+Screenshot: editorial capture of original Classic mode level 1, after the first move, December 26, 2026. PC completed Classic level 1 in two moves and Twist level 1 in one twist. Mobile not tested. The game remains on the original site; original artwork belongs to its rights holders.

@@ -363,5 +363,10 @@
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/core-breach-1wq",
     "text": "Create a complete single-file Three.js mining adventure in a destructible planet. Stream voxel terrain in chunks, with caverns and ore becoming rarer at depth, and update only the changed visible geometry. Give the player a flying mining craft and a continuous drill, manage heat and hull integrity, and let collected materials unlock upgrades. Change the atmosphere and lighting as the craft descends, add creatures and a goal at 500 metres, and save local progress. Optimize the browser rendering and deliver a playable game without a build step."
+  },
+  "prisma-escape": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/prisma-escape-1wu",
+    "text": "Design a three-dimensional puzzle game inspired by the spatial mechanics of a Rubik’s cube."
   }
 }
