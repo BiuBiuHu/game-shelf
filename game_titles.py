@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+dig-day|恐龙化石挖掘日|恐龍化石挖掘日
 tenfold|十代人生：家族模拟|十代人生：家族模擬
 clear-house|清场行动：限时挑战|清場行動：限時挑戰
 scrawlmancer|绘魔师：画笔施法|繪魔師：畫筆施法
