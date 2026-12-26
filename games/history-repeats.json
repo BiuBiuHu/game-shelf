@@ -1,0 +1,43 @@
+{
+  "slug": "history-repeats",
+  "title": "HISTORY REPEATS: Mystery Visual Novel",
+  "description": "Investigate a fictional hotel mystery, collect clues and challenge false testimony in court. PC verified: advanced dialogue and opened the clue notebook. Touch documented, not tested; original host has ads.",
+  "url": "https://www.aigameshare.com/games/history-repeats-visual-novel-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.aigameshare.com/games/history-repeats-visual-novel-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Visual Novel",
+    "Detective",
+    "Mystery",
+    "Point and Click"
+  ],
+  "controls": [
+    [
+      "Click / Space / Enter",
+      "Advance dialogue"
+    ],
+    [
+      "Mouse drag",
+      "Explore the room or strike through a false statement"
+    ],
+    [
+      "N / notebook",
+      "Open the clue notebook"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/history-repeats-visual-novel-game",
+  "language_note": "English and Simplified Chinese in original game"
+}
