@@ -1,0 +1,45 @@
+{
+  "slug": "towel-for-one",
+  "title": "Towel for One: Daily Rare Answer Geography Game",
+  "description": "Answer five daily geography questions with less-familiar places to earn more points. PC verified: Dominica answered a Caribbean question and scored 68 points. Touch documented, not independently tested; original host has ads.",
+  "url": "https://www.aigameshare.com/games/towel-for-one-rare-answer-geography-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/towel-for-one-rare-answer-geography-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Geography",
+    "Trivia",
+    "Daily Puzzle",
+    "Word Game",
+    "Educational"
+  ],
+  "controls": [
+    [
+      "Keyboard",
+      "Type a place name"
+    ],
+    [
+      "Enter / Go",
+      "Submit an answer"
+    ],
+    [
+      "Stay here / Try elsewhere",
+      "Keep the score or try another answer"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/towel-for-one-rare-answer-geography-game",
+  "language_note": "English and Simplified Chinese in original game"
+}
