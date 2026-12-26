@@ -1,0 +1,5 @@
+Game: Ember Island
+Creator: Nyxera (@Nyxera0x)
+Model evidence: creator public posts reproduced on https://www.sotwe.com/Nyxera0x: explicitly early access Ling-3.3-Flash and playable reply https://t.co/3EqkdBml0I (redirects to source).
+Original play: https://ember-island-play.vercel.app/?v=2
+Screenshot: actual opening minecart gameplay on Dec 26 2026; Space opened the ride, HUD visible 0/42 gold, 0/4 jumps, cart advanced; W/A/Space attempted but no collected gold or cleared barriers. R returned view to start. Rendering extremely slow in cloud test; mobile unverified. No original audio or game files reproduced. Artwork remains with respective holders. Prompt is a labeled adaptation of creator description.
