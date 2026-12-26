@@ -1,0 +1,5 @@
+Game: Year of the Fist
+Creator: Denis (Button Mash Room)
+Creator model disclosure: https://www.reddit.com/r/aigamedev/comments/1yu01xn/ai_built_me_this_arcade_site_and_games/
+Original gameplay: https://buttonmashroom.com/year-of-the-fist/play/
+Actual PC gameplay screenshot 2026-12-27, first arcade bout Dao vs Bess; landed a punch, both health bars changed, timer 56. Music and sound 0. Cropped host header and padded aspect ratio. Mobile and local multiplayer not independently verified. No original prompt found. No rehosting.

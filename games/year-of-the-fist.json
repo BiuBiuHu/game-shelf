@@ -1,0 +1,44 @@
+{
+  "slug": "year-of-the-fist",
+  "title": "Year of the Fist",
+  "description": "Masked fighters battle on New Year’s Eve in this arcade brawler. PC verified: chose Dao, entered Water Tank Heights, moved and landed punches; both health bars changed and the timer reached 56. Mobile support is creator-documented, not tested.",
+  "url": "https://buttonmashroom.com/year-of-the-fist/play/",
+  "creator": "Denis (Button Mash Room)",
+  "creator_url": "https://buttonmashroom.com/",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1yu01xn/ai_built_me_this_arcade_site_and_games/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Fighting",
+    "Arcade",
+    "New Year",
+    "Masks"
+  ],
+  "controls": [
+    [
+      "WASD / Arrow keys",
+      "Move, jump, crouch"
+    ],
+    [
+      "J / Z; K / X; L / C",
+      "Light, heavy and special attacks"
+    ],
+    [
+      "Shift / Space",
+      "Dash"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://buttonmashroom.com/year-of-the-fist/play/",
+  "guide_url": "https://buttonmashroom.com/year-of-the-fist/",
+  "language_note": "English interface verified; mobile and local two-player modes not independently tested."
+}
