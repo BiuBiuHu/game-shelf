@@ -1,0 +1,6 @@
+Game: Riviera Rush
+Creator: codemircan
+Original exact model evidence: https://github.com/codemircan/My-GPT6.3-Astra-Demos
+Creator guide: https://github.com/codemircan/My-GPT6.3-Astra-Demos/blob/main/riviera-rush/README.md
+Original playable URL: https://riviera-rush.vercel.app/
+Screenshot: editorial capture from original game, December 26 2026. PC Porto Sole race start and acceleration by W, timer 0 to 3.18s and speed 0 to 33 km/h. Race completion, other circuits and mobile not tested. Art remains with rights holders; no rehosting. No original creation prompt found.
