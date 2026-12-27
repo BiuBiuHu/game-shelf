@@ -1,4 +1,9 @@
 {
+  "thousandfold": {
+    "kind": "adapted",
+    "source": "https://www.reddit.com/r/ClaudeAI/comments/1yusgt3/created_a_origamiinspired_rtstower_defense_game/",
+    "text": "Build a real-time strategy game with an original paper-folded visual style throughout, including the units and effects. Let Claude Opus 5.6 agents coordinate the implementation and the audiovisual design. Editorial adaptation of the creator’s explicitly non-verbatim account of their first request, not the original exact prompt."
+  },
   "dead-water-opus55": {
     "kind": "adapted",
     "source": "https://dabench.ai/showcase/boat-game",
