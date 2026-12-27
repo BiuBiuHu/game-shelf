@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+kagero-ring|阳炎环道：3D漂移赛车|陽炎環道：3D漂移賽車
 project-arena|海岛竞技场：3D卡牌对战|海島競技場：3D卡牌對戰
 vault-breach|地堡突围：回合制地牢|地堡突圍：回合制地牢
 crownfall-tower-defense|王冠陨落：3D塔防|王冠隕落：3D塔防
