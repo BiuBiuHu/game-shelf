@@ -1,0 +1,4 @@
+Actual PC gameplay screenshot: https://dabench.ai/render/9a597e73-7fc3-4420-8b95-24bcdefe7e54
+Creator DaBench (MLExpert); exact model: https://dabench.ai/showcase/boat-game/minimax-m3-1-flash
+Shared prompt: https://dabench.ai/showcase/boat-game
+PC Cast Off, muted, W 0.1→13.6 knots. Slow rendering in our test (~10 FPS). English interface; mobile and later encounters untested. No source mirroring.

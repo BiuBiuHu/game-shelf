@@ -489,5 +489,10 @@
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/shadowwright-23s",
     "text": "Design a five-chapter 3D puzzle adventure in a miniature moonlit city. Let players rotate lanterns so shadows form solid paths between towers, and introduce more complicated shadow and moving-spire combinations across chapters. Add atmospheric lighting, readable controls, checkpoints and adjustable graphics, subtitles and audio settings. Test the game independently on desktop and phone-sized screens, including collision and full chapter progression. The creator's public brief specifies Astra 6.3. This summary is an editorial adaptation."
+  },
+  "stormrunner-minimax-flash": {
+    "kind": "adapted",
+    "source": "https://dabench.ai/showcase/boat-game",
+    "text": "Create a fictional 3D browser boating game showing a visually realistic ocean, dynamic waves and a steerable boat. Include opposing vessels, keyboard navigation and mouse-based gameplay in a single HTML file. Editorial paraphrase of DaBench's published identical task; see its original common brief."
   }
 }
