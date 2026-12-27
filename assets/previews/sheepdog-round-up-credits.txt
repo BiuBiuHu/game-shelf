@@ -1,0 +1,3 @@
+Actual PC gameplay screenshot captured from creator’s original public game: https://realcodebear.github.io/qwen4-games/games/sheep/
+Creator: Code Bear (realcodebear); source and model evidence: https://github.com/realcodebear/qwen4-games
+First round, movement and bark feedback confirmed. No rehosting.
