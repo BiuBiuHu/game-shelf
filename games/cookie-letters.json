@@ -1,0 +1,39 @@
+{
+  "slug": "cookie-letters",
+  "title": "COOKIE LETTERS: Word Search Game",
+  "description": "Find words hidden in a tray of letter-shaped cookies. Trace the letters so they turn pink and hop into a jar, then decode the leftover letters. Handcrafted levels and daily puzzles, no timer. PC playtest: selected CAKE, which was crossed off the word list.",
+  "url": "https://www.aigameshare.com/games/cookie-letters-word-search-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/cookie-letters-word-search-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Puzzle",
+    "Word Search",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Drag",
+      "Trace a word on the cookie grid"
+    ],
+    [
+      "Tap",
+      "Select letters in order"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/cookie-letters-word-search-game",
+  "language_note": "English and Simplified Chinese documented; English PC mouse drag tested, touch not independently verified. Original host displays advertisements."
+}
