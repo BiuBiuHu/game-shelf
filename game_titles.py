@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+crownfall-tower-defense|王冠陨落：3D塔防|王冠隕落：3D塔防
 kentou-ichimen|拳闘一面：报纸拳击|拳闘一面：報紙拳擊
 tilt-the-season|圣诞弹珠台|聖誕彈珠台
 year-of-the-fist|拳迎新年：跨年格斗|拳迎新年：跨年格鬥

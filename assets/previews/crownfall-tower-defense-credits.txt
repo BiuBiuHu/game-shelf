@@ -1,0 +1,6 @@
+Game: Crownfall Tower Defense
+Creator: Aprendendo Next
+Author model disclosure: https://astra-games.ycombinator.com/g/crownfall-tower-defense-205
+Author challenge submission: https://community.openai.com/t/12-days-of-astra-build-something-awesome-in-3d-and-compete-for-8-5k-in-openai-api-credits/1448277/14
+Original gameplay: https://aprendendo-codex.github.io/crownfall_tower_defense/index.html
+Actual PC gameplay screenshot 2026-12-27, Easy, Arrow Tower built (gold 240→160), wave 1 active and enemies arrive. Padded aspect ratio. Author states mobile support but not independently tested. Remake of early Codex project with Astra 6.3, not a new one-shot. No prompt verified or rehosting.
