@@ -1,0 +1,48 @@
+{
+  "slug": "kagero-ring",
+  "title": "Kagero Ring",
+  "description": "3D racing and drifting with several circuits, weather options, a garage and career. PC: started a sunny solo race in Hibana SR-X, accelerated to 101 km/h and passed the starting line. Creator credits Claude Opus 5.6; phone controls documented, not tested.",
+  "url": "https://megat2811.itch.io/kagero-ring",
+  "creator": "megat2811",
+  "creator_url": "https://megat2811.itch.io/",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://megat2811.itch.io/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Racing",
+    "Drift",
+    "3D",
+    "Circuit",
+    "Career"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Drive"
+    ],
+    [
+      "Space",
+      "Drift"
+    ],
+    [
+      "Shift",
+      "Nitro"
+    ],
+    [
+      "C",
+      "Camera"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://megat2811.itch.io/kagero-ring",
+  "language_note": "English verified on PC; phone touch controls documented by the creator, not independently tested. Low graphics and mute used for the browser test."
+}
