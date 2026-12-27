@@ -1,0 +1,52 @@
+{
+  "slug": "stormglass-ember-crown",
+  "title": "Stormglass · The Ember Crown",
+  "description": "Explore a miniature fantasy kingdom, make choices in a ten-chapter story and fly a dragon above Highcrown. Created by OmegaS45 with GPT-6.3 Astra. PC demo verified: a pardon changed the journal and disabled two traps; free-flight altitude rose from 13 to 25 m.",
+  "url": "https://stormglass.squarebuffalo4096.chatgpt.site/",
+  "creator": "OmegaS45 (Ananya Badaya)",
+  "creator_url": "https://stormglass.squarebuffalo4096.chatgpt.site/making-of.html",
+  "genre": "strategy",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://stormglass.squarebuffalo4096.chatgpt.site/making-of.html",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Fantasy",
+    "Dragon",
+    "Story",
+    "Strategy"
+  ],
+  "controls": [
+    [
+      "Click choices",
+      "Choose a verdict and discover its outcome"
+    ],
+    [
+      "A / D",
+      "Steer dragon in free flight"
+    ],
+    [
+      "W / S",
+      "Climb or dive"
+    ],
+    [
+      "Space",
+      "Dragon breath"
+    ],
+    [
+      "E",
+      "Land near gate"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://stormglass.squarebuffalo4096.chatgpt.site/",
+  "language_note": "English original. PC independent demo: verdict changed journal, dragon scouting and free-flight climb verified. Full campaign and mobile untested.",
+  "prompt_url": "https://stormglass.squarebuffalo4096.chatgpt.site/making-of.html"
+}
