@@ -1,0 +1,48 @@
+{
+  "slug": "thousandfold",
+  "title": "Thousandfold",
+  "description": "Build an eight-card deck of origami creatures and deploy them across two bridges to defeat rival towers in short battles. PC verified: First Crease against Hana Orime, deployed Yakko Spears and spent three sheets. Touch and online matches documented, not tested.",
+  "url": "https://thunderbiribiriiii.itch.io/thousandfold",
+  "creator": "thunderbiribiriiii",
+  "creator_url": "https://thunderbiribiriiii.itch.io/",
+  "genre": "strategy",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeAI/comments/1yusgt3/created_a_origamiinspired_rtstower_defense_game/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Strategy",
+    "Card game",
+    "Tower defense",
+    "Origami"
+  ],
+  "controls": [
+    [
+      "Drag card",
+      "Deploy on your half"
+    ],
+    [
+      "1–4",
+      "Select cards (documented)"
+    ],
+    [
+      "Space",
+      "Wish (documented)"
+    ],
+    [
+      "Esc",
+      "Pause (documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://thunderbiribiriiii.itch.io/thousandfold",
+  "language_note": "English interface. PC solo battle verified at low paper quality with music, sounds and bright flashes off. Author documents phone and online modes; untested."
+}

@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+thousandfold|千折：纸艺卡牌战争|千摺：紙藝卡牌戰爭
 light-up-the-world|点亮世界：城市电网|點亮世界：城市電網
 skywake-festival-run|天潮：节庆港湾竞速|天潮：節慶港灣競速
 shape-shift-express|变形快递：高山铁路|變形快遞：高山鐵路
