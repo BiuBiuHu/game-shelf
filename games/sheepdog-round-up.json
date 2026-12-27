@@ -1,0 +1,47 @@
+{
+  "slug": "sheepdog-round-up",
+  "title": "Sheepdog Round-Up",
+  "description": "Guide a sheepdog across 26 timed 3D rounds, drive sheep through the golden gate and collect golden fleeces. PC first round verified: movement reduced pen distance from 46 to 45 m, barking showed WOOF and cooldown. Creator credits Qwen4-35B-A3B.",
+  "url": "https://realcodebear.github.io/qwen4-games/games/sheep/",
+  "creator": "Code Bear (realcodebear)",
+  "creator_url": "https://github.com/realcodebear/qwen4-games",
+  "creator_github": "realcodebear",
+  "genre": "simulation",
+  "models": [
+    "qwen4-35b-a3b"
+  ],
+  "evidence_url": "https://github.com/realcodebear/qwen4-games#qwen4-games",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Animals",
+    "3D",
+    "Herding",
+    "Time Trial"
+  ],
+  "controls": [
+    [
+      "W A S D",
+      "Move"
+    ],
+    [
+      "Shift",
+      "Sprint"
+    ],
+    [
+      "Space",
+      "Bark"
+    ],
+    [
+      "Esc",
+      "Levels"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://realcodebear.github.io/qwen4-games/games/sheep/",
+  "language_note": "English original. PC first round, movement and barking verified; no completed round or mobile test. Cloud rendering was slow."
+}
