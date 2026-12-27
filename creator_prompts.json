@@ -1,4 +1,9 @@
 {
+  "angry-sling-2026": {
+    "kind": "adapted",
+    "source": "https://3up-tec.jp/challenge/qwen4-35b-local-llm-games/",
+    "text": "Make a playable browser physics puzzle based on pulling back and releasing a slingshot, with sound and a single HTML file. Show the completed game in the browser. Editorial adaptation of the creator's published summary of the initial request, not a verbatim prompt; the published final version underwent human feedback and revisions."
+  },
   "neon-punk-breaker": {
     "kind": "adapted",
     "source": "https://3up-tec.jp/challenge/qwen4-35b-local-llm-games/",

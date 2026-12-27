@@ -1,0 +1,3 @@
+Actual muted PC gameplay screenshot from public original: https://3up-tec.jp/lab/qwen4-local-llm/sling.html
+Creator 3Up Technology; exact model and summarized initial prompt source: https://3up-tec.jp/challenge/qwen4-35b-local-llm-games/
+Published December 6, newly catalogued. First shot scored 2500, two birds remained. Mobile and full campaign untested; no source mirroring.

@@ -1,0 +1,43 @@
+{
+  "slug": "angry-sling-2026",
+  "title": "ANGRY SLING 2026",
+  "description": "Pull and release a robot bird to topple block structures in a ten-stage physics puzzle. Created in a local Qwen4-35B-A3B experiment published December 6 by 3Up Technology. PC tested: first shot removed blocks and scored 2,500.",
+  "url": "https://3up-tec.jp/lab/qwen4-local-llm/sling.html",
+  "creator": "スリーアップ・テクノロジー (3Up Technology)",
+  "creator_url": "https://3up-tec.jp/challenge/qwen4-35b-local-llm-games/",
+  "genre": "puzzle",
+  "models": [
+    "qwen4-35b-a3b"
+  ],
+  "evidence_url": "https://3up-tec.jp/challenge/qwen4-35b-local-llm-games/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Physics",
+    "Puzzle",
+    "Robots",
+    "Local AI"
+  ],
+  "controls": [
+    [
+      "Mouse drag / release",
+      "Launch robot bird"
+    ],
+    [
+      "R",
+      "Retry level"
+    ],
+    [
+      "Sound button",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://3up-tec.jp/lab/qwen4-local-llm/sling.html",
+  "language_note": "Japanese instructions, English HUD. PC muted playtest: one shot, score 2500, 2 birds remaining; mobile and full campaign untested.",
+  "prompt_url": "https://3up-tec.jp/challenge/qwen4-35b-local-llm-games/"
+}
