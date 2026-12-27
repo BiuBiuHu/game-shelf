@@ -1,0 +1,42 @@
+{
+  "slug": "qwen-green-island",
+  "title": "みどりのしまアドベンチャー (Green Island Adventure)",
+  "description": "Explore a colorful 3D island, cross a bridge and collect five glowing fruits. AI解読局 released this unedited single-file Qwen4-35B-A3B experiment on December 4. PC movement and jumping across the bridge verified; collection goal not completed.",
+  "url": "https://proplyd-ai.com/media/qwen4-35b/downloads/qwen4-island-game/",
+  "creator": "AI解読局",
+  "creator_url": "https://proplyd-ai.com/articles/qwen4-35b/",
+  "genre": "exploration",
+  "models": [
+    "qwen4-35b-a3b"
+  ],
+  "evidence_url": "https://proplyd-ai.com/articles/qwen4-35b/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Island",
+    "Collectathon",
+    "Adventure"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "R",
+      "Restart after clear (documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://proplyd-ai.com/media/qwen4-35b/downloads/qwen4-island-game/",
+  "language_note": "Japanese original. PC movement across bridge and Space jump verified; collection tally remained 0/5. Mobile untested, no touch controls shown."
+}
