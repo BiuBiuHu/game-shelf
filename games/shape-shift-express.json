@@ -1,0 +1,18 @@
+{
+  "slug": "shape-shift-express",
+  "title": "Shape Shift Express",
+  "description": "Deliver parcels along ten alpine rail routes, rolling downhill, braking as a square or smashing ice as a triangle. Collect up to 30 stars. PC verified on First Freight: collected one star, stopped on a yellow pad and opened the gate. Touch documented, not tested.",
+  "url": "https://youdozi.itch.io/shape-shift-express",
+  "creator": "youdozi",
+  "creator_url": "https://youdozi.itch.io/",
+  "genre": "platformer",
+  "models": ["gpt-6-3-astra"],
+  "evidence_url": "https://itch.io/jam/ai-jam-6/rate/5665722",
+  "devices": ["pc"],
+  "device_verification": {"pc": "verified_browser", "mobile": "creator_documented_unverified"},
+  "tags": ["Rail", "Platformer", "Shapes", "Puzzle", "Arcade"],
+  "controls": [["1", "Roll"], ["2", "Stop as a square"], ["3", "Smash ice (documented)"], ["M", "Toggle sound"]],
+  "preview_kind": "gameplay",
+  "preview_source": "https://youdozi.itch.io/shape-shift-express",
+  "language_note": "English interface, desktop keyboard verified. Phone/tablet buttons documented by creator, not independently tested."
+}

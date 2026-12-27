@@ -1,0 +1,5 @@
+Game: Shape Shift Express
+Creator: youdozi
+Original: https://youdozi.itch.io/shape-shift-express
+Model evidence: https://itch.io/jam/ai-jam-6/rate/5665722
+Actual 2026-12-28 PC browser screenshot: First Freight, sound off, rolled to collect one star, pressed 2 to become a square and waited for the yellow pad to charge until Gate open. Cropped actual game area excluding page overlay and padded without upscaling. Touch documented but not tested. Authentic original prompt not published. No rehosting.
