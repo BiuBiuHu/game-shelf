@@ -1,4 +1,9 @@
 {
+  "stormglass-ember-crown": {
+    "kind": "adapted",
+    "source": "https://stormglass.squarebuffalo4096.chatgpt.site/making-of.html",
+    "text": "Design an original miniature fantasy kingdom with exploration, competing noble houses, diplomacy and a connected, chapter-based story. Let players travel on dragons and ships, explore castles and see how political choices affect the world. Provide real-time adventure and a lightweight illustrated journal that shares progress, keeping the browser experience accessible on modest hardware. Editorial adaptation of the creator's published development requests, not the original wording."
+  },
   "qwen-green-island": {
     "kind": "adapted",
     "source": "https://proplyd-ai.com/articles/qwen4-35b/",
