@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+kentou-ichimen|拳闘一面：报纸拳击|拳闘一面：報紙拳擊
 tilt-the-season|圣诞弹珠台|聖誕彈珠台
 year-of-the-fist|拳迎新年：跨年格斗|拳迎新年：跨年格鬥
 stompling|掌上小怪兽：电子宠物|掌上小怪獸：電子寵物

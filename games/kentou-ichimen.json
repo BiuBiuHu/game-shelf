@@ -1,0 +1,52 @@
+{
+  "slug": "kentou-ichimen",
+  "title": "KENTOU ICHIMEN (拳闘一面)",
+  "description": "Japanese newspaper-themed 3D boxing. On PC, we entered a solo bout against Teppei Tadokoro, moved and landed a punch; his health bar fell and the timer reached 2:58. The author credits Opus 5.6 for the original and Muse for online play, English and later fixes.",
+  "url": "https://reodesuxz.itch.io/kentou-ichimen",
+  "creator": "reodesuxz",
+  "creator_url": "https://reodesuxz.itch.io/",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://reodesuxz.itch.io/kentou-ichimen",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Boxing",
+    "Arcade",
+    "Sports",
+    "Japan",
+    "3D"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "J / K",
+      "Jab / straight"
+    ],
+    [
+      "U / I",
+      "Hooks"
+    ],
+    [
+      "Space",
+      "Guard"
+    ],
+    [
+      "C / P",
+      "Camera / pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://reodesuxz.itch.io/kentou-ichimen",
+  "language_note": "English verified; Japanese, touch, gamepad and online versus documented, not tested. Opus 5.6 original; Muse assisted with online play, English and fixes."
+}

@@ -1,0 +1,4 @@
+Game: KENTOU ICHIMEN (拳闘一面)
+Creator: reodesuxz
+Creator AI disclosure and original: https://reodesuxz.itch.io/kentou-ichimen
+Actual PC gameplay screenshot 2026-12-27, solo Ken Hinata vs Teppei Tadokoro, movement and punches verified; opponent health fell and round timer reached 2:58. Padded aspect ratio. Creator credits Opus 5.6/Claude Code for original and Muse for online play, English and later fixes. Mobile, gamepad and multiplayer not independently checked. No prompt found; no rehosting.
