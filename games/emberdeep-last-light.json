@@ -1,0 +1,48 @@
+{
+  "slug": "emberdeep-last-light",
+  "title": "EMBERDEEP — The Last Light",
+  "description": "Explore nine dungeon floors as the last lamplighter. Choose a class, navigate torchlit corridors, recover lore and seek the Ember. PC playtest: entered floor 1, moved and interacted with a locked chest. Author credits local Qwen4-35B-A3B.",
+  "url": "https://a-z-i-z-z.github.io/emberdeep/",
+  "creator": "A-z-i-z-z",
+  "creator_url": "https://github.com/A-z-i-z-z/emberdeep",
+  "creator_github": "A-z-i-z-z",
+  "genre": "exploration",
+  "models": [
+    "qwen4-35b-a3b"
+  ],
+  "coding_agent": "Qwen4 Strata Studio / Pi Agent Studio",
+  "evidence_url": "https://github.com/A-z-i-z-z/emberdeep#built-100-locally-with-qwen4-strata-studio",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Roguelike",
+    "Pixel Art",
+    "Dungeon",
+    "Turn Based"
+  ],
+  "controls": [
+    [
+      "WASD / Arrow keys",
+      "Move and explore"
+    ],
+    [
+      "E",
+      "Interact with nearby object"
+    ],
+    [
+      "Space",
+      "Wait or advance dialogue"
+    ],
+    [
+      "1 / 2 / 3",
+      "Class abilities"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://a-z-i-z-z.github.io/emberdeep/",
+  "language_note": "Original interface in English; keyboard and dungeon interaction tested on PC. Mobile not independently verified."
+}
