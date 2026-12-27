@@ -1,0 +1,35 @@
+{
+  "slug": "patchwork-neighbors",
+  "title": "PATCHWORK NEIGHBORS: Quilt Game",
+  "description": "Fill a sheep’s quilt with soft patterned patches so adjacent squares share neither color nor pattern. Play daily puzzles and gradually harder quilts. PC guest play verified: dragged the green striped patch into the center gap. Touch documented, not tested.",
+  "url": "https://www.aigameshare.com/games/patchwork-neighbors-quilt-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.aigameshare.com/games/patchwork-neighbors-quilt-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Logic",
+    "Quilt",
+    "Patterns",
+    "Cozy"
+  ],
+  "controls": [
+    [
+      "Mouse drag",
+      "Place or move a felt patch"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/patchwork-neighbors-quilt-game",
+  "language_note": "English and Simplified Chinese in original game"
+}
