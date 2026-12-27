@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+lantern-wake|灯河纸舟：折纸鹤飞行|燈河紙舟：摺紙鶴飛行
 shadowwright|影匠：月下灯影之桥|影匠：月下燈影之橋
 pocket-solstice|口袋至日：三重微缩世界|口袋至日：三重微縮世界
 the-last-resurface|最后一次磨冰：3D冰场整修|最後一次磨冰：3D冰場整修

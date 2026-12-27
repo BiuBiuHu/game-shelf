@@ -1,0 +1,48 @@
+{
+  "slug": "lantern-wake",
+  "title": "Lantern Wake",
+  "description": "Sail a paper boat through a lantern-lit Japanese canal and fold it into a flying crane. In a 60-second run, collect up to 72 lanterns. PC playtest: steered right, collected a lantern, and saw the score rise 0→1. Created with GPT-6.3 Astra.",
+  "url": "https://syunkuro123.github.io/lantern-wake/",
+  "creator": "すん",
+  "creator_url": "https://github.com/syunkuro123",
+  "genre": "other",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/lantern-wake-20q",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Arcade",
+    "Paper Boat",
+    "Festival",
+    "Relaxing"
+  ],
+  "controls": [
+    [
+      "Left / Right / mouse",
+      "Steer"
+    ],
+    [
+      "Hold Space / mouse",
+      "Fold into a flying crane"
+    ],
+    [
+      "Release",
+      "Land"
+    ],
+    [
+      "Pause",
+      "Pause the run"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://syunkuro123.github.io/lantern-wake/",
+  "language_note": "Japanese and English. PC steering and lantern collection verified. Creator documents touch; not independently tested. Cloud-browser frame rate was low."
+}

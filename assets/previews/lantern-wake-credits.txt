@@ -1,0 +1,5 @@
+Game: Lantern Wake
+Creator: すん (SUN / syunkuro123)
+Creator disclosure: https://astra-games.ycombinator.com/g/lantern-wake-20q
+Original: https://syunkuro123.github.io/lantern-wake/
+Actual PC gameplay screenshot 2026-12-27: right steering and lantern count 0 to 1, timer 0:58; original audio muted. Padded to 16:9. Japanese/English; touch documented, not independently tested. No rehosting.
