@@ -1,0 +1,43 @@
+{
+  "slug": "the-line-ski",
+  "title": "The Line",
+  "description": "Race downhill on 17 snowy mountain courses with timed medal goals. The creator identifies Claude Opus 5.6 and recommends PC/Mac. PC test reached Haute Route and acceleration responded; rendering was slow. Online friends mode is advertised but untested.",
+  "url": "https://theline-ski.vercel.app/",
+  "creator": "Top_Understanding_45",
+  "creator_url": "https://www.reddit.com/user/Top_Understanding_45/",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1ytltqw/built_a_ski_racing_game_with_opus_56_i_enjoy/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Skiing",
+    "3D",
+    "Winter",
+    "Time Trial",
+    "Sports"
+  ],
+  "controls": [
+    [
+      "Up arrow",
+      "Push off and accelerate"
+    ],
+    [
+      "V",
+      "Change camera (creator documented)"
+    ],
+    [
+      "Esc",
+      "Skip tutorial"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://theline-ski.vercel.app/",
+  "language_note": "English original. PC track start and acceleration tested; slow rendering in our environment. Mobile and online friend races not independently verified."
+}
