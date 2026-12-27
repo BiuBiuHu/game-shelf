@@ -1,0 +1,52 @@
+{
+  "slug": "harvest-day-qwen",
+  "title": "Harvest Day",
+  "description": "Drive a combine harvester through 34 fields, cut wheat and unload grain at the barn before daylight runs out. PC first field and auto-drive verified: grain tank increased from 0.1 to 0.4 tonnes. Creator credits Qwen4-35B-A3B.",
+  "url": "https://realcodebear.github.io/qwen4-games/games/harvest/",
+  "creator": "Code Bear (realcodebear)",
+  "creator_url": "https://github.com/realcodebear/qwen4-games",
+  "creator_github": "realcodebear",
+  "genre": "simulation",
+  "models": [
+    "qwen4-35b-a3b"
+  ],
+  "evidence_url": "https://github.com/realcodebear/qwen4-games#qwen4-games",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Farming",
+    "3D",
+    "Harvest",
+    "Time Trial",
+    "Simulation"
+  ],
+  "controls": [
+    [
+      "W / S",
+      "Drive forward or reverse"
+    ],
+    [
+      "A / D",
+      "Steer"
+    ],
+    [
+      "Space",
+      "Brake"
+    ],
+    [
+      "E",
+      "Unload at barn or truck"
+    ],
+    [
+      "Auto drive",
+      "Toggle automatic harvesting"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://realcodebear.github.io/qwen4-games/games/harvest/",
+  "language_note": "English original. PC first field, auto-drive and grain collection verified; no completed delivery or mobile test."
+}

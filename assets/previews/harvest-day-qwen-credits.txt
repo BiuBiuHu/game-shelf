@@ -1,0 +1,3 @@
+Actual PC gameplay screenshot captured from creator’s original public game: https://realcodebear.github.io/qwen4-games/games/harvest/
+Creator: Code Bear (realcodebear); source and model evidence: https://github.com/realcodebear/qwen4-games
+First field auto-drive with rising grain tank confirmed; no rehosting.
