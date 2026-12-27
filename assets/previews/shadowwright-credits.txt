@@ -1,0 +1,5 @@
+Game: Shadowwright
+Creator: A J
+Author-submitted build prompt specifying Astra 6.3: https://astra-games.ycombinator.com/g/shadowwright-23s
+Original: https://shadowwright-moonkeep.augustinepsych.chatgpt.site/
+Actual PC gameplay capture 2026-12-27: lantern 64 degrees, bridge connected; crossed and saw Chapter I complete. Padded to 16:9, mobile untested, cloud browser low frame rate. Audio muted. No rehosting. Prompt editorial adaptation.
