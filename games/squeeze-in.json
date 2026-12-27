@@ -1,0 +1,44 @@
+{
+  "slug": "squeeze-in",
+  "title": "SQUEEZE IN: Squishy Shape Game",
+  "description": "A gentle shape puzzle: stretch plush toys to fit cutouts in a wooden board. Work through 12 boards or daily puzzles without a timer. PC playtest: dragged the pink rabbit upward and saw its body stretch to match the tall opening.",
+  "url": "https://www.aigameshare.com/games/squeeze-in-squishy-shape-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/squeeze-in-squishy-shape-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Puzzle",
+    "Shapes",
+    "Plush",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Drag",
+      "Move a toy to a cutout"
+    ],
+    [
+      "Drag up / sideways",
+      "Stretch the toy to fit"
+    ],
+    [
+      "Drag wheel edge",
+      "Rotate the hole"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/squeeze-in-squishy-shape-game",
+  "language_note": "English and Simplified Chinese documented; English PC mouse drag tested, touch not independently verified. Original host displays advertisements."
+}
