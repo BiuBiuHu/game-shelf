@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+tempest-vanguard-argon|风暴先锋：Gemini 4 Argon|風暴先鋒：Gemini 4 Argon
 tide-fury-muse|潮怒：Muse Glimmer 1.5|潮怒：Muse Glimmer 1.5
 stormrunner-minimax-flash|风暴航行：MiniMax M3.1 Flash|風暴航行：MiniMax M3.1 Flash
 thousandfold|千折：纸艺卡牌战争|千摺：紙藝卡牌戰爭
