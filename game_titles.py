@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+sea-wolf-haiku|海狼：Claude Haiku 5.5|海狼：Claude Haiku 5.5
 tempest-vanguard-argon|风暴先锋：Gemini 4 Argon|風暴先鋒：Gemini 4 Argon
 tide-fury-muse|潮怒：Muse Glimmer 1.5|潮怒：Muse Glimmer 1.5
 stormrunner-minimax-flash|风暴航行：MiniMax M3.1 Flash|風暴航行：MiniMax M3.1 Flash

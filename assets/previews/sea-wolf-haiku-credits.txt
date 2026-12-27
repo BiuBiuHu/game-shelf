@@ -1,0 +1,4 @@
+Actual PC gameplay screenshot: https://dabench.ai/render/2860cedb-0a00-4f96-9ffa-cdbca4a1c29e
+Creator DaBench (MLExpert); exact model: https://dabench.ai/showcase/boat-game/claude-haiku-5-5
+Shared prompt: https://dabench.ai/showcase/boat-game
+PC click to start, W/A tried; timer reached 0:07, one raider and one swell. Speed not independently measured; English interface; mobile untested. No source mirroring.
