@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+vault-breach|地堡突围：回合制地牢|地堡突圍：回合制地牢
 crownfall-tower-defense|王冠陨落：3D塔防|王冠隕落：3D塔防
 kentou-ichimen|拳闘一面：报纸拳击|拳闘一面：報紙拳擊
 tilt-the-season|圣诞弹珠台|聖誕彈珠台

@@ -1,0 +1,5 @@
+Game: Vault Breach
+Creator: site9games
+Author model disclosure: https://www.reddit.com/r/aigamedev/comments/1yubxk1/enough_with_the_gorgeous_demos_here_my_nethack/
+Original gameplay: https://site9games.itch.io/vault-breach
+Actual PC gameplay screenshot 2026-12-27; chose Engineer and last year's map, moved one tile (lantern 160→159), sound off. Cropped to remove itch controls and padded. Creator credits Claude Opus 5.6 as primary architect and Gemini Neon review rounds. Mobile untested. No prompt verified or rehosting.
