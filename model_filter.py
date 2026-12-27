@@ -24,6 +24,8 @@ RELEASES = {
     "claude-fable-5-2": "2026-11-09", "kimi-k3-1-pro": "2026-10-24",
     # https://www.minimax.io/blog/minimax-m31f
     "minimax-m3-1-flash": "2026-10-19",
+    # https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/
+    "gemini-4-argon": "2026-10-13",
     "claude-sonnet-5-5": "2026-09-28", "claude-opus-5-5": "2026-09-22",
     "gpt-6-astra": "2026-09-03", "claude-opus-5": "2026-07-24",
     "claude-opus-4-8": "2026-05-28", "claude-opus-4-6": "2026-02-05",

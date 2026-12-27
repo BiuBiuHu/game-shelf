@@ -1,0 +1,47 @@
+{
+  "slug": "tempest-vanguard-argon",
+  "title": "TEMPEST VANGUARD",
+  "description": "Navigate a 3D sea with four selectable ocean moods in Gemini 4 Argon’s version of the shared DaBench boat game. PC tested: muted Golden Swell, W increased speed from 0.1 to 3.9 knots; mobile and later waves untested.",
+  "url": "https://dabench.ai/render/5c40814a-d47d-447a-ae98-3b44902f6761",
+  "creator": "DaBench (MLExpert)",
+  "creator_url": "https://dabench.ai/showcase/boat-game",
+  "genre": "simulation",
+  "models": [
+    "gemini-4-argon"
+  ],
+  "evidence_url": "https://dabench.ai/showcase/boat-game/gemini-4-argon",
+  "prompt_url": "https://dabench.ai/showcase/boat-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Ocean",
+    "Boat",
+    "3D",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "W / S",
+      "Move forward or reverse"
+    ],
+    [
+      "A / D",
+      "Steer"
+    ],
+    [
+      "Shift",
+      "Boost"
+    ],
+    [
+      "Audio button",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://dabench.ai/render/5c40814a-d47d-447a-ae98-3b44902f6761",
+  "language_note": "PC Golden Swell, audio off, W 0.1→3.9 knots (6.1 in screenshot). English interface; mobile and later waves untested."
+}

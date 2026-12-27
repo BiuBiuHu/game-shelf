@@ -1,0 +1,4 @@
+Actual PC gameplay screenshot: https://dabench.ai/render/5c40814a-d47d-447a-ae98-3b44902f6761
+Creator DaBench (MLExpert); exact model: https://dabench.ai/showcase/boat-game/gemini-4-argon
+Shared prompt: https://dabench.ai/showcase/boat-game
+PC Golden Swell, audio off, W 0.1→3.9 knots (6.1 in screenshot). English interface; mobile and later waves untested. No source mirroring.

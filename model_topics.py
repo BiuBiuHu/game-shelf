@@ -19,7 +19,7 @@ from same_brief_rounds import ROUNDS as EDITORIAL_ROUNDS, verified_rounds, route
 from model_pairs import COPY as PAIR_COPY, VIEW_COPY, ROUTE as PAIR_HUB, MIN_ROUNDS, pairs_from_rounds, pair_route, destination
 
 FAMILIES = {
-    "gemini-4-games/": ("Google Gemini 4", ("gemini-4-neon","gemini-4-carbon","gemini-4-hydrogen"), "https://deepmind.google/models/gemini/"),
+    "gemini-4-games/": ("Google Gemini 4", ("gemini-4-neon","gemini-4-carbon","gemini-4-hydrogen","gemini-4-argon"), "https://deepmind.google/models/gemini/"),
     "claude-games/": ("Claude", ("claude-opus-5-6","claude-opus-5-5","claude-sonnet-5-6","claude-sonnet-5-5","claude-fable-5-2","claude-opus-4-8","claude-opus-4-6"), None),
 }
 COMPARISON = "ai-tower-defense-comparison/"
@@ -142,7 +142,7 @@ OPUS_MARKET_PICKS = {
 
 
 def add_topics(catalog, models, genres, base, out, template, render, structured, versions):
-    exact={model_route(k):(name,(k,),({"minimax-m3-1-flash": "https://www.minimax.io/blog/minimax-m31f", "ling-3-3-flash": "https://huggingface.co/inclusionAI/Ling-3.3-flash", "kimi-k3-2-flash": "https://www.kimi.com/en/blog/kimi-k3-2-flash", "mistral-5-flash": "https://mistral.ai/news/mistral-5/", "mistral-5-nano": "https://mistral.ai/news/mistral-5/", "muse-glimmer-1-5": "https://research.meta.ai/blog/muse-glimmer-1-5", "hunyuan-hy4-1-flash": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"}.get(k))) for k,name in models.items() if any(k in e.get("models",[]) for e in catalog)}
+    exact={model_route(k):(name,(k,),({"gemini-4-argon": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/", "minimax-m3-1-flash": "https://www.minimax.io/blog/minimax-m31f", "ling-3-3-flash": "https://huggingface.co/inclusionAI/Ling-3.3-flash", "kimi-k3-2-flash": "https://www.kimi.com/en/blog/kimi-k3-2-flash", "mistral-5-flash": "https://mistral.ai/news/mistral-5/", "mistral-5-nano": "https://mistral.ai/news/mistral-5/", "muse-glimmer-1-5": "https://research.meta.ai/blog/muse-glimmer-1-5", "hunyuan-hy4-1-flash": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"}.get(k))) for k,name in models.items() if any(k in e.get("models",[]) for e in catalog)}
     parts={e["slug"]:e for e in catalog}
     nights=[parts[s] for s in NIGHT_SLUGS if s in parts]
     has_night=len(nights)==len(NIGHT_SLUGS)
