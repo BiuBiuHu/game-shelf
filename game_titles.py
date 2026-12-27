@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+emberdeep-last-light|余烬深渊：最后的光|餘燼深淵：最後的光
 cookie-letters|曲奇字母：单词寻宝|曲奇字母：單字尋寶
 fairy-lights|花园彩灯：颜色逻辑谜题|花園彩燈：顏色邏輯謎題
 santa-unseen|别让圣诞老人被发现|別讓聖誕老人被發現
