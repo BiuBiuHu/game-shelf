@@ -1,0 +1,4 @@
+Actual PC gameplay screenshot captured from public original: https://dabench.ai/render/05587dcf-0465-431a-82f0-fdacaa9dcbde
+Creator DaBench (MLExpert), exact model: https://dabench.ai/showcase/boat-game/mistral-5-nano
+Shared prompt: https://dabench.ai/showcase/boat-game
+PC tested: SET SAIL, forward acceleration 0→6.5 knots; hull 100%. English interface; mobile and full expedition untested. No source mirroring.

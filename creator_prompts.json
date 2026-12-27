@@ -1,4 +1,14 @@
 {
+  "blackwater-mistral-nano": {
+    "kind": "adapted",
+    "source": "https://dabench.ai/showcase/boat-game",
+    "text": "Create a fictional 3D browser boating game showing a visually realistic ocean, dynamic waves and a steerable boat. Include opposing vessels, keyboard navigation and mouse-based gameplay in a single HTML file. Editorial paraphrase of DaBench's published identical task; see its original common brief."
+  },
+  "storm-runner-qwen4": {
+    "kind": "adapted",
+    "source": "https://dabench.ai/showcase/boat-game",
+    "text": "Create a fictional 3D browser boating game showing a visually realistic ocean, dynamic waves and a steerable boat. Include opposing vessels, keyboard navigation and mouse-based gameplay in a single HTML file. Editorial paraphrase of DaBench's published identical task; see its original common brief."
+  },
   "angry-sling-2026": {
     "kind": "adapted",
     "source": "https://3up-tec.jp/challenge/qwen4-35b-local-llm-games/",
