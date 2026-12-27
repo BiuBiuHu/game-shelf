@@ -1,0 +1,39 @@
+{
+  "slug": "knotted",
+  "title": "KNOTTED: Necklace Untangle Game",
+  "description": "A cozy puzzle about a jewelry box of overlapping necklaces. Pull out the topmost necklace while a little mouse carries it to the dish. Explore twelve levels and daily puzzles. PC playtest: dragged the white pearls out, reducing the counter from four to three.",
+  "url": "https://www.aigameshare.com/games/knotted-necklace-untangle-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/knotted-necklace-untangle-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Puzzle",
+    "Casual",
+    "Jewelry"
+  ],
+  "controls": [
+    [
+      "Drag",
+      "Pull the topmost necklace out"
+    ],
+    [
+      "Drag beside box",
+      "Change viewing angle"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/knotted-necklace-untangle-game",
+  "language_note": "English and Simplified Chinese documented; English PC mouse drag tested, touch not independently verified. Original host displays advertisements."
+}

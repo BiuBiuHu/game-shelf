@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+knotted|珍珠解结：项链益智|珍珠解結：項鍊益智
 love-notes|甜蜜信笺：符号密码谜题|甜蜜信箋：符號密碼謎題
 squeeze-in|挤进去：软萌形状益智|擠進去：軟萌形狀益智
 lantern-wake|灯河纸舟：折纸鹤飞行|燈河紙舟：摺紙鶴飛行
