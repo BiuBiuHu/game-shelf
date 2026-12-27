@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+storm-runner-qwen4|风暴航行：Qwen4|風暴航行：Qwen4
+blackwater-mistral-nano|黑水远航：Mistral 5 Nano|黑水遠航：Mistral 5 Nano
 angry-sling-2026|机械鸟弹射 2026|機械鳥彈射 2026
 neon-punk-breaker|霓虹打砖块 2077|霓虹打磚塊 2077
 finance-agent-office|月末结账：AI 财务办公室|月末結帳：AI 財務辦公室

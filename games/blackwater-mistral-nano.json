@@ -1,0 +1,48 @@
+{
+  "slug": "blackwater-mistral-nano",
+  "title": "BLACKWATER — Naval Survival",
+  "description": "Pilot a boat through a textured ocean with approaching opponents, a speed display and hull status. Same DaBench brief as Storm Runner, built with Mistral 5 Nano. PC tested: launch and acceleration from 0 to 6.5 knots.",
+  "url": "https://dabench.ai/render/05587dcf-0465-431a-82f0-fdacaa9dcbde",
+  "creator": "DaBench (MLExpert)",
+  "creator_url": "https://dabench.ai/showcase/boat-game",
+  "genre": "simulation",
+  "models": [
+    "mistral-5-nano"
+  ],
+  "coding_agent": "OpenCode",
+  "evidence_url": "https://dabench.ai/showcase/boat-game/mistral-5-nano",
+  "prompt_url": "https://dabench.ai/showcase/boat-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Ocean",
+    "Boat",
+    "3D",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "W / S",
+      "Throttle or reverse"
+    ],
+    [
+      "A / D",
+      "Steer"
+    ],
+    [
+      "Mouse",
+      "Aim in the game"
+    ],
+    [
+      "Space",
+      "Brake"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://dabench.ai/render/05587dcf-0465-431a-82f0-fdacaa9dcbde",
+  "language_note": "PC tested: SET SAIL, forward acceleration 0→6.5 knots; hull 100%. English interface; mobile and full expedition untested."
+}

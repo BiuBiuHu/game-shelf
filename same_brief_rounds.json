@@ -1,5 +1,18 @@
 [
   {
+    "key": "dabench-boat-game",
+    "title": "Boat Game",
+    "title_zh": "海上航行",
+    "title_zh_hant": "海上航行",
+    "creator": "DaBench (MLExpert)",
+    "source": "https://dabench.ai/showcase/boat-game",
+    "mode": "same",
+    "slugs": [
+      "storm-runner-qwen4",
+      "blackwater-mistral-nano"
+    ]
+  },
+  {
     "key": "concourse-divide",
     "title": "Concourse Divide",
     "title_zh": "车站分流",

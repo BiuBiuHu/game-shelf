@@ -1,0 +1,4 @@
+Actual PC gameplay screenshot captured from public original: https://dabench.ai/render/b15b3056-157b-4c05-bb1b-c4b3b643b845
+Creator DaBench (MLExpert), exact model: https://dabench.ai/showcase/boat-game/qwen4-35b-a3b
+Shared prompt: https://dabench.ai/showcase/boat-game
+PC launch and forward input verified; live score 0→23, hull 99/100. English interface; mobile and the full session untested. No source mirroring.
