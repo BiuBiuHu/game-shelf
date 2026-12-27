@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+heavens-will|天意：月夜武侠|天意：月夜武俠
 sheepdog-round-up|牧羊犬大作战|牧羊犬大作戰
 harvest-day-qwen|丰收日：麦田收割|豐收日：麥田收割
 the-line-ski|雪线：高山滑雪竞速|雪線：高山滑雪競速
