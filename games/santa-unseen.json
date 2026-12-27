@@ -1,0 +1,51 @@
+{
+  "slug": "santa-unseen",
+  "title": "サンタは見られてはいけない (Santa Must Not Be Seen)",
+  "description": "A Japanese 3D Christmas stealth-adventure about delivering presents to sleeping children and returning to the entrance. Three houses offer different challenges. PC playtest: entered the beginner cottage, walked and switched between overhead and third-person views.",
+  "url": "https://ymtps.github.io/astra-games/santa.html",
+  "creator": "y-matsui-tb",
+  "creator_url": "https://qiita.com/y-matsui-tb",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://qiita.com/y-matsui-tb/items/4089b9eef86fccd4d410",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Christmas",
+    "Stealth",
+    "Japanese"
+  ],
+  "controls": [
+    [
+      "Up / Down / W / S",
+      "Move"
+    ],
+    [
+      "Left / Right",
+      "Turn"
+    ],
+    [
+      "T",
+      "Switch camera"
+    ],
+    [
+      "E",
+      "Interact"
+    ],
+    [
+      "M",
+      "Mute"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ymtps.github.io/astra-games/santa.html",
+  "language_note": "Japanese interface and PC keyboard checked, including movement and camera switching. No completed gift delivery; mobile not tested. Cloud-browser rendering was slow."
+}

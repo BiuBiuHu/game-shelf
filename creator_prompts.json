@@ -1,4 +1,9 @@
 {
+  "santa-unseen": {
+    "kind": "adapted",
+    "source": "https://qiita.com/y-matsui-tb/items/4089b9eef86fccd4d410",
+    "text": "Design a 3D game in which Santa delivers presents to children safely. Explore possible gameplay mechanics and choose an enjoyable direction before creating a playable prototype. Editorial adaptation of the author’s published initial request, not a complete or verbatim production prompt."
+  },
   "lantern-wake": {
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/lantern-wake-20q",

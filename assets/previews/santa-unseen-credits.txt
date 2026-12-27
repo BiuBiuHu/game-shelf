@@ -1,0 +1,5 @@
+Game: サンタは見られてはいけない (Santa Must Not Be Seen)
+Creator: y-matsui-tb
+Model source: https://qiita.com/y-matsui-tb/items/4089b9eef86fccd4d410
+Original: https://ymtps.github.io/astra-games/santa.html
+Actual PC gameplay screenshot 2026-12-27: beginner cottage, third-person view after walking and toggling overhead/third-person camera, audio muted. Gift delivery not completed; mobile untested. Padded to 16:9, no rehosting.
