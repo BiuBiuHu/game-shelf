@@ -1,0 +1,5 @@
+Game: Light Up the World
+Creator: eirecompwizz
+Original: https://claude.ai/artifact/6ZCYHwyrHak9wWu5MLSAGG
+Model evidence: https://www.reddit.com/r/ClaudeGameDev/comments/1yv0htp/i_sent_claude_a_recording_of_a_puzzle_game_ad_a/
+Actual 2026-12-28 PC browser screenshot: Ireland board, sound off, rotated source and Dublin connection; lit cities 0 to 1 of 10. Cropped game area without upscaling. Phone not independently tested. Exact original prompt not found. No rehosting.
