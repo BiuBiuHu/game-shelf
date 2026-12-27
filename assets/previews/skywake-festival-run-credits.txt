@@ -1,0 +1,5 @@
+Game: Skywake · Festival Run
+Creator: Aniket (Crayon)
+Original: https://app.usecrayon.ai/play/skywake-festival-run
+Model evidence: https://itch.io/blog/1892187/skywake-festival-run-building-a-free-multiplayer-3d-racing-game-threejs-crayon-gpt-63-astra
+Actual 2026-12-28 PC browser screenshot: after initial retry and slow loading, Saffron Quay free ride, W speed 0 to 46 km/h. Cropped game area, padded without upscaling. Multiplayer and mobile documented but untested. No public original prompt located. No rehosting.
