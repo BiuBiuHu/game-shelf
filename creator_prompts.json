@@ -424,5 +424,10 @@
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/pocket-solstice-21q",
     "text": "Build a polished 3D adventure for the 12 Days of Astra challenge. Make three nested seasonal worlds: a snowy village, a miniature desert, and an ocean. Let players traverse levels at different scales, find a star and carry it home. Give the worlds distinct lighting and materials, smooth transitions, clear controls, and original assets. Test the actual quest and desktop and touch performance. The author’s published build brief requests GPT-6.3 Astra; this is an editorial adaptation, not the original text."
+  },
+  "shadowwright": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/shadowwright-23s",
+    "text": "Design a five-chapter 3D puzzle adventure in a miniature moonlit city. Let players rotate lanterns so shadows form solid paths between towers, and introduce more complicated shadow and moving-spire combinations across chapters. Add atmospheric lighting, readable controls, checkpoints and adjustable graphics, subtitles and audio settings. Test the game independently on desktop and phone-sized screens, including collision and full chapter progression. The creator's public brief specifies Astra 6.3. This summary is an editorial adaptation."
   }
 }

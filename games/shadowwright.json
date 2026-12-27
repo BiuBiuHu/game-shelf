@@ -1,0 +1,56 @@
+{
+  "slug": "shadowwright",
+  "title": "Shadowwright",
+  "description": "Guide a lantern keeper through a moonlit city where shadows form walkable bridges. PC: rotated the lantern to 64°, connected the bridge and completed chapter one. Creator's public build prompt identifies GPT-6.3 Astra.",
+  "url": "https://shadowwright-moonkeep.augustinepsych.chatgpt.site/",
+  "creator": "A J",
+  "creator_url": "https://astra-games.ycombinator.com/g/shadowwright-23s",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/shadowwright-23s",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Puzzle",
+    "Shadow",
+    "Fantasy",
+    "Adventure"
+  ],
+  "controls": [
+    [
+      "WASD / tap tower",
+      "Walk"
+    ],
+    [
+      "Q / E",
+      "Turn lantern"
+    ],
+    [
+      "Z / X",
+      "Slide spire"
+    ],
+    [
+      "Space",
+      "Snuff or light"
+    ],
+    [
+      "Drag / arrows",
+      "Orbit and tilt"
+    ],
+    [
+      "H / Escape",
+      "Hint / pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://shadowwright-moonkeep.augustinepsych.chatgpt.site/",
+  "language_note": "English on PC; mobile controls documented in the game but not independently tested. Low frame rate observed in the cloud browser. Author prompt names Astra 6.3."
+}
