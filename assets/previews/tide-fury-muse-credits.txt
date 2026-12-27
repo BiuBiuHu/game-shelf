@@ -1,0 +1,4 @@
+Actual PC gameplay screenshot: https://dabench.ai/render/c4844758-9990-4afa-8cf6-f87c5e79aaa5
+Creator DaBench (MLExpert); exact model: https://dabench.ai/showcase/boat-game/muse-glimmer-1-5
+Shared prompt: https://dabench.ai/showcase/boat-game
+PC Set Sail, sound muted, W 0→15.1 knots; three opposing boats visible. English interface; mobile and later encounters untested. No source mirroring.
