@@ -1,0 +1,49 @@
+{
+  "slug": "snow-day-frostwood",
+  "title": "Snow Day · Frostwood",
+  "description": "Race sleds down a snowy alpine village road, try snowball battles or roll giant snowballs. Jesse Corrington credits Claude Opus 5.6. PC bot sled race verified: 1040→1029 m remaining, 33 km/h; rendering slow in our test. Online and mobile play untested.",
+  "url": "https://jessecorrington.com/games/snow-day/",
+  "creator": "Jesse Corrington",
+  "creator_url": "https://jessecorrington.com/",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.reddit.com/r/ClaudeAI/comments/1yom68m/comment/19uor5h9tdvup/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Winter",
+    "Christmas",
+    "Snow",
+    "Sled",
+    "3D"
+  ],
+  "controls": [
+    [
+      "A / D",
+      "Steer sled"
+    ],
+    [
+      "W",
+      "Tuck"
+    ],
+    [
+      "S",
+      "Brake"
+    ],
+    [
+      "Space",
+      "Hop"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://jessecorrington.com/games/snow-day/?mode=race",
+  "language_note": "English interface. PC muted solo bot sled race: 1040→1029 m, 33 km/h; rendering slowed considerably. Author documents mobile and network play; neither verified."
+}

@@ -1,0 +1,3 @@
+Actual muted PC bot sled-race screenshot from public original: https://jessecorrington.com/games/snow-day/?mode=race
+Creator Jesse Corrington; exact model source: https://www.reddit.com/r/ClaudeAI/comments/1yom68m/comment/19uor5h9tdvup/
+Race start and actual distance 1040→1029 m, speed 33 km/h; slow rendering; online and mobile not independently tested. No source mirroring.

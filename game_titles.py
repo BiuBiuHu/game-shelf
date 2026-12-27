@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+snow-day-frostwood|雪日：霜木村|雪日：霜木村
 breakwater-kimi-pro|破浪远航：Kimi|破浪遠航：Kimi
 dead-water-opus55|静水航行：Claude Opus 5.5|靜水航行：Claude Opus 5.5
 storm-runner-qwen4|风暴航行：Qwen4|風暴航行：Qwen4
