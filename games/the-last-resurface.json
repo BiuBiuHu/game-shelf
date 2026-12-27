@@ -1,0 +1,51 @@
+{
+  "slug": "the-last-resurface",
+  "title": "The Last Resurface",
+  "description": "Three-minute 3D ice-rink resurfacing challenge. Drive the machine and smooth scratched ice while avoiding overlap. PC: Accuracy mode, fresh ice 0→3.2%, score 319, pass accuracy 100%. Creator’s published build brief identifies GPT-6.3 Astra.",
+  "url": "https://the-last-resurface.cherishedboat4096.chatgpt.site/",
+  "creator": "Rob Shypitka",
+  "creator_url": "https://astra-games.ycombinator.com/g/the-last-resurface-22n",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/the-last-resurface-22n",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Ice rink",
+    "Driving",
+    "3D",
+    "Simulation",
+    "Arcade"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Drive, brake and steer"
+    ],
+    [
+      "Space",
+      "Lift or lower blade"
+    ],
+    [
+      "E / C",
+      "Cruise / change camera"
+    ],
+    [
+      "5",
+      "Driver seat or chase view"
+    ],
+    [
+      "G / P",
+      "Guide / pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://the-last-resurface.cherishedboat4096.chatgpt.site/",
+  "language_note": "English verified on PC; mobile not independently tested. Author’s submitted build brief identifies GPT-6.3 Astra and later playtesting refinements."
+}

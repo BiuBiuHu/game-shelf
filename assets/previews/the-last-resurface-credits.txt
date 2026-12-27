@@ -1,0 +1,5 @@
+Game: The Last Resurface
+Creator: Rob Shypitka
+Author-submitted exact-model build brief and follow-ups: https://astra-games.ycombinator.com/g/the-last-resurface-22n
+Original: https://the-last-resurface.cherishedboat4096.chatgpt.site/
+Actual PC gameplay captured 2026-12-27 in Accuracy mode; fresh ice 0→3.2%, score 319, pass accuracy 100%. Full-frame game screenshot, cropped to 16:9. No rehosting. Mobile untested. Prompt is an editorial adaptation with original source.
