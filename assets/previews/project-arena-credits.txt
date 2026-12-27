@@ -1,0 +1,5 @@
+Game: Project Arena
+Creator: gabrielmouallem
+Author disclosure: https://www.reddit.com/r/ClaudeAI/comments/1yu3alz/got_tired_of_paytowin_mobile_games_so_i_vibe/
+Original gameplay: https://projectarena.cc/
+Actual PC guest gameplay captured 2026-12-27; Nap Beach single-player island, deployed Sailor, energy decreased and the unit advanced; sound off. Cropped/padded portrait gameplay. Mobile and multiplayer creator documented but untested. No original prompt or rehosting.
