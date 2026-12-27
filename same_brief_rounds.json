@@ -11,7 +11,8 @@
       "storm-runner-qwen4",
       "blackwater-mistral-nano",
       "breakwater-kimi-pro",
-      "dead-water-opus55"
+      "dead-water-opus55",
+      "stormrunner-minimax-flash"
     ]
   },
   {

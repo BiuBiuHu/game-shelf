@@ -1,0 +1,48 @@
+{
+  "slug": "stormrunner-minimax-flash",
+  "title": "STORMRUNNER — Open Sea Combat",
+  "description": "Steer a boat across a dynamic 3D ocean in the MiniMax M3.1 Flash version of DaBench’s shared game brief. PC tested: Cast Off and W increased speed from 0.1 to 13.6 knots. Rendering was slow in our test; mobile and later encounters untested.",
+  "url": "https://dabench.ai/render/9a597e73-7fc3-4420-8b95-24bcdefe7e54",
+  "creator": "DaBench (MLExpert)",
+  "creator_url": "https://dabench.ai/showcase/boat-game",
+  "genre": "simulation",
+  "models": [
+    "minimax-m3-1-flash"
+  ],
+  "coding_agent": "OpenCode",
+  "evidence_url": "https://dabench.ai/showcase/boat-game/minimax-m3-1-flash",
+  "prompt_url": "https://dabench.ai/showcase/boat-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Ocean",
+    "Boat",
+    "3D",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "W / S",
+      "Throttle ahead or astern"
+    ],
+    [
+      "A / D",
+      "Steer"
+    ],
+    [
+      "P",
+      "Pause"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://dabench.ai/render/9a597e73-7fc3-4420-8b95-24bcdefe7e54",
+  "language_note": "PC Cast Off, muted, W 0.1→13.6 knots. Slow rendering in our test (~10 FPS). English interface; mobile and later encounters untested."
+}
