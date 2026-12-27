@@ -1,0 +1,4 @@
+Game: COOKIE LETTERS: Word Search Game
+Creator: nilni
+Source/model and original: https://www.aigameshare.com/games/cookie-letters-word-search-game
+Actual PC gameplay screenshot 2026-12-27: public embedded player, Level 1 word CAKE traced, letters pink and word crossed off. Cropped player footer and black margin; padded landscape. Touch documented but untested. No rehosting.
