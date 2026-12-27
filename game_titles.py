@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+fairy-lights|花园彩灯：颜色逻辑谜题|花園彩燈：顏色邏輯謎題
 santa-unseen|别让圣诞老人被发现|別讓聖誕老人被發現
 knotted|珍珠解结：项链益智|珍珠解結：項鍊益智
 love-notes|甜蜜信笺：符号密码谜题|甜蜜信箋：符號密碼謎題

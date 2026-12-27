@@ -1,0 +1,39 @@
+{
+  "slug": "fairy-lights",
+  "title": "FAIRY LIGHTS: Color Logic Puzzle Game",
+  "description": "Color the hanging bulbs for a garden party without placing identical colors next to each other. Follow fixed lights and special color constraints through handcrafted levels and daily puzzles. PC playtest: dragged colors onto a light and saw its color change.",
+  "url": "https://www.aigameshare.com/games/fairy-lights-color-logic-puzzle",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/fairy-lights-color-logic-puzzle",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Puzzle",
+    "Casual",
+    "Color Logic"
+  ],
+  "controls": [
+    [
+      "Drag",
+      "Move a color from the tray to a bulb"
+    ],
+    [
+      "Tap",
+      "Cycle a bulb color"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/fairy-lights-color-logic-puzzle",
+  "language_note": "English and Simplified Chinese documented; English PC mouse drag tested, touch not independently verified. Original host displays advertisements."
+}

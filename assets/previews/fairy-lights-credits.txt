@@ -1,0 +1,4 @@
+Game: FAIRY LIGHTS: Color Logic Puzzle Game
+Creator: nilni
+Source/model and original: https://www.aigameshare.com/games/fairy-lights-color-logic-puzzle
+Actual PC gameplay screenshot 2026-12-27: Level 1, dragged colors from tray to hanging bulb with visible color change. Cropped hosting UI and advertisement; padded to landscape. Touch documented but untested. No rehosting.
