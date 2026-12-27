@@ -1,0 +1,51 @@
+{
+  "slug": "neon-punk-breaker",
+  "title": "NEON PUNK BREAKER // 2077",
+  "description": "Bounce a glowing ball through neon bricks, collect power-ups and build combos in this lightweight Japanese browser game. The creator published the Qwen4-35B-A3B local-model experiment on December 6. PC verified: paddle movement, launch, score 60 and blocks 28→27.",
+  "url": "https://3up-tec.jp/lab/qwen4-local-llm/breaker.html",
+  "creator": "スリーアップ・テクノロジー (3Up Technology)",
+  "creator_url": "https://3up-tec.jp/challenge/qwen4-35b-local-llm-games/",
+  "genre": "other",
+  "models": [
+    "qwen4-35b-a3b"
+  ],
+  "evidence_url": "https://3up-tec.jp/challenge/qwen4-35b-local-llm-games/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Breakout",
+    "Neon",
+    "Arcade",
+    "Local AI"
+  ],
+  "controls": [
+    [
+      "Mouse / ← →",
+      "Move paddle"
+    ],
+    [
+      "Click / Space",
+      "Launch ball"
+    ],
+    [
+      "P",
+      "Pause"
+    ],
+    [
+      "M",
+      "Mute"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://3up-tec.jp/lab/qwen4-local-llm/breaker.html",
+  "language_note": "Japanese instructions with English HUD. PC muted playtest: paddle and ball moved, score 60, 27 of 28 bricks remained; mobile untested.",
+  "prompt_url": "https://3up-tec.jp/challenge/qwen4-35b-local-llm-games/"
+}

@@ -1,0 +1,3 @@
+Actual muted PC gameplay screenshot from public original: https://3up-tec.jp/lab/qwen4-local-llm/breaker.html
+Creator 3Up Technology, exact model and original initial prompt source: https://3up-tec.jp/challenge/qwen4-35b-local-llm-games/
+Published December 6, newly catalogued. Keyboard launch/movement verified, score 0→60, blocks 28→27. Mobile untested and level not completed; no source mirroring.

@@ -1,4 +1,9 @@
 {
+  "neon-punk-breaker": {
+    "kind": "adapted",
+    "source": "https://3up-tec.jp/challenge/qwen4-35b-local-llm-games/",
+    "text": "Build an entertaining neon cyberpunk-style brick-breaking game as a single playable HTML file, with responsive paddle controls, audio effects, power-ups, and clear scoring. Editorial adaptation of the creator's published Japanese initial request and finished game description, not a verbatim production prompt."
+  },
   "finance-agent-office": {
     "kind": "adapted",
     "source": "https://github.com/chengphui04-png/month-end-close-finance-agent-office/blob/main/PROMPTS.md",
