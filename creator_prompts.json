@@ -1,4 +1,9 @@
 {
+  "lantern-wake": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/lantern-wake-20q",
+    "text": "Design a one-minute browser game on a Japanese festival canal. A paper boat transforms into an origami crane while a control is held and lands when released. Reward collecting lights by brightening buildings along the river and revealing a flock of birds matching the final score. Make the steering and scoring work consistently across frame rates; provide English and Japanese controls. Editorial adaptation of the creator’s public reusable build prompt, not a verbatim copy."
+  },
   "the-last-resurface": {
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/the-last-resurface-22n",
