@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+squeeze-in|挤进去：软萌形状益智|擠進去：軟萌形狀益智
 lantern-wake|灯河纸舟：折纸鹤飞行|燈河紙舟：摺紙鶴飛行
 shadowwright|影匠：月下灯影之桥|影匠：月下燈影之橋
 pocket-solstice|口袋至日：三重微缩世界|口袋至日：三重微縮世界
