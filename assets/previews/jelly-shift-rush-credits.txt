@@ -1,0 +1,5 @@
+Game: Jelly Shift Rush
+Creator: geninegengame
+Original: https://geninegengame.itch.io/jelly-shift-rush
+Model evidence: https://itch.io/jam/ai-jam-6/rate/5666465
+Actual gameplay capture on 2026-12-28: desktop browser clicked the Square control, cleared an obstacle, score 19 and +13 feedback. Cropped the portrait game viewport and padded without enlarging. Mobile controls documented, not independently tested. Original prompt not publicly supplied. No game rehosting.
