@@ -1,0 +1,18 @@
+{
+  "slug": "jelly-shift-rush",
+  "title": "Jelly Shift Rush",
+  "description": "Guide a jelly runner along a neon track and match the shape of each wall opening: circle, square, triangle or star. A wrong match costs a heart. PC play verified: switched to a square, passed the obstacle and scored 19. Phone controls documented, not independently tested.",
+  "url": "https://geninegengame.itch.io/jelly-shift-rush",
+  "creator": "geninegengame",
+  "creator_url": "https://geninegengame.itch.io/",
+  "genre": "platformer",
+  "models": ["gpt-6-3-astra"],
+  "evidence_url": "https://itch.io/jam/ai-jam-6/rate/5666465",
+  "devices": ["pc"],
+  "device_verification": {"pc": "verified_browser", "mobile": "creator_documented_unverified"},
+  "tags": ["Runner", "Neon", "Shapes", "Reflexes"],
+  "controls": [["Click shape button", "Morph to the matching opening"], ["1–4", "Choose shapes (creator documented)"]],
+  "preview_kind": "gameplay",
+  "preview_source": "https://geninegengame.itch.io/jelly-shift-rush",
+  "language_note": "English interface. Author documents mobile touch controls; only desktop mouse input and scoring independently verified."
+}
