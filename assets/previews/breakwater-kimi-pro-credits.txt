@@ -1,0 +1,4 @@
+Actual PC gameplay screenshot: https://dabench.ai/render/4d2c3839-b8ba-45f7-bf61-607a8faeb807
+Creator DaBench (MLExpert); exact model: https://dabench.ai/showcase/boat-game/kimi-k3-1-pro
+Shared prompt: https://dabench.ai/showcase/boat-game
+PC first wave, muted, forward input 0→7 knots, hull 100/100. English interface; mobile/full patrol untested. No source mirroring.

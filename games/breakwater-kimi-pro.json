@@ -1,0 +1,52 @@
+{
+  "slug": "breakwater-kimi-pro",
+  "title": "BREAKWATER — Naval Survival",
+  "description": "Pilot a boat across a reflective 3D ocean and survive waves of opponents in the Kimi K3.1 Pro version of DaBench’s shared brief. PC tested: launched first wave, accelerated to 7 knots, hull intact. Mobile untested.",
+  "url": "https://dabench.ai/render/4d2c3839-b8ba-45f7-bf61-607a8faeb807",
+  "creator": "DaBench (MLExpert)",
+  "creator_url": "https://dabench.ai/showcase/boat-game",
+  "genre": "simulation",
+  "models": [
+    "kimi-k3-1-pro"
+  ],
+  "coding_agent": "OpenCode",
+  "evidence_url": "https://dabench.ai/showcase/boat-game/kimi-k3-1-pro",
+  "prompt_url": "https://dabench.ai/showcase/boat-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Ocean",
+    "Boat",
+    "3D",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "W / S",
+      "Throttle or reverse"
+    ],
+    [
+      "A / D",
+      "Steer"
+    ],
+    [
+      "Mouse",
+      "Aim in the game"
+    ],
+    [
+      "P",
+      "Pause"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://dabench.ai/render/4d2c3839-b8ba-45f7-bf61-607a8faeb807",
+  "language_note": "PC first wave, muted, forward input 0→7 knots, hull 100/100. English interface; mobile/full patrol untested."
+}

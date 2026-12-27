@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+breakwater-kimi-pro|破浪远航：Kimi|破浪遠航：Kimi
+dead-water-opus55|静水航行：Claude Opus 5.5|靜水航行：Claude Opus 5.5
 storm-runner-qwen4|风暴航行：Qwen4|風暴航行：Qwen4
 blackwater-mistral-nano|黑水远航：Mistral 5 Nano|黑水遠航：Mistral 5 Nano
 angry-sling-2026|机械鸟弹射 2026|機械鳥彈射 2026
