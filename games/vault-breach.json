@@ -1,0 +1,46 @@
+{
+  "slug": "vault-breach",
+  "title": "Vault Breach",
+  "description": "Clay-style turn-based roguelike: climb nine underground levels, manage your lantern and learn from past scouts. PC: chose Engineer and last year's map, moved a tile and saw lantern turns 160→159. Main architecture by Claude Opus 5.6; Gemini Neon assisted reviews.",
+  "url": "https://site9games.itch.io/vault-breach",
+  "creator": "site9games",
+  "creator_url": "https://site9games.itch.io/",
+  "genre": "strategy",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1yubxk1/enough_with_the_gorgeous_demos_here_my_nethack/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Roguelike",
+    "Turn-based",
+    "Claymation",
+    "Exploration"
+  ],
+  "controls": [
+    [
+      "Click / WASD / QEZC",
+      "Move, fight or talk"
+    ],
+    [
+      "L",
+      "Lantern"
+    ],
+    [
+      "G",
+      "Wrist guide"
+    ],
+    [
+      "Tab / Esc",
+      "Pack / pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://site9games.itch.io/vault-breach",
+  "language_note": "English verified. Mobile not tested. Free browser version; optional paid Windows download. Creator credits Gemini Neon for review rounds, not the primary build."
+}
