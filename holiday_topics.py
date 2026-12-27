@@ -14,6 +14,7 @@ SLUGS = (
     "christmas-express-sonnet", "christmas-express-helium", "snowball-panda",
     "elephant-in-the-room", "some-assembly-required", "more-of-gravy",
     "first-no-l", "potkukelkka", "scuff-club", "christmas-express-muse",
+    "santa-unseen",
 )
 
 # Localized title and introduction answer the actual holiday gaming search

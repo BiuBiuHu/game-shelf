@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+santa-unseen|别让圣诞老人被发现|別讓聖誕老人被發現
 knotted|珍珠解结：项链益智|珍珠解結：項鍊益智
 love-notes|甜蜜信笺：符号密码谜题|甜蜜信箋：符號密碼謎題
 squeeze-in|挤进去：软萌形状益智|擠進去：軟萌形狀益智
