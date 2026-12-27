@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+skywake-festival-run|天潮：节庆港湾竞速|天潮：節慶港灣競速
 shape-shift-express|变形快递：高山铁路|變形快遞：高山鐵路
 jelly-shift-rush|果冻变形冲刺|果凍變形衝刺
 patchwork-neighbors|拼布邻居：小羊的被子|拼布鄰居：小羊的被子

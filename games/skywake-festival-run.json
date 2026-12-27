@@ -1,0 +1,52 @@
+{
+  "slug": "skywake-festival-run",
+  "title": "Skywake · Festival Run",
+  "description": "Ride through a colorful festival harbor, dive and fly on a fantastical mount. PC verified in Saffron Quay free ride: accelerated from 0 to 46 km/h using W after a slow load. Multiplayer and phone controls are documented, not independently tested.",
+  "url": "https://app.usecrayon.ai/play/skywake-festival-run",
+  "creator": "Aniket",
+  "creator_url": "https://app.usecrayon.ai/creator/aniket",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://itch.io/blog/1892187/skywake-festival-run-building-a-free-multiplayer-3d-racing-game-threejs-crayon-gpt-63-astra",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Racing",
+    "Exploration",
+    "Fantasy",
+    "Multiplayer"
+  ],
+  "controls": [
+    [
+      "W",
+      "Ride"
+    ],
+    [
+      "A / D",
+      "Steer"
+    ],
+    [
+      "Space",
+      "Fly (documented)"
+    ],
+    [
+      "E",
+      "Dive (documented)"
+    ],
+    [
+      "Shift",
+      "Boost (documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://app.usecrayon.ai/play/skywake-festival-run",
+  "language_note": "English interface. PC free ride verified; slow load recovered on retry. Author documents phone touch and online racing, neither independently tested."
+}
