@@ -1,0 +1,40 @@
+{
+  "slug": "project-arena",
+  "title": "Project Arena",
+  "description": "3D island card battler: deploy units with energy and take rival towers. PC guest play verified on Nap Beach: dragged Sailor onto the arena, energy fell and the unit advanced. Author credits Opus 5.6 for the build; online duels documented, not tested.",
+  "url": "https://projectarena.cc/",
+  "creator": "gabrielmouallem",
+  "creator_url": "https://www.reddit.com/user/gabrielmouallem/",
+  "genre": "strategy",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeAI/comments/1yu3alz/got_tired_of_paytowin_mobile_games_so_i_vibe/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Card battler",
+    "Strategy",
+    "3D",
+    "Islands",
+    "Tower battle"
+  ],
+  "controls": [
+    [
+      "Drag card",
+      "Deploy a unit"
+    ],
+    [
+      "Energy",
+      "Refills automatically"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://projectarena.cc/",
+  "language_note": "English verified on PC as guest. Mobile and online friend duels documented by the creator, not independently tested. No original prompt found."
+}
