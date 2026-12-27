@@ -1,0 +1,47 @@
+{
+  "slug": "moon-mini-golf",
+  "title": "Moon Mini Golf",
+  "description": "Putt on 25 low-gravity lunar courses, collect moon shards that can reduce strokes, and navigate craters and obstacles. PC playtest: first hole, drag-and-release putt and two collected shards verified. Creator credits Qwen4-35B-A3B.",
+  "url": "https://realcodebear.github.io/qwen4-games/games/golf/",
+  "creator": "Code Bear (realcodebear)",
+  "creator_url": "https://github.com/realcodebear/qwen4-games",
+  "creator_github": "realcodebear",
+  "genre": "simulation",
+  "models": [
+    "qwen4-35b-a3b"
+  ],
+  "evidence_url": "https://github.com/realcodebear/qwen4-games#qwen4-games",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Mini Golf",
+    "Sports",
+    "Space",
+    "Physics"
+  ],
+  "controls": [
+    [
+      "Drag and release",
+      "Aim and putt"
+    ],
+    [
+      "Left / Right arrows",
+      "Fine aim"
+    ],
+    [
+      "Q / E",
+      "Orbit camera"
+    ],
+    [
+      "R",
+      "Reset view"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://realcodebear.github.io/qwen4-games/games/golf/",
+  "language_note": "Original interface in English. PC mouse and putting verified; mobile not independently verified."
+}

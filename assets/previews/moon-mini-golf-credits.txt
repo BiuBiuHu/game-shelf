@@ -1,0 +1,3 @@
+Actual PC gameplay screenshot captured from creator’s original public game: https://realcodebear.github.io/qwen4-games/games/golf/
+Creator: Code Bear (realcodebear); source and model evidence: https://github.com/realcodebear/qwen4-games
+First hole putt and two moon shards verified. No game rehosting.
