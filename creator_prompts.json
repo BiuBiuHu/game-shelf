@@ -419,5 +419,10 @@
     "kind": "adapted",
     "source": "https://www.sotwe.com/Nyxera0x",
     "text": "Design a playful roller-coaster ride starring a raccoon in a minecart on a volcanic island. Build a coherent track through lava gaps, crystal caverns and sunlit terrain with convincing camera movement and jump physics. Adapted from the creator’s description, not a published verbatim prompt."
+  },
+  "pocket-solstice": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/pocket-solstice-21q",
+    "text": "Build a polished 3D adventure for the 12 Days of Astra challenge. Make three nested seasonal worlds: a snowy village, a miniature desert, and an ocean. Let players traverse levels at different scales, find a star and carry it home. Give the worlds distinct lighting and materials, smooth transitions, clear controls, and original assets. Test the actual quest and desktop and touch performance. The author’s published build brief requests GPT-6.3 Astra; this is an editorial adaptation, not the original text."
   }
 }

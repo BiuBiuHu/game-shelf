@@ -1,0 +1,47 @@
+{
+  "slug": "pocket-solstice",
+  "title": "Pocket Solstice",
+  "description": "Shrink through a snowy village, a tiny desert and a coral ocean, then carry a fallen star home. PC: entered both nested worlds and collected the star; the return quest appeared. The creator’s public build prompt specifies GPT-6.3 Astra.",
+  "url": "https://pocket-solstice-snow.augustinepsych.chatgpt.site/",
+  "creator": "A J",
+  "creator_url": "https://astra-games.ycombinator.com/g/pocket-solstice-21q",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/pocket-solstice-21q",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Exploration",
+    "Nested worlds",
+    "Fantasy",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Walk"
+    ],
+    [
+      "Mouse drag",
+      "Look around"
+    ],
+    [
+      "E",
+      "Interact / enter world"
+    ],
+    [
+      "Q",
+      "Grow"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://pocket-solstice-snow.augustinepsych.chatgpt.site/",
+  "language_note": "English verified on PC; mobile touch requested in the public brief, not independently tested. Creator-submitted brief specifies GPT-6.3 Astra."
+}

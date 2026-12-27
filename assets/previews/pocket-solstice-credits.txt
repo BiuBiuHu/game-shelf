@@ -1,0 +1,5 @@
+Game: Pocket Solstice
+Creator: A J
+Author-submitted build prompt specifying GPT-6.3 Astra: https://astra-games.ycombinator.com/g/pocket-solstice-21q
+Original: https://pocket-solstice-snow.augustinepsych.chatgpt.site/
+PC actual gameplay screenshot 2026-12-27: entered desert, entered ocean, collected star and saw return quest. Screenshot shows desert gameplay; padded to 16:9. Mobile not independently tested. No rehosting. Prompt editorial adaptation.
