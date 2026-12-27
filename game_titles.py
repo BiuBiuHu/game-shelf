@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+harvest-day-qwen|丰收日：麦田收割|豐收日：麥田收割
 the-line-ski|雪线：高山滑雪竞速|雪線：高山滑雪競速
 moon-mini-golf|月球迷你高尔夫|月球迷你高爾夫
 emberdeep-last-light|余烬深渊：最后的光|餘燼深淵：最後的光
