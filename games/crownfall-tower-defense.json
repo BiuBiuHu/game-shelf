@@ -1,0 +1,44 @@
+{
+  "slug": "crownfall-tower-defense",
+  "title": "Crownfall Tower Defense",
+  "description": "Fantasy 3D tower defense remake submitted to 12 Days of Astra by Aprendendo Next. PC tested: selected Easy, placed an Arrow Tower, gold fell from 240 to 160, then started wave 1 and watched enemies arrive. Astra rebuilt assets in 3D and improved earlier mechanics.",
+  "url": "https://aprendendo-codex.github.io/crownfall_tower_defense/index.html",
+  "creator": "Aprendendo Next",
+  "creator_url": "https://github.com/aprendendo-codex",
+  "genre": "strategy",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/crownfall-tower-defense-205",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Tower Defense",
+    "Strategy",
+    "Fantasy",
+    "3D",
+    "12 Days of Astra"
+  ],
+  "controls": [
+    [
+      "Click empty pad",
+      "Choose and build tower"
+    ],
+    [
+      "Start wave",
+      "Begin next enemy wave"
+    ],
+    [
+      "Scroll",
+      "Change battlefield camera"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://aprendendo-codex.github.io/crownfall_tower_defense/index.html",
+  "language_note": "English verified; mobile is creator-documented, not tested. Astra 6.3 upgraded an earlier Codex game; not a from-scratch one-shot."
+}
