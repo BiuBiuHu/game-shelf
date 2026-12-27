@@ -1,0 +1,5 @@
+Game: LOVE NOTES: Cryptogram Game
+Creator: nilni
+Source/model: https://www.aigameshare.com/games/love-notes-cryptogram-game
+Creator public embedded player: https://www.aigameshare.com/embed/games/love-notes-cryptogram-game
+Actual PC gameplay screenshot 2026-12-27: Level 1 letter I mapped to moon symbols, both instances populated; reader smiled. Cropped to remove black player margin and hosting UI, padded to 16:9. Mobile touch untested. No rehosting.
