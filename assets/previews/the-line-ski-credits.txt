@@ -1,0 +1,3 @@
+Actual PC gameplay screenshot captured from creator’s original public game: https://theline-ski.vercel.app/
+Creator: Top_Understanding_45; model evidence: https://www.reddit.com/r/ClaudeGameDev/comments/1ytltqw/built_a_ski_racing_game_with_opus_56_i_enjoy/
+Haute Route starting track and acceleration feedback verified; rendering slow; race not completed. No rehosting.
