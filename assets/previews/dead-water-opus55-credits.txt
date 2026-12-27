@@ -1,0 +1,4 @@
+Actual PC gameplay screenshot: https://dabench.ai/render/4a02f8e8-f604-4963-a761-fdd736ec473f
+Creator DaBench (MLExpert); exact model: https://dabench.ai/showcase/boat-game/claude-opus-5-5
+Shared prompt: https://dabench.ai/showcase/boat-game
+PC first wave, throttle +0→+23, speed 0.9→11 knots, hull 100. English interface; mobile and full campaign untested. No source mirroring.

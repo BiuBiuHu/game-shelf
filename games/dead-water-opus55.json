@@ -1,0 +1,52 @@
+{
+  "slug": "dead-water-opus55",
+  "title": "DEAD WATER — Naval Combat",
+  "description": "Steer a boat through rolling 3D waves with a radar display in the Claude Opus 5.5 version of DaBench’s shared boat game brief. PC tested: launched wave 1, throttle +23, speed 11 knots. Mobile untested.",
+  "url": "https://dabench.ai/render/4a02f8e8-f604-4963-a761-fdd736ec473f",
+  "creator": "DaBench (MLExpert)",
+  "creator_url": "https://dabench.ai/showcase/boat-game",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://dabench.ai/showcase/boat-game/claude-opus-5-5",
+  "prompt_url": "https://dabench.ai/showcase/boat-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Ocean",
+    "Boat",
+    "3D",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "W / S",
+      "Throttle or reverse"
+    ],
+    [
+      "A / D",
+      "Steer"
+    ],
+    [
+      "Mouse",
+      "Aim in the game"
+    ],
+    [
+      "P",
+      "Pause"
+    ],
+    [
+      "X",
+      "Stop"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://dabench.ai/render/4a02f8e8-f604-4963-a761-fdd736ec473f",
+  "language_note": "PC first wave, throttle +0→+23, speed 0.9→11 knots, hull 100. English interface; mobile and full campaign untested."
+}

@@ -9,7 +9,9 @@
     "mode": "same",
     "slugs": [
       "storm-runner-qwen4",
-      "blackwater-mistral-nano"
+      "blackwater-mistral-nano",
+      "breakwater-kimi-pro",
+      "dead-water-opus55"
     ]
   },
   {
