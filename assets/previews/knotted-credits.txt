@@ -1,0 +1,4 @@
+Game: KNOTTED: Necklace Untangle Game
+Creator: nilni
+Source/model and original: https://www.aigameshare.com/games/knotted-necklace-untangle-game
+Actual PC gameplay screenshot 2026-12-27: Level 1 white pearl necklace dragged out, remaining count 4 to 3, mouse carries it. Cropped to remove hosting UI and black margin; padded to 16:9. Touch documented but untested. No rehosting.
