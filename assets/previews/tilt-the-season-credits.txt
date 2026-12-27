@@ -1,0 +1,5 @@
+Game: Tilt the Season
+Creator: Denis (Button Mash Room)
+Creator model disclosure: https://www.reddit.com/r/aigamedev/comments/1yu01xn/ai_built_me_this_arcade_site_and_games/
+Original gameplay: https://buttonmashroom.com/tilt-the-season/play/
+Actual PC gameplay screenshot 2026-12-27, after Space starts Mail Call and subsequent launch moves ball up the right-hand rail; cropped host header and padded aspect ratio. No score, flipper accuracy, mobile, or other levels verified. Original source only, no prompt found or rehosting.

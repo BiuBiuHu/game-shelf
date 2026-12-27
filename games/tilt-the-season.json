@@ -1,0 +1,35 @@
+{
+  "slug": "tilt-the-season",
+  "title": "Tilt the Season",
+  "description": "Christmas pinball with a decorated table, festive lights, a 12-day sequence and a gift workshop. PC verified: Space opened the Mail Call round and a subsequent launch sent the silver ball up the right-hand rail. Mobile support is creator-documented, not tested.",
+  "url": "https://buttonmashroom.com/tilt-the-season/play/",
+  "creator": "Denis (Button Mash Room)",
+  "creator_url": "https://buttonmashroom.com/",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1yu01xn/ai_built_me_this_arcade_site_and_games/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Pinball",
+    "Arcade",
+    "Christmas",
+    "Winter"
+  ],
+  "controls": [
+    [
+      "Space",
+      "Start and launch the ball"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://buttonmashroom.com/tilt-the-season/play/",
+  "language_note": "English interface verified; mobile support is creator-documented, not independently tested."
+}
