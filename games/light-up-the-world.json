@@ -1,0 +1,42 @@
+{
+  "slug": "light-up-the-world",
+  "title": "Light Up the World",
+  "description": "Rotate power-network tiles to light up cities across nine country boards, with no timer or lives. PC verified on Ireland: connected Dublin and increased lit cities from 0 to 1 of 10. Phone touch not independently tested.",
+  "url": "https://claude.ai/artifact/6ZCYHwyrHak9wWu5MLSAGG",
+  "creator": "eirecompwizz",
+  "creator_url": "https://www.reddit.com/user/eirecompwizz/",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv0htp/i_sent_claude_a_recording_of_a_puzzle_game_ad_a/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Puzzle",
+    "Logic",
+    "Geography",
+    "Relaxing"
+  ],
+  "controls": [
+    [
+      "Click",
+      "Rotate a tile"
+    ],
+    [
+      "Arrow keys / Enter",
+      "Select and turn a tile (documented)"
+    ],
+    [
+      "Hint",
+      "Show a hint"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://claude.ai/artifact/6ZCYHwyrHak9wWu5MLSAGG",
+  "language_note": "English interface; desktop mouse confirmed. Phone touch not independently tested."
+}
