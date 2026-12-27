@@ -1,4 +1,9 @@
 {
+  "finance-agent-office": {
+    "kind": "adapted",
+    "source": "https://github.com/chengphui04-png/month-end-close-finance-agent-office/blob/main/PROMPTS.md",
+    "text": "Create a single-file 3D browser management game set in a small finance office at night. Three animated robot workers receive, check and post fictional invoices as the player clicks through a timed queue. Present unusual invoices with repair choices, reward correct answers and penalize wrong ones. Show financial progress and scoring visually, support English and Chinese, and make the controls usable on touch screens. Editorial adaptation of the creator's published build and polish prompts, not the verbatim prompts."
+  },
   "stormglass-ember-crown": {
     "kind": "adapted",
     "source": "https://stormglass.squarebuffalo4096.chatgpt.site/making-of.html",

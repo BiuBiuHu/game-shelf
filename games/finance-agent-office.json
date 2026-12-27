@@ -1,0 +1,49 @@
+{
+  "slug": "finance-agent-office",
+  "title": "Month-End Close: Finance Agent Office",
+  "description": "Coordinate three AI agents to process 14 fictional invoices in 90 seconds, spot exceptions, and update a 3D finance dashboard. Built with GPT-6.3 Astra for 12 Days of Astra. PC verified: one invoice completed intake, cleaning and ERP posting, raising score to 100.",
+  "url": "https://chengphui04-png.github.io/month-end-close-finance-agent-office/",
+  "creator": "yu yan (chengphui04-png)",
+  "creator_url": "https://github.com/chengphui04-png/month-end-close-finance-agent-office",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/chengphui04-png/month-end-close-finance-agent-office",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "AI Agents",
+    "Management",
+    "3D",
+    "Puzzle",
+    "Finance"
+  ],
+  "controls": [
+    [
+      "Click invoice card",
+      "Move to next station"
+    ],
+    [
+      "Choose a fix",
+      "Resolve fictional exception (documented)"
+    ],
+    [
+      "Pause",
+      "Pause shift"
+    ],
+    [
+      "EN / 中文",
+      "Change language"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://chengphui04-png.github.io/month-end-close-finance-agent-office/",
+  "prompt_url": "https://github.com/chengphui04-png/month-end-close-finance-agent-office/blob/main/PROMPTS.md",
+  "language_note": "English and Simplified Chinese tested. PC verified one fictional invoice posted and score 100; touch documented, not independently verified. No real data or accounting service."
+}

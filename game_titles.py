@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+finance-agent-office|月末结账：AI 财务办公室|月末結帳：AI 財務辦公室
 stormglass-ember-crown|风暴琉璃：余烬王冠|風暴琉璃：餘燼王冠
 qwen-green-island|绿岛冒险：闪光果实|綠島冒險：閃光果實
 heavens-will|天意：月夜武侠|天意：月夜武俠
