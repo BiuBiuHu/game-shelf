@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+shape-shift-express|变形快递：高山铁路|變形快遞：高山鐵路
 jelly-shift-rush|果冻变形冲刺|果凍變形衝刺
 patchwork-neighbors|拼布邻居：小羊的被子|拼布鄰居：小羊的被子
 snow-day-frostwood|雪日：霜木村|雪日：霜木村
