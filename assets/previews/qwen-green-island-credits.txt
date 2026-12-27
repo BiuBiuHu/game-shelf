@@ -1,0 +1,3 @@
+Actual PC gameplay screenshot from the original public demo: https://proplyd-ai.com/media/qwen4-35b/downloads/qwen4-island-game/
+Creator AI解読局; model and original published benchmark description: https://proplyd-ai.com/articles/qwen4-35b/
+Verified keyboard move onto bridge and Space jump; collection remained 0/5. No rehosting, no independent verified comparison versions.

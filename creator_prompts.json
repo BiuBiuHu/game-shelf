@@ -1,4 +1,9 @@
 {
+  "qwen-green-island": {
+    "kind": "adapted",
+    "source": "https://proplyd-ai.com/articles/qwen4-35b/",
+    "text": "Build a small 3D browser game in a single HTML file. Place a friendly playable character on a green island with trees, a river, a bridge, and buildings. Use WASD movement and Space to jump, with a camera that follows the character. Win by collecting five glowing objects. Editorial adaptation of the author's published benchmark brief, not a verbatim prompt."
+  },
   "santa-unseen": {
     "kind": "adapted",
     "source": "https://qiita.com/y-matsui-tb/items/4089b9eef86fccd4d410",
