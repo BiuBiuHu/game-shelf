@@ -1,4 +1,9 @@
 {
+  "the-last-resurface": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/the-last-resurface-22n",
+    "text": "Design a three-minute 3D ice resurfacing game in which the player drives a machine over damaged ice, with measurable coverage and duplicate passes. Simulate steering, turning, snow removal, water supply, and the transition to smooth ice. Provide camera options, including a seated view, and an accuracy mode without a water limit. Adapted from Rob Shypitka’s public build brief and playtesting notes, not a verbatim transcript."
+  },
   "slop-survivors": {
     "kind": "original",
     "source": "https://github.com/CreativLLC/slop-survivors#slop-survivors",
