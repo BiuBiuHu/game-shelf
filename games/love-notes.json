@@ -1,0 +1,44 @@
+{
+  "slug": "love-notes",
+  "title": "LOVE NOTES: Cryptogram Game",
+  "description": "Decode a secret note by matching illustrated symbols to letters. The same letter fills every instance of its symbol, revealing a hidden message and its plush reader’s reaction. PC playtest: placed I on a moon, and both moon symbols filled with I.",
+  "url": "https://www.aigameshare.com/games/love-notes-cryptogram-game",
+  "creator": "nilni",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/love-notes-cryptogram-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Puzzle",
+    "Words",
+    "Cryptogram",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Drag letter stamp",
+      "Assign letter to a symbol"
+    ],
+    [
+      "Tap sign then letter",
+      "Choose a mapping"
+    ],
+    [
+      "Hint / Check",
+      "Reveal a letter or check answers"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/embed/games/love-notes-cryptogram-game",
+  "language_note": "English PC mouse drag verified in the creator's public embedded player. Simplified Chinese and mobile touch documented, not independently tested."
+}
