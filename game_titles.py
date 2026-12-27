@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+tilt-the-season|圣诞弹珠台|聖誕彈珠台
 year-of-the-fist|拳迎新年：跨年格斗|拳迎新年：跨年格鬥
 stompling|掌上小怪兽：电子宠物|掌上小怪獸：電子寵物
 dig-day|恐龙化石挖掘日|恐龍化石挖掘日
