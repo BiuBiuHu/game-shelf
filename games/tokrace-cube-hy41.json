@@ -44,5 +44,6 @@
   ],
   "preview_kind": "gameplay",
   "preview_source": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d#scene-08",
-  "language_note": "English game UI on a Chinese source report. PC verified, mobile untested. In the source card select Play; the browser scene may render slowly."
+  "language_note": "English game UI on a Chinese source report. PC verified, mobile untested. In the source card select Play; the browser scene may render slowly.",
+  "launch_variant": "08 · 试玩"
 }

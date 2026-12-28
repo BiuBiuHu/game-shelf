@@ -1,0 +1,57 @@
+{
+  "slug": "tokrace-ski-hy41",
+  "title": "Alpine Descent · Hy4.1 Flash",
+  "description": "Carve through 18 slalom gates and jump snow ramps in a timed downhill race. PC tested: Start Run, arrows and Space; speed 0→50 km/h, hop feedback, progress 11%, missed-gate penalty. Click 试玩 in scene 04. Mobile untested.",
+  "url": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d#scene-04",
+  "creator": "TOKRACE",
+  "creator_url": "https://www.tokrace.com/",
+  "genre": "racing",
+  "models": [
+    "hunyuan-hy4-1-flash"
+  ],
+  "coding_agent": "WorkBuddy",
+  "evidence_url": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d",
+  "prompt_url": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=downhill-ski-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Skiing",
+    "Racing",
+    "Winter"
+  ],
+  "controls": [
+    [
+      "Start Run",
+      "Begin timed race"
+    ],
+    [
+      "A / D or arrows",
+      "Carve left / right"
+    ],
+    [
+      "W / Up",
+      "Tuck for speed"
+    ],
+    [
+      "S / Down",
+      "Brake"
+    ],
+    [
+      "Space",
+      "Hop"
+    ],
+    [
+      "C / R",
+      "Camera / restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d#scene-04",
+  "language_note": "English game in Chinese report. Select 试玩 at scene 04. PC keyboard tested, mobile untested; rendering may be slow.",
+  "launch_variant": "04 · 试玩"
+}

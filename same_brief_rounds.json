@@ -1,5 +1,18 @@
 [
   {
+    "key": "downhill-ski-game",
+    "title": "Downhill Ski Race",
+    "title_zh": "高山滑雪赛",
+    "title_zh_hant": "高山滑雪賽",
+    "creator": "TOKRACE (Artificial Analysis AA-3D Showcase)",
+    "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=downhill-ski-game",
+    "mode": "same",
+    "slugs": [
+      "tokrace-ski-kimi",
+      "tokrace-ski-hy41"
+    ]
+  },
+  {
     "key": "rubiks-cube-solve",
     "title": "Interactive 3×3 Cube Solver",
     "title_zh": "三阶魔方逐步求解",
