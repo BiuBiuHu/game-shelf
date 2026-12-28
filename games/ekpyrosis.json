@@ -1,0 +1,52 @@
+{
+  "slug": "ekpyrosis",
+  "title": "Ekpyrosis",
+  "description": "Explore desert ruins beneath a dying sun in a third-person soulslike. Choose a mask and difficulty, then follow the red thread through ancient arches. PC verified: normal difficulty, Mourner mask, and keyboard movement toward the giant swords.",
+  "url": "https://ekpyrosis.vercel.app/",
+  "creator": "Ömer S. (dekartlog)",
+  "creator_url": "https://omersut.com/",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv6so2/made_a_soulslike_with_opus_56_runs_in_your_browser/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Soulslike",
+    "Adventure",
+    "Fantasy",
+    "Early development"
+  ],
+  "controls": [
+    [
+      "WASD / mouse",
+      "Move and look"
+    ],
+    [
+      "Space",
+      "Roll"
+    ],
+    [
+      "C",
+      "Jump"
+    ],
+    [
+      "F",
+      "Interact / rest"
+    ],
+    [
+      "Esc",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ekpyrosis.vercel.app/",
+  "language_note": "English/Turkish. PC keyboard verified on Low graphics; rendering was slow in cloud. Gamepad recommended by creator; touch and controller untested. Early development."
+}
