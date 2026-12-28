@@ -1,0 +1,53 @@
+{
+  "slug": "upgrade-upgrade-upgrade",
+  "title": "Upgrade Upgrade Upgrade",
+  "description": "Dodge enemy patterns in a hand-drawn mech shooter and collect pixels to upgrade the game itself. PC verified: moved both ways, collected two pixels, added the background and score panel, and launched version 0.17. Touch and gamepad controls documented, untested.",
+  "url": "https://telkaah.github.io/doodle-mech/",
+  "creator": "telkaah (skydoorbird123)",
+  "creator_url": "https://github.com/telkaah/doodle-mech",
+  "genre": "shooter",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yunurw/upgrade_upgrade_upgrade/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Arcade",
+    "Bullet Hell",
+    "Mech",
+    "Hand-drawn",
+    "Upgrades"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Move"
+    ],
+    [
+      "Mouse / drag",
+      "Move"
+    ],
+    [
+      "Hold Shift",
+      "Move slowly"
+    ],
+    [
+      "P / Esc",
+      "Pause"
+    ],
+    [
+      "Automatic",
+      "Fire"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://telkaah.github.io/doodle-mech/",
+  "language_note": "English. Creator credits Opus 5.6 as lead with Sonnet and Haiku teams (versions unspecified). PC early upgrade loop verified; no audio upgrades enabled; touch and gamepad untested."
+}
