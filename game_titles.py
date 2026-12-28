@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+snowball-showdown-astra|雪球大作战：Astra|雪球大作戰：Astra
 trishift-arcade-overdrive|三域方块：街机超载|三域方塊：街機超載
 new-year-fireworks-opus|跨年烟火师：Opus 5.6 原版|跨年煙火師：Opus 5.6 原版
 new-year-fireworks-astra-remix|跨年烟火师：Astra 改版|跨年煙火師：Astra 改版
