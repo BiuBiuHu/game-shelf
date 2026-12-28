@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+nine-waves|九重浪：守护沙堡|九重浪：守護沙堡
 tokrace-roadster-kimi|猎户飞跃：Kimi K3.2 Flash|獵戶飛躍：Kimi K3.2 Flash
 tokrace-roadster-hy41|夜间跑车飞跃：混元 Hy4.1 Flash|夜間跑車飛躍：混元 Hy4.1 Flash
 tokrace-ski-kimi|巅峰滑雪：Kimi K3.2 Flash|巔峰滑雪：Kimi K3.2 Flash
