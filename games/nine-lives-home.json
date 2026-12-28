@@ -1,0 +1,54 @@
+{
+  "slug": "nine-lives-home",
+  "title": "Nine Lives Home",
+  "description": "Help an orange cat find its family after moving day. Run, jump, climb and explore five pixel-art levels, finding hidden boxes along the route. PC verified: moved both ways and jumped past boxes in the empty home. Touch documented, untested.",
+  "url": "https://starknightt.github.io/nine-lives-home/",
+  "creator": "Prasenjit Nayak (StarKnightt)",
+  "creator_url": "https://prasen.dev",
+  "creator_github": "StarKnightt",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/StarKnightt/nine-lives-home",
+  "prompt_url": "https://github.com/StarKnightt/nine-lives-home/blob/main/PROMPT.md",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "2D",
+    "Pixel Art",
+    "Cats",
+    "Platformer"
+  ],
+  "controls": [
+    [
+      "A / D or arrows",
+      "Run"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "Up",
+      "Climb"
+    ],
+    [
+      "Down",
+      "Crouch"
+    ],
+    [
+      "X / C",
+      "Paw / meow"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://starknightt.github.io/nine-lives-home/",
+  "language_note": "English menus, wordless story. Creator credits Claude Opus 5.6 with pixel-taste skill; MIT repository. PC verified in empty home; mobile author-documented, not tested."
+}

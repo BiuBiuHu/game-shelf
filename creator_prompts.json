@@ -576,5 +576,10 @@
     "kind": "adapted",
     "source": "https://goldiebench.com/tasks/neonracer",
     "text": "Create a fullscreen neon-themed racing browser game with a glowing trail made of particles. Editorial paraphrase of Julian Goldie's published common one-shot brief; the original task page documents the same prompt and single HTML output with no iteration."
-  }
+  },
+"nine-lives-home": {
+  "kind": "adapted",
+  "source": "https://github.com/StarKnightt/nine-lives-home/blob/main/PROMPT.md",
+  "text": "Create an original, finishable browser pixel-art platform game about an orange cat returning to its family after being left behind during a move. Design five distinct daylight levels, bosses, collectible boxes, a wordless story and a warm ending. Give the cat expressive running, jumping, climbing, crouching and pawing, with forgiving checkpoints. Build the visuals programmatically; support keyboard and gamepad, saved progress, and independent playtesting. Editorial paraphrase of Prasenjit's published brief, not the original wording."
+}
 }
