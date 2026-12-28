@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+peanut-pistachio|花生与开心果：交替挑战|花生與開心果：交替挑戰
 sketch-gp|Sketch GP：手绘赛车|Sketch GP：手繪賽車
 gleaners-astra|拾穗：米勒画中田野|拾穗：米勒畫中田野
 gleaners-opus|拾穗2：走进麦田|拾穗2：走進麥田

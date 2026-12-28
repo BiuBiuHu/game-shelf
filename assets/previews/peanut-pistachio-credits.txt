@@ -1,0 +1,3 @@
+Original gameplay screenshot: https://game.nishiibe.com/peanuts/
+Creator: ニスィーベ (nishiibe), original model and rules: https://note.com/nishiibe_k/n/nbafe1e8f41da
+PC muted start; three alternating placements, cumulative 10000→10003. Mobile documented, untested. Original November 2026 release; no game mirroring.
