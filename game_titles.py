@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+gleaners-astra|拾穗：米勒画中田野|拾穗：米勒畫中田野
+gleaners-opus|拾穗2：走进麦田|拾穗2：走進麥田
 sea-wolf-haiku|海狼：Claude Haiku 5.5|海狼：Claude Haiku 5.5
 tempest-vanguard-argon|风暴先锋：Gemini 4 Argon|風暴先鋒：Gemini 4 Argon
 tide-fury-muse|潮怒：Muse Glimmer 1.5|潮怒：Muse Glimmer 1.5

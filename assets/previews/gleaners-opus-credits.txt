@@ -1,0 +1,4 @@
+Original gameplay screenshot: https://game.nishiibe.com/ochibo2/
+Creator: ニスィーベ (nishiibe); model evidence and attribution: https://note.com/nishiibe_k/n/n5ef2f1cfa8a0
+English PC interface; Japanese and Korean selectable. Started muted; field click and counter 0→10 observed. Slow transition in test. Phone documented, not tested.
+Original creator website linked; no source mirroring.
