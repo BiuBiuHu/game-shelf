@@ -1,0 +1,42 @@
+{
+  "slug": "goldie-neon-racer-opus48",
+  "title": "Neon Racer — Opus 4.8",
+  "description": "A top-down racer with neon track edges, a lap timer and circular exhaust particles. Drive the winding road using arrows and drift. PC verified: Up increased the speed display from 0 to 296 during lap 1; mobile untested.",
+  "url": "https://goldiebench.com/compare/neonracer-opus",
+  "creator": "Julian Goldie (Goldie Bench)",
+  "creator_url": "https://goldiebench.com/",
+  "genre": "racing",
+  "models": [
+    "claude-opus-4-8"
+  ],
+  "evidence_url": "https://goldiebench.com/tasks/neonracer",
+  "prompt_url": "https://goldiebench.com/tasks/neonracer",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Neon",
+    "Racing",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "Up / Down",
+      "Accelerate or brake"
+    ],
+    [
+      "Left / Right",
+      "Steer"
+    ],
+    [
+      "Space",
+      "Drift"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://goldiebench.com/compare/neonracer-opus",
+  "language_note": "English UI. PC lap 1: Up speed 0→296; unit not shown. Mobile untested."
+}

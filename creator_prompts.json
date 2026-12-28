@@ -541,5 +541,15 @@
     "kind": "adapted",
     "source": "https://goldiebench.com/tasks/neonracer",
     "text": "Create a fullscreen neon-themed racing browser game with a glowing trail made of particles. Editorial paraphrase of Julian Goldie's published common one-shot brief; the original task page documents the same prompt and single HTML output with no iteration."
+  },
+  "goldie-neon-racer-kimi-k3": {
+    "kind": "adapted",
+    "source": "https://goldiebench.com/tasks/neonracer",
+    "text": "Create a fullscreen neon-themed racing browser game with a glowing trail made of particles. Editorial paraphrase of Julian Goldie's published common one-shot brief; the original task page documents the same prompt and single HTML output with no iteration."
+  },
+  "goldie-neon-racer-opus48": {
+    "kind": "adapted",
+    "source": "https://goldiebench.com/tasks/neonracer",
+    "text": "Create a fullscreen neon-themed racing browser game with a glowing trail made of particles. Editorial paraphrase of Julian Goldie's published common one-shot brief; the original task page documents the same prompt and single HTML output with no iteration."
   }
 }
