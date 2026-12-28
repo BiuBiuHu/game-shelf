@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+tokrace-cube-kimi|三阶魔方：逐步求解·Kimi K3.2 Flash|三階魔方：逐步求解·Kimi K3.2 Flash
 tokrace-cube-hy41|三阶魔方：逐步求解·混元 Hy4.1 Flash|三階魔方：逐步求解·混元 Hy4.1 Flash
 brasa|火种：暗夜求生|火種：暗夜求生
 moonlit-ford|月影渡口：三对三战术竞技|月影渡口：三對三戰術競技
