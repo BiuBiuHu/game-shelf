@@ -1,0 +1,52 @@
+{
+  "slug": "moonlit-ford",
+  "title": "MOBA: Moonlit Ford",
+  "description": "Play an offline 3v3 tactical MOBA. Switch three heroes, lead AI allies and push toward the enemy crystal. PC tested: Iva to Radan switch; slow rendering. Touch documented, untested.",
+  "url": "https://aifootman.itch.io/moonlit-ford",
+  "creator": "aifootman",
+  "creator_url": "https://aifootman.itch.io/",
+  "genre": "strategy",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://aifootman.itch.io/moonlit-ford",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "MOBA",
+    "Tactical",
+    "Fantasy",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "WASD / Right click",
+      "Move"
+    ],
+    [
+      "Left click",
+      "Select target"
+    ],
+    [
+      "Q / E / R",
+      "Abilities"
+    ],
+    [
+      "1 / 2 / 3",
+      "Switch hero"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://aifootman.itch.io/moonlit-ford",
+  "language_note": "English/Russian. PC battle and hero switching verified; slow rendering. Touch documented but untested. Offline play against AI, not online multiplayer."
+}
