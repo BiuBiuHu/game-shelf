@@ -141,7 +141,8 @@ test("registered rounds link model pages, source, distinct original games and re
       const pageRoute = round.key + "-model-comparison/";
       const page = read(lang + pageRoute);
       assert.ok(page.includes("https://gameshelf.top/" + lang + pageRoute), lang+round.key);
-      assert.ok(page.includes(round.source), lang+round.key);
+      const escapedSource = round.source.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll("'", "&#x27;");
+      assert.ok(page.includes('href="' + escapedSource + '"'), lang+round.key);
       assert.match(page, /aria-current="location" data-i18n="challenges"|data-i18n="challenges" aria-current="location"/);
       assert.match(page, /property="og:image"/);
       const ids = new Set();
