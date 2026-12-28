@@ -509,5 +509,17 @@
     "kind": "adapted",
     "source": "https://dabench.ai/showcase/boat-game",
     "text": "Create a fictional 3D browser boating game showing a visually realistic ocean, dynamic waves and a steerable boat. Include opposing vessels, keyboard navigation and mouse-based gameplay in a single HTML file. Editorial paraphrase of DaBench's published identical task; see its original common brief."
+  },
+  "new-year-fireworks-opus": {
+    "kind": "original",
+    "source": "https://github.com/emilyduet/opus-demos/blob/main/prompts/firework.txt",
+    "text": "請用 three.js 做一款 3D 小遊戲「跨年煙火師」，玩的人要親手放煙火，迎接 2027 年。\r\n\r\n- 畫面：河邊城市的夜景，對岸有一排亮著燈的大樓，河面會倒映煙火的顏色。大樓是自己設計的，不可以像任何真實建築。岸邊有很多小小的觀眾，看到漂亮的煙火會跳起來、舉起手。\r\n- 玩法：點一下天空，煙火就從河面升上去，在點的位置炸開。按住再放開可以做更大的煙火，按越久越大，但是按太久會變成啞炮。至少 5 種煙火（例如圓球、柳樹、愛心、星星、笑臉），畫面下方可以選。\r\n- 連續放不同種類、顏色有搭配，觀眾的歡呼會越來越高，分數加倍。一直放同一種，觀眾會打哈欠。\r\n- 一局 60 秒。最後 10 秒天空出現大大的倒數，倒數結束的時候，全部煙火一起放，天空出現「2027」，最後結算分數和觀眾評語。\r\n- 第一次玩的人不用看說明就會玩。每一發都要有爽快的感覺：升空、停一下、炸開、慢慢落下。\r\n- 電腦橫式和手機直式都能玩，手機也要順。\r\n- 網址加上 ?demo=1 時，不用按任何鍵就自動開始，由程式自己玩完整 60 秒：每一種煙火都放過、至少出現一次啞炮，最後出現結算畫面。\r\n",
+    "license": "EmilyDuet, CC BY-NC 4.0 (non-commercial only), https://creativecommons.org/licenses/by-nc/4.0/ . Credit creator and original project. Not covered by Game Shelf repository license; remove or get separate permission for commercial reuse. EmilyDuet original game, Opus 5.6 high, 2026-12-25."
+  },
+  "new-year-fireworks-astra-remix": {
+    "kind": "template",
+    "source": "https://github.com/emilyduet/game-remix/blob/main/PROMPT.md",
+    "text": "你是資深網頁遊戲工程師兼遊戲設計師。這個資料夾是一款已經公開的網頁小作品，入口是 {ENTRY}。請把它改得更好玩、更好看、更順手，讓人想玩第二次。直接改檔案，不用問我。\n\n請照順序做：\n1. 先把程式從頭到尾讀完，也讀 design-notes.md。\n2. 列出至少 10 個真正的問題：玩法、手感、難度曲線、手機觸控、第一次玩看不看得懂、畫面、光影、動畫、音效、效能、記憶體、程式錯誤、邊界情況。\n3. 全部修好。\n4. 加一個讓人想再玩一次的機制，例如連擊、每日挑戰、最高分、成就、新關卡，要和原本的玩法合得來，不要硬加。\n5. 自己測：能開瀏覽器就開（無頭模式），不能就用 node 檢查語法並把邏輯抽出來測。\n6. 再做兩輪：每一輪都重新從頭讀一次改好的程式，找新的問題再修。\n7. 在這個資料夾寫 CHANGES.md，用台灣正體中文，寫改了什麼、怎麼測的、還有什麼沒測到。\n\n規定：\n- 不能上網，不能加外部資源、字型、圖片網址。只能用資料夾裡已經有的 vendor 檔案。\n- 入口檔名和位置不能變。不要新增需要建置的工具。vendor 資料夾不要改。\n- 畫面上的 EmilyDuet 署名、程式碼裡的授權（CC BY-NC 4.0）說明要保留。\n- 網址參數（例如 demo、auto、seed、shot 之類）原本能用的都要保留。\n- 文字全部用台灣正體中文，句子短。不要用真實品牌、真人、版權角色。\n- 手機直式、橫式和電腦都要能玩，按鈕要夠大，不要被瀏海擋住。\n- 低階手機也要順：控制 draw call、粒子數、陰影。\n- 開很久不能越來越慢，也不能壞掉。\n- 不要刪掉原本就有的功能。",
+    "license": "EmilyDuet, CC BY-NC 4.0 (non-commercial only), https://creativecommons.org/licenses/by-nc/4.0/ . Credit creator and original project. Not covered by Game Shelf repository license; remove or get separate permission for commercial reuse. GPT-6.3 Astra xhigh remix of the Opus 5.6 high original; generic first-batch author improvement template, not an independent same-prompt build."
   }
 }

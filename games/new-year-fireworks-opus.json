@@ -1,0 +1,42 @@
+{
+  "slug": "new-year-fireworks-opus",
+  "title": "New Year Fireworks (跨年煙火師) · Opus 5.6",
+  "description": "Launch colorful fireworks over a riverside city during the final 60 seconds before 2027. Select shapes and hold to charge, then release. PC verified: clicks, shape changes, score 0→660. Traditional Chinese UI; phone documented but not tested.",
+  "url": "https://emilyduet.github.io/opus-demos/works/firework/high/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-demos",
+  "creator_github": "emilyduet",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/emilyduet/opus-demos",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "New Year",
+    "Fireworks",
+    "Timing"
+  ],
+  "controls": [
+    [
+      "Mouse click",
+      "Choose a firework"
+    ],
+    [
+      "Hold and release",
+      "Charge and launch into the sky"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-demos/works/firework/high/",
+  "language_note": "PC click sky, select heart and multiwheel, hold and release; score 0→660. Traditional Chinese UI; phone not independently tested. Bright visual effects.",
+  "prompt_url": "https://github.com/emilyduet/opus-demos/blob/main/prompts/firework.txt"
+}
