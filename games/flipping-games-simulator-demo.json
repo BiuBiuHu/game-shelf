@@ -1,0 +1,55 @@
+{
+  "slug": "flipping-games-simulator-demo",
+  "title": "Flipping Games Simulator Demo",
+  "description": "Run a retro game shop with €180: buy used games and consoles, inspect for copies, repair stock and bargain with customers. Free browser demo covers three days; full Windows game is separate and paid. PC verified: opened day one, moved and used the price guide.",
+  "url": "https://cosmic-developer.itch.io/flipping-games-simulator-demo",
+  "creator": "Cosmic developer",
+  "creator_url": "https://cosmic-developer.itch.io/",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://itch.io/jam/ai-jam-6/rate/5742869",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Shop",
+    "Trading",
+    "First-person",
+    "Demo"
+  ],
+  "controls": [
+    [
+      "WASD / mouse",
+      "Move and look"
+    ],
+    [
+      "E",
+      "Talk, pick up or use"
+    ],
+    [
+      "C",
+      "Price guide"
+    ],
+    [
+      "F",
+      "Inspect item"
+    ],
+    [
+      "I",
+      "Inventory"
+    ],
+    [
+      "P",
+      "Settings"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cosmic-developer.itch.io/flipping-games-simulator-demo",
+  "language_note": "English/Romanian. Free 3-day web demo; paid Windows edition separate. PC verified, slow rendering in cloud browser. Controller documented, untested; mobile unverified."
+}

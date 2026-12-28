@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+flipping-games-simulator-demo|二手游戏店模拟器（试玩版）|二手遊戲店模擬器（試玩版）
 a-snowball-in-hell|地狱雪球：冰品飞行配送|地獄雪球：冰品飛行配送
 upgrade-upgrade-upgrade|升级！升级！升级！手绘机甲|升級！升級！升級！手繪機甲
 haven-the-last-ferry|归湾：最后一班渡船|歸灣：最後一班渡船
