@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+brasa|火种：暗夜求生|火種：暗夜求生
 moonlit-ford|月影渡口：三对三战术竞技|月影渡口：三對三戰術競技
 wrath-of-olympus|奥林匹斯之怒：诸神挑战|奧林匹斯之怒：諸神挑戰
 ekpyrosis|末日焚世：长日余烬|末日焚世：長日餘燼

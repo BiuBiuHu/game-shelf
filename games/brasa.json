@@ -1,0 +1,50 @@
+{
+  "slug": "brasa",
+  "title": "BRASA",
+  "description": "Keep your only ember alive until dawn. Throw it at shadows, sacrificing your own light, and recall it at an energy cost. PC tested: tutorial and live throw/recall.",
+  "url": "https://fzf-dev.itch.io/brasa",
+  "creator": "Felipe Zotareli Froes (FZF Dev)",
+  "creator_url": "https://fzf-dev.itch.io/",
+  "genre": "other",
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "evidence_url": "https://fzf-dev.itch.io/brasa",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "2D",
+    "Pixel art",
+    "Survival",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "Left click",
+      "Aim and throw ember"
+    ],
+    [
+      "Space / Right click",
+      "Recall ember (costs light)"
+    ],
+    [
+      "Enter",
+      "Skip tutorial"
+    ],
+    [
+      "F",
+      "Fullscreen"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://fzf-dev.itch.io/brasa",
+  "language_note": "Portuguese interface. PC keyboard/mouse verified; creator targets computers. Tutorial reached 5/5; in live play movement, throw and recall verified. No mobile test."
+}
