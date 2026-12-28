@@ -1,0 +1,3 @@
+Snowball Showdown — Omarali. Original game: https://omarali4321.github.io/opus-vs-astra/astra/snowball-game.html
+Creator’s exact model and common prompt evidence: https://github.com/Omarali4321/opus-vs-astra#prompt-2-snowball-game
+Actual Game Shelf PC browser capture on 2026-12-28 BJT after a successful snowman hit (score 0→100). Screenshot only; all game rights remain with the original creator.

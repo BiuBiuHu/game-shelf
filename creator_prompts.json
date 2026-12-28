@@ -526,5 +526,10 @@
     "kind": "adapted",
     "source": "https://agentplugins.pro/ai-games/gpt-6-3-astra/trishift-arcade-overdrive/",
     "text": "Build a browser arcade puzzle with three switchable falling-block playfields. Let players clear rows and earn energy for short bonus modes that change gravity or turn the playfield into a different arcade challenge. Introduce varied bosses as difficulty rises, offer multiple modes and local two-player cooperation, and use responsive neon-styled controls. Editorial paraphrase of ghoststormrage’s publicly submitted creative brief, not its verbatim text."
+  },
+  "snowball-showdown-astra": {
+    "kind": "adapted",
+    "source": "https://github.com/Omarali4321/opus-vs-astra#prompt-2-snowball-game",
+    "text": "Create a self-contained browser snowball challenge with mouse aiming, moving and hiding snowmen, incoming snowballs, scoring, lives, restart and increasing difficulty. Use a single HTML file, with Three.js allowed via CDN. Editorial paraphrase of Omarali’s published shared task, not the verbatim prompt."
   }
 }

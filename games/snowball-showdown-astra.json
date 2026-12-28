@@ -1,0 +1,43 @@
+{
+  "slug": "snowball-showdown-astra",
+  "title": "Snowball Showdown",
+  "description": "Aim at snowmen in a snowy village, throw snowballs, duck and block incoming shots while protecting five lives. Desktop play verified: a hit raised the score from 0 to 100. Phone play is documented by the creator but not independently tested.",
+  "url": "https://omarali4321.github.io/opus-vs-astra/astra/snowball-game.html",
+  "creator": "Omarali",
+  "creator_url": "https://github.com/Omarali4321",
+  "genre": "other",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/Omarali4321/opus-vs-astra#prompt-2-snowball-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Snowball",
+    "Arcade",
+    "Winter"
+  ],
+  "controls": [
+    [
+      "Mouse / click",
+      "Aim and throw snowballs"
+    ],
+    [
+      "Space / right-click",
+      "Duck"
+    ],
+    [
+      "P / M / R",
+      "Pause, mute, restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://omarali4321.github.io/opus-vs-astra/astra/snowball-game.html",
+  "language_note": "English UI. PC muted: entered the match and hit a snowman, score 0→100 with five lives. Mobile documented, not independently tested.",
+  "prompt_url": "https://github.com/Omarali4321/opus-vs-astra#prompt-2-snowball-game"
+}
