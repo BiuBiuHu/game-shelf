@@ -1,0 +1,49 @@
+{
+  "slug": "wake-rush",
+  "title": "Wake Rush",
+  "description": "Race a colorful powerboat against five rivals around tropical islands, steer around buoys and boost across three courses. PC verified: Coral Cay, lap 1/2, Space after the start increased speed 26→85 km/h. Slow rendering in our test; no sound. Touch documented, untested.",
+  "url": "https://thetokendesk.github.io/3d-games/games/wake-rush.html",
+  "creator": "The Token Desk",
+  "creator_url": "https://github.com/thetokendesk",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://github.com/thetokendesk/3d-games",
+  "prompt_url": "https://github.com/thetokendesk/3d-games",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Powerboat",
+    "Racing",
+    "Tropical"
+  ],
+  "controls": [
+    [
+      "Left / Right",
+      "Steer"
+    ],
+    [
+      "Down",
+      "Brake"
+    ],
+    [
+      "Space",
+      "Boost"
+    ],
+    [
+      "On-screen buttons",
+      "Touch (creator documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://thetokendesk.github.io/3d-games/games/wake-rush.html",
+  "language_note": "English UI; three courses. PC Coral Cay, after Space 26→85 km/h, lap 1/2. Slow cloud rendering; no sound as documented. Touch untested."
+}

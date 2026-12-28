@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+wake-rush|浪涌狂飙：快艇竞速|浪湧狂飆：快艇競速
 kuzey-buz-avi-astra|冰咖啡：冰块猎手|冰咖啡：冰塊獵手
 kuzey-erimeden-opus|冰咖啡：融化之前|冰咖啡：融化之前
 looong-cat|超长猫咪：城市伸展|超長貓咪：城市伸展
