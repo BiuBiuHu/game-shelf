@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+rubber-shift|橡皮变形：午夜动画工厂|橡皮變形：午夜動畫工廠
 ironbound|铁缚：废土救援之旅|鐵縛：廢土救援之旅
 bloomblade|绽花之刃：星球复苏|綻花之刃：星球復甦
 wake-rush|浪涌狂飙：快艇竞速|浪湧狂飆：快艇競速

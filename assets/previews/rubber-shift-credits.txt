@@ -1,0 +1,3 @@
+Actual PC browser gameplay screenshot, Game Shelf verification 2026-12-28 BJT. Creator megamitts. Original: https://megamitts.itch.io/rubber-shift
+Exact model: https://www.reddit.com/r/ClaudeGameDev/comments/1yuookr/i_saw_a_game_jam_for_rubberhose_animation_had/
+Muted prototype, Paint Floor, Pancake form selection and D movement verified. Original author credited and linked; no game files copied or mirrored. Frame padded to standard ratio. Mobile not tested.
