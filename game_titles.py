@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+frostrun-midnight-chase|冰城追逐：午夜冲刺|冰城追逐：午夜衝刺
 sumbi-the-breath-of-jeju|숨비：济州海女的呼吸|숨비：濟州海女的呼吸
 nine-waves|九重浪：守护沙堡|九重浪：守護沙堡
 tokrace-roadster-kimi|猎户飞跃：Kimi K3.2 Flash|獵戶飛躍：Kimi K3.2 Flash
