@@ -1,0 +1,6 @@
+Original gameplay screenshot: https://emilyduet.github.io/game-remix/games/firework/
+Creator: EmilyDuet; primary source https://github.com/emilyduet/game-remix
+GPT-6.3 Astra xhigh remix of the Opus 5.6 high original; generic first-batch author improvement template, not an independent same-prompt build.
+Traditional Chinese UI; PC sound off, Start, charged launches and heart/star selection increased score 0→1,210. Phone documented, untested. Bright visual effects.
+EmilyDuet, CC BY-NC 4.0 (non-commercial only), https://creativecommons.org/licenses/by-nc/4.0/ . Credit creator and original project. Not covered by Game Shelf repository license; remove or get separate permission for commercial reuse.
+Original site linked, no mirroring.

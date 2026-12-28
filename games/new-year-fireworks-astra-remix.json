@@ -1,0 +1,43 @@
+{
+  "slug": "new-year-fireworks-astra-remix",
+  "title": "New Year Fireworks (跨年煙火師) · Astra Remix",
+  "description": "GPT-6.3 Astra xhigh revised EmilyDuet’s Opus 5.6 high original, adding combo incentives, clearer controls and pause. In the 60-second 2027 countdown, charge and release fireworks. PC muted, varied shapes, score 0→1,210. Phone untested.",
+  "url": "https://emilyduet.github.io/game-remix/games/firework/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/game-remix",
+  "creator_github": "emilyduet",
+  "genre": "other",
+  "models": [
+    "gpt-6-3-astra",
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://github.com/emilyduet/game-remix",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "New Year",
+    "Fireworks",
+    "Timing"
+  ],
+  "controls": [
+    [
+      "Mouse click",
+      "Choose a firework"
+    ],
+    [
+      "Hold and release",
+      "Charge and launch into the sky"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/game-remix/games/firework/",
+  "language_note": "Traditional Chinese UI; PC sound off, Start, charged launches and heart/star selection increased score 0→1,210. Phone documented, untested. Bright visual effects.",
+  "prompt_url": "https://github.com/emilyduet/game-remix/blob/main/PROMPT.md"
+}
