@@ -1,0 +1,44 @@
+{
+  "slug": "trishift-arcade-overdrive",
+  "title": "TriShift: Arcade Overdrive",
+  "description": "Rotate and drop falling blocks, fill rows and switch among three arenas. Charge Overdrive for arcade challenges. PC verified: two drops and an arena shift raised score from 0 to 70 and energy to 8%. Touch controls documented, phone untested.",
+  "url": "https://trishiftgame.ghoststormrage.workers.dev/",
+  "creator": "ghoststormrage",
+  "creator_url": "https://agentplugins.pro/ai-games/gpt-6-3-astra/trishift-arcade-overdrive/",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://agentplugins.pro/ai-games/gpt-6-3-astra/trishift-arcade-overdrive/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Blocks",
+    "Arcade",
+    "Puzzle",
+    "Local co-op"
+  ],
+  "controls": [
+    [
+      "Arrow keys / on-screen buttons",
+      "Move and rotate blocks"
+    ],
+    [
+      "Space / drop button",
+      "Hard drop"
+    ],
+    [
+      "Shift buttons",
+      "Switch arenas"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://trishiftgame.ghoststormrage.workers.dev/",
+  "language_note": "English UI. PC Arcade mode: rotate, hard drop, switch from arena 1 to 2; score 0→70, Overdrive 8%. Touch and same-device co-op documented but not tested.",
+  "prompt_url": "https://agentplugins.pro/ai-games/gpt-6-3-astra/trishift-arcade-overdrive/"
+}
