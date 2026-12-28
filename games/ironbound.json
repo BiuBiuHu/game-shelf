@@ -1,0 +1,44 @@
+{
+  "slug": "ironbound",
+  "title": "Ironbound",
+  "description": "Explore a ruined industrial highway in a rescue vehicle, then continue on foot through platforming and dungeon puzzles. The v0.40.0 web demo covers the first two zones. PC verified: muted opening and A/D driving in The Base. Touch documented, not tested.",
+  "url": "https://sirtanta.github.io/ironbound-releases/play/",
+  "creator": "SirTanta",
+  "creator_url": "https://sirtanta.github.io/ironbound-releases/",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yvftfr/im_making_a_blaster_masterstyle_game_with_claude/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "2D",
+    "Adventure",
+    "Pixel Art",
+    "Platformer"
+  ],
+  "controls": [
+    [
+      "A / D or arrows",
+      "Drive and move"
+    ],
+    [
+      "Mouse",
+      "Menu"
+    ],
+    [
+      "Touch",
+      "Creator documented"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://sirtanta.github.io/ironbound-releases/play/",
+  "language_note": "English interface. Opus 5.6 wrote code and tests; creator also credits ChatGPT image generation for painted art. PC demo muted, vehicle moved; mobile and later zones untested."
+}
