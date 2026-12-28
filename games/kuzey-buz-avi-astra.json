@@ -1,0 +1,44 @@
+{
+  "slug": "kuzey-buz-avi-astra",
+  "title": "KUZEY: Buz Avı",
+  "description": "Slide the fictional KUZEY cold-coffee can to catch ice (+1) and dodge fire (-2) within 45 seconds; target 20 points. PC verified: arrow keys, score 0→1 and timer 45→39 s. Touch documented, untested.",
+  "url": "https://poyrazavsever.github.io/opus-5-6-vs-astra-6-3/3-oyun/astra-6.3/son/",
+  "creator": "Poyraz Avsever",
+  "creator_url": "https://github.com/poyrazavsever",
+  "genre": "other",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3",
+  "prompt_url": "https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3/blob/main/promptlar/3-oyun.md",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Ice",
+    "Arcade",
+    "Same prompt",
+    "Turkish"
+  ],
+  "controls": [
+    [
+      "Left / Right",
+      "Move can"
+    ],
+    [
+      "Touch / drag",
+      "Move (creator documented)"
+    ],
+    [
+      "Restart",
+      "Start a new round"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://poyrazavsever.github.io/opus-5-6-vs-astra-6-3/3-oyun/astra-6.3/son/",
+  "language_note": "Turkish UI; PC right/left, score 0→1, timer 45→39 seconds. Touch documented, untested."
+}

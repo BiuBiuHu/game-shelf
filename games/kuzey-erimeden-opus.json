@@ -1,0 +1,44 @@
+{
+  "slug": "kuzey-erimeden-opus",
+  "title": "KUZEY: Erimeden",
+  "description": "Slide a fictional iced-coffee can on an ice floe to catch ice and avoid hot embers. PC verified: arrow-key play and restart, score 10; muted run caught ice (+10), but the can sometimes did not render. Touch documented, untested.",
+  "url": "https://poyrazavsever.github.io/opus-5-6-vs-astra-6-3/3-oyun/opus-5.6/son/index.html",
+  "creator": "Poyraz Avsever",
+  "creator_url": "https://github.com/poyrazavsever",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3",
+  "prompt_url": "https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3/blob/main/promptlar/3-oyun.md",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Ice",
+    "Arcade",
+    "Same prompt",
+    "Turkish"
+  ],
+  "controls": [
+    [
+      "Left / Right",
+      "Move can"
+    ],
+    [
+      "Touch / drag",
+      "Move (creator documented)"
+    ],
+    [
+      "Restart",
+      "Start a new round"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://poyrazavsever.github.io/opus-5-6-vs-astra-6-3/3-oyun/opus-5.6/son/index.html",
+  "language_note": "Turkish UI; PC arrows and restart, score 10. Muted run caught ice (+10); can intermittently not visible. Touch documented, untested."
+}

@@ -1,0 +1,4 @@
+Actual desktop gameplay screenshot by Game Shelf, 2026-12-28 BJT. Creator Poyraz Avsever, original https://poyrazavsever.github.io/opus-5-6-vs-astra-6-3/3-oyun/opus-5.6/son/index.html
+Model & common prompt evidence: https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3
+Turkish UI; PC arrows and restart, score 10. Muted run caught ice (+10); can intermittently not visible. Touch documented, untested.
+Padded to standard ratio without changing game pixels. Source and game files not copied. KUZEY is fictional; original rights remain with creator.
