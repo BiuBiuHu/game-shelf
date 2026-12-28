@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+sketch-gp|Sketch GP：手绘赛车|Sketch GP：手繪賽車
 gleaners-astra|拾穗：米勒画中田野|拾穗：米勒畫中田野
 gleaners-opus|拾穗2：走进麦田|拾穗2：走進麥田
 sea-wolf-haiku|海狼：Claude Haiku 5.5|海狼：Claude Haiku 5.5

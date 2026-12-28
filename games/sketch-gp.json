@@ -1,0 +1,39 @@
+{
+  "slug": "sketch-gp",
+  "title": "Sketch GP",
+  "description": "Sketch a car on paper, add wheels and race the 3D creation. The author credits GPT-6.3 Astra for much of the coding. PC Quick Play on Splashdown Bay with a sample car verified: Up accelerated from 0 to 23 km/h. Tablet play documented; online and mobile untested.",
+  "url": "https://sketchgp.com/play/",
+  "creator": "Maaarcuuuus",
+  "creator_url": "https://www.reddit.com/user/Maaarcuuuus/",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1yu52ek/i_used_gpt63_astra_to_build_a_racing_game_where/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Racing",
+    "Drawing",
+    "Physics"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Draw or choose sample car"
+    ],
+    [
+      "Up arrow",
+      "Accelerate"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://sketchgp.com/play/",
+  "language_note": "English interface. PC sample car, Quick Play Splashdown Bay, Up 0→23 km/h, sound muted. Author tested iPad; mobile and multiplayer not independently tested."
+}
