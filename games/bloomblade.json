@@ -1,0 +1,49 @@
+{
+  "slug": "bloomblade",
+  "title": "Bloomblade",
+  "description": "Dash through shadow creatures on a tiny 3D planet, chain attacks and bring flowers back to the world. Survive 15 waves. PC verified: click and WASD movement, three-hit dash, score 0→90 and bloom 1%→2%. Touch documented, untested.",
+  "url": "https://thetokendesk.github.io/3d-games/games/bloomblade.html",
+  "creator": "The Token Desk",
+  "creator_url": "https://github.com/thetokendesk",
+  "genre": "other",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/thetokendesk/3d-games",
+  "prompt_url": "https://github.com/thetokendesk/3d-games",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Action",
+    "Dash",
+    "Fantasy"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Move"
+    ],
+    [
+      "Click / Space",
+      "Dash"
+    ],
+    [
+      "E / right-click",
+      "Bloom Burst"
+    ],
+    [
+      "Drag / tap",
+      "Touch (creator documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://thetokendesk.github.io/3d-games/games/bloomblade.html",
+  "language_note": "English interface. PC muted play, wave 1, three-hit dash scored 90, bloom 1%→2%. Touch documented but not tested."
+}

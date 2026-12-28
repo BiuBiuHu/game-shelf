@@ -1,0 +1,3 @@
+Actual PC browser gameplay screenshot, Game Shelf verification 2026-12-28 BJT. Creator The Token Desk. Original: https://thetokendesk.github.io/3d-games/games/bloomblade.html
+Exact model and general prompt: https://github.com/thetokendesk/3d-games
+Wave 1, triple dash, score 90 and 2% bloomed. Touch documented, untested. No game files copied or mirrored; padded to standard ratio.
