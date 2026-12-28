@@ -1,0 +1,39 @@
+{
+  "slug": "gleaners-astra",
+  "title": "The Gleaners / 落穂拾い",
+  "description": "Step into Millet’s painting and gather scattered wheat in its quiet field. Drag backward and release to move; the PC test increased the counter from zero to one of 45 ears. Japanese interface; mobile documented, untested.",
+  "url": "https://game.nishiibe.com/ochibo/",
+  "creator": "ニスィーベ (nishiibe)",
+  "creator_url": "https://nishiibe.com/",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://note.com/nishiibe_k/n/n179dfa303335",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Art",
+    "Wheat",
+    "Collection",
+    "Painting"
+  ],
+  "controls": [
+    [
+      "Drag backward + release",
+      "Move and gather"
+    ],
+    [
+      "P",
+      "Frame the view (documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://game.nishiibe.com/ochibo/",
+  "language_note": "PC drag and release collected 1 of 45 ears; muted. Japanese interface; creator documents PC and phone; touch not independently tested."
+}

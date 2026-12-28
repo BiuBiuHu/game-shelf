@@ -1,0 +1,35 @@
+{
+  "slug": "gleaners-opus",
+  "title": "The Gleaners 2 / 落穂拾い２",
+  "description": "Millet’s painting unfolds into a three-dimensional wheat field in the creator’s Opus 5.6 follow-up. PC tested: muted, started, clicked in the field, saw 10 ears gathered. Slow transition in testing; mobile documented, untested.",
+  "url": "https://game.nishiibe.com/ochibo2/",
+  "creator": "ニスィーベ (nishiibe)",
+  "creator_url": "https://nishiibe.com/",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://note.com/nishiibe_k/n/n5ef2f1cfa8a0",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Art",
+    "Wheat",
+    "Collection",
+    "Painting"
+  ],
+  "controls": [
+    [
+      "Mouse click",
+      "Interact in field"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://game.nishiibe.com/ochibo2/",
+  "language_note": "English PC interface; Japanese and Korean selectable. Started muted; field click and counter 0→10 observed. Slow transition in test. Phone documented, not tested."
+}
