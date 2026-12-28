@@ -1,5 +1,18 @@
 [
   {
+    "key": "rubiks-cube-solve",
+    "title": "Interactive 3×3 Cube Solver",
+    "title_zh": "三阶魔方逐步求解",
+    "title_zh_hant": "三階魔方逐步求解",
+    "creator": "TOKRACE (Artificial Analysis AA-3D Showcase)",
+    "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=rubiks-cube-solve",
+    "mode": "same",
+    "slugs": [
+      "tokrace-cube-kimi",
+      "tokrace-cube-hy41"
+    ]
+  },
+  {
     "key": "kuzey-iced-coffee",
     "title": "KUZEY Iced Coffee Arcade",
     "title_zh": "KUZEY冰咖啡挑战",

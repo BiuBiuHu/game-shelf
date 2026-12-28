@@ -1,0 +1,49 @@
+{
+  "slug": "tokrace-cube-kimi",
+  "title": "Interactive 3×3 Cube Solver · Kimi K3.2 Flash",
+  "description": "Rotate a 3D cube, scramble it and step through a two-phase solver. PC tested: one R turn produced a 17-move solution rather than the one-move inverse; Next advanced, and the final step restored the cube. Select 动手体验 on AA/08. Mobile untested.",
+  "url": "https://www.tokrace.com/zh-CN/guides/kimi-k3-2-flash-creative#08-rubiks-cube-solve",
+  "creator": "TOKRACE",
+  "creator_url": "https://www.tokrace.com/",
+  "genre": "puzzle",
+  "models": [
+    "kimi-k3-2-flash"
+  ],
+  "coding_agent": "Kimi Code (Max)",
+  "evidence_url": "https://www.tokrace.com/zh-CN/guides/kimi-k3-2-flash-creative",
+  "prompt_url": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=rubiks-cube-solve",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Cube",
+    "Logic",
+    "Simulation"
+  ],
+  "controls": [
+    [
+      "Scramble Cube",
+      "Randomize the cube"
+    ],
+    [
+      "Turn by Hand / U R F D L B",
+      "Rotate layers"
+    ],
+    [
+      "Solve Move by Move / Next / Prev",
+      "Explore the proposed solution"
+    ],
+    [
+      "Drag / scroll",
+      "Rotate or zoom the view"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.tokrace.com/zh-CN/guides/kimi-k3-2-flash-creative#08-rubiks-cube-solve",
+  "language_note": "English controls in a Chinese report. Click 动手体验 in AA/08 and 放大操作 to enlarge. PC verified; mobile landscape documented but not tested. Solver is not guaranteed optimal."
+}
