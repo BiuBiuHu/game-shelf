@@ -7,6 +7,7 @@ ROUTE = "christmas-games/"
 # Distinct builds of Christmas Express remain individually labeled and link to their
 # existing shared-brief comparison. Do not claim each build is a different game.
 SLUGS = (
+    "snowball-rescue",
     "snow-day-frostwood",
     "tilt-the-season",
     "too-many-presents",

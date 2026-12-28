@@ -1,0 +1,53 @@
+{
+  "slug": "snowball-rescue",
+  "title": "Snowball Rescue",
+  "description": "Roll a growing snowball through ten illustrated winter trails, collecting flakes, breaking ice walls and building crossings to rescue stranded animals. PC verified: collected two flakes and broke the first ice wall. Touch controls documented, untested.",
+  "url": "https://youdozi.itch.io/snowball-rescue",
+  "creator": "youdozi",
+  "creator_url": "https://youdozi.itch.io/",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://youdozi.itch.io/snowball-rescue",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Winter",
+    "Puzzle",
+    "Animals",
+    "2D",
+    "Platformer"
+  ],
+  "controls": [
+    [
+      "A / D or arrows",
+      "Roll"
+    ],
+    [
+      "Space / W / Up",
+      "Jump"
+    ],
+    [
+      "R",
+      "Retry"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ],
+    [
+      "Esc",
+      "Choose trail"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://youdozi.itch.io/snowball-rescue",
+  "language_note": "English interface. Winter GenJam 2026, published Dec 19. PC muted: two flakes collected, first ice barrier cleared. Touch documented, not independently tested."
+}
