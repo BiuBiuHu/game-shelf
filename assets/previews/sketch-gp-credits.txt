@@ -1,0 +1,4 @@
+Original gameplay screenshot: https://sketchgp.com/play/
+Creator: Maaarcuuuus; creator evidence: https://www.reddit.com/r/aigamedev/comments/1yu52ek/i_used_gpt63_astra_to_build_a_racing_game_where/
+PC Quick Play on Splashdown Bay with sample car; arrow Up 0→23 km/h, muted. Tablet and online not independently tested.
+Original creator website linked; no game mirroring.
