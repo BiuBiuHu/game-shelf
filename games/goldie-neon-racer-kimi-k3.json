@@ -1,0 +1,43 @@
+{
+  "slug": "goldie-neon-racer-kimi-k3",
+  "title": "Neon Racer — Kimi K3",
+  "description": "Dodge glowing obstacles in a 3D neon sunset road, steering a car with colorful particle exhaust. PC verified: S reduced the displayed speed from 176 to 113 km/h; A steered left and score reached 238. Touch drag documented, not independently tested.",
+  "url": "https://goldiebench.com/compare/neonracer-kimik3",
+  "creator": "Julian Goldie (Goldie Bench)",
+  "creator_url": "https://goldiebench.com/",
+  "genre": "racing",
+  "models": [
+    "kimi-k3"
+  ],
+  "evidence_url": "https://goldiebench.com/tasks/neonracer",
+  "prompt_url": "https://goldiebench.com/tasks/neonracer",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Neon",
+    "Racing",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "A / D or arrows",
+      "Steer"
+    ],
+    [
+      "W / S",
+      "Boost or brake"
+    ],
+    [
+      "Touch drag",
+      "Steer (documented, untested)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://goldiebench.com/compare/neonracer-kimik3",
+  "language_note": "English UI. PC: S brake 176→113 km/h; A steered left, score 238. Touch documented, untested."
+}

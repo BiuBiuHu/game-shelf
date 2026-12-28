@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+goldie-neon-racer-kimi-k3|霓虹赛车：Kimi K3|霓虹賽車：Kimi K3
+goldie-neon-racer-opus48|霓虹赛车：Opus 4.8|霓虹賽車：Opus 4.8
 goldie-neon-racer-opus5|霓虹赛车：Opus 5|霓虹賽車：Opus 5
 goldie-neon-racer-opus55|霓虹赛车：Opus 5.5|霓虹賽車：Opus 5.5
 hitofude-hanabi-2|一笔花火2：夜空连线|一筆花火2：夜空連線
