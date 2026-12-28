@@ -1,0 +1,3 @@
+Neon Racer — Opus 5, Julian Goldie (Goldie Bench). Original: https://goldiebench.com/compare/neonracer-opus5
+Exact model and shared task: https://goldiebench.com/tasks/neonracer
+Actual Game Shelf PC browser capture 2026-12-28 BJT. PC: W throttle 188→220 km/h, distance 36→160 m; mobile untested. External site banner cropped from the editorial image; underlying gameplay is unchanged. No source or game files copied. Rights remain with creator.
