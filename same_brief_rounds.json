@@ -1,5 +1,18 @@
 [
   {
+    "key": "goldie-neon-racer",
+    "title": "Neon Racer",
+    "title_zh": "霓虹赛车",
+    "title_zh_hant": "霓虹賽車",
+    "creator": "Julian Goldie (Goldie Bench)",
+    "source": "https://goldiebench.com/tasks/neonracer",
+    "mode": "same",
+    "slugs": [
+      "goldie-neon-racer-opus5",
+      "goldie-neon-racer-opus55"
+    ]
+  },
+  {
     "key": "dabench-boat-game",
     "title": "Boat Game",
     "title_zh": "海上航行",

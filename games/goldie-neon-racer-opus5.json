@@ -1,0 +1,47 @@
+{
+  "slug": "goldie-neon-racer-opus5",
+  "title": "Neon Racer — Opus 5",
+  "description": "Navigate a neon city in a futuristic hovering craft; glowing exhaust particles, a radar display and rivals share the roadway. PC verified: W input increased speed from 188 to 220 km/h, distance 36→160 m. Mobile untested.",
+  "url": "https://goldiebench.com/compare/neonracer-opus5",
+  "creator": "Julian Goldie (Goldie Bench)",
+  "creator_url": "https://goldiebench.com/",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5"
+  ],
+  "evidence_url": "https://goldiebench.com/tasks/neonracer",
+  "prompt_url": "https://goldiebench.com/tasks/neonracer",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Neon",
+    "Racing",
+    "3D",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "W / S",
+      "Throttle or brake"
+    ],
+    [
+      "A / D",
+      "Steer or strafe"
+    ],
+    [
+      "Shift",
+      "Boost or nitro"
+    ],
+    [
+      "Mouse",
+      "Aim in game"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://goldiebench.com/compare/neonracer-opus5",
+  "language_note": "English UI. PC: W throttle 188→220 km/h, distance 36→160 m; mobile untested."
+}

@@ -531,5 +531,15 @@
     "kind": "adapted",
     "source": "https://github.com/Omarali4321/opus-vs-astra#prompt-2-snowball-game",
     "text": "Create a self-contained browser snowball challenge with mouse aiming, moving and hiding snowmen, incoming snowballs, scoring, lives, restart and increasing difficulty. Use a single HTML file, with Three.js allowed via CDN. Editorial paraphrase of Omarali’s published shared task, not the verbatim prompt."
+  },
+  "goldie-neon-racer-opus5": {
+    "kind": "adapted",
+    "source": "https://goldiebench.com/tasks/neonracer",
+    "text": "Create a fullscreen neon-themed racing browser game with a glowing trail made of particles. Editorial paraphrase of Julian Goldie's published common one-shot brief; the original task page documents the same prompt and single HTML output with no iteration."
+  },
+  "goldie-neon-racer-opus55": {
+    "kind": "adapted",
+    "source": "https://goldiebench.com/tasks/neonracer",
+    "text": "Create a fullscreen neon-themed racing browser game with a glowing trail made of particles. Editorial paraphrase of Julian Goldie's published common one-shot brief; the original task page documents the same prompt and single HTML output with no iteration."
   }
 }

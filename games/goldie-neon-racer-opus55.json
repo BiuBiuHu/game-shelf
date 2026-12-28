@@ -1,0 +1,47 @@
+{
+  "slug": "goldie-neon-racer-opus55",
+  "title": "Neon Racer — Opus 5.5",
+  "description": "Race a boxy futuristic car along a glowing city highway with luminous lanes, a sunset and nitro. PC verified: Shift consumed nitro 100→94 and distance advanced 0.02→0.07 km. Mobile untested.",
+  "url": "https://goldiebench.com/compare/neonracer-opus55",
+  "creator": "Julian Goldie (Goldie Bench)",
+  "creator_url": "https://goldiebench.com/",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "evidence_url": "https://goldiebench.com/tasks/neonracer",
+  "prompt_url": "https://goldiebench.com/tasks/neonracer",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Neon",
+    "Racing",
+    "3D",
+    "Same prompt"
+  ],
+  "controls": [
+    [
+      "W / S",
+      "Throttle or brake"
+    ],
+    [
+      "A / D",
+      "Steer or strafe"
+    ],
+    [
+      "Shift",
+      "Boost or nitro"
+    ],
+    [
+      "Mouse",
+      "Aim in game"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://goldiebench.com/compare/neonracer-opus55",
+  "language_note": "English UI. PC: Shift nitro 100→94, distance 0.02→0.07 km; mobile untested."
+}
