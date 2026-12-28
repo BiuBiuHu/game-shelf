@@ -1,4 +1,9 @@
 {
+  "looong-cat": {
+    "kind": "adapted",
+    "source": "https://agentplugins.pro/compare/opus-5-6-vs-gpt-6-3-astra/",
+    "text": "Create a playable browser game with an idea likely to attract attention when shared on X. The original public request by Harvey specified no game genre; AgentPlugins reused it with Claude Opus 5.6 to produce Looong Cat. Editorial paraphrase, not a verbatim development prompt."
+  },
   "thousandfold": {
     "kind": "adapted",
     "source": "https://www.reddit.com/r/ClaudeAI/comments/1yusgt3/created_a_origamiinspired_rtstower_defense_game/",
