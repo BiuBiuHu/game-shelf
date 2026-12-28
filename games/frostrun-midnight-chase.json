@@ -1,0 +1,47 @@
+{
+  "slug": "frostrun-midnight-chase",
+  "title": "FrostRun: Midnight Chase",
+  "description": "Dodge deliveries and recover gifts in a snowy three-lane New Year’s Eve runner. PC muted test: changed lanes, jumped and collected a star, HUD 9/2,100 m and score 10. Full course and documented touch controls untested.",
+  "url": "https://frostrun-midnight-chase.richardharris394284.chatgpt.site/",
+  "creator": "Andrey Makarevich",
+  "creator_url": "https://github.com/Edvardho",
+  "creator_github": "Edvardho",
+  "genre": "platformer",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://github.com/Edvardho/frostrun-midnight-chase",
+  "prompt_url": "https://github.com/Edvardho/frostrun-midnight-chase/blob/main/PROMPTS.md",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Runner",
+    "New Year",
+    "Winter",
+    "Arcade"
+  ],
+  "controls": [
+    [
+      "Left / Right",
+      "Change lanes"
+    ],
+    [
+      "Up",
+      "Jump"
+    ],
+    [
+      "Swipe",
+      "Touch control (documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://frostrun-midnight-chase.richardharris394284.chatgpt.site/",
+  "language_note": "English contest release 1.10.0-018. Author documents GPT-6.3 Astra, Codex, Three.js and touch controls; PC verified muted, mobile untested."
+}
