@@ -1,0 +1,41 @@
+{
+  "slug": "nine-waves",
+  "title": "Nine Waves: Save the Sandcastle",
+  "description": "Build sand walls to protect a beach castle from nine incoming waves. PC mouse-drag verified: the sand ridge rose and the first-wave preparation meter advanced; full run not tested. Touch documented, not independently tested.",
+  "url": "https://nervousmachine.itch.io/nine-waves",
+  "creator": "nervousmachine",
+  "creator_url": "https://nervousmachine.itch.io/",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://nervousmachine.itch.io/nine-waves",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Sandcastle",
+    "Survival",
+    "Puzzle",
+    "3D",
+    "Game Jam"
+  ],
+  "controls": [
+    [
+      "Mouse drag",
+      "Raise or shape the sand wall"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://nervousmachine.itch.io/nine-waves",
+  "language_note": "English. MigJam #45, Dec 28. Opus 5.6 coded; Sonnet 5.6 tested and wrote text. PC muted, sand ridge and progress verified. Touch documented, untested."
+}
