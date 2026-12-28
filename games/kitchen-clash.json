@@ -1,0 +1,48 @@
+{
+  "slug": "kitchen-clash",
+  "title": "Kitchen Clash",
+  "description": "Pick one of four cartoon food fighters and win two 60-second rounds in a colorful kitchen. PC muted solo match verified: Sunny versus Scoville, movement, attack and changing health bars. Local two-player and controllers documented, not tested.",
+  "url": "https://youdozi.itch.io/kitchen-clash",
+  "creator": "youdozi",
+  "creator_url": "https://youdozi.itch.io/",
+  "genre": "other",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://youdozi.itch.io/kitchen-clash",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Fighting",
+    "Arcade",
+    "Food",
+    "2D",
+    "Local Multiplayer"
+  ],
+  "controls": [
+    [
+      "A / D",
+      "Move (P1)"
+    ],
+    [
+      "W",
+      "Jump"
+    ],
+    [
+      "F / G / H",
+      "Attack / guard / super"
+    ],
+    [
+      "P / M",
+      "Pause / sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://youdozi.itch.io/kitchen-clash",
+  "language_note": "English UI. Published Dec 19, updated Dec 25. PC solo versus CPU verified; local keyboard two-player and gamepads documented but untested. Not network multiplayer."
+}
