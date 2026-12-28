@@ -1,0 +1,38 @@
+{
+  "slug": "hitofude-hanabi-2",
+  "title": "Hitofude Hanabi 2",
+  "description": "Trace a continuous path through fireworks over a Japanese riverside festival before the pursuing flame catches up. PC verified: two strokes lit shells and raised the score from 0 to 130. Originally released November 9, 2026; mobile documented but not independently tested.",
+  "url": "https://yuichi916.github.io/hanabi/?lang=en",
+  "creator": "ViewsEngineer",
+  "creator_url": "https://note.com/views_of_life",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "evidence_url": "https://note.com/views_of_life/n/nc1b7e82c56d2",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Fireworks",
+    "Puzzle",
+    "Japan"
+  ],
+  "controls": [
+    [
+      "Mouse drag",
+      "Hold and trace a path through fireworks, then release"
+    ],
+    [
+      "Sound / Menu buttons",
+      "Mute or pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://yuichi916.github.io/hanabi/?lang=en",
+  "language_note": "Japanese/English UI, story mode Japanese only. PC muted, Riverside Festival Night 1: linked shells, score 0→130. Mobile documented, untested."
+}
