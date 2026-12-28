@@ -1,4 +1,9 @@
 {
+  "bloomblade": {
+    "kind": "adapted",
+    "source": "https://github.com/thetokendesk/3d-games",
+    "text": "Create an enjoyable original 3D browser game in a single HTML file within 40 minutes. Use only Three.js r170 as an external library; do not use other outside assets or web search. Work without follow-up questions and check the result with the provided preview and keyboard playtesting. Editorial paraphrase of The Token Desk’s same general prompt. Each model chooses its own game concept; not a same-game benchmark."
+  },
   "wake-rush": {
     "kind": "adapted",
     "source": "https://github.com/thetokendesk/3d-games",
