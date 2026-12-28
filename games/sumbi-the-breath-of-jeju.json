@@ -1,0 +1,55 @@
+{
+  "slug": "sumbi-the-breath-of-jeju",
+  "title": "SUMBI — The Breath of Jeju",
+  "description": "Explore Jeju's virtual basalt reef as a haenyeo, collect shellfish and return to the buoy between changing tides. PC muted dive verified: HUD depth 0→3.9 m, breath meter changed. No catch or full day verified. Touch documented, untested.",
+  "url": "https://lsszz2100.github.io/sumbi-haenyeo-jeju/",
+  "creator": "Sangseon Lee (AI Innovation Studio)",
+  "creator_url": "https://github.com/lsszz2100",
+  "creator_github": "lsszz2100",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex CLI",
+  "evidence_url": "https://github.com/lsszz2100/sumbi-haenyeo-jeju/blob/main/PROMPT.md",
+  "prompt_url": "https://github.com/lsszz2100/sumbi-haenyeo-jeju/blob/main/PROMPT.md",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Jeju",
+    "Ocean",
+    "Exploration",
+    "Korean"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Swim"
+    ],
+    [
+      "Space / C",
+      "Ascend / descend in-game"
+    ],
+    [
+      "Mouse / arrows",
+      "Look"
+    ],
+    [
+      "E (hold)",
+      "Collect or bank (documented)"
+    ],
+    [
+      "Esc / P",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://lsszz2100.github.io/sumbi-haenyeo-jeju/",
+  "language_note": "English/Korean UI. Author credits Astra for review, refactor and testing; first-pass model not specified in PROMPT.md. PC tested muted; touch untested."
+}

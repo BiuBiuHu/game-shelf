@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+sumbi-the-breath-of-jeju|숨비：济州海女的呼吸|숨비：濟州海女的呼吸
 nine-waves|九重浪：守护沙堡|九重浪：守護沙堡
 tokrace-roadster-kimi|猎户飞跃：Kimi K3.2 Flash|獵戶飛躍：Kimi K3.2 Flash
 tokrace-roadster-hy41|夜间跑车飞跃：混元 Hy4.1 Flash|夜間跑車飛躍：混元 Hy4.1 Flash
