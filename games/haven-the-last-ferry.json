@@ -1,0 +1,52 @@
+{
+  "slug": "haven-the-last-ferry",
+  "title": "Haven: The Last Ferry",
+  "description": "Explore a pixel-art riverside village at dusk. Send Kitsu ahead, question the villagers and piece together the bell clues to determine the fate of the last ferry. PC muted play verified: spoke with Ren, obtained his clue and unlocked the lamp task. Touch documented, untested.",
+  "url": "https://chaos536.itch.io/haven-the-last-ferry",
+  "creator": "chaos536",
+  "creator_url": "https://chaos536.itch.io/",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://chaos536.itch.io/haven-the-last-ferry",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Adventure",
+    "Pixel Art",
+    "Story",
+    "Cozy",
+    "Mystery"
+  ],
+  "controls": [
+    [
+      "← / →",
+      "Walk"
+    ],
+    [
+      "E",
+      "Interact"
+    ],
+    [
+      "Mouse / touch",
+      "Select destination and dialogue"
+    ],
+    [
+      "J",
+      "Journal"
+    ],
+    [
+      "Esc",
+      "Settings"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://chaos536.itch.io/haven-the-last-ferry",
+  "language_note": "English UI. Published Dec 20 for Astra Worlds. PC opening and journal clue verified with sound off; mobile touch controls documented by creator, not independently tested."
+}
