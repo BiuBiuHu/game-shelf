@@ -1,4 +1,5 @@
 {
+  "a-snowball-in-hell": {"kind": "adapted", "source": "https://git.hypolayer.com/nlhackerton/winter-genjam-snowball/sessions/01a29394-9bbb-7872-92a4-94eb726b95c6", "text": "Design a browser delivery game where a snowball is both fuel and cargo. Make cold drafts and snow patches restore its mass, while larger size makes it heavier and harder to fit through hazards. Tune the first route with a repeatable test, provide instant retry and best-run ghosts, and plan three orders plus a shuffled endless mode. Adapted from the creator’s public design decision prompt; not a verbatim copy."},
   "bloomblade": {
     "kind": "adapted",
     "source": "https://github.com/thetokendesk/3d-games",
