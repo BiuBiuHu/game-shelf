@@ -1,0 +1,49 @@
+{
+  "slug": "bell-valley-ant-caravan",
+  "title": "Bell Valley: Ant Caravan",
+  "description": "Lead six cargo ants and two guards through a mountain village inspired by Miao stilt houses. March, flank and regroup to reach the gate. PC test: March changed route from 0% to 5%; later encounters and mobile untested.",
+  "url": "https://anionai-interactive-games-2026.agerrrrr.chatgpt.site/nectar-trail/",
+  "creator": "Anion AI",
+  "creator_url": "https://astra-games.ycombinator.com/g/bell-valley-ant-caravan-2ay",
+  "genre": "strategy",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://astra-games.ycombinator.com/g/bell-valley-ant-caravan-2ay",
+  "prompt_url": "https://astra-games.ycombinator.com/g/bell-valley-ant-caravan-2ay",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Ants",
+    "Caravan",
+    "Strategy",
+    "Exploration"
+  ],
+  "controls": [
+    [
+      "1",
+      "March / halt"
+    ],
+    [
+      "2",
+      "Flank"
+    ],
+    [
+      "3",
+      "Regroup"
+    ],
+    [
+      "G",
+      "Ant view"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://anionai-interactive-games-2026.agerrrrr.chatgpt.site/nectar-trail/",
+  "language_note": "English UI. Creator's public build notes identify GPT-6.3 Astra via Codex and Three.js. PC march verified; mobile untested."
+}
