@@ -72,10 +72,12 @@ REPORT_SCENES = {
     "https://www.tokrace.com/zh-CN/guides/kimi-k3-2-flash-creative": {
         "08-rubiks-cube-solve": "tokrace-cube-kimi",
         "04-downhill-ski-game": "tokrace-ski-kimi",
+        "09-tesla-roadster-ramp": "tokrace-roadster-kimi",
     },
     "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d": {
         "scene-08": "tokrace-cube-hy41",
         "scene-04": "tokrace-ski-hy41",
+        "scene-09": "tokrace-roadster-hy41",
     },
 }
 

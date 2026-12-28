@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+tokrace-roadster-kimi|猎户飞跃：Kimi K3.2 Flash|獵戶飛躍：Kimi K3.2 Flash
+tokrace-roadster-hy41|夜间跑车飞跃：混元 Hy4.1 Flash|夜間跑車飛躍：混元 Hy4.1 Flash
 tokrace-ski-kimi|巅峰滑雪：Kimi K3.2 Flash|巔峰滑雪：Kimi K3.2 Flash
 tokrace-ski-hy41|高山速降：混元 Hy4.1 Flash|高山速降：混元 Hy4.1 Flash
 tokrace-cube-kimi|三阶魔方：逐步求解·Kimi K3.2 Flash|三階魔方：逐步求解·Kimi K3.2 Flash

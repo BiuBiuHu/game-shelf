@@ -1,5 +1,18 @@
 [
   {
+    "key": "tesla-roadster-ramp",
+    "title": "Night Roadster Ramp Stunt",
+    "title_zh": "夜间跑车腾空挑战",
+    "title_zh_hant": "夜間跑車騰空挑戰",
+    "creator": "TOKRACE (Artificial Analysis AA-3D Showcase)",
+    "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=tesla-roadster-ramp",
+    "mode": "same",
+    "slugs": [
+      "tokrace-roadster-kimi",
+      "tokrace-roadster-hy41"
+    ]
+  },
+  {
     "key": "downhill-ski-game",
     "title": "Downhill Ski Race",
     "title_zh": "高山滑雪赛",
