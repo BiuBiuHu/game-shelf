@@ -1,0 +1,3 @@
+Actual PC browser gameplay screenshot, Game Shelf verification 2026-12-28 BJT. Creator The Token Desk. Original: https://thetokendesk.github.io/3d-games/games/wake-rush.html
+Exact model and published prompt: https://github.com/thetokendesk/3d-games
+Coral Cay lap 1/2, Space after start, 26 to 85 km/h. No sound, slow cloud rendering. Touch untested. No game files copied or mirrored; padded to standard ratio.
