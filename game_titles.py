@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+bell-valley-ant-caravan|铃谷：蚂蚁商队|鈴谷：螞蟻商隊
 frostrun-midnight-chase|冰城追逐：午夜冲刺|冰城追逐：午夜衝刺
 sumbi-the-breath-of-jeju|숨비：济州海女的呼吸|숨비：濟州海女的呼吸
 nine-waves|九重浪：守护沙堡|九重浪：守護沙堡
