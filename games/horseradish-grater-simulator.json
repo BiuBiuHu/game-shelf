@@ -1,0 +1,46 @@
+{
+  "slug": "horseradish-grater-simulator",
+  "title": "Symulator Tarcia Chrzanu (Horseradish Grater Simulator)",
+  "description": "A Polish pixel kitchen challenge: grate horseradish against a timer and build a streak across 36 stages. PC local mode verified, sound muted: the first round advanced from 0 to 40 g. Online leaderboard and 1v1 mode visible, not tested.",
+  "url": "https://69seba666.itch.io/tarcie-chrzanu",
+  "creator": "69seba666",
+  "creator_url": "https://69seba666.itch.io/",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://69seba666.itch.io/tarcie-chrzanu",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Cooking",
+    "Pixel Art",
+    "Arcade",
+    "Simulation"
+  ],
+  "controls": [
+    [
+      "Drag up / down",
+      "Grate"
+    ],
+    [
+      "Space / hold on-screen button",
+      "Grate"
+    ],
+    [
+      "Sound icon",
+      "Mute"
+    ],
+    [
+      "Pause icon",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://69seba666.itch.io/tarcie-chrzanu",
+  "language_note": "Polish UI. Published Dec 19, updated Dec 27. PC local game verified; online score sharing and 1v1 visible but not tested. Mobile untested."
+}
