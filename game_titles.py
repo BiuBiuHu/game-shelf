@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+horseradish-grater-simulator|辣根研磨模拟器|辣根研磨模擬器
 kitchen-clash|厨房大乱斗|廚房大亂鬥
 snowball-rescue|雪球救援：冬日动物营救|雪球救援：冬日動物營救
 nine-lives-home|九命归家：橘猫历险|九命歸家：橘貓歷險
