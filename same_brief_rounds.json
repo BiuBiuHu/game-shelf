@@ -1,5 +1,18 @@
 [
   {
+    "key": "kuzey-iced-coffee",
+    "title": "KUZEY Iced Coffee Arcade",
+    "title_zh": "KUZEY冰咖啡挑战",
+    "title_zh_hant": "KUZEY冰咖啡挑戰",
+    "creator": "Poyraz Avsever",
+    "source": "https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3",
+    "mode": "same",
+    "slugs": [
+      "kuzey-erimeden-opus",
+      "kuzey-buz-avi-astra"
+    ]
+  },
+  {
     "key": "goldie-neon-racer",
     "title": "Neon Racer",
     "title_zh": "霓虹赛车",

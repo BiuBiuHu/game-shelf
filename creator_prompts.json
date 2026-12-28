@@ -1,4 +1,14 @@
 {
+  "kuzey-erimeden-opus": {
+    "kind": "adapted",
+    "source": "https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3/blob/main/promptlar/3-oyun.md",
+    "text": "Make an original browser arcade game around a supplied fictional KUZEY iced-coffee can image. Design a quickly understandable 30–60-second round with increasing difficulty, keyboard and touch movement, visible score, saved best score, restart and synthesized effects. Both models then received the same request to add a rare golden-can power-up lasting five seconds. Editorial paraphrase of the creator’s Turkish prompt and follow-up; not a one-shot or a verbatim prompt."
+  },
+  "kuzey-buz-avi-astra": {
+    "kind": "adapted",
+    "source": "https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3/blob/main/promptlar/3-oyun.md",
+    "text": "Make an original browser arcade game around a supplied fictional KUZEY iced-coffee can image. Design a quickly understandable 30–60-second round with increasing difficulty, keyboard and touch movement, visible score, saved best score, restart and synthesized effects. Both models then received the same request to add a rare golden-can power-up lasting five seconds. Editorial paraphrase of the creator’s Turkish prompt and follow-up; not a one-shot or a verbatim prompt."
+  },
   "looong-cat": {
     "kind": "adapted",
     "source": "https://agentplugins.pro/compare/opus-5-6-vs-gpt-6-3-astra/",

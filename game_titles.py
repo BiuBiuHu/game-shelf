@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+kuzey-buz-avi-astra|冰咖啡：冰块猎手|冰咖啡：冰塊獵手
+kuzey-erimeden-opus|冰咖啡：融化之前|冰咖啡：融化之前
 looong-cat|超长猫咪：城市伸展|超長貓咪：城市伸展
 firework-letters-echo-lines|烟火来信：回声连线|煙火來信：回聲連線
 goldie-neon-racer-kimi-k3|霓虹赛车：Kimi K3|霓虹賽車：Kimi K3
