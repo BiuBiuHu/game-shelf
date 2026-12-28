@@ -1,0 +1,54 @@
+{
+  "slug": "tokrace-roadster-kimi",
+  "title": "Roadster: Orion Gap · Kimi K3.2 Flash",
+  "description": "Drive a futuristic roadster toward a neon stunt ramp, jump and aim through three rings. PC tested with sound muted: W speed 0→48 km/h, Space produced airborne status and 1.5 m altitude. Rings not cleared in this test. AA/09 click 动手体验.",
+  "url": "https://www.tokrace.com/zh-CN/guides/kimi-k3-2-flash-creative#09-tesla-roadster-ramp",
+  "creator": "TOKRACE",
+  "creator_url": "https://www.tokrace.com/",
+  "genre": "racing",
+  "models": [
+    "kimi-k3-2-flash"
+  ],
+  "coding_agent": "Kimi Code (Max)",
+  "evidence_url": "https://www.tokrace.com/zh-CN/guides/kimi-k3-2-flash-creative",
+  "prompt_url": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=tesla-roadster-ramp",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Racing",
+    "Stunt",
+    "Night"
+  ],
+  "controls": [
+    [
+      "W A S D",
+      "Drive and steer"
+    ],
+    [
+      "Shift",
+      "Boost"
+    ],
+    [
+      "Space",
+      "Lift into air"
+    ],
+    [
+      "F / C",
+      "Flight mode / descend"
+    ],
+    [
+      "V",
+      "Change camera"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.tokrace.com/zh-CN/guides/kimi-k3-2-flash-creative#09-tesla-roadster-ramp",
+  "language_note": "English game in Chinese report. Select 动手体验 at AA/09, then 放大操作. PC verified, mobile landscape documented but touch untested.",
+  "launch_variant": "AA/09 · 动手体验"
+}

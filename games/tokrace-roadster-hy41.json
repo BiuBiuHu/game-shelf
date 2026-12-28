@@ -1,0 +1,57 @@
+{
+  "slug": "tokrace-roadster-hy41",
+  "title": "Next-Gen Roadster · Hy4.1 Flash",
+  "description": "Drive a neon night track toward a jump ramp and three glowing rings. PC tested: W raised speed 0→34 km/h, timer advanced and mode changed from IDLE to DRIVE. Airborne/ring completion not tested; cloud rendering slow. Scene 09 click 试玩.",
+  "url": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d#scene-09",
+  "creator": "TOKRACE",
+  "creator_url": "https://www.tokrace.com/",
+  "genre": "racing",
+  "models": [
+    "hunyuan-hy4-1-flash"
+  ],
+  "coding_agent": "WorkBuddy",
+  "evidence_url": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d",
+  "prompt_url": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=tesla-roadster-ramp",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Racing",
+    "Stunt",
+    "Night"
+  ],
+  "controls": [
+    [
+      "W / S",
+      "Drive / pitch"
+    ],
+    [
+      "A / D",
+      "Steer / bank"
+    ],
+    [
+      "Space",
+      "Lift"
+    ],
+    [
+      "Shift",
+      "Boost"
+    ],
+    [
+      "R",
+      "Reset run"
+    ],
+    [
+      "C",
+      "Camera"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d#scene-09",
+  "language_note": "English game in Chinese report. Select 试玩 at scene 09. PC keyboard drive verified; mobile untested. Cloud rendering was slow.",
+  "launch_variant": "09 · 试玩"
+}
