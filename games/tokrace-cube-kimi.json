@@ -45,5 +45,6 @@
   ],
   "preview_kind": "gameplay",
   "preview_source": "https://www.tokrace.com/zh-CN/guides/kimi-k3-2-flash-creative#08-rubiks-cube-solve",
-  "language_note": "English controls in a Chinese report. Click 动手体验 in AA/08 and 放大操作 to enlarge. PC verified; mobile landscape documented but not tested. Solver is not guaranteed optimal."
+  "language_note": "English controls in a Chinese report. Click 动手体验 in AA/08 and 放大操作 to enlarge. PC verified; mobile landscape documented but not tested. Solver is not guaranteed optimal.",
+  "launch_variant": "AA/08 · 动手体验"
 }

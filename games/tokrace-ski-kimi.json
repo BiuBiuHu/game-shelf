@@ -1,0 +1,54 @@
+{
+  "slug": "tokrace-ski-kimi",
+  "title": "Apex Alpine · Kimi K3.2 Flash",
+  "description": "Race down a 2.85 km mountain course with 30 alternating gates, speed, chase camera and time penalties. PC tested A/D steering and W tuck: gates 0→1, penalties increased, speed changed. In AA/04 click 动手体验. Mobile untested.",
+  "url": "https://www.tokrace.com/zh-CN/guides/kimi-k3-2-flash-creative#04-downhill-ski-game",
+  "creator": "TOKRACE",
+  "creator_url": "https://www.tokrace.com/",
+  "genre": "racing",
+  "models": [
+    "kimi-k3-2-flash"
+  ],
+  "coding_agent": "Kimi Code (Max)",
+  "evidence_url": "https://www.tokrace.com/zh-CN/guides/kimi-k3-2-flash-creative",
+  "prompt_url": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=downhill-ski-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Skiing",
+    "Racing",
+    "Winter"
+  ],
+  "controls": [
+    [
+      "Start Race",
+      "Begin timed race"
+    ],
+    [
+      "A / D",
+      "Carve left / right"
+    ],
+    [
+      "W / S",
+      "Tuck / brake"
+    ],
+    [
+      "Space",
+      "Hop"
+    ],
+    [
+      "C / R",
+      "Camera / restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.tokrace.com/zh-CN/guides/kimi-k3-2-flash-creative#04-downhill-ski-game",
+  "language_note": "English game in Chinese report. Select 动手体验 at AA/04, then 放大操作. PC verified; landscape display documented, touch play untested.",
+  "launch_variant": "AA/04 · 动手体验"
+}

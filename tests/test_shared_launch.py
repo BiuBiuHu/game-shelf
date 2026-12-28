@@ -24,6 +24,19 @@ class SharedLaunch(unittest.TestCase):
                     validate_launch_sources(bad)
         self.assertFalse(shared_launch_group(self.games, [{**self.round, "shared_launch": False}]))
 
+    def test_distinct_verified_report_cards_are_not_duplicate_games(self):
+        for suffix in ("kimi", "hy41"):
+            pair = [json.loads(Path("games", f"tokrace-{kind}-{suffix}.json").read_text())
+                    for kind in ("cube", "ski")]
+            validate_launch_sources(pair)
+            for edit in ({"url": pair[0]["url"]},
+                         {"url": pair[1]["url"].split("#")[0] + "#invented"},
+                         {"slug": "arbitrary-copy"}, {"preview_source": pair[0]["url"]},
+                         {"evidence_url": "https://example.com"}, {"launch_variant": ""}):
+                with self.subTest(suffix=suffix, edit=edit):
+                    with self.assertRaisesRegex(ValueError, "Duplicate game URL"):
+                        validate_launch_sources([pair[0], {**pair[1], **edit}])
+
     def test_compare_pages_link_real_shared_source_with_distinct_selectors(self):
         for prefix in ("", "zh/", "ja/"):
             with self.subTest(prefix=prefix):

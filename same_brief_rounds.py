@@ -66,13 +66,42 @@ def shared_launch_group(games, rounds=None):
                and set(r["slugs"]) == slugs for r in (ROUNDS if rounds is None else rounds))
 
 
+# Explicitly reviewed report cards: each fragment selects a separate playable
+# scene, not a tracking suffix or a second listing of the same game.
+REPORT_SCENES = {
+    "https://www.tokrace.com/zh-CN/guides/kimi-k3-2-flash-creative": {
+        "08-rubiks-cube-solve": "tokrace-cube-kimi",
+        "04-downhill-ski-game": "tokrace-ski-kimi",
+    },
+    "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d": {
+        "scene-08": "tokrace-cube-hy41",
+        "scene-04": "tokrace-ski-hy41",
+    },
+}
+
+
+def verified_report_scenes(base, games):
+    """Only exact, independently verified anchored scenes may share a report."""
+    scenes = REPORT_SCENES.get(base, {})
+    anchors = [urlsplit(g["url"]).fragment for g in games]
+    return (len(set(anchors)) == len(games)
+            and all(scenes.get(anchor) == g["slug"]
+                    and g["url"] == f"{base}#{anchor}"
+                    and g.get("evidence_url") == base
+                    and g.get("preview_source") == g["url"]
+                    and g.get("creator") == "TOKRACE"
+                    and g.get("launch_variant")
+                    and has_gameplay_preview(g)
+                    for anchor, g in zip(anchors, games)))
+
+
 def validate_launch_sources(catalog):
     groups = {}
     for game in catalog:
         key = game["url"].split("#", 1)[0].rstrip("/")
         groups.setdefault(key, []).append(game)
-    for games in groups.values():
-        if len(games) > 1 and not shared_launch_group(games):
+    for base, games in groups.items():
+        if len(games) > 1 and not (shared_launch_group(games) or verified_report_scenes(base, games)):
             raise ValueError("Duplicate game URL: " + ", ".join(g["slug"] for g in games))
 
 def verified_rounds(catalog):
