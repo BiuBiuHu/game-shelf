@@ -1,0 +1,48 @@
+{
+  "slug": "tokrace-cube-hy41",
+  "title": "Interactive 3×3 Cube Solver · Hy4.1 Flash",
+  "description": "Scramble a 3D cube, rotate its layers by hand and follow the move-by-move solver. PC tested: 25-turn scramble, manual U turn and Step Solve (26→27 turns, remaining steps 25→24). English demo; click Play on the source card. Mobile untested.",
+  "url": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d#scene-08",
+  "creator": "TOKRACE",
+  "creator_url": "https://www.tokrace.com/",
+  "genre": "puzzle",
+  "models": [
+    "hunyuan-hy4-1-flash"
+  ],
+  "coding_agent": "WorkBuddy",
+  "evidence_url": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d",
+  "prompt_url": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d#scene-08",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Cube",
+    "Logic",
+    "Simulation"
+  ],
+  "controls": [
+    [
+      "Scramble",
+      "Randomize the cube"
+    ],
+    [
+      "Turn pad / U R F D L B",
+      "Rotate a layer"
+    ],
+    [
+      "Drag / scroll",
+      "Rotate cube or view and zoom"
+    ],
+    [
+      "Step Solve / Auto Solve",
+      "Follow the solution sequence"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d#scene-08",
+  "language_note": "English game UI on a Chinese source report. PC verified, mobile untested. In the source card select Play; the browser scene may render slowly."
+}

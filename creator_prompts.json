@@ -582,5 +582,6 @@
   "kind": "adapted",
   "source": "https://github.com/StarKnightt/nine-lives-home/blob/main/PROMPT.md",
   "text": "Create an original, finishable browser pixel-art platform game about an orange cat returning to its family after being left behind during a move. Design five distinct daylight levels, bosses, collectible boxes, a wordless story and a warm ending. Give the cat expressive running, jumping, climbing, crouching and pawing, with forgiving checkpoints. Build the visuals programmatically; support keyboard and gamepad, saved progress, and independent playtesting. Editorial paraphrase of Prasenjit's published brief, not the original wording."
-}
+},
+  "tokrace-cube-hy41": {"kind": "adapted", "source": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d#scene-08", "text": "Build an interactive three-by-three cube puzzle. Let players randomize its arrangement, rotate any face themselves and ask for a sequence of individual moves that returns it to a solved configuration. Adapted from the public AA-3D Showcase task reported by TOKRACE."}
 }
