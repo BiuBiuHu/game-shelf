@@ -1,0 +1,47 @@
+{
+  "slug": "rubber-shift",
+  "title": "Rubber Shift: The Midnight Toonworks",
+  "description": "Guide Benny through a chaotic cartoon factory. Switch between Spring, Pancake and Anvil forms to collect three reels and restart the projector. PC verified: selected Pancake and moved with D on the Paint Floor. Prototype; mobile untested.",
+  "url": "https://megamitts.itch.io/rubber-shift",
+  "creator": "megamitts",
+  "creator_url": "https://megamitts.itch.io/",
+  "genre": "platformer",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yuookr/i_saw_a_game_jam_for_rubberhose_animation_had/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "2D",
+    "Puzzle",
+    "Platformer",
+    "Retro"
+  ],
+  "controls": [
+    [
+      "A / D or arrows",
+      "Move"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "Left Shift / 1 / 2 / 3",
+      "Change form"
+    ],
+    [
+      "E",
+      "Pull levers"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://megamitts.itch.io/rubber-shift",
+  "language_note": "English. Creator reports one-prompt Sonnet 5.6 implementation, ChatGPT drafted prompt. Muted PC start, Pancake and movement verified; mobile untested.",
+  "video_url": "https://www.youtube.com/watch?v=B8CTnO8tVZ0"
+}
