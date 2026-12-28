@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+upgrade-upgrade-upgrade|升级！升级！升级！手绘机甲|升級！升級！升級！手繪機甲
 haven-the-last-ferry|归湾：最后一班渡船|歸灣：最後一班渡船
 horseradish-grater-simulator|辣根研磨模拟器|辣根研磨模擬器
 kitchen-clash|厨房大乱斗|廚房大亂鬥
