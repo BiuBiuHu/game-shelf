@@ -1,0 +1,48 @@
+{
+  "slug": "firework-letters-echo-lines",
+  "title": "Firework Letters: Echo Lines",
+  "description": "Draw lines across a twilight harbor to light golden and violet stars; your winning stroke becomes the next round's puzzle path. PC verified: one stroke lit all five stars, and Play my level opened round 2 with eight. Touch documented, not independently tested.",
+  "url": "https://light4gamer.itch.io/firework-letters",
+  "creator": "SailToWorld (light4gamer)",
+  "creator_url": "https://light4gamer.itch.io/",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://itch.io/t/7752195/firework-letters-echo-lines-the-line-you-draw-is-the-next-puzzle",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Fireworks",
+    "Drawing",
+    "Puzzle",
+    "Relaxing"
+  ],
+  "controls": [
+    [
+      "Mouse drag",
+      "Draw a line through stars"
+    ],
+    [
+      "Arrow keys / Enter",
+      "Move and start or finish a stroke"
+    ],
+    [
+      "Backspace",
+      "Undo"
+    ],
+    [
+      "Touch drag",
+      "Draw (creator documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://light4gamer.itch.io/firework-letters",
+  "language_note": "English UI; sound off by default. PC one stroke lit 5/5, Play my level opened round 2 with 8 stars. Touch documented, untested."
+}

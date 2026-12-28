@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+firework-letters-echo-lines|烟火来信：回声连线|煙火來信：回聲連線
 goldie-neon-racer-kimi-k3|霓虹赛车：Kimi K3|霓虹賽車：Kimi K3
 goldie-neon-racer-opus48|霓虹赛车：Opus 4.8|霓虹賽車：Opus 4.8
 goldie-neon-racer-opus5|霓虹赛车：Opus 5|霓虹賽車：Opus 5
