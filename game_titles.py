@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+wrath-of-olympus|奥林匹斯之怒：诸神挑战|奧林匹斯之怒：諸神挑戰
 ekpyrosis|末日焚世：长日余烬|末日焚世：長日餘燼
 flipping-games-simulator-demo|二手游戏店模拟器（试玩版）|二手遊戲店模擬器（試玩版）
 a-snowball-in-hell|地狱雪球：冰品飞行配送|地獄雪球：冰品飛行配送

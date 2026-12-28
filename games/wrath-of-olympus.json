@@ -1,0 +1,60 @@
+{
+  "slug": "wrath-of-olympus",
+  "title": "Wrath of Olympus",
+  "description": "Challenge Zeus and Hades in a top-down pixel-art boss rush. Dodge attacks, time sword combos and use Solar Nova. PC verified: muted Zeus phase one, keyboard movement and health changing from 100 to 52. Created as a single-prompt experiment; no mobile support.",
+  "url": "https://fzf-dev.itch.io/wrath-of-olympus",
+  "creator": "Felipe Zotareli Froes (FZF Dev)",
+  "creator_url": "https://fzf-dev.itch.io/",
+  "genre": "other",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://fzf-dev.itch.io/wrath-of-olympus",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "2D",
+    "Pixel art",
+    "Boss rush",
+    "Greek mythology",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "Mouse",
+      "Aim"
+    ],
+    [
+      "Hold left mouse",
+      "Sword combo"
+    ],
+    [
+      "Right mouse",
+      "Solar Nova"
+    ],
+    [
+      "Space",
+      "Dash / dodge"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ],
+    [
+      "Esc",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://fzf-dev.itch.io/wrath-of-olympus",
+  "language_note": "Portuguese interface. PC keyboard and mouse only per creator; no mobile support. Zeus opening and movement verified. Published Dec 15, 2026; experimental GameMaker project."
+}
