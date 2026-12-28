@@ -65,6 +65,8 @@ test("the directory lists compact round cards and direct original play is on eac
     assert.equal(count,builds,lang);
     const touch = JSON.parse(readFileSync("games/uno-serra-do-sol.json","utf8")).mobile_url;
     assert.ok(read(lang+rounds[2]).includes(`href="${touch}" target="_blank"`));
+    assert.ok(read(lang+rounds[2]).includes('href="https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/mobile/?modo=leve" target="_blank"'));
+    assert.match(read(lang+"games/uno-serra-do-sol/"), /WebGL[ -]2/, lang);
     assert.doesNotMatch(page,/iframe|<video|<details|role="tablist"/);
   }
 });

@@ -10,7 +10,7 @@ from site_header import site_header
 from social_cards import collection_social
 from holiday_topics import ROUTE as HOLIDAY_ROUTE, COPY as HOLIDAY_COPY, holiday_entries
 from gpt_topic_copy import COPY as GPT_COPY, PICK_LINKS, PICK_SLUGS
-from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY
+from racing_comparison import SOURCE as RACE_SOURCE, SLUGS as RACE_SLUGS, ROUTE as RACE_ROUTE, RACE_COPY, LIGHT_MOBILE_URL
 
 from nightshift_comparison import COPY as NIGHT_COPY, ROUTE as NIGHT_ROUTE, SLUGS as NIGHT_SLUGS, SOURCE as NIGHT_SOURCE
 
@@ -239,7 +239,7 @@ def add_topics(catalog, models, genres, base, out, template, render, structured,
         racers=[parts[s] for s in RACE_SLUGS if s in parts]
         if len(racers)==len(RACE_SLUGS):
             raceheading,raceintro,requirements=RACE_COPY[lang]
-            origin=f'<p>{escape(requirements)} · <a href="{RACE_SOURCE}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: ViktorKav</a></p>'
+            origin=f'<p>{escape(requirements)} · <a href="{RACE_SOURCE}" target="_blank" rel="noopener noreferrer">{escape(tx["evidence"])}: ViktorKav</a> · <a href="{LIGHT_MOBILE_URL}" target="_blank" rel="noopener noreferrer">Serra do Sol · Android WebGL 2</a></p>'
             pages.append(write_topic(base,out,prefix,lang,RACE_ROUTE,raceheading,raceintro,raceintro,origin,racers,
                 [(CHALLENGE_ROUTE,CHALLENGES[lang][0]),("models/",tx["label"])]+pair_links_for(RACE_ROUTE),models,genres,template,render,structured,versions))
         links=[(PAIR_HUB,PAIR_COPY[lang][0]),(CHALLENGE_ROUTE,CHALLENGES[lang][0])]+[(r,n+" · "+str(len(g))) for r,n,g in directory_links]
