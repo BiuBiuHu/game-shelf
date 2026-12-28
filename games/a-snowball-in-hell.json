@@ -1,0 +1,53 @@
+{
+  "slug": "a-snowball-in-hell",
+  "title": "A Snowball in Hell",
+  "description": "Fly a shrinking snowball through a fiery soda fountain to deliver three frozen desserts. Brief thrusts consume snow; cool drafts can replenish it. PC verified: lifted, coasted, lost mass from 100 g and restarted the first order. Touch documented, untested.",
+  "url": "https://nlhackerton.itch.io/a-snowball-in-hell",
+  "creator": "nlhackerton",
+  "creator_url": "https://nlhackerton.itch.io/",
+  "genre": "other",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex CLI",
+  "evidence_url": "https://nlhackerton.itch.io/a-snowball-in-hell",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Winter",
+    "Flight",
+    "Arcade",
+    "2D",
+    "One-button"
+  ],
+  "controls": [
+    [
+      "Space / mouse hold",
+      "Lift"
+    ],
+    [
+      "Release",
+      "Coast"
+    ],
+    [
+      "R",
+      "Retry"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ],
+    [
+      "Esc",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://nlhackerton.itch.io/a-snowball-in-hell",
+  "language_note": "English interface. Winter GenJam 2026, published Dec 20. PC keyboard flight and retry verified. Landscape phone touch controls documented by creator, not independently tested."
+}
