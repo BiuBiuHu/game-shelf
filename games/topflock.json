@@ -1,0 +1,44 @@
+{
+  "slug": "topflock",
+  "title": "Topflock",
+  "description": "Steer a tiny bird through fields, eat insects and lighter rivals, evade bigger birds and the shrinking storm. Solo bot match verified on PC: flew and grew from 0.10 to 0.12 kg. Public/private multiplayer and touch documented, untested.",
+  "url": "https://playtopflock.app/",
+  "creator": "ST-deBurca",
+  "creator_url": "https://www.reddit.com/user/ST-deBurca/",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1ywagry/i_built_a_multiplayer_browser_game_with_claude/",
+  "guide_url": "https://playtopflock.app/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Birds",
+    "Survival",
+    "Arcade",
+    "Multiplayer"
+  ],
+  "controls": [
+    [
+      "Mouse / arrows",
+      "Steer the bird; aim toward food and avoid larger rivals"
+    ],
+    [
+      "Space / Boost",
+      "Briefly increase speed"
+    ],
+    [
+      "Play against bots",
+      "Start a practice match without joining a public lobby"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://playtopflock.app/",
+  "language_note": "English interface. PC solo bot mode verified. Author documents phone drag and up to 30-player lobbies; live multiplayer and touch not independently tested."
+}

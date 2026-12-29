@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+topflock|群鸟争先：飞行求生|群鳥爭先：飛行求生
 maru-soda|圆圆奶油苏打：叠叠乐|圓圓奶油蘇打：疊疊樂
 three-keys-opus|三间房三把钥匙：金纹客厅|三間房三把鑰匙：金紋客廳
 three-keys-astra|三间房三把钥匙：海底观察舱|三間房三把鑰匙：海底觀察艙
