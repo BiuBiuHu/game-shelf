@@ -1,0 +1,46 @@
+{
+  "slug": "dino-dash",
+  "title": "Dino Dash: The Conservatory Express",
+  "description": "Board a first-person roller coaster through a seaside dinosaur conservatory at sunset. Lean left or right through 15 golden gates and aim for at least 10. PC verified: boarded, reached 45 mph on the plunge with 1/15 gates scored. Mobile tilt documented, untested.",
+  "url": "https://whimsicalsynergy.com/dino-dash",
+  "creator": "Jennifer Lamontagne / Whimsical Synergy",
+  "creator_url": "https://whimsicalsynergy.com/",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/dino-dash-the-conservatory-express-2e1",
+  "prompt_url": "https://astra-games.ycombinator.com/g/dino-dash-the-conservatory-express-2e1",
+  "video_url": "https://x.com/WhimSynergy/status/2137740995269677377",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Roller coaster",
+    "Dinosaurs",
+    "First-person",
+    "Simulation"
+  ],
+  "controls": [
+    [
+      "A / D",
+      "Lean left / right"
+    ],
+    [
+      "← / →",
+      "Lean left / right"
+    ],
+    [
+      "Release",
+      "Center"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://whimsicalsynergy.com/dino-dash",
+  "language_note": "English interface. Creator describes an iterative GPT-6.3 Astra and Codex build. PC trial with sound off; touch/phone tilt documented, not tested."
+}
