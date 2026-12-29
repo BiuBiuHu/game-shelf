@@ -1,0 +1,47 @@
+{
+  "slug": "senja-district",
+  "title": "Senja District",
+  "description": "Wander a fictional Indonesian district at dusk. Reach three glowing landmarks to change its lights and weather. PC tested: the 3D street loaded and WASD movement changed the view during mission one. Full mission sequence and touch controls not tested.",
+  "url": "https://wises-tech.github.io/senja-district/",
+  "creator": "Jrx ID",
+  "creator_url": "https://github.com/wises-tech",
+  "creator_github": "wises-tech",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/wises-tech/senja-district",
+  "guide_url": "https://github.com/wises-tech/senja-district",
+  "prompt_url": "https://astra-games.ycombinator.com/g/senja-district-2du",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Exploration",
+    "Indonesia",
+    "City",
+    "Atmospheric"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Walk"
+    ],
+    [
+      "Mouse drag",
+      "Look around"
+    ],
+    [
+      "Shift",
+      "Move faster"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://wises-tech.github.io/senja-district/",
+  "language_note": "English interface, Indonesian landmark names. Astra 6.3 built the mission/event layer; creator reused original Dot R7 GLB assets. PC movement verified; touch untested."
+}
