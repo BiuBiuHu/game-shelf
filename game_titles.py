@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+wildthread|荒野羁绊：怪兽伙伴|荒野羈絆：怪獸夥伴
 joyworks|欢乐城：小镇经营|歡樂城：小鎮經營
 kitchen-line-3d|球场双打：3D 匹克球|球場雙打：3D 匹克球
 kamote-express|马尼拉摩托：城市快线|馬尼拉摩托：城市快線
