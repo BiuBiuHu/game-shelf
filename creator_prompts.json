@@ -1,4 +1,9 @@
 {
+  "maru-soda": {
+    "kind": "adapted",
+    "source": "https://note.com/iwapy/n/n796589cbe084",
+    "text": "Create a playful stacking game in a browser with a cream soda glass and original round characters. The player times drops to recreate a reference drink, then challenges taller balanced towers. Use Blender-rendered art and three-dimensional-looking controls, minimize text, and iteratively tune the tower physics so difficult stacks remain possible. Editorial paraphrase of the creator's public development account, not a full original prompt."
+  },
   "three-keys-opus": {
     "kind": "adapted",
     "source": "https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek",
