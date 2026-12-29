@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+a-kittens-way-home|小猫回家路：纽约雨夜|小貓回家路：紐約雨夜
 senja-district|暮光街区：Senja|暮光街區：Senja
 devils-corner-marilaque|魔鬼弯：马里拉克摩托|魔鬼彎：馬里拉克摩托
 nexus-arcade-jacaranda|NEXUS 街机：从蓝花楹到星海|NEXUS 街機：從藍花楹到星海
