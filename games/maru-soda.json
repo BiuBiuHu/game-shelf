@@ -1,0 +1,44 @@
+{
+  "slug": "maru-soda",
+  "title": "Maru-ko Cream Soda (まるい子のクリームソーダ)",
+  "description": "A pastel stacking puzzle by iwapy. Time each drop of ice, scoops and round Maru-ko characters to match the cream soda reference, then balance character towers. PC verified: dropped ice into the glass, counter 9 to 8. Tap documented; touch untested.",
+  "url": "https://iwapy.com/maru-soda/",
+  "creator": "いわぴー (iwapy)",
+  "creator_url": "https://note.com/iwapy",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://note.com/iwapy/n/n796589cbe084",
+  "guide_url": "https://note.com/iwapy/n/n796589cbe084",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Stacking",
+    "Timing",
+    "Relaxing",
+    "3D art"
+  ],
+  "controls": [
+    [
+      "Space / tap",
+      "Time the drop into the glass"
+    ],
+    [
+      "Round arrow",
+      "Restart the stage"
+    ],
+    [
+      "Music note",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://iwapy.com/maru-soda/",
+  "language_note": "Minimal Japanese labels and English stage cues. PC Space verified; author documents tap, touch untested. Final-stage leaderboard not tested."
+}
