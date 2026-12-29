@@ -1,0 +1,48 @@
+{
+  "slug": "asuwa-town-of-water",
+  "title": "Asuwa: Town of Water (足羽、水の町)",
+  "description": "Build a fictional Japanese castle town beside the Asuwa River. Plan roads, homes, farms and bridges, then advance seasons to grow the economy. PC verified: spring to summer, population 24 to 27. Japanese UI; touch untested.",
+  "url": "https://asuwa-castle-town-showcase.gomafu.chatgpt.site/",
+  "creator": "Hide Naga",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-2-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/asuwa-town-of-water-2jt",
+  "guide_url": "https://astra-games.ycombinator.com/g/asuwa-town-of-water-2jt",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "City building",
+    "Economy",
+    "Japan",
+    "3D",
+    "Simulation"
+  ],
+  "controls": [
+    [
+      "Arrow keys / Enter",
+      "Select town plots / confirm"
+    ],
+    [
+      "建設 (普請帳)",
+      "Choose building types"
+    ],
+    [
+      "季節を進める",
+      "Advance the season"
+    ],
+    [
+      "散策",
+      "Switch to street exploration"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://asuwa-castle-town-showcase.gomafu.chatgpt.site/",
+  "language_note": "Japanese UI. The creator credits Astra 6.2 Ultra and ChatGPT Dot subagents. PC season advancement verified; touch controls documented but untested."
+}
