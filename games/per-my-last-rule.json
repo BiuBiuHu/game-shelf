@@ -1,0 +1,45 @@
+{
+  "slug": "per-my-last-rule",
+  "title": "Per My Last Rule",
+  "description": "A satirical office puzzle about AI agents adding rules before a one-letter website fix. Ring the bell, move notices and satisfy eight fictional approvals. PC verified: clicked Ship, rang the bell and rules accumulated from 0 to 4. Touch documented, untested.",
+  "url": "https://ayazai.github.io/per-my-last-rule/",
+  "creator": "AyazAI",
+  "creator_url": "https://github.com/AyazAI",
+  "creator_github": "AyazAI",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/AyazAI/per-my-last-rule/commit/130d21b6b5a6b4ed83f059f86c89868a33cf6afb",
+  "guide_url": "https://github.com/AyazAI/per-my-last-rule#how-to-play",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Logic puzzle",
+    "AI agents",
+    "Office satire",
+    "2D"
+  ],
+  "controls": [
+    [
+      "Ship",
+      "Press the red game button to attempt the fictional fix"
+    ],
+    [
+      "Bell",
+      "Ring the bell to satisfy the first rule"
+    ],
+    [
+      "Drag notices",
+      "Move the notices to keep controls visible"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://ayazai.github.io/per-my-last-rule/",
+  "language_note": "English UI. PC mouse verified, rules 0 to 4. Creator documents phone play; touch untested. In-game agents are scripted, not real model calls or releases."
+}
