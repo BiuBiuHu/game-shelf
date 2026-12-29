@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+per-my-last-rule|最后一条规则：办公室谜题|最後一條規則：辦公室謎題
 wildthread|荒野羁绊：怪兽伙伴|荒野羈絆：怪獸夥伴
 joyworks|欢乐城：小镇经营|歡樂城：小鎮經營
 kitchen-line-3d|球场双打：3D 匹克球|球場雙打：3D 匹克球
