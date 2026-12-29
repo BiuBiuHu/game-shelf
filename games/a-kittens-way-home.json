@@ -1,0 +1,49 @@
+{
+  "slug": "a-kittens-way-home",
+  "title": "A Kitten’s Way Home",
+  "description": "Guide a tiny kitten along rainy New York streets in a cinematic 3D runner. Change lanes, duck, stop and journey toward home. PC verified: muted Manhattan Bridge stage, A key moved left and distance reached 13/200 m. Later stages and touch untested.",
+  "url": "https://a-kittens-way-home.crdc95k4nj.chatgpt.site/",
+  "creator": "li zhen",
+  "creator_url": "https://astra-games.ycombinator.com/g/a-kitten-s-way-home-2ax",
+  "genre": "platformer",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/a-kitten-s-way-home-2ax",
+  "prompt_url": "https://astra-games.ycombinator.com/g/a-kitten-s-way-home-2ax",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Cat",
+    "Runner",
+    "Adventure",
+    "New York"
+  ],
+  "controls": [
+    [
+      "A / D",
+      "Move"
+    ],
+    [
+      "Hold Space",
+      "Duck"
+    ],
+    [
+      "S",
+      "Stop"
+    ],
+    [
+      "C",
+      "Camera"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://a-kittens-way-home.crdc95k4nj.chatgpt.site/",
+  "language_note": "English interface. Creator says GPT-6.3 Astra in an iterative design brief. Sound and anonymous stats turned off for PC trial. Mobile documented, untested."
+}
