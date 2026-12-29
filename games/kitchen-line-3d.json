@@ -1,0 +1,49 @@
+{
+  "slug": "kitchen-line-3d",
+  "title": "Kitchen Line 3D",
+  "description": "Play 3D pickleball doubles on a sunny court. Hold and release to serve, then time drives, slices and lobs. Choose first- or third-person view, rival difficulty and auto-run. PC verified: served and returned a ball with a Good timing result. Touchscreen untested.",
+  "url": "https://gerardreyes.github.io/kitchen-line-3d/",
+  "creator": "Talentless Prompt",
+  "creator_url": "https://github.com/gerardreyes",
+  "creator_github": "gerardreyes",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://gerardreyes.github.io/kitchen-line-3d/",
+  "guide_url": "https://github.com/gerardreyes/kitchen-line-3d",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Pickleball",
+    "Sports",
+    "Doubles",
+    "Arcade"
+  ],
+  "controls": [
+    [
+      "Hold Serve and release",
+      "Serve with power"
+    ],
+    [
+      "Hold, swipe, release",
+      "Aim and time the shot"
+    ],
+    [
+      "Drive / Slice / Lob / Dink / Smash",
+      "Select shot"
+    ],
+    [
+      "Camera button",
+      "Change view"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://gerardreyes.github.io/kitchen-line-3d/",
+  "language_note": "English menu explicitly credits Claude Opus 5.6. Pointer controls verified on PC; on-screen touch-style controls present, phone untested."
+}

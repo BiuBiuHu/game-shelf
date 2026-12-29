@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+kitchen-line-3d|球场双打：3D 匹克球|球場雙打：3D 匹克球
 kamote-express|马尼拉摩托：城市快线|馬尼拉摩托：城市快線
 blubber-blitz|胖胖突击：雪地动物跑酷|胖胖突擊：雪地動物跑酷
 dino-dash|恐龙飞驰：温室过山车|恐龍飛馳：溫室過山車
