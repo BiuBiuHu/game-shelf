@@ -1,0 +1,49 @@
+{
+  "slug": "wildthread",
+  "title": "Wildthread",
+  "description": "Choose a starter monster, explore Sunny Meadow, weaken wild creatures and capture them. Steer with the virtual joystick and use abilities in real-time battles. PC verified: selected Zipferret, moved, stunned Snapling and entered combat. Landscape touch documented, untested.",
+  "url": "https://gerardreyes.github.io/wildthread/",
+  "creator": "Talentless Prompt",
+  "creator_url": "https://github.com/gerardreyes",
+  "creator_github": "gerardreyes",
+  "genre": "exploration",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://gerardreyes.github.io/wildthread/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Monster collecting",
+    "Exploration",
+    "Real-time combat",
+    "3D",
+    "Adventure"
+  ],
+  "controls": [
+    [
+      "Drag left side",
+      "Walk through the meadow"
+    ],
+    [
+      "Rock / Sneak",
+      "Stun or surprise a wild creature"
+    ],
+    [
+      "Joystick / abilities",
+      "Steer your monster and use its abilities in battle"
+    ],
+    [
+      "Thread",
+      "Attempt a capture after weakening a monster"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://gerardreyes.github.io/wildthread/",
+  "language_note": "English interface credits Claude Opus 5.6. PC mouse drag and combat verified; creator recommends landscape phone play, touch not independently tested."
+}
