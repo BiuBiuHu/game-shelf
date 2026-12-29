@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+asuwa-town-of-water|足羽水城：城下町经营|足羽水城：城下町經營
 topflock|群鸟争先：飞行求生|群鳥爭先：飛行求生
 maru-soda|圆圆奶油苏打：叠叠乐|圓圓奶油蘇打：疊疊樂
 three-keys-opus|三间房三把钥匙：金纹客厅|三間房三把鑰匙：金紋客廳

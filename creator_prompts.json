@@ -19,13 +19,41 @@
     "source": "https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek",
     "text": "Design a navigable three-dimensional room in a single browser HTML file and conceal a golden key inside it. Players should be able to find it quickly while a browser-based AI seeker faces a much harder search. Keep mouse exploration and selection available; this is an editorial paraphrase of the shared public challenge, not the complete original prompt."
   },
-  "blubber-blitz": {"kind": "adapted", "source": "https://astra-games.ycombinator.com/g/blubber-blitz-2e3", "text": "Design a snowy browser runner in which the player recruits mammals at branching gates, balances body mass for protection with fat percentage for attack, changes the team formation and dodges changing snowman hazards. Use readable stylized animals, responsive pointer and touch steering, rapid gate selection and a progressively harder final Winter encounter. Editorial paraphrase of the creator’s publicly condensed GPT-6.3 Astra prototype and iterative playtest requests, not a verbatim prompt."},
-  "dino-dash": {"kind": "adapted", "source": "https://astra-games.ycombinator.com/g/dino-dash-the-conservatory-express-2e1", "text": "Design an original first-person roller-coaster experience inside a coastal dinosaur conservatory. Let the rider approach the station, board and race through fifteen golden gates by leaning, with a ten-gate target, clear scoring and a linked route back to the park. Include keyboard and touch or tilt controls, reduced motion, animated dinosaurs, and detailed sunset scenery. Editorial paraphrase of the creator’s published iterative GPT-6.3 Astra and Codex brief, not a verbatim prompt."},
-  "a-kittens-way-home": {"kind": "adapted", "source": "https://astra-games.ycombinator.com/g/a-kitten-s-way-home-2ax", "text": "Design a cinematic browser runner from a kitten’s ground-level perspective through rain-soaked New York. Divide its journey into three progressively longer routes, add responsive lane movement, crouching, stopping and camera changes, and use lighting, rainfall and a fear meter to convey a small animal’s vulnerability. Offer an endless mode and a homecoming finale. Editorial paraphrase of the creator’s own condensed iterative GPT-6.3 Astra design brief, not an original verbatim prompt."},
-  "senja-district": {"kind": "adapted", "source": "https://astra-games.ycombinator.com/g/senja-district-2du", "text": "Create a small walkable Indonesian-inspired district at dusk in Three.js. Guide the player to three landmarks where the town changes from softly lit streets to station rain and finally a starry arena, then allow free exploration. Use keyboard, drag-to-look and touch controls; integrate the creator’s existing district geometry rather than inventing new buildings. Editorial paraphrase of the creator's two published prompts; not verbatim."},
-  "nexus-arcade-jacaranda": {"kind": "adapted", "source": "https://astra-games.ycombinator.com/g/nexus-arcade-de-jacaranda-a-astra-2dw", "text": "Turn a walkable neighborhood into a hub for four playable retro arcade rooms and an original fifth space mission. Let players choose between couriers without resetting progress, enter the rooms in any order, collect discoveries and fly toward Astra. Provide Spanish and English, keyboard and touch options, and reduced motion. Editorial paraphrase of the creator’s abridged public build brief."},
-  "opus-56-football": {"kind": "adapted", "source": "https://az9713.github.io/opus-5.6-football-game/DEVELOPMENT-JOURNEY.html#brief", "text": "Build a realistic original eleven-a-side football game for the browser, using two public football-game development videos as inspiration but no paid generative-media service or copied assets. Use code and permitted motion/body assets, with Blender rigging where helpful. Work independently, then extend the controls to landscape phones. Editorial paraphrase of the creator’s published original brief and follow-up requests; not a verbatim prompt."},
-  "a-snowball-in-hell": {"kind": "adapted", "source": "https://git.hypolayer.com/nlhackerton/winter-genjam-snowball/sessions/01a29394-9bbb-7872-92a4-94eb726b95c6", "text": "Design a browser delivery game where a snowball is both fuel and cargo. Make cold drafts and snow patches restore its mass, while larger size makes it heavier and harder to fit through hazards. Tune the first route with a repeatable test, provide instant retry and best-run ghosts, and plan three orders plus a shuffled endless mode. Adapted from the creator’s public design decision prompt; not a verbatim copy."},
+  "blubber-blitz": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/blubber-blitz-2e3",
+    "text": "Design a snowy browser runner in which the player recruits mammals at branching gates, balances body mass for protection with fat percentage for attack, changes the team formation and dodges changing snowman hazards. Use readable stylized animals, responsive pointer and touch steering, rapid gate selection and a progressively harder final Winter encounter. Editorial paraphrase of the creator’s publicly condensed GPT-6.3 Astra prototype and iterative playtest requests, not a verbatim prompt."
+  },
+  "dino-dash": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/dino-dash-the-conservatory-express-2e1",
+    "text": "Design an original first-person roller-coaster experience inside a coastal dinosaur conservatory. Let the rider approach the station, board and race through fifteen golden gates by leaning, with a ten-gate target, clear scoring and a linked route back to the park. Include keyboard and touch or tilt controls, reduced motion, animated dinosaurs, and detailed sunset scenery. Editorial paraphrase of the creator’s published iterative GPT-6.3 Astra and Codex brief, not a verbatim prompt."
+  },
+  "a-kittens-way-home": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/a-kitten-s-way-home-2ax",
+    "text": "Design a cinematic browser runner from a kitten’s ground-level perspective through rain-soaked New York. Divide its journey into three progressively longer routes, add responsive lane movement, crouching, stopping and camera changes, and use lighting, rainfall and a fear meter to convey a small animal’s vulnerability. Offer an endless mode and a homecoming finale. Editorial paraphrase of the creator’s own condensed iterative GPT-6.3 Astra design brief, not an original verbatim prompt."
+  },
+  "senja-district": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/senja-district-2du",
+    "text": "Create a small walkable Indonesian-inspired district at dusk in Three.js. Guide the player to three landmarks where the town changes from softly lit streets to station rain and finally a starry arena, then allow free exploration. Use keyboard, drag-to-look and touch controls; integrate the creator’s existing district geometry rather than inventing new buildings. Editorial paraphrase of the creator's two published prompts; not verbatim."
+  },
+  "nexus-arcade-jacaranda": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/nexus-arcade-de-jacaranda-a-astra-2dw",
+    "text": "Turn a walkable neighborhood into a hub for four playable retro arcade rooms and an original fifth space mission. Let players choose between couriers without resetting progress, enter the rooms in any order, collect discoveries and fly toward Astra. Provide Spanish and English, keyboard and touch options, and reduced motion. Editorial paraphrase of the creator’s abridged public build brief."
+  },
+  "opus-56-football": {
+    "kind": "adapted",
+    "source": "https://az9713.github.io/opus-5.6-football-game/DEVELOPMENT-JOURNEY.html#brief",
+    "text": "Build a realistic original eleven-a-side football game for the browser, using two public football-game development videos as inspiration but no paid generative-media service or copied assets. Use code and permitted motion/body assets, with Blender rigging where helpful. Work independently, then extend the controls to landscape phones. Editorial paraphrase of the creator’s published original brief and follow-up requests; not a verbatim prompt."
+  },
+  "a-snowball-in-hell": {
+    "kind": "adapted",
+    "source": "https://git.hypolayer.com/nlhackerton/winter-genjam-snowball/sessions/01a29394-9bbb-7872-92a4-94eb726b95c6",
+    "text": "Design a browser delivery game where a snowball is both fuel and cargo. Make cold drafts and snow patches restore its mass, while larger size makes it heavier and harder to fit through hazards. Tune the first route with a repeatable test, provide instant retry and best-run ghosts, and plan three orders plus a shuffled endless mode. Adapted from the creator’s public design decision prompt; not a verbatim copy."
+  },
   "bloomblade": {
     "kind": "adapted",
     "source": "https://github.com/thetokendesk/3d-games",
@@ -604,19 +632,51 @@
     "source": "https://goldiebench.com/tasks/neonracer",
     "text": "Create a fullscreen neon-themed racing browser game with a glowing trail made of particles. Editorial paraphrase of Julian Goldie's published common one-shot brief; the original task page documents the same prompt and single HTML output with no iteration."
   },
-"nine-lives-home": {
-  "kind": "adapted",
-  "source": "https://github.com/StarKnightt/nine-lives-home/blob/main/PROMPT.md",
-  "text": "Create an original, finishable browser pixel-art platform game about an orange cat returning to its family after being left behind during a move. Design five distinct daylight levels, bosses, collectible boxes, a wordless story and a warm ending. Give the cat expressive running, jumping, climbing, crouching and pawing, with forgiving checkpoints. Build the visuals programmatically; support keyboard and gamepad, saved progress, and independent playtesting. Editorial paraphrase of Prasenjit's published brief, not the original wording."
-},
-  "tokrace-cube-hy41": {"kind": "adapted", "source": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d#scene-08", "text": "Build an interactive three-by-three cube puzzle. Let players randomize its arrangement, rotate any face themselves and ask for a sequence of individual moves that returns it to a solved configuration. Adapted from the public AA-3D Showcase task reported by TOKRACE."},
-  "tokrace-cube-kimi": {"kind": "adapted", "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=rubiks-cube-solve", "text": "Create an interactive three-by-three cube puzzle whose faces can be turned manually or randomized. Offer a move-by-move path from a scrambled arrangement to the solved configuration. Adapted from the shared public AA-3D Showcase task reported by TOKRACE."},
-  "tokrace-ski-kimi": {"kind": "adapted", "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=downhill-ski-game", "text": "Create a playable 3D downhill ski race with timed progression, a mountain course, alternating gates, steering, speed control and jumps. Players should race from a start to a finish and receive feedback about missed gates. Adapted from the public AA-3D Showcase task reported by TOKRACE."},
-  "tokrace-ski-hy41": {"kind": "adapted", "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=downhill-ski-game", "text": "Create a playable 3D downhill ski race with timed progression, a mountain course, alternating gates, steering, speed control and jumps. Players should race from a start to a finish and receive feedback about missed gates. Adapted from the public AA-3D Showcase task reported by TOKRACE."},
-  "tokrace-roadster-kimi": {"kind": "adapted", "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=tesla-roadster-ramp", "text": "Build a playable 3D scene in a night stunt park with a futuristic roadster, a ramp, bright checkpoint rings and a driving-to-airborne transition. Let the player accelerate and steer, control the jump, and receive feedback about the stunt. Adapted from the public AA-3D Showcase task reported by TOKRACE."},
-  "tokrace-roadster-hy41": {"kind": "adapted", "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=tesla-roadster-ramp", "text": "Build a playable 3D scene in a night stunt park with a futuristic roadster, a ramp, bright checkpoint rings and a driving-to-airborne transition. Let the player accelerate and steer, control the jump, and receive feedback about the stunt. Adapted from the public AA-3D Showcase task reported by TOKRACE."},
-  "sumbi-the-breath-of-jeju": {"kind": "adapted", "source": "https://github.com/lsszz2100/sumbi-haenyeo-jeju/blob/main/PROMPT.md", "text": "Design an original browser simulation inspired by Jeju haenyeo culture. Let the player explore a virtual basalt reef, collect adult shellfish, protect juveniles, surface and return to the buoy before the next tide. Build a changing tide cycle, clear in-game breath and catch indicators, underwater lighting, keyboard and touch controls, bilingual English and Korean interface, and a self-contained HTML build. Editorial adaptation of the creator’s published brief, not a real diving guide or verbatim prompt."},
-  "frostrun-midnight-chase": {"kind": "adapted", "source": "https://github.com/Edvardho/frostrun-midnight-chase/blob/main/PROMPTS.md", "text": "Build an original New Year’s Eve three-lane browser runner in a snowy fictional city. Let the player dodge delivery vehicles, leap over parcels, collect stars and recover stolen presents. Include a flying robot antagonist, automatically thrown snowballs during boss encounters, visible branching roads, replayable course codes, optional camera rotation, and a festive clock tower finale. Editorial adaptation of Andrey Makarevich’s published selected development prompts, not their original wording."},
+  "nine-lives-home": {
+    "kind": "adapted",
+    "source": "https://github.com/StarKnightt/nine-lives-home/blob/main/PROMPT.md",
+    "text": "Create an original, finishable browser pixel-art platform game about an orange cat returning to its family after being left behind during a move. Design five distinct daylight levels, bosses, collectible boxes, a wordless story and a warm ending. Give the cat expressive running, jumping, climbing, crouching and pawing, with forgiving checkpoints. Build the visuals programmatically; support keyboard and gamepad, saved progress, and independent playtesting. Editorial paraphrase of Prasenjit's published brief, not the original wording."
+  },
+  "tokrace-cube-hy41": {
+    "kind": "adapted",
+    "source": "https://www.tokrace.com/zh-CN/guides/hy4-1-flash-aa3d#scene-08",
+    "text": "Build an interactive three-by-three cube puzzle. Let players randomize its arrangement, rotate any face themselves and ask for a sequence of individual moves that returns it to a solved configuration. Adapted from the public AA-3D Showcase task reported by TOKRACE."
+  },
+  "tokrace-cube-kimi": {
+    "kind": "adapted",
+    "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=rubiks-cube-solve",
+    "text": "Create an interactive three-by-three cube puzzle whose faces can be turned manually or randomized. Offer a move-by-move path from a scrambled arrangement to the solved configuration. Adapted from the shared public AA-3D Showcase task reported by TOKRACE."
+  },
+  "tokrace-ski-kimi": {
+    "kind": "adapted",
+    "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=downhill-ski-game",
+    "text": "Create a playable 3D downhill ski race with timed progression, a mountain course, alternating gates, steering, speed control and jumps. Players should race from a start to a finish and receive feedback about missed gates. Adapted from the public AA-3D Showcase task reported by TOKRACE."
+  },
+  "tokrace-ski-hy41": {
+    "kind": "adapted",
+    "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=downhill-ski-game",
+    "text": "Create a playable 3D downhill ski race with timed progression, a mountain course, alternating gates, steering, speed control and jumps. Players should race from a start to a finish and receive feedback about missed gates. Adapted from the public AA-3D Showcase task reported by TOKRACE."
+  },
+  "tokrace-roadster-kimi": {
+    "kind": "adapted",
+    "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=tesla-roadster-ramp",
+    "text": "Build a playable 3D scene in a night stunt park with a futuristic roadster, a ramp, bright checkpoint rings and a driving-to-airborne transition. Let the player accelerate and steer, control the jump, and receive feedback about the stunt. Adapted from the public AA-3D Showcase task reported by TOKRACE."
+  },
+  "tokrace-roadster-hy41": {
+    "kind": "adapted",
+    "source": "https://artificialanalysis.ai/3d/explorer?track=showcase&task=tesla-roadster-ramp",
+    "text": "Build a playable 3D scene in a night stunt park with a futuristic roadster, a ramp, bright checkpoint rings and a driving-to-airborne transition. Let the player accelerate and steer, control the jump, and receive feedback about the stunt. Adapted from the public AA-3D Showcase task reported by TOKRACE."
+  },
+  "sumbi-the-breath-of-jeju": {
+    "kind": "adapted",
+    "source": "https://github.com/lsszz2100/sumbi-haenyeo-jeju/blob/main/PROMPT.md",
+    "text": "Design an original browser simulation inspired by Jeju haenyeo culture. Let the player explore a virtual basalt reef, collect adult shellfish, protect juveniles, surface and return to the buoy before the next tide. Build a changing tide cycle, clear in-game breath and catch indicators, underwater lighting, keyboard and touch controls, bilingual English and Korean interface, and a self-contained HTML build. Editorial adaptation of the creator’s published brief, not a real diving guide or verbatim prompt."
+  },
+  "frostrun-midnight-chase": {
+    "kind": "adapted",
+    "source": "https://github.com/Edvardho/frostrun-midnight-chase/blob/main/PROMPTS.md",
+    "text": "Build an original New Year’s Eve three-lane browser runner in a snowy fictional city. Let the player dodge delivery vehicles, leap over parcels, collect stars and recover stolen presents. Include a flying robot antagonist, automatically thrown snowballs during boss encounters, visible branching roads, replayable course codes, optional camera rotation, and a festive clock tower finale. Editorial adaptation of Andrey Makarevich’s published selected development prompts, not their original wording."
+  },
   "bell-valley-ant-caravan": {
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/bell-valley-ant-caravan-2ay",
@@ -626,5 +686,10 @@
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/12-nights-of-light-canals-of-leiden-netherlands-2dh",
     "text": "Design a winter miniature of Leiden with a candle inside a paper boat. Players guide it through a bridge using two bells that produce visible waves, then add a rudder, limited propeller boosts and a sequence of distinct nights. Make timing readable and allow retries; a successful passage illuminates homes along the canal. Editorial adaptation of Artyom Tolmachev’s public multi-step development transcript, not the original wording."
+  },
+  "asuwa-town-of-water": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/asuwa-town-of-water-2jt",
+    "text": "Create a city-management game set in an imaginary Japanese castle town by a river, where construction is the main activity and seasonal hazards are events. Make the overhead streets, rooftops, stonework and canals feel convincing in 3D; enable a street-level walk through the same built town and refine visual craftsmanship. Editorial adaptation of the creator’s published abridged brief, not verbatim."
   }
 }
