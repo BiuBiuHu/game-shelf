@@ -1,0 +1,49 @@
+{
+  "slug": "joyworks",
+  "title": "Joyworks",
+  "description": "Grow a small town by linking coal mines, power plants and cinemas, then unlock water and food production. Manage funds, supply chains and happiness. PC verified: built a mine and power plant, received rewards and reached the cinema objective. Touchscreen untested.",
+  "url": "https://gerardreyes.github.io/joyworks/",
+  "creator": "Talentless Prompt",
+  "creator_url": "https://github.com/gerardreyes",
+  "creator_github": "gerardreyes",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://gerardreyes.github.io/joyworks/",
+  "guide_url": "https://github.com/gerardreyes/joyworks",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "City building",
+    "Management",
+    "Economy",
+    "3D",
+    "Supply chain"
+  ],
+  "controls": [
+    [
+      "Click empty lot",
+      "Choose a building"
+    ],
+    [
+      "Click price",
+      "Spend in-game funds to build"
+    ],
+    [
+      "Chain / Market / Town",
+      "Inspect supply and population"
+    ],
+    [
+      "Speed button",
+      "Change simulation speed"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://gerardreyes.github.io/joyworks/",
+  "language_note": "English interface explicitly credits Claude Opus 5.6. PC mouse controls verified; phone touchscreen not tested."
+}

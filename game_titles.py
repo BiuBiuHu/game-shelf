@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+joyworks|欢乐城：小镇经营|歡樂城：小鎮經營
 kitchen-line-3d|球场双打：3D 匹克球|球場雙打：3D 匹克球
 kamote-express|马尼拉摩托：城市快线|馬尼拉摩托：城市快線
 blubber-blitz|胖胖突击：雪地动物跑酷|胖胖突擊：雪地動物跑酷
