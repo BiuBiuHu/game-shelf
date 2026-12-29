@@ -1,0 +1,54 @@
+{
+  "slug": "kamote-express",
+  "title": "Kamote Express",
+  "description": "Drive a low-poly motorcycle through Manila’s busy EDSA traffic on a timed journey from Monumento to MOA. Choose noon, rush hour or rainy night. PC verified: started the noon route, advanced toward Bagong Barrio and reached 35 km/h. Touch controls documented, not tested.",
+  "url": "https://gerardreyes.github.io/kamote-express/",
+  "creator": "Talentless Prompt",
+  "creator_url": "https://github.com/gerardreyes",
+  "creator_github": "gerardreyes",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/gerardreyes/kamote-express",
+  "guide_url": "https://github.com/gerardreyes/kamote-express",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Motorcycle",
+    "Arcade",
+    "Manila",
+    "Traffic"
+  ],
+  "controls": [
+    [
+      "A / D or ← / →",
+      "Steer"
+    ],
+    [
+      "S / ↓",
+      "Brake"
+    ],
+    [
+      "Shift",
+      "Game boost"
+    ],
+    [
+      "Space",
+      "Hop"
+    ],
+    [
+      "C",
+      "Camera"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://gerardreyes.github.io/kamote-express/",
+  "language_note": "English and Filipino interface. Creator’s menu and repository explicitly name Claude Opus 5.6. A fictional arcade game; phone controls are documented but untested."
+}
