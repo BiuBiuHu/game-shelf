@@ -1,0 +1,43 @@
+{
+  "slug": "blubber-blitz",
+  "title": "Blubber Blitz",
+  "description": "Guide animals along a snowy track, recruit mammals at gates, rearrange the pack and dodge snowman attacks. Body mass and fat percentage inform defense and attack. PC verified: gate selection raised attack from 44 to 68. Touch documented, not tested.",
+  "url": "https://asj252.github.io/blubber-blitz/",
+  "creator": "asj252",
+  "creator_url": "https://github.com/asj252",
+  "genre": "strategy",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/blubber-blitz-2e3",
+  "prompt_url": "https://astra-games.ycombinator.com/g/blubber-blitz-2e3",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Animals",
+    "Winter",
+    "Runner",
+    "Strategy"
+  ],
+  "controls": [
+    [
+      "Click / slide",
+      "Choose a gate or steer the pack"
+    ],
+    [
+      "Double-click",
+      "Rush through a gate"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://asj252.github.io/blubber-blitz/",
+  "language_note": "English and Chinese controls. Creator reports GPT-6.3 Astra prototype and nine revisions. Mouse gameplay verified with sound off; touch documented, not tested.",
+  "guide_url": "https://github.com/asj252/blubber-blitz",
+  "creator_github": "asj252"
+}
