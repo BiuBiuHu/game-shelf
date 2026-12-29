@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+opus-56-football|Opus 5.6 足球：十一人制|Opus 5.6 足球：十一人制
 12-nights-of-light-leiden|十二夜之光：莱顿运河|十二夜之光：萊頓運河
 bell-valley-ant-caravan|铃谷：蚂蚁商队|鈴谷：螞蟻商隊
 frostrun-midnight-chase|冰城追逐：午夜冲刺|冰城追逐：午夜衝刺

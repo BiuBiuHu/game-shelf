@@ -1,0 +1,59 @@
+{
+  "slug": "opus-56-football",
+  "title": "Opus 5.6 Football",
+  "description": "Choose fictional clubs and play 11-a-side football: move, pass, tackle and switch players in a 3D stadium. PC tested: kicked off, moved and switched players; clock 00:00–00:42. Creator documents mobile emulation; phones and gamepads untested.",
+  "url": "https://az9713.github.io/opus-5.6-football-game/",
+  "creator": "az9713",
+  "creator_url": "https://github.com/az9713",
+  "creator_github": "az9713",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://az9713.github.io/opus-5.6-football-game/DEVELOPMENT-JOURNEY.html",
+  "guide_url": "https://github.com/az9713/opus-5.6-football-game",
+  "prompt_url": "https://az9713.github.io/opus-5.6-football-game/DEVELOPMENT-JOURNEY.html#brief",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Football",
+    "Sports",
+    "3D",
+    "Simulation"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Move"
+    ],
+    [
+      "Shift",
+      "Sprint"
+    ],
+    [
+      "Space / J",
+      "Pass or switch"
+    ],
+    [
+      "K",
+      "Shoot"
+    ],
+    [
+      "Q",
+      "Switch player"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://az9713.github.io/opus-5.6-football-game/",
+  "language_note": "English interface. The creator documents touch controls and phone emulation, not real-phone testing; Game Shelf verified PC only. Gamepad not tested."
+}
