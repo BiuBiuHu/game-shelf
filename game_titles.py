@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+devils-corner-marilaque|魔鬼弯：马里拉克摩托|魔鬼彎：馬里拉克摩托
 nexus-arcade-jacaranda|NEXUS 街机：从蓝花楹到星海|NEXUS 街機：從藍花楹到星海
 opus-56-football|Opus 5.6 足球：十一人制|Opus 5.6 足球：十一人制
 12-nights-of-light-leiden|十二夜之光：莱顿运河|十二夜之光：萊頓運河

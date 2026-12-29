@@ -1,0 +1,53 @@
+{
+  "slug": "devils-corner-marilaque",
+  "title": "Devil's Corner: Marilaque",
+  "description": "Ride a low-poly 3D motorcycle through the hills of Marilaque, balancing speed, braking and a lean gauge on bends. PC tested: launched Cogeo Warm-up and accelerated from 35 to 76 km/h. Touch controls documented, not tested.",
+  "url": "https://gerardreyes.github.io/devils-corner-marilaque/",
+  "creator": "Talentless Prompt",
+  "creator_url": "https://github.com/gerardreyes",
+  "creator_github": "gerardreyes",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/gerardreyes/devils-corner-marilaque",
+  "guide_url": "https://github.com/gerardreyes/devils-corner-marilaque",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Motorcycle",
+    "3D",
+    "Arcade",
+    "Philippines"
+  ],
+  "controls": [
+    [
+      "W / Up",
+      "Gas"
+    ],
+    [
+      "A/D / arrows",
+      "Steer"
+    ],
+    [
+      "S / Down",
+      "Brake"
+    ],
+    [
+      "Space",
+      "Lean"
+    ],
+    [
+      "P",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://gerardreyes.github.io/devils-corner-marilaque/",
+  "language_note": "English interface with Filipino terms. Creator documents phone controls; PC opening tested only. Fictional arcade, not real-road riding advice."
+}
