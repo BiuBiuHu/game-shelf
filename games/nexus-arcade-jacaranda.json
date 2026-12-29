@@ -1,0 +1,50 @@
+{
+  "slug": "nexus-arcade-jacaranda",
+  "title": "NEXUS Arcade: De Jacarandá a Astra",
+  "description": "Explore a lively 3D neighborhood and enter five arcade doors, from a night maze to a space-flight challenge. PC tested: Night Mail started, left arrow collected two letters for 200 points. Other arcade rooms and touch controls not tested.",
+  "url": "https://nexus-arcade-astra.vercel.app/",
+  "creator": "pedro lopez",
+  "creator_url": "https://astra-games.ycombinator.com/g/nexus-arcade-de-jacaranda-a-astra-2dw",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://astra-games.ycombinator.com/g/nexus-arcade-de-jacaranda-a-astra-2dw",
+  "prompt_url": "https://astra-games.ycombinator.com/g/nexus-arcade-de-jacaranda-a-astra-2dw",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Arcade",
+    "Maze",
+    "3D",
+    "Exploration",
+    "Mini-games"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Walk / move"
+    ],
+    [
+      "E",
+      "Enter arcade"
+    ],
+    [
+      "1–5 / door buttons",
+      "Choose arcade"
+    ],
+    [
+      "Esc",
+      "Pause Night Mail"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://nexus-arcade-astra.vercel.app/",
+  "language_note": "Spanish and English UI. GPT-6.3 Astra in Codex; characters made with Meshy. Touch documented but untested; only Night Mail played."
+}
