@@ -595,5 +595,10 @@
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/bell-valley-ant-caravan-2ay",
     "text": "Create a playable ant-caravan scene in a mountain village with architecture inspired by Miao stilt houses. Guide six cargo ants and two guards along a route toward a gate; implement orders to march or halt, flank, coordinate strikes and regroup. Make the journey a real-time 3D interaction rather than a cinematic-only scene. Editorial adaptation of the creator’s published build notes, not the original prompt wording."
+  },
+  "12-nights-of-light-leiden": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/12-nights-of-light-canals-of-leiden-netherlands-2dh",
+    "text": "Design a winter miniature of Leiden with a candle inside a paper boat. Players guide it through a bridge using two bells that produce visible waves, then add a rudder, limited propeller boosts and a sequence of distinct nights. Make timing readable and allow retries; a successful passage illuminates homes along the canal. Editorial adaptation of Artyom Tolmachev’s public multi-step development transcript, not the original wording."
   }
 }

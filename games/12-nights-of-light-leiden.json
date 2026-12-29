@@ -1,0 +1,54 @@
+{
+  "slug": "12-nights-of-light-leiden",
+  "title": "12 Nights of Light — Canals of Leiden, Netherlands",
+  "description": "Steer a candlelit paper boat through snowy Leiden canals using rudder and bell-driven waves. PC: D and Left moved the boat, timer reached 1.80 s, bell recoiled. Full crossing, daily/co-op and touch untested.",
+  "url": "https://www.teddykids.nl/apps/canal_game",
+  "creator": "Artyom Tolmachev",
+  "creator_url": "https://astra-games.ycombinator.com/g/12-nights-of-light-canals-of-leiden-netherlands-2dh",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://astra-games.ycombinator.com/g/12-nights-of-light-canals-of-leiden-netherlands-2dh",
+  "prompt_url": "https://astra-games.ycombinator.com/g/12-nights-of-light-canals-of-leiden-netherlands-2dh",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Winter",
+    "Netherlands",
+    "Boats",
+    "Physics"
+  ],
+  "controls": [
+    [
+      "A / D",
+      "Steer"
+    ],
+    [
+      "Left / Right",
+      "Ring bells"
+    ],
+    [
+      "S",
+      "Reverse"
+    ],
+    [
+      "Space",
+      "Propeller burst"
+    ],
+    [
+      "Shift",
+      "Slow time"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.teddykids.nl/apps/canal_game",
+  "language_note": "English UI. Creator credits GPT-6.3 Astra for initial crossing and campaign; Claude Opus 5.6 playtested and wrote follow-ups. Touch and co-op documented, untested."
+}
