@@ -1,5 +1,20 @@
 [
   {
+    "key": "three-rooms-three-keys",
+    "title": "Three Rooms, Three Keys",
+    "title_zh": "三间房三把钥匙",
+    "title_zh_hant": "三間房三把鑰匙",
+    "creator": "cagrikacmaz",
+    "source": "https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/",
+    "mode": "same",
+    "shared_launch": true,
+    "slugs": [
+      "three-keys-opus",
+      "three-keys-astra",
+      "three-keys-neon"
+    ]
+  },
+  {
     "key": "tesla-roadster-ramp",
     "title": "Night Roadster Ramp Stunt",
     "title_zh": "夜间跑车腾空挑战",
