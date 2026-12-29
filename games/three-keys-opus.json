@@ -1,0 +1,55 @@
+{
+  "slug": "three-keys-opus",
+  "title": "Three Rooms, Three Keys · Room A",
+  "description": "Search for a golden key in a 3D gold-patterned sitting room. Drag to rotate the view, zoom and click to select. PC verified: opened room A and changed the camera angle. Key not found in our short test; touch untested.",
+  "url": "https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/",
+  "creator": "cagrikacmaz",
+  "creator_url": "https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek",
+  "creator_github": "cagrikacmaz",
+  "genre": "puzzle",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/",
+  "guide_url": "https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Hidden object",
+    "Same brief",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Open room A",
+      "Choose this room on the creator’s shared comparison page"
+    ],
+    [
+      "Left drag",
+      "Look around the room"
+    ],
+    [
+      "Mouse wheel",
+      "Zoom"
+    ],
+    [
+      "Right drag",
+      "Slide the camera"
+    ],
+    [
+      "Short click",
+      "Select the suspected key"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/#room-a",
+  "language_note": "English UI. PC mouse drag independently verified; key selection and touch not tested. One room per model, different tools, not a general benchmark.",
+  "launch_variant": "Open room A",
+  "prompt_url": "https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek#hide-and-seek-three-ai-models-hide-a-key-from-each-other"
+}

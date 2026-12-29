@@ -1,5 +1,8 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+three-keys-opus|三间房三把钥匙：金纹客厅|三間房三把鑰匙：金紋客廳
+three-keys-astra|三间房三把钥匙：海底观察舱|三間房三把鑰匙：海底觀察艙
+three-keys-neon|三间房三把钥匙：邮局主管书房|三間房三把鑰匙：郵局主管書房
 per-my-last-rule|最后一条规则：办公室谜题|最後一條規則：辦公室謎題
 wildthread|荒野羁绊：怪兽伙伴|荒野羈絆：怪獸夥伴
 joyworks|欢乐城：小镇经营|歡樂城：小鎮經營

@@ -1,4 +1,19 @@
 {
+  "three-keys-opus": {
+    "kind": "adapted",
+    "source": "https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek",
+    "text": "Design a navigable three-dimensional room in a single browser HTML file and conceal a golden key inside it. Players should be able to find it quickly while a browser-based AI seeker faces a much harder search. Keep mouse exploration and selection available; this is an editorial paraphrase of the shared public challenge, not the complete original prompt."
+  },
+  "three-keys-astra": {
+    "kind": "adapted",
+    "source": "https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek",
+    "text": "Design a navigable three-dimensional room in a single browser HTML file and conceal a golden key inside it. Players should be able to find it quickly while a browser-based AI seeker faces a much harder search. Keep mouse exploration and selection available; this is an editorial paraphrase of the shared public challenge, not the complete original prompt."
+  },
+  "three-keys-neon": {
+    "kind": "adapted",
+    "source": "https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek",
+    "text": "Design a navigable three-dimensional room in a single browser HTML file and conceal a golden key inside it. Players should be able to find it quickly while a browser-based AI seeker faces a much harder search. Keep mouse exploration and selection available; this is an editorial paraphrase of the shared public challenge, not the complete original prompt."
+  },
   "blubber-blitz": {"kind": "adapted", "source": "https://astra-games.ycombinator.com/g/blubber-blitz-2e3", "text": "Design a snowy browser runner in which the player recruits mammals at branching gates, balances body mass for protection with fat percentage for attack, changes the team formation and dodges changing snowman hazards. Use readable stylized animals, responsive pointer and touch steering, rapid gate selection and a progressively harder final Winter encounter. Editorial paraphrase of the creator’s publicly condensed GPT-6.3 Astra prototype and iterative playtest requests, not a verbatim prompt."},
   "dino-dash": {"kind": "adapted", "source": "https://astra-games.ycombinator.com/g/dino-dash-the-conservatory-express-2e1", "text": "Design an original first-person roller-coaster experience inside a coastal dinosaur conservatory. Let the rider approach the station, board and race through fifteen golden gates by leaning, with a ten-gate target, clear scoring and a linked route back to the park. Include keyboard and touch or tilt controls, reduced motion, animated dinosaurs, and detailed sunset scenery. Editorial paraphrase of the creator’s published iterative GPT-6.3 Astra and Codex brief, not a verbatim prompt."},
   "a-kittens-way-home": {"kind": "adapted", "source": "https://astra-games.ycombinator.com/g/a-kitten-s-way-home-2ax", "text": "Design a cinematic browser runner from a kitten’s ground-level perspective through rain-soaked New York. Divide its journey into three progressively longer routes, add responsive lane movement, crouching, stopping and camera changes, and use lighting, rainfall and a fear meter to convey a small animal’s vulnerability. Offer an endless mode and a homecoming finale. Editorial paraphrase of the creator’s own condensed iterative GPT-6.3 Astra design brief, not an original verbatim prompt."},
