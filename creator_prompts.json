@@ -711,5 +711,10 @@
     "kind": "adapted",
     "source": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
     "text": "Design a browser-based 2D space roguelike with gravity-driven rocket flight and an expanding universe. Keep basic flight controls and navigation consistent across implementations; generate missions, stations, upgrades and increasing exploration risks. Editorial adaptation of the author’s published brief, not verbatim."
+  },
+  "cold-orbit-dawnline": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/cold-orbit-2mm",
+    "text": "Create a three-minute orbital data-centre management game. Let the player adjust radiator orientation and accept or reject incoming compute jobs, balancing revenue and core temperature. Visualize cooling through a moving droplet curtain, make the controls readable on a phone, and clearly distinguish the simplified thermal simulation from real spacecraft engineering."
   }
 }

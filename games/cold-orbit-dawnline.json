@@ -1,0 +1,45 @@
+{
+  "slug": "cold-orbit-dawnline",
+  "title": "Cold Orbit Dawnline",
+  "description": "Run an orbital data centre for three minutes. Turn radiator fins and choose compute jobs to earn money while keeping 0–60°C. PC verified: radiator angle 64°→61°; later graphics trouble in our browser. Touch and full run untested.",
+  "url": "https://cold-orbit-dawnline.sandy-candy-8630.chatgpt.site/",
+  "creator": "KM Sum",
+  "creator_url": "https://github.com/yahgoo/cold-orbit-dawnline",
+  "creator_github": "yahgoo",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://github.com/yahgoo/cold-orbit-dawnline",
+  "guide_url": "https://github.com/yahgoo/cold-orbit-dawnline",
+  "prompt_url": "https://astra-games.ycombinator.com/g/cold-orbit-2mm",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Space",
+    "Simulation",
+    "Management",
+    "Physics"
+  ],
+  "controls": [
+    [
+      "Left / right arrows",
+      "Adjust radiator angle (left tested)"
+    ],
+    [
+      "Accept / Decline",
+      "Choose compute jobs"
+    ],
+    [
+      "Pause / Restart",
+      "Pause or start a fresh run"
+    ]
+  ],
+  "language_note": "English UI. PC radiator input verified; later rendering failure in our browser. The creator documents phone play; touch and daily leaderboard not independently tested."
+}
