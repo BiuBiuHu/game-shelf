@@ -1,0 +1,48 @@
+{
+  "slug": "rico-one-more-flight",
+  "title": "R.I.C.O. One More Flight",
+  "description": "Launch a stranded robot from underground, collect scrap and upgrade its gear to reach a mothership 600 km away. PC flight verified: altitude -500 to -293.9 m. The creator iterated with GPT-6.3 Astra; touch untested.",
+  "url": "https://tea3plus.itch.io/rico-one-more-flight",
+  "creator": "tea.3+ Studio / h3rbata",
+  "creator_url": "https://tea3plus.itch.io/",
+  "genre": "platformer",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1yvl6ij/days_and_nights_of_vibe_coding_with_gpt63_astra/",
+  "guide_url": "https://tea3plus.itch.io/rico-one-more-flight",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Flight",
+    "Robots",
+    "Physics",
+    "Upgrades",
+    "Space"
+  ],
+  "controls": [
+    [
+      "Mouse drag / release",
+      "Pull down on the launcher and release to fly"
+    ],
+    [
+      "A / D",
+      "Move left and right (creator-documented)"
+    ],
+    [
+      "Space",
+      "Toggle boost (creator-documented)"
+    ],
+    [
+      "Esc",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://tea3plus.itch.io/rico-one-more-flight",
+  "language_note": "English interface. PC launch verified with music and effects disabled. Later upgrades and touch controls not tested."
+}
