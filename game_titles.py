@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+escape-v-opus|Escape-V 太空逃逸：Claude Opus 5.6|Escape-V 太空逃逸：Claude Opus 5.6
+escape-v-astra|Escape-V 太空逃逸：GPT-6.3 Astra|Escape-V 太空逃逸：GPT-6.3 Astra
 rico-one-more-flight|R.I.C.O. 机器人归航|R.I.C.O. 機器人歸航
 asuwa-town-of-water|足羽水城：城下町经营|足羽水城：城下町經營
 topflock|群鸟争先：飞行求生|群鳥爭先：飛行求生

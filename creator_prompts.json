@@ -691,5 +691,15 @@
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/asuwa-town-of-water-2jt",
     "text": "Create a city-management game set in an imaginary Japanese castle town by a river, where construction is the main activity and seasonal hazards are events. Make the overhead streets, rooftops, stonework and canals feel convincing in 3D; enable a street-level walk through the same built town and refine visual craftsmanship. Editorial adaptation of the creator’s published abridged brief, not verbatim."
+  },
+  "escape-v-opus": {
+    "kind": "adapted",
+    "source": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
+    "text": "Design a browser-based 2D space roguelike with gravity-driven rocket flight and an expanding universe. Keep basic flight controls and navigation consistent across implementations; generate missions, stations, upgrades and increasing exploration risks. Editorial adaptation of the author’s published brief, not verbatim."
+  },
+  "escape-v-astra": {
+    "kind": "adapted",
+    "source": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
+    "text": "Design a browser-based 2D space roguelike with gravity-driven rocket flight and an expanding universe. Keep basic flight controls and navigation consistent across implementations; generate missions, stations, upgrades and increasing exploration risks. Editorial adaptation of the author’s published brief, not verbatim."
   }
 }

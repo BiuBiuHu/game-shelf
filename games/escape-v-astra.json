@@ -1,0 +1,55 @@
+{
+  "slug": "escape-v-astra",
+  "title": "Escape-V · GPT-6.3 Astra",
+  "description": "Pilot a small rocket through moving celestial bodies, with orbit guidance, station deliveries and a colorful starfield. PC tested: launched from Selene, 49 m/s at 43 m altitude, score 150; later missions and touch untested.",
+  "url": "https://escape-v.com/play/gpt-6-3-astra-codex-max/",
+  "creator": "Chuck Jonas",
+  "creator_url": "https://github.com/ChuckJonas/escape-v-eval",
+  "creator_github": "ChuckJonas",
+  "genre": "simulation",
+  "evidence_url": "https://github.com/ChuckJonas/escape-v-eval",
+  "guide_url": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
+  "prompt_url": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Space",
+    "Flight",
+    "Physics",
+    "Roguelike",
+    "Same brief"
+  ],
+  "controls": [
+    [
+      "Space",
+      "Hold to launch or thrust"
+    ],
+    [
+      "Arrow keys",
+      "Turn or orient along/against motion (creator brief)"
+    ],
+    [
+      "T",
+      "Targets and map"
+    ],
+    [
+      "Enter",
+      "Station when landed"
+    ],
+    [
+      "Esc",
+      "Pause and controls"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex CLI 0.179.0 (max)",
+  "preview_source": "https://escape-v.com/play/gpt-6-3-astra-codex-max/",
+  "language_note": "English UI. PC launch verified. Shared prompt, but different harnesses and effort settings; not a controlled benchmark. Touch untested."
+}
