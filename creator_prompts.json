@@ -701,5 +701,15 @@
     "kind": "adapted",
     "source": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
     "text": "Design a browser-based 2D space roguelike with gravity-driven rocket flight and an expanding universe. Keep basic flight controls and navigation consistent across implementations; generate missions, stations, upgrades and increasing exploration risks. Editorial adaptation of the author’s published brief, not verbatim."
+  },
+  "escape-v-sonnet": {
+    "kind": "adapted",
+    "source": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
+    "text": "Design a browser-based 2D space roguelike with gravity-driven rocket flight and an expanding universe. Keep basic flight controls and navigation consistent across implementations; generate missions, stations, upgrades and increasing exploration risks. Editorial adaptation of the author’s published brief, not verbatim."
+  },
+  "escape-v-deepseek": {
+    "kind": "adapted",
+    "source": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
+    "text": "Design a browser-based 2D space roguelike with gravity-driven rocket flight and an expanding universe. Keep basic flight controls and navigation consistent across implementations; generate missions, stations, upgrades and increasing exploration risks. Editorial adaptation of the author’s published brief, not verbatim."
   }
 }
