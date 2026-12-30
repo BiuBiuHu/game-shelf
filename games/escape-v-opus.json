@@ -1,0 +1,55 @@
+{
+  "slug": "escape-v-opus",
+  "title": "Escape-V · Claude Opus 5.6",
+  "description": "Launch a rocket from a moon in a 2D gravity-driven delivery adventure. Minimalist graphics, flight instruments and station stops. PC tested: liftoff from Wick, target distance 305→291 m; later missions and touch untested.",
+  "url": "https://escape-v.com/play/claude-opus-5-6-claude-code-xhigh/",
+  "creator": "Chuck Jonas",
+  "creator_url": "https://github.com/ChuckJonas/escape-v-eval",
+  "creator_github": "ChuckJonas",
+  "genre": "simulation",
+  "evidence_url": "https://github.com/ChuckJonas/escape-v-eval",
+  "guide_url": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
+  "prompt_url": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Space",
+    "Flight",
+    "Physics",
+    "Roguelike",
+    "Same brief"
+  ],
+  "controls": [
+    [
+      "Space",
+      "Hold to launch or thrust"
+    ],
+    [
+      "Arrow keys",
+      "Turn or orient along/against motion (creator brief)"
+    ],
+    [
+      "T",
+      "Targets and map"
+    ],
+    [
+      "Enter",
+      "Station when landed"
+    ],
+    [
+      "Esc",
+      "Pause and controls"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code 2.1.354 (xhigh)",
+  "preview_source": "https://escape-v.com/play/claude-opus-5-6-claude-code-xhigh/",
+  "language_note": "English UI. PC launch verified. Shared prompt, but different harnesses and effort settings; not a controlled benchmark. Touch untested."
+}

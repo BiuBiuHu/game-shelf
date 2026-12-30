@@ -1,5 +1,18 @@
 [
   {
+    "key": "escape-v-space-roguelike",
+    "title": "Escape-V Space Roguelike",
+    "title_zh": "Escape-V 太空逃逸同题对比",
+    "title_zh_hant": "Escape-V 太空逃逸同題對比",
+    "creator": "Chuck Jonas",
+    "source": "https://github.com/ChuckJonas/escape-v-eval",
+    "mode": "same",
+    "slugs": [
+      "escape-v-opus",
+      "escape-v-astra"
+    ]
+  },
+  {
     "key": "three-rooms-three-keys",
     "title": "Three Rooms, Three Keys",
     "title_zh": "三间房三把钥匙",
