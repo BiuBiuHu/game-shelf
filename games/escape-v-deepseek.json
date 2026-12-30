@@ -1,0 +1,56 @@
+{
+  "slug": "escape-v-deepseek",
+  "title": "Escape-V · DeepSeek V4.1 Flash 1214",
+  "description": "Fly from Haven toward its moon Kestrel, using a landing console and predicted trajectory. PC launch tested: no surface contact and 25 km altitude relative to Kestrel; landing and touch untested.",
+  "url": "https://escape-v.com/play/deepseek-v4-1-flash-1214-pi-max/",
+  "creator": "Chuck Jonas",
+  "creator_url": "https://github.com/ChuckJonas/escape-v-eval",
+  "creator_github": "ChuckJonas",
+  "genre": "simulation",
+  "evidence_url": "https://github.com/ChuckJonas/escape-v-eval",
+  "guide_url": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
+  "prompt_url": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Space",
+    "Flight",
+    "Physics",
+    "Roguelike",
+    "Same brief"
+  ],
+  "controls": [
+    [
+      "Space",
+      "Hold to launch or thrust"
+    ],
+    [
+      "Arrow keys",
+      "Turn or orient along/against motion (creator brief)"
+    ],
+    [
+      "T",
+      "Targets and map"
+    ],
+    [
+      "Enter",
+      "Station when landed"
+    ],
+    [
+      "Esc",
+      "Pause and controls"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "models": [
+    "deepseek-v4-1-flash-1214"
+  ],
+  "coding_agent": "pi 1.10.0 (max)",
+  "preview_source": "https://escape-v.com/play/deepseek-v4-1-flash-1214-pi-max/",
+  "language_note": "English UI. PC launch verified. Shared prompt, but different harnesses and effort settings; not a controlled benchmark. Touch untested."
+}

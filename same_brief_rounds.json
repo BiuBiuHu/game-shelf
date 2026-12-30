@@ -9,7 +9,9 @@
     "mode": "same",
     "slugs": [
       "escape-v-opus",
-      "escape-v-astra"
+      "escape-v-astra",
+      "escape-v-sonnet",
+      "escape-v-deepseek"
     ]
   },
   {

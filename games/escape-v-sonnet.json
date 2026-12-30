@@ -1,0 +1,55 @@
+{
+  "slug": "escape-v-sonnet",
+  "title": "Escape-V · Claude Sonnet 5.6",
+  "description": "Fly a small rocket in the Hearth system. A guided test hop asks you to climb over 80 m and land safely; trajectory and flight cues help. PC launch tested: altitude 0→91 m and speed 79 m/s. Landing and touch untested.",
+  "url": "https://escape-v.com/play/claude-sonnet-5-6-claude-code-max/",
+  "creator": "Chuck Jonas",
+  "creator_url": "https://github.com/ChuckJonas/escape-v-eval",
+  "creator_github": "ChuckJonas",
+  "genre": "simulation",
+  "evidence_url": "https://github.com/ChuckJonas/escape-v-eval",
+  "guide_url": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
+  "prompt_url": "https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Space",
+    "Flight",
+    "Physics",
+    "Roguelike",
+    "Same brief"
+  ],
+  "controls": [
+    [
+      "Space",
+      "Hold to launch or thrust"
+    ],
+    [
+      "Arrow keys",
+      "Turn or orient along/against motion (creator brief)"
+    ],
+    [
+      "T",
+      "Targets and map"
+    ],
+    [
+      "Enter",
+      "Station when landed"
+    ],
+    [
+      "Esc",
+      "Pause and controls"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "coding_agent": "Claude Code 2.1.354 (max)",
+  "preview_source": "https://escape-v.com/play/claude-sonnet-5-6-claude-code-max/",
+  "language_note": "English UI. PC launch verified. Shared prompt, but different harnesses and effort settings; not a controlled benchmark. Touch untested."
+}
