@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+borrowed-light-jie-guang|借光：双手影戏|借光：雙手影戲
 a-flame-has-no-shadow|火焰无影：灯中城|火焰無影：燈中城
 beat-me|Beat Me：陷阱挑战|Beat Me：陷阱挑戰
 gatecrash|破阵：环形打砖块|破陣：環形打磚塊
