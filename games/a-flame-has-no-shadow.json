@@ -1,0 +1,62 @@
+{
+  "slug": "a-flame-has-no-shadow",
+  "title": "A Flame Has No Shadow",
+  "description": "Explore a town inside a lamp in this paper-theater metroidvania. Guide a wandering shadow and its flame, borrow six forms, and solve puzzles across 30 rooms. PC movement and entry into the fallen-moon puzzle verified; touch documented, untested.",
+  "url": "https://chakibbelgaid.com/a-flame-has-no-shadow/",
+  "creator": "Chakib Belgaid",
+  "creator_url": "https://github.com/chakib-belgaid",
+  "creator_github": "chakib-belgaid",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/chakib-belgaid/a-flame-has-no-shadow/commit/b6d12abd9f11ee2f85a46a09ae696e5ca261116c",
+  "guide_url": "https://github.com/chakib-belgaid/a-flame-has-no-shadow#controls",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Metroidvania",
+    "Paper theater",
+    "Puzzle",
+    "2D"
+  ],
+  "controls": [
+    [
+      "A / D or arrows",
+      "Move the shadow"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "Mouse",
+      "Guide the flame"
+    ],
+    [
+      "Click / F",
+      "Interact or borrow a shadow"
+    ],
+    [
+      "1–7 / Q / E",
+      "Change form"
+    ],
+    [
+      "T",
+      "Manage remembered forms"
+    ],
+    [
+      "M / Tab",
+      "Map"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://chakibbelgaid.com/a-flame-has-no-shadow/",
+  "language_note": "English UI. PC movement verified and fallen-moon puzzle reached. Touch and gamepad documented by creator, not tested."
+}
