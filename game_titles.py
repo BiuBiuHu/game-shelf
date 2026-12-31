@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+beat-me|Beat Me：陷阱挑战|Beat Me：陷阱挑戰
 gatecrash|破阵：环形打砖块|破陣：環形打磚塊
 cold-orbit-dawnline|冷轨晨线：太空数据中心|冷軌晨線：太空資料中心
 escape-v-sonnet|Escape-V 太空逃逸：Claude Sonnet 5.6|Escape-V 太空逃逸：Claude Sonnet 5.6

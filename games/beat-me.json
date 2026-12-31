@@ -1,0 +1,50 @@
+{
+  "slug": "beat-me",
+  "title": "Beat Me",
+  "description": "Run and jump through three platform levels with fixed traps and ten minutes per level. Claude Opus 5.6 designed later levels from the creator’s play logs, not live adaptation. PC: movement and countdown verified. Keyboard required.",
+  "url": "https://yashpatel-py.github.io/beat-me/",
+  "creator": "Yash Patel (No Bluff Builds)",
+  "creator_url": "https://github.com/yashpatel-py/beat-me",
+  "creator_github": "yashpatel-py",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code (desktop Code tab)",
+  "evidence_url": "https://github.com/yashpatel-py/beat-me#what-i-used",
+  "guide_url": "https://github.com/yashpatel-py/beat-me#play-it",
+  "prompt_url": "https://github.com/yashpatel-py/beat-me#prompt-1-build-level-1",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Platformer",
+    "Trap puzzle",
+    "Single-player",
+    "2D"
+  ],
+  "controls": [
+    [
+      "Left / Right",
+      "Run"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "R",
+      "Restart"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://yashpatel-py.github.io/beat-me/level1.html",
+  "language_note": "English UI. PC movement and countdown 10:00 to 9:59 verified. Keyboard required. Author states play logs remain local unless copied and shared."
+}
