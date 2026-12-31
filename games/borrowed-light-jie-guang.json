@@ -1,0 +1,40 @@
+{
+  "slug": "borrowed-light-jie-guang",
+  "title": "借光 · Borrowed Light",
+  "description": "Move a little shadow puppet with the keyboard and steer a lamp with the mouse to shift platforms across a paper stage. Five acts, 26 scenes and an endless night mode. PC movement and lamp-driven platform movement verified; desktop only.",
+  "url": "https://jerryliu369.github.io/43gg/?app=jie-guang",
+  "creator": "JerryLiu369",
+  "creator_url": "https://github.com/JerryLiu369/43gg",
+  "creator_github": "JerryLiu369",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://github.com/JerryLiu369/43gg/commit/cfc0547248fd285a50a500c516e97c5385b4252e",
+  "guide_url": "https://github.com/JerryLiu369/43gg#readme",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Shadow puppetry",
+    "Light",
+    "Puzzle",
+    "2D"
+  ],
+  "controls": [
+    [
+      "D",
+      "Move right (verified)"
+    ],
+    [
+      "Mouse",
+      "Move the lamp and shift platforms"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://jerryliu369.github.io/43gg/?app=jie-guang",
+  "language_note": "Simplified Chinese UI. Creator lists desktop only; PC movement and mouse-controlled light verified."
+}
