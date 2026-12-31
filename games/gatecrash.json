@@ -1,0 +1,47 @@
+{
+  "slug": "gatecrash",
+  "title": "Gatecrash — Circular Brick Breaker",
+  "description": "Aim a ball through the opening of a circular arena and bounce it off a paddle to clear colored bricks. PC verified: launched a ball and cleared the first of 1,484 bricks. Touch input is implemented in the source, but not tested.",
+  "url": "https://afizs.github.io/ai-space/games/gatecrash",
+  "creator": "Python Space (@python_spaces)",
+  "creator_url": "https://x.com/python_spaces/status/2136519393626722422",
+  "creator_github": "afizs",
+  "genre": "puzzle",
+  "models": [
+    "gemini-helium"
+  ],
+  "evidence_url": "https://x.com/python_spaces/status/2136519393626722422",
+  "guide_url": "https://github.com/afizs/ai-space",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Arcade",
+    "Brick breaker",
+    "Physics"
+  ],
+  "controls": [
+    [
+      "Mouse / click",
+      "Aim and launch"
+    ],
+    [
+      "Space",
+      "Launch the ball"
+    ],
+    [
+      "R / Reset",
+      "Restart"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://afizs.github.io/ai-space/games/gatecrash",
+  "language_note": "English interface. PC click launch and a cleared brick verified; mobile touch not tested."
+}
