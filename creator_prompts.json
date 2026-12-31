@@ -1,4 +1,9 @@
 {
+  "beat-me": {
+    "kind": "adapted",
+    "source": "https://github.com/yashpatel-py/beat-me#prompt-1-build-level-1",
+    "text": "Create a polished single-screen browser platformer with original code-drawn visuals and synthesized effects. Give the player ten minutes to reach the exit past predictable but surprising traps, using keyboard running and jumping. Track the timer and failed attempts, provide a reproducible bot demonstration that proves the level is possible, and let the player choose whether to copy a local play log. Design later levels from the creator’s voluntarily supplied logs rather than adapting during play. Editorial paraphrase of the author’s published multi-stage prompts, not the verbatim original."
+  },
   "maru-soda": {
     "kind": "adapted",
     "source": "https://note.com/iwapy/n/n796589cbe084",
