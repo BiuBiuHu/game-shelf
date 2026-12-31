@@ -1,0 +1,41 @@
+{
+  "slug": "mothloom",
+  "title": "双生绣 · Mothloom",
+  "description": "Stitch mirrored flowers across a giant moth’s wings, passing golden thread from one side to the other. Use limited stitches, undo and rotating shuttles; find the shortest path. PC first puzzle completed in two stitches; touch listed by creator, not tested.",
+  "url": "https://jerryliu369.github.io/43gg/?app=mothloom",
+  "creator": "JerryLiu369",
+  "creator_url": "https://github.com/JerryLiu369/43gg",
+  "creator_github": "JerryLiu369",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/JerryLiu369/43gg/commit/a8e60534ce5f2389dce9efe1d2b0607497028941",
+  "guide_url": "https://github.com/JerryLiu369/43gg#readme",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Embroidery",
+    "Logic",
+    "Moth",
+    "Puzzle"
+  ],
+  "controls": [
+    [
+      "Click",
+      "Select the reachable flower to stitch it"
+    ],
+    [
+      "Undo",
+      "Undo a stitch"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://jerryliu369.github.io/43gg/?app=mothloom",
+  "language_note": "Simplified Chinese UI. PC tutorial completed in two stitches; creator documents touch support, not tested."
+}
