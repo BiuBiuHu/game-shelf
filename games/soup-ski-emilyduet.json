@@ -1,0 +1,36 @@
+{
+  "slug": "soup-ski-emilyduet",
+  "title": "Soup Skiing (端湯滑雪)",
+  "description": "Ski downhill carrying a bowl of hot soup for Grandpa. Steer around snowy trees, collect toppings and keep the soup warm and full. PC drag steering verified; soup 100% to 96%, temperature 92 to 89 degrees. Touch documented by creator, untested.",
+  "url": "https://emilyduet.github.io/opus-games/games/soup/",
+  "creator": "EmilyDuet",
+  "creator_url": "https://github.com/emilyduet/opus-games",
+  "creator_github": "emilyduet",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://emilyduet.github.io/opus-games/games/soup/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Skiing",
+    "Snow",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Drag left/right",
+      "Steer down the snowy slope"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://emilyduet.github.io/opus-games/games/soup/",
+  "language_note": "Traditional Chinese UI. PC drag steering verified; mobile touch documented by creator but not independently tested."
+}
