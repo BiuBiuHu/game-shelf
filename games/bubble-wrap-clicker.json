@@ -1,0 +1,36 @@
+{
+  "slug": "bubble-wrap-clicker",
+  "title": "Bubble Wrap Clicker",
+  "description": "Pop and merge bubbles on a virtual parcel, earn breaths to buy helpers, and uncover collectible objects. PC mouse verified: first pop increased breaths 0→1. Touch support is documented by the creator, not independently tested.",
+  "url": "https://www.aigameshare.com/games/bubble-wrap-clicker",
+  "creator": "nilni (Nil Ni)",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/bubble-wrap-clicker",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Incremental",
+    "Clicker",
+    "Bubble Wrap",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Click bubbles, drag or hold to squeeze"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/bubble-wrap-clicker",
+  "language_note": "English and Chinese game UI; PC click increased breaths 0→1. Touch documented by creator, not independently tested; later parcels untested."
+}
