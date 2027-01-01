@@ -1,0 +1,36 @@
+{
+  "slug": "sleepy-dragon-clicker",
+  "title": "Sleepy Dragon Clicker",
+  "description": "Scratch a sleeping dragon to earn coins, hire helpers and save a hoard for permanent growth. PC mouse verified: first scratch increased coins from 3 to 4. The creator documents touch support; later growth stages and touch were not tested.",
+  "url": "https://www.aigameshare.com/games/sleepy-dragon-clicker",
+  "creator": "nilni (Nil Ni)",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/sleepy-dragon-clicker",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Incremental",
+    "Clicker",
+    "Dragons",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Click or hold to scratch the dragon"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/sleepy-dragon-clicker",
+  "language_note": "English and Chinese game UI; PC scratch increased coins 3→4. Touch documented by creator, not independently tested; later growth untested."
+}

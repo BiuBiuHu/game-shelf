@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+sleepy-dragon-clicker|沉睡小龙：金币养成|沉睡小龍：金幣養成
 bubble-wrap-clicker|气泡纸解压点击|氣泡紙解壓點擊
 negative-hotel-vesper|负片：维斯珀酒店|負片：維斯珀酒店
 gramarye|符石秘典：地牢卡牌|符石秘典：地牢卡牌
