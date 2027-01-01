@@ -1,0 +1,36 @@
+{
+  "slug": "robot-brain-clicker",
+  "title": "Robot Brain Clicker",
+  "description": "Tap the glass of a garage-built thinking machine to earn thoughts, buy upgrades and race a rival inventor. PC mouse verified: thoughts 0→1 and a printed slip. The creator documents touch support; upgrades and later stages were not tested.",
+  "url": "https://www.aigameshare.com/games/robot-brain-clicker",
+  "creator": "nilni (Nil Ni)",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/robot-brain-clicker",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Incremental",
+    "Clicker",
+    "Robots",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Click the glass to earn thoughts"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/robot-brain-clicker",
+  "language_note": "English and Chinese UI; PC mouse raised thoughts 0→1. Creator documents touch; later stages and touch untested."
+}
