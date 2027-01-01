@@ -721,5 +721,10 @@
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/cold-orbit-2mm",
     "text": "Create a three-minute orbital data-centre management game. Let the player adjust radiator orientation and accept or reject incoming compute jobs, balancing revenue and core temperature. Visualize cooling through a moving droplet curtain, make the controls readable on a phone, and clearly distinguish the simplified thermal simulation from real spacecraft engineering."
+  },
+  "powder-line": {
+    "kind": "adapted",
+    "source": "https://github.com/SignalShinobi/powder-line/blob/main/PROMPTS.md",
+    "text": "Design an endless downhill snowboarding game in Three.js with a third-person rider, procedurally generated snowy mountains, day-to-night lighting, carve trails and keyboard or touch steering. Let an avalanche pursue the player; track distance, include obstacles and jumps, and provide a reproducible demo for visual iteration. Generate assets and audio from code and improve the prototype via screenshot-based critique. Editorial paraphrase of the creator’s four published prompts, not the verbatim original."
   }
 }

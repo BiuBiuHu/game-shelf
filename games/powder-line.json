@@ -1,0 +1,43 @@
+{
+  "slug": "powder-line",
+  "title": "Powder Line",
+  "description": "Carve down an endless snowy mountainside while an avalanche follows you. Keep your distance and avoid terrain obstacles. PC test: Space started the ride and distance increased from 0 to 3 m; rendering was slow. Touch controls are documented, not tested.",
+  "url": "https://powder-line-six.vercel.app/",
+  "creator": "Shin (SignalShinobi)",
+  "creator_url": "https://github.com/SignalShinobi/powder-line",
+  "creator_github": "SignalShinobi",
+  "genre": "racing",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex / T3 Code",
+  "evidence_url": "https://github.com/SignalShinobi/powder-line#who-built-it",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Snowboarding",
+    "Winter",
+    "Avalanche",
+    "Sports"
+  ],
+  "controls": [
+    [
+      "Space",
+      "Start riding"
+    ],
+    [
+      "A / D or arrows",
+      "Carve (creator documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://powder-line-six.vercel.app/",
+  "language_note": "English UI. Repo Dec 21; catalogued Jan 1. PC start and distance 0–3 m verified, slow rendering; touch untested. Claude directed and refined the project.",
+  "prompt_url": "https://github.com/SignalShinobi/powder-line/blob/main/PROMPTS.md"
+}
