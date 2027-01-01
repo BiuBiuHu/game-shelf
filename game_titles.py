@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+negative-hotel-vesper|负片：维斯珀酒店|負片：維斯珀酒店
 gramarye|符石秘典：地牢卡牌|符石秘典：地牢卡牌
 zorg-roguelike|佐格：元素魔法地牢|佐格：元素魔法地牢
 the-last-household|最后一家人：避难所|最後一家人：避難所
