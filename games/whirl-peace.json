@@ -1,0 +1,40 @@
+{
+  "slug": "whirl-peace",
+  "title": "WHIRL PEACE: ASCII Tornado",
+  "description": "Sweep through a town as an ASCII tornado, gathering objects and releasing them for points and multipliers. Choose upgrades and move through new districts. PC movement and score 0 to 90 verified. Touch controls documented by creator, untested.",
+  "url": "https://www.aigameshare.com/games/whirl-peace-tornado-game",
+  "creator": "nilni (Nil Ni)",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/whirl-peace-tornado-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "ASCII",
+    "Arcade",
+    "Tornado",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "Mouse / WASD / arrows",
+      "Move tornado"
+    ],
+    [
+      "Click / Space",
+      "Release collected objects"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/whirl-peace-tornado-game",
+  "language_note": "English and Simplified Chinese game UI; mouse and keyboard verified on PC. Touch support documented by creator, not independently tested."
+}

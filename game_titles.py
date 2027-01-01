@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+whirl-peace|旋风席卷：字符小镇|旋風席捲：字元小鎮
 soup-ski-emilyduet|端汤滑雪：热汤送阿公|端湯滑雪：熱湯送阿公
 mothloom|双生绣：金丝渡翼|雙生繡：金絲渡翼
 borrowed-light-jie-guang|借光：双手影戏|借光：雙手影戲
