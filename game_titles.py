@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+the-last-household|最后一家人：避难所|最後一家人：避難所
 powder-line|粉雪之径：雪崩追逐|粉雪之徑：雪崩追逐
 arepa-run|玉米饼飞车：夜城配送|玉米餅飛車：夜城配送
 whirl-peace|旋风席卷：字符小镇|旋風席捲：字元小鎮
