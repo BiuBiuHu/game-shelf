@@ -1,0 +1,50 @@
+{
+  "slug": "zorg-roguelike",
+  "title": "Zorg Roguelike",
+  "description": "Combine six magical elements, cast spells and survive waves of monsters in a top-down roguelike. PC stage 1 verified: E and R triggered spells, mana changed and gold rose from 0 to 1. Multiplayer and touch were not tested.",
+  "url": "https://zorg-ten.vercel.app/",
+  "creator": "That_Unit_3992",
+  "creator_url": "https://www.reddit.com/r/aigamedev/comments/1yyqsci/opus_56_is_mind_blowing/",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://www.reddit.com/r/aigamedev/comments/1yyqsci/opus_56_is_mind_blowing/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Roguelike",
+    "Magic",
+    "Survival",
+    "2D"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Move"
+    ],
+    [
+      "E / R / F",
+      "Quick spells"
+    ],
+    [
+      "I / O / P / K / L / ;",
+      "Select elements"
+    ],
+    [
+      "Space",
+      "Cast"
+    ],
+    [
+      "Q",
+      "Sprint"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://zorg-ten.vercel.app/",
+  "language_note": "English UI. Author credits Opus 5.6 in the public launch post. PC stage 1 spells verified; multiplayer and touch not tested."
+}
