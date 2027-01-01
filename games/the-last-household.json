@@ -1,0 +1,51 @@
+{
+  "slug": "the-last-household",
+  "title": "The Last Household",
+  "description": "Explore a stylized 3D house at night as Eric, gather his family and guide them toward the bunker. PC test: skipped the introduction, gathered the family and unlocked the escort objective. Later survival waves and touch controls were not tested.",
+  "url": "https://the-last-household.vercel.app/",
+  "creator": "Chuck",
+  "creator_url": "https://astra-games.ycombinator.com/g/the-last-household-2vw",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://astra-games.ycombinator.com/g/the-last-household-2vw",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "3D",
+    "Survival",
+    "Horror",
+    "Exploration"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "Drag",
+      "Look around"
+    ],
+    [
+      "E",
+      "Interact / gather family"
+    ],
+    [
+      "V",
+      "Switch camera"
+    ],
+    [
+      "M",
+      "Floor map"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://the-last-household.vercel.app/",
+  "language_note": "English UI. Creator reports iterative development with Astra 6.3. PC family-gather interaction and escort objective verified; later waves and touch untested.",
+  "prompt_url": "https://astra-games.ycombinator.com/g/the-last-household-2vw"
+}

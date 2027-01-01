@@ -726,5 +726,10 @@
     "kind": "adapted",
     "source": "https://github.com/SignalShinobi/powder-line/blob/main/PROMPTS.md",
     "text": "Design an endless downhill snowboarding game in Three.js with a third-person rider, procedurally generated snowy mountains, day-to-night lighting, carve trails and keyboard or touch steering. Let an avalanche pursue the player; track distance, include obstacles and jumps, and provide a reproducible demo for visual iteration. Generate assets and audio from code and improve the prototype via screenshot-based critique. Editorial paraphrase of the creator’s four published prompts, not the verbatim original."
+  },
+  "the-last-household": {
+    "kind": "adapted",
+    "source": "https://astra-games.ycombinator.com/g/the-last-household-2vw",
+    "text": "Design a browser-based 3D survival story in a multi-level family home. Let the player gather and protect the family, navigate to an underground shelter, and face progressively challenging fictional threats. Include a selectable camera view, atmospheric lighting, responsive movement and reliable collision handling. Iterate on gameplay and performance. Editorial paraphrase of the creator’s public prompt, not the verbatim original."
   }
 }
