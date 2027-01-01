@@ -731,5 +731,10 @@
     "kind": "adapted",
     "source": "https://astra-games.ycombinator.com/g/the-last-household-2vw",
     "text": "Design a browser-based 3D survival story in a multi-level family home. Let the player gather and protect the family, navigate to an underground shelter, and face progressively challenging fictional threats. Include a selectable camera view, atmospheric lighting, responsive movement and reliable collision handling. Iterate on gameplay and performance. Editorial paraphrase of the creator’s public prompt, not the verbatim original."
+  },
+  "gramarye": {
+    "kind": "adapted",
+    "source": "https://github.com/seanryanhoffman/gramarye/blob/main/START.md",
+    "text": "Finish a rune-based browser dungeon deckbuilder in successive playable builds. Use the existing game table and design brief as the visual and gameplay reference, implement rune selection, elemental spells, dungeon encounters, amulets and a persistent run, and keep the public build functional throughout. Require evidence against each build checklist, passing automated tests and verified publication before declaring completion. Maintain a concise handoff document and apply playtester feedback between builds. Editorial paraphrase of the creator's public starter prompt and project brief, not the full original."
   }
 }

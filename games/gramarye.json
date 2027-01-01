@@ -1,0 +1,40 @@
+{
+  "slug": "gramarye",
+  "title": "Gramarye",
+  "description": "Build spells from rune stones, collect amulets and descend through a magical dungeon deckbuilder. PC tutorial verified: matching fire and frost runes cast Steam Fork, defeating Nibs for 210 damage and opening the next battle. Touch and later floors untested.",
+  "url": "https://seanryanhoffman.github.io/gramarye/",
+  "creator": "Sean Ryan Hoffman",
+  "creator_url": "https://github.com/seanryanhoffman/gramarye",
+  "creator_github": "seanryanhoffman",
+  "genre": "strategy",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/seanryanhoffman/gramarye#start-the-build",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Deckbuilder",
+    "Roguelike",
+    "Magic",
+    "Runes"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Select matching runes"
+    ],
+    [
+      "Click monster",
+      "Cast selected spell"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://seanryanhoffman.github.io/gramarye/",
+  "language_note": "English game UI. PC tutorial verified: Steam Fork dealt 210 damage and opened the next fight. Later floors and touch not tested."
+}
