@@ -1,0 +1,41 @@
+{
+  "slug": "arepa-run",
+  "title": "Arepa Run",
+  "description": "Deliver hot arepas by scooter through a colorful city before time runs out, racing an AI rival named Tito. PC light 2D mode tested: keyboard movement and timer 55→48. The default 3D mode had a blank world in our browser; touch untested.",
+  "url": "https://sebastianbastidasricardo.github.io/arepa-run/?flat",
+  "creator": "Sebastian Bastidas Ricardo",
+  "creator_url": "https://github.com/sebastianbastidasricardo/arepa-run",
+  "creator_github": "sebastianbastidasricardo",
+  "genre": "racing",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://github.com/sebastianbastidasricardo/arepa-run#how-ai-was-used",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "2D",
+    "Delivery",
+    "Scooter",
+    "Racing"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Ride and steer"
+    ],
+    [
+      "Space",
+      "Boost"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://sebastianbastidasricardo.github.io/arepa-run/?flat",
+  "language_note": "English game UI. Direct link opens creator's lightweight 2D version; PC movement and timer 55→48 verified; 3D rendering and touch not verified."
+}
