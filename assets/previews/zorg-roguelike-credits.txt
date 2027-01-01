@@ -1,0 +1,1 @@
+Original PC gameplay screenshot captured at https://zorg-ten.vercel.app/ on 2027-01-01. Creator: That_Unit_3992. Model: Claude Opus 5.6 as identified by creator at https://www.reddit.com/r/aigamedev/comments/1yyqsci/opus_56_is_mind_blowing/. PC Stage 1 E/R spells, mana change and gold 0→1 verified; multiplayer and touch untested. Original link only, no rehosting.
