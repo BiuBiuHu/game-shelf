@@ -1,0 +1,51 @@
+{
+  "slug": "negative-hotel-vesper",
+  "title": "NEGATIVE — Hotel Vesper",
+  "description": "Investigate a haunted 1987 hotel as the night auditor, using photos to uncover clues and hold spectral guests in place. PC verified: photographing the reception register advanced the objective 0→1 and film 8→7. Later puzzles, endings and touch untested.",
+  "url": "https://rajaryan2731.github.io/negative-hotel-vesper-game-/",
+  "creator": "Raj Aryan Gupta",
+  "creator_url": "https://github.com/rajaryan2731/negative-hotel-vesper-game-",
+  "creator_github": "rajaryan2731",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://github.com/rajaryan2731/negative-hotel-vesper-game-#about-the-project",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Horror",
+    "Photography",
+    "Mystery",
+    "3D"
+  ],
+  "controls": [
+    [
+      "WASD / mouse",
+      "Move and look"
+    ],
+    [
+      "E / click",
+      "Photograph"
+    ],
+    [
+      "F / Enter",
+      "Interact"
+    ],
+    [
+      "1 / 2 / 3",
+      "Select film mode"
+    ],
+    [
+      "H",
+      "Hint"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://rajaryan2731.github.io/negative-hotel-vesper-game-/",
+  "language_note": "English game UI. PC reception photograph verified: objective 0→1 and film 8→7. Later encounters, endings and touch not tested."
+}
