@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+paper-crane-post|纸鹤邮递：云间送信|紙鶴郵遞：雲間送信
 sheep-spa|绵羊水疗：剪羊毛|綿羊水療：剪羊毛
 turtle-spa|海龟水疗：清洁龟壳|海龜水療：清潔龜殼
 last-dumb-house|最后的非智能之家：奶奶大战家电|最後的非智慧之家：奶奶大戰家電
