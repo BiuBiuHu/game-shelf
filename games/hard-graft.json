@@ -54,5 +54,25 @@
   ],
   "preview_kind": "gameplay",
   "preview_source": "https://labs.ghuntley.com/games/coal-mine/",
-  "language_note": "English UI. BrowserGaming reports Grok 5 and Cursor; original Jan 1 repository commit confirms Cursor Agent. PC solo walking verified; mining, mobile and co-op untested."
+  "language_note": "English UI. BrowserGaming reports Grok 5 and Cursor; original Jan 1 repository commit confirms Cursor Agent. PC solo walking verified; mining, mobile and co-op untested.",
+  "search_description": {
+    "en": "Explore Blackhollow Colliery in Hard Graft, a 3D browser mining simulator credited to Grok 5. Walk the pit rails on PC; mining and co-op untested."
+  },
+  "preview_alt": {
+    "en": "Hard Graft gameplay: a miner with an empty carrying frame walks on rails at Blackhollow No. 4, beside a weighbridge.",
+    "zh-Hans": "Hard Graft 实玩：背着空背架的矿工沿黑谷四号煤矿的铁轨前行，右侧是磅秤。",
+    "zh-Hant": "Hard Graft 實玩：背著空背架的礦工沿黑谷四號煤礦的鐵軌前行，右側是磅秤。",
+    "es": "Hard Graft: un minero con un bastidor vacío camina por los raíles de Blackhollow n.º 4, junto a una báscula.",
+    "pt": "Hard Graft: um mineiro com uma armação vazia caminha pelos trilhos de Blackhollow n.º 4, ao lado de uma balança.",
+    "fr": "Hard Graft : un mineur au cadre de portage vide marche sur les rails de Blackhollow n° 4, près de la balance.",
+    "de": "Hard Graft: Ein Bergmann mit leerem Tragegestell läuft auf den Schienen von Blackhollow Nr. 4 neben der Waage.",
+    "ja": "Hard Graftのプレイ画面：空の運搬用背負い枠を背負った鉱夫がBlackhollow第4坑の線路を進む。右には計量台。",
+    "ko": "Hard Graft 플레이 화면: 빈 운반용 틀을 멘 광부가 Blackhollow 제4갱 철로를 걷고 오른쪽에 계량대가 있다.",
+    "ar": "مشهد لعب Hard Graft: عامل منجم يحمل إطارًا فارغًا ويسير على قضبان بلاك هولو رقم 4 قرب ميزان الحمولة.",
+    "hi": "Hard Graft का खेल दृश्य: खाली ढुलाई ढाँचा लिए खनिक Blackhollow संख्या 4 की पटरियों पर तराज़ू के पास चलता है।",
+    "id": "Hard Graft: penambang dengan rangka angkut kosong berjalan di rel Blackhollow No. 4 di samping timbangan.",
+    "ru": "Hard Graft: шахтёр с пустой рамой для груза идёт по рельсам шахты Blackhollow № 4 рядом с весами.",
+    "it": "Hard Graft: un minatore con il telaio da trasporto vuoto cammina sui binari di Blackhollow n. 4, accanto alla pesa.",
+    "tr": "Hard Graft: boş taşıma çerçevesiyle bir madenci Blackhollow 4 numaralı ocağın raylarında tartının yanında yürüyor."
+  }
 }
