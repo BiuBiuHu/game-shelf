@@ -1,0 +1,42 @@
+{
+  "slug": "turtle-spa",
+  "title": "Turtle Spa: Barnacle Removal",
+  "description": "Relax with a stylized 3D turtle-cleaning simulation, using virtual tools to reveal colorful shell patterns. PC verified: the counter changed from 0 to 1 after a click sequence. Touch documented, untested. Never scrape a real turtle; contact wildlife rescue.",
+  "url": "https://nervousmachine.itch.io/turtle-spa",
+  "creator": "nervousmachine",
+  "creator_url": "https://nervousmachine.itch.io/",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://nervousmachine.itch.io/turtle-spa",
+  "guide_url": "https://nervousmachine.itch.io/turtle-spa/devlog/1948107/turtle-spa-update-the-turtle-no-longer-stops-reacting",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Casual",
+    "Cozy",
+    "Single-player",
+    "Animals"
+  ],
+  "controls": [
+    [
+      "Click / drag",
+      "Interact with virtual shell"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://nervousmachine.itch.io/turtle-spa",
+  "language_note": "English UI. Author credits Opus 5.6 coding in Claude Code, Sonnet 5.6 testing and text. PC clicks verified; touch not tested. Fictional simulation, not animal care advice."
+}
