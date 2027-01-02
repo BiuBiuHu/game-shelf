@@ -1,0 +1,52 @@
+{
+  "slug": "gork-v",
+  "title": "Gork V: War of the Five Seals",
+  "description": "A fantasy tower defense campaign: pick towers and spells, guide a hero and start waves along a winding road. PC solo verified at Millbrook Farm: wave 0/11 advanced to 1/11, and the hero moved. Successful tower placement, later levels and touch untested.",
+  "url": "https://kevinrlogan.com/gork-v/",
+  "creator": "Kevin Logan",
+  "creator_url": "https://x.com/Kevin_Logan",
+  "genre": "strategy",
+  "models": [
+    "grok-5"
+  ],
+  "evidence_url": "https://browsergaming.com/games/gork-v/",
+  "guide_url": "https://x.com/Kevin_Logan/status/2139144598966485216",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Tower Defense",
+    "Strategy",
+    "Fantasy",
+    "Campaign",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "Click",
+      "Choose towers or start waves"
+    ],
+    [
+      "Right-click road",
+      "Move the hero"
+    ],
+    [
+      "1–8",
+      "Select available tower types"
+    ],
+    [
+      "Q / W",
+      "Choose in-game spells"
+    ],
+    [
+      "Esc",
+      "Cancel selection"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://kevinrlogan.com/gork-v/",
+  "language_note": "English UI. BrowserGaming attributes Grok 5 and Kokoro voice; links Jan 1 creator post (X unavailable here). PC wave start and hero movement verified; touch untested."
+}
