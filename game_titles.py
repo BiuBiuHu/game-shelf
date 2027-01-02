@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+moody-cat-clicker|傲娇猫咪：摸猫养成|傲嬌貓咪：摸貓養成
 robot-brain-clicker|机器脑：车库发明家|機器腦：車庫發明家
 sleepy-dragon-clicker|沉睡小龙：金币养成|沉睡小龍：金幣養成
 bubble-wrap-clicker|气泡纸解压点击|氣泡紙解壓點擊

@@ -1,0 +1,36 @@
+{
+  "slug": "moody-cat-clicker",
+  "title": "Moody Cat Clicker",
+  "description": "Pet a cat, read its mood, and stop before it loses patience. Collect fur to buy comforts and unlock new cats. PC mouse verified: first stroke earned 1.3 fur, weight 6.0→6.1 kg. Touch is documented by the creator; later progression untested.",
+  "url": "https://www.aigameshare.com/games/moody-cat-clicker",
+  "creator": "nilni (Nil Ni)",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/moody-cat-clicker",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Incremental",
+    "Clicker",
+    "Cats",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Click or hold to pet the cat; release before it gets impatient"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/moody-cat-clicker",
+  "language_note": "English and Chinese UI; PC petting earned 1.3 fur and weight 6.0→6.1 kg. Touch documented, not independently tested."
+}
