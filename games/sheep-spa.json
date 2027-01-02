@@ -1,0 +1,46 @@
+{
+  "slug": "sheep-spa",
+  "title": "Sheep Spa: Sheep Shearing",
+  "description": "A cozy 3D sheep-grooming simulation with clippers, hidden objects and wool crafts. PC verified: dragging the virtual clippers increased the wool counter from 0 to 2.3 kg. Touch documented, not tested. Real sheep need trained shearers.",
+  "url": "https://nervousmachine.itch.io/sheep-spa",
+  "creator": "nervousmachine",
+  "creator_url": "https://nervousmachine.itch.io/",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://nervousmachine.itch.io/sheep-spa",
+  "guide_url": "https://nervousmachine.itch.io/sheep-spa/devlog/1930040/sheep-spa-a-sheep-shearing-game-with-a-very-overdue-sheep",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Casual",
+    "Cozy",
+    "Single-player",
+    "Animals"
+  ],
+  "controls": [
+    [
+      "Drag / tap",
+      "Use virtual grooming tools"
+    ],
+    [
+      "Arrow keys / Space / Enter",
+      "Move / interact (creator documentation)"
+    ],
+    [
+      "M",
+      "Toggle sound"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://nervousmachine.itch.io/sheep-spa",
+  "language_note": "English UI. Author credits Opus 5.6 coding in Claude Code, Sonnet 5.6 testing and text. PC drag verified; touch not tested. Real sheep require trained shearers."
+}
