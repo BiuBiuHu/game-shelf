@@ -1,0 +1,53 @@
+{
+  "slug": "last-dumb-house",
+  "title": "The Last Dumb House",
+  "description": "Guide Dot through a colorful 3D neighborhood as household appliances come to life. Dodge and swing a frying pan, then choose cards and upgrade. PC verified: moved in the kitchen with D and triggered a swing with Space. Touch documented, untested.",
+  "url": "https://doitreal.itch.io/last-dumb-house",
+  "creator": "doitreal (u/mermeran)",
+  "creator_url": "https://doitreal.itch.io/",
+  "genre": "other",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "evidence_url": "https://doitreal.itch.io/last-dumb-house",
+  "guide_url": "https://www.reddit.com/r/aigamedev/comments/1yzja7h/i_gave_opus_56_19_prompts_and_about_half_were/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "3D",
+    "Action",
+    "Single-player",
+    "Roguelike",
+    "Comedy"
+  ],
+  "controls": [
+    [
+      "WASD / arrows",
+      "Move and dodge"
+    ],
+    [
+      "Shift",
+      "Roll"
+    ],
+    [
+      "Space",
+      "Big Swing"
+    ],
+    [
+      "1–3",
+      "Select a card"
+    ],
+    [
+      "Esc",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://doitreal.itch.io/last-dumb-house",
+  "language_note": "English, German, Russian and Ukrainian UI per author. PC kitchen movement and swing verified; touch documented, not tested. Early version."
+}
