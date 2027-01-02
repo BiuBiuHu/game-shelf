@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+crownswell|潮冠之战：岛屿即时战略|潮冠之戰：島嶼即時戰略
 lantern-tree-clicker|光点灯树：露水养成|光點燈樹：露水養成
 moody-cat-clicker|傲娇猫咪：摸猫养成|傲嬌貓咪：摸貓養成
 robot-brain-clicker|机器脑：车库发明家|機器腦：車庫發明家
