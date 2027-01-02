@@ -1,0 +1,54 @@
+{
+  "slug": "orbital-joyride",
+  "title": "Orbital Joyride",
+  "description": "Build a 3D factory: mine ore, lay conveyor belts, smelt plates and balance power to assemble a rocket for a convertible. PC solo verified: placed a drill, stock fell 70→60 and power rose 0→40 kW. Mobile and co-op untested.",
+  "url": "https://labs.ghuntley.com/games/rocket-factory/",
+  "creator": "Geoffrey Huntley",
+  "creator_url": "https://github.com/ghuntley",
+  "creator_github": "ghuntley",
+  "genre": "simulation",
+  "models": [
+    "grok-5"
+  ],
+  "coding_agent": "Cursor",
+  "evidence_url": "https://aigamelib.com/models/grok-5",
+  "guide_url": "https://github.com/ghuntley/labs/commit/ed496dd401c6760828c4f82b59fd067eaafbe2f9",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Factory",
+    "Automation",
+    "Building",
+    "Space",
+    "Resource Management"
+  ],
+  "controls": [
+    [
+      "Click",
+      "Select and place buildings"
+    ],
+    [
+      "1 / 2 / 3",
+      "Belt / drill / smelter"
+    ],
+    [
+      "R",
+      "Rotate building"
+    ],
+    [
+      "Q / E",
+      "Rotate view"
+    ],
+    [
+      "X / Z",
+      "Remove / undo"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://labs.ghuntley.com/games/rocket-factory/",
+  "language_note": "English UI. AIGameLib reports Grok 5; creator Jan 1 commit confirms Cursor Agent. PC solo drill placement tested; co-op and touch untested."
+}
