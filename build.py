@@ -36,7 +36,7 @@ WEB_ANALYTICS = (
 )
 
 REQUIRED = {"slug", "title", "description", "url", "creator", "tags", "genre"}
-OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent", "video_url", "prompt_url", "preview_kind", "launch_variant", "device_verification"}
+OPTIONAL = {"creator_url", "mobile_url", "subtitle", "language_note", "controls", "guide_url", "models", "evidence_url", "preview_source", "devices", "creator_github", "coding_agent", "video_url", "prompt_url", "preview_kind", "launch_variant", "device_verification", "search_description", "preview_alt"}
 
 GENRES = {"platformer": "Platformer", "exploration": "Exploration", "racing": "Racing",
           "shooter": "Shooter", "puzzle": "Puzzle", "strategy": "Strategy", "simulation": "Simulation", "other": "Other"}
@@ -67,6 +67,16 @@ def verify(entry, filename):
     for key, limit in {"title": 80, "description": 280, "creator": 80, "subtitle": 100, "language_note": 180, "coding_agent": 60, "launch_variant": 36}.items():
         if key in entry:
             verify_text(entry[key], limit)
+    # Optional editorial overrides: only the selected locales and the detail page.
+    for key, limit in (("search_description", 160), ("preview_alt", 180)):
+        if key in entry:
+            localized = entry[key]
+            if not isinstance(localized, dict) or not localized or any(lang not in LOCALES for lang in localized):
+                raise ValueError(f"{key} must map valid locales to text")
+            for value in localized.values():
+                verify_text(value, limit)
+    if "preview_alt" in entry and not entry.get("preview_source"):
+        raise ValueError("Preview alt text requires a local preview")
     handle = entry.get("creator_github")
     if "creator_github" in entry and (not isinstance(handle, str) or not re.fullmatch(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?",handle)):
         raise ValueError("creator_github must be the author's GitHub handle, without @")
@@ -229,7 +239,7 @@ def webp_size(file):
     raise ValueError(f"Unsupported or damaged WebP header: {file}")
 
 
-def detail_cover(entry, root):
+def detail_cover(entry, root, lang="en"):
     slug = entry["slug"]
     if not entry.get("preview_source"):
         return cover(entry, root, eager=True)
@@ -251,8 +261,9 @@ def detail_cover(entry, root):
             sources = (f' srcset="{small} {small_width}w, {large} {width}w"'
                        ' sizes="(max-width: 780px) 92vw, (max-width: 1160px) 51vw, 570px"')
     cls = "detail-shot detail-shot-pixel" if pixel else "detail-shot"
+    alt = escape(entry.get("preview_alt", {}).get(lang, ""), quote=True)
     return (f'<div class="{cls}"><img src="{url}"{sources} width="{width}" height="{height}"'
-            ' alt="" decoding="async" fetchpriority="high"></div>')
+            f' alt="{alt}" decoding="async" fetchpriority="high"></div>')
 
 
 def detail(entry, assets="../../", lang="en", compare_links=(), seasonal=False):
@@ -287,7 +298,7 @@ def detail(entry, assets="../../", lang="en", compare_links=(), seasonal=False):
     shown_title = display_title(entry, lang)
     original = (f'<p class="original-title"><bdi>{escape(entry["title"])}</bdi></p>'
                 if shown_title != entry["title"] else "")
-    return (f'<article><div class="feature">{detail_cover(entry, assets)}<div class="copy"><p class="eyebrow"> <span data-i18n="pick">Game Shelf pick</span></p>'
+    return (f'<article><div class="feature">{detail_cover(entry, assets, lang)}<div class="copy"><p class="eyebrow"> <span data-i18n="pick">Game Shelf pick</span></p>'
             f'<h1 class="game-title" data-game-title>{escape(shown_title)}</h1>{original}{subtitle}<p>{escape(entry["description"])}</p>{facets(entry)}<div class="detail-device">{device_badge(entry)}</div>{tags(entry)}{linked}'
             f'<div class="actions">{play(entry)}{touch}<button class="btn" type="button" data-share hidden> <span data-i18n="copy">Copy game link</span></button></div>'
             f'<p role="status" class="status"></p><p class="note"><span data-i18n="opens">Opens the creator’s game.</span> <span{translation(entry, "cloudNote")}>{note}</span></p></div></div>'
@@ -418,7 +429,7 @@ def main():
                 item["image"]=base+f'previews/{entry["slug"]}.webp'
             schema=structured_data({"@type":"WebPage","url":location,"name":name,"inLanguage":lang,"mainEntity":item})
             assets="../../"+preview_path
-            emit(route,game,**meta(base,route,lang,name+" | Game Shelf",entry["description"]),
+            emit(route,game,**meta(base,route,lang,name+" | Game Shelf",entry.get("search_description", {}).get(lang, entry["description"])),
                  ROOT="../../", ASSETS=assets, SCHEMA=schema,
                  SOCIAL=social_meta(base, name+" | Game Shelf", game_share_description(entry, lang, MODELS), game_image(raw),
                                     name if has_gameplay_preview(raw) else "Game Shelf"),
