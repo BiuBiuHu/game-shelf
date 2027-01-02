@@ -43,5 +43,25 @@
   ],
   "preview_kind": "gameplay",
   "preview_source": "https://labs.ghuntley.com/games/frog-crossing/",
-  "language_note": "English UI. AIGameLib attributes Grok 5; creator Jan 1 rebuild commit documents the game. PC solo hops verified; touch controls documented, mobile and online not tested."
+  "language_note": "English UI. AIGameLib attributes Grok 5; creator Jan 1 rebuild commit documents the game. PC solo hops verified; touch controls documented, mobile and online not tested.",
+  "search_description": {
+    "en": "Race colorful frogs across busy roads in Leapfrog Rally, a Grok 5 browser game. Dodge cars and catch flies; PC solo tested, mobile untested."
+  },
+  "preview_alt": {
+    "en": "Leapfrog Rally gameplay: a green frog and colorful rivals hop between lanes of traffic at Clover Commons. The score is 65.",
+    "zh-Hans": "Leapfrog Rally 实玩：绿青蛙与彩色对手在三叶草广场的车流间跳跃，当前得分 65。",
+    "zh-Hant": "Leapfrog Rally 實玩：綠青蛙與彩色對手在三葉草廣場的車流間跳躍，目前得分 65。",
+    "es": "Leapfrog Rally: una rana verde y rivales de colores saltan entre carriles con tráfico en Clover Commons. Puntuación: 65.",
+    "pt": "Leapfrog Rally: um sapo verde e rivais coloridos saltam entre faixas com tráfego em Clover Commons. Pontuação: 65.",
+    "fr": "Leapfrog Rally : une grenouille verte et ses rivales colorées sautent entre les voies de circulation à Clover Commons. Score : 65.",
+    "de": "Leapfrog Rally: Ein grüner Frosch und bunte Rivalen hüpfen zwischen befahrenen Spuren in Clover Commons. Punktestand: 65.",
+    "ja": "Leapfrog Rallyのプレイ画面：緑のカエルと色鮮やかなライバルがClover Commonsの車道を跳び渡る。スコアは65。",
+    "ko": "Leapfrog Rally 플레이 화면: 초록 개구리와 알록달록한 경쟁자들이 Clover Commons의 차도 사이를 뛰어넘는다. 점수는 65점.",
+    "ar": "لقطة لعب Leapfrog Rally: ضفدع أخضر ومنافسون ملونون يقفزون بين مسارات السيارات في Clover Commons. النتيجة 65.",
+    "hi": "Leapfrog Rally का खेल दृश्य: हरा मेंढक और रंगीन प्रतिद्वंद्वी Clover Commons में वाहनों वाली सड़कों के बीच कूदते हैं। स्कोर 65।",
+    "id": "Leapfrog Rally: katak hijau dan pesaing warna-warni melompat di antara jalur lalu lintas Clover Commons. Skor 65.",
+    "ru": "Leapfrog Rally: зелёная лягушка и разноцветные соперники прыгают между полосами движения в Clover Commons. Счёт 65.",
+    "it": "Leapfrog Rally: una rana verde e rivali colorati saltano tra le corsie trafficate di Clover Commons. Punteggio: 65.",
+    "tr": "Leapfrog Rally: Yeşil bir kurbağa ve renkli rakipleri Clover Commons’ta trafik şeritleri arasında zıplıyor. Skor 65."
+  }
 }
