@@ -1,0 +1,68 @@
+{
+  "slug": "pebble-and-granite",
+  "title": "Pebble & Granite — Nordic Club Curling",
+  "description": "Aim, choose curl direction and shot weight, and sweep the ice in an overhead curling simulation. PC solo verified: selected Out-Turn and 85% takeout, delivered a stone, and advanced from shot 2 to shot 4 against Skip AI. Local pass-and-play is offered; touch untested.",
+  "url": "https://markli007.itch.io/pebble-and-granite",
+  "creator": "MarkLi007",
+  "creator_url": "https://markli007.itch.io/",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Antigravity",
+  "evidence_url": "https://itch.io/jam/ai-jam-6/rate/5839233",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Curling",
+    "Sports",
+    "Physics",
+    "Single-player",
+    "Local Multiplayer"
+  ],
+  "controls": [
+    [
+      "Mouse / Up / Down",
+      "Aim on the ice"
+    ],
+    [
+      "Q / E",
+      "Choose curl direction"
+    ],
+    [
+      "1–5",
+      "Set shot weight"
+    ],
+    [
+      "Space / Click",
+      "Deliver stone or sweep while sliding"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://markli007.itch.io/pebble-and-granite",
+  "language_note": "English. Author credits Antigravity (Gemini version unspecified) and GPT-6.3 Astra for physics/AI. PC solo verified; local two-player offered, touch untested.",
+  "search_description": {
+    "en": "Pebble & Granite is a GPT-6.3 Astra browser curling game. Choose curl and weight, sweep the ice and compete with Skip AI. PC solo tested."
+  },
+  "preview_alt": {
+    "en": "Overhead curling sheet with two cobalt stones in the red and blue house, a red dashed aiming line, and shot 4 of 16.",
+    "zh-Hans": "俯视冰壶赛道，红蓝大本营内有两枚蓝色冰壶，红色虚线显示瞄准路线，当前第4投，共16投。",
+    "zh-Hant": "俯視冰壺賽道，紅藍大本營內有兩枚藍色冰壺，紅色虛線顯示瞄準路線，目前第4投，共16投。",
+    "es": "Pista de curling desde arriba, dos piedras azules en la casa roja y azul, línea roja discontinua de puntería y lanzamiento 4 de 16.",
+    "pt": "Pista de curling vista de cima, duas pedras azuis na casa vermelha e azul, linha vermelha tracejada de mira e lançamento 4 de 16.",
+    "fr": "Piste de curling vue du dessus, deux pierres bleues dans la maison rouge et bleue, ligne de visée rouge en pointillés et lancer 4 sur 16.",
+    "de": "Curlingbahn von oben mit zwei blauen Steinen im rot-blauen Haus, roter gestrichelter Ziellinie und Wurf 4 von 16.",
+    "ja": "上から見たカーリングリンク。赤青のハウスに青いストーンが2個、赤い破線の照準、16投中4投目。",
+    "ko": "위에서 본 컬링 경기장에 빨강·파랑 하우스 안 파란 스톤 두 개, 빨간 점선 조준선, 16회 중 4번째 투구.",
+    "ar": "حلبة كيرلنغ من الأعلى، حجران أزرقان في الدائرة الحمراء والزرقاء، خط تصويب أحمر متقطع، الرمية الرابعة من 16.",
+    "hi": "ऊपर से कर्लिंग रिंक, लाल-नीले घर में दो नीले पत्थर, लाल बिंदीदार निशाना और 16 में से चौथा थ्रो।",
+    "id": "Arena curling dari atas dengan dua batu biru di lingkaran merah-biru, garis bidik merah putus-putus, lemparan 4 dari 16.",
+    "ru": "Вид сверху на дорожку кёрлинга: два синих камня в красно-синем доме, красный пунктир прицела, бросок 4 из 16.",
+    "it": "Pista di curling dall'alto con due pietre blu nella casa rossa e blu, linea di mira rossa tratteggiata e tiro 4 su 16.",
+    "tr": "Üstten curling pisti, kırmızı-mavi evde iki mavi taş, kırmızı kesikli nişan çizgisi ve 16 atışın 4'üncüsü."
+  }
+}
