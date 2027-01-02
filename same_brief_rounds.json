@@ -1,5 +1,18 @@
 [
   {
+    "key": "hollybrook-open-tennis",
+    "title": "Hollybrook Open Tennis",
+    "title_zh": "冬青溪网球公开赛",
+    "title_zh_hant": "冬青溪網球公開賽",
+    "creator": "Vib3Coded",
+    "source": "https://x.com/vib3coded/status/2138983583339409439",
+    "mode": "same",
+    "slugs": [
+      "hollybrook-open-astra",
+      "hollybrook-open-sonnet"
+    ]
+  },
+  {
     "key": "escape-v-space-roguelike",
     "title": "Escape-V Space Roguelike",
     "title_zh": "Escape-V 太空逃逸同题对比",
