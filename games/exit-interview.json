@@ -1,0 +1,44 @@
+{
+  "slug": "exit-interview",
+  "title": "EXIT INTERVIEW: Boss Rush Game",
+  "description": "Dash through yellow office projectiles to send them back at a succession of pixel-art bosses as you leave the building. PC mouse verified: the tutorial dash returned attacks, showed a 5-hit combo and reduced the first boss's health. Touch and later floors untested.",
+  "url": "https://www.aigameshare.com/games/exit-interview-boss-rush-game",
+  "creator": "nilni (Nil Ni)",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "shooter",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/exit-interview-boss-rush-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Boss Rush",
+    "Pixel Art",
+    "Arcade",
+    "Roguelike"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Move the pointer; click to dash into yellow objects"
+    ],
+    [
+      "WASD / arrows",
+      "Move (creator-documented)"
+    ],
+    [
+      "Space",
+      "Dash (creator-documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/exit-interview-boss-rush-game",
+  "language_note": "English and Simplified Chinese UI. PC mouse: returned yellow projectiles, 5-hit combo, boss health fell. Touch and later floors untested."
+}
