@@ -1,0 +1,54 @@
+{
+  "slug": "eureka-rush",
+  "title": "Eureka Rush",
+  "description": "Solve sums, use magnetic poles and program a robot companion in a colorful 3D science arena. PC solo verified: moved and dashed in First Sparks, reaching wave 1. Four-player co-op advertised; mobile and co-op untested.",
+  "url": "https://labs.ghuntley.com/games/stem-action/",
+  "creator": "Geoffrey Huntley",
+  "creator_url": "https://github.com/ghuntley",
+  "creator_github": "ghuntley",
+  "genre": "puzzle",
+  "models": [
+    "grok-5"
+  ],
+  "coding_agent": "Cursor",
+  "evidence_url": "https://aigamelib.com/models/grok-5",
+  "guide_url": "https://github.com/ghuntley/labs/commit/b51503cc560b5a78c2e8a37d549393edefecaa12",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Math",
+    "Science",
+    "Coding",
+    "Robots",
+    "Action"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move"
+    ],
+    [
+      "Space",
+      "Dash"
+    ],
+    [
+      "E / Q",
+      "North / South magnetic power"
+    ],
+    [
+      "1–3",
+      "Choose answer"
+    ],
+    [
+      "C",
+      "Edit Bit's code"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://labs.ghuntley.com/games/stem-action/",
+  "language_note": "English UI. AIGameLib reports Grok 5; creator commit confirms Cursor Agent on Jan 1. PC solo movement verified; touch and co-op untested."
+}
