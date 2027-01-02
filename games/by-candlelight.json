@@ -1,0 +1,41 @@
+{
+  "slug": "by-candlelight",
+  "title": "BY CANDLELIGHT: Royal Romance Game",
+  "description": "Explore a fictional palace as a painting restorer. Guide a candle flame through dark rooms, reveal secrets and make story choices. PC mouse verified: dragged the flame to a wick, lit the candle and advanced dialogue. Touch and later story paths untested.",
+  "url": "https://www.aigameshare.com/games/by-candlelight-royal-romance-game",
+  "creator": "nilni (Nil Ni)",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/by-candlelight-royal-romance-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Visual Novel",
+    "Romance",
+    "Interactive Fiction",
+    "Palace",
+    "Story"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Drag to carry the flame; click to advance dialogue"
+    ],
+    [
+      "Arrow keys / Space",
+      "Move flame / advance (creator-documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/by-candlelight-royal-romance-game",
+  "language_note": "English and Simplified Chinese UI. PC mouse verified: flame lit wick and dialogue advanced. Touch and later story paths untested."
+}

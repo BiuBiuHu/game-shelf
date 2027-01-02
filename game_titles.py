@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+by-candlelight|烛光宫廷：夜半恋曲|燭光宮廷：夜半戀曲
 red-thread|红线织衣：婚服设计|紅線織衣：婚服設計
 catenary|夜猫飞索：字符城市|夜貓飛索：字元城市
 exit-interview|离职面谈：首领连战|離職面談：首領連戰
