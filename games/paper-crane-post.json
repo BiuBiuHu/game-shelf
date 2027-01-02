@@ -1,0 +1,53 @@
+{
+  "slug": "paper-crane-post",
+  "title": "Paper Crane Post",
+  "description": "Guide a glowing paper crane through floating islands, catch warm air and deliver letters through matching mail rings while collecting stamps and stars. PC verified: Space and arrow controls, route score 0→150. Touch documented, not tested.",
+  "url": "https://nubail123.itch.io/paper-crane-post",
+  "creator": "nubail123",
+  "creator_url": "https://nubail123.itch.io/",
+  "genre": "other",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "coding_agent": "Arena Code",
+  "evidence_url": "https://nubail123.itch.io/paper-crane-post",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Flight",
+    "Arcade",
+    "Cozy",
+    "Single-player",
+    "Origami"
+  ],
+  "controls": [
+    [
+      "Space",
+      "Glide; release to dive"
+    ],
+    [
+      "Arrows / WASD",
+      "Steer"
+    ],
+    [
+      "Mouse drag",
+      "Steer (creator documentation)"
+    ],
+    [
+      "P / Esc",
+      "Pause"
+    ],
+    [
+      "R",
+      "Restart"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://nubail123.itch.io/paper-crane-post",
+  "language_note": "English interface. Creator credits Claude Sonnet 5.6 in Arena Code mode for code, graphics, text and audio. PC keyboard verified; touch untested."
+}
