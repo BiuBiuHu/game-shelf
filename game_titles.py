@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+gork-v|Gork V：五印之战|Gork V：五印之戰
 leapfrog-rally|青蛙拉力赛：跳过马路|青蛙拉力賽：跳過馬路
 total-fire-ban|夏日消防队：乡镇经营|夏日消防隊：鄉鎮經營
 hard-graft|艰辛矿工：黑谷煤矿|艱辛礦工：黑谷煤礦
