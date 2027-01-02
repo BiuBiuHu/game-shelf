@@ -1,0 +1,36 @@
+{
+  "slug": "lantern-tree-clicker",
+  "title": "Lantern Tree Clicker",
+  "description": "Send lights up a little tree, collect dew, and spend it on bells, lanterns and other hanging objects that change each light's path. PC mouse verified: dew 0→3 and light split along branches. Creator documents touch; later growth untested.",
+  "url": "https://www.aigameshare.com/games/lantern-tree-clicker",
+  "creator": "nilni (Nil Ni)",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/lantern-tree-clicker",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Incremental",
+    "Clicker",
+    "Nature",
+    "Casual"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Click the ground to send light up the tree; buy and place ornaments with dew"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/lantern-tree-clicker",
+  "language_note": "English and Chinese UI; PC click sent light up the branches and dew rose 0→3. Touch documented, later growth untested."
+}
