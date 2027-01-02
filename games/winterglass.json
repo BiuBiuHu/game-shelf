@@ -1,0 +1,77 @@
+{
+  "slug": "winterglass",
+  "title": "Winterglass",
+  "description": "Guide a sleeping ermine in a glass snow globe through a snowy market. Aim glides to collect golden wicks, dodge thistles and light twelve lanterns; a constellation trail adds six puzzles. PC solo verified: first lantern lit in one move, level 2 opened. Touch untested.",
+  "url": "https://markli007.itch.io/winterglass",
+  "creator": "MarkLi007",
+  "creator_url": "https://markli007.itch.io/",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://itch.io/jam/ai-jam-6/rate/5790440",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Puzzle",
+    "Physics",
+    "Cozy",
+    "Winter",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "Click / drag and release",
+      "Aim and glide"
+    ],
+    [
+      "Arrow keys / Shift",
+      "Aim / fine aim"
+    ],
+    [
+      "Enter",
+      "Glide"
+    ],
+    [
+      "H",
+      "Hint"
+    ],
+    [
+      "Z",
+      "Undo"
+    ],
+    [
+      "Esc",
+      "Pause / cancel"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://markli007.itch.io/winterglass",
+  "language_note": "English interface. Creator jam submission credits GPT-6.3 Astra in Codex and Codex Cloud. PC mouse tested; touch documented but untested.",
+  "search_description": {
+    "en": "Light lanterns in Winterglass, a GPT-6.3 Astra browser puzzle by MarkLi007. Glide a snow globe past thistles; the first PC level is verified."
+  },
+  "preview_alt": {
+    "en": "Winterglass level two: a sleeping ermine in a snow globe near a crystal thistle, golden wick and locked lantern in a snowy market.",
+    "zh-Hans": "Winterglass 第二关：沉睡的白鼬在玻璃雪景球内，雪夜市场中有水晶蓟、金色灯芯和锁住的灯笼。",
+    "zh-Hant": "Winterglass 第二關：沉睡的白鼬在玻璃雪景球內，雪夜市場中有水晶薊、金色燈芯和鎖住的燈籠。",
+    "es": "Winterglass, nivel dos: un armiño dormido en una bola de nieve, junto a un cardo de cristal, una mecha dorada y un farol cerrado.",
+    "pt": "Winterglass, fase dois: um arminho dorme num globo de neve, junto a um cardo de cristal, pavio dourado e lanterna trancada.",
+    "fr": "Winterglass, niveau deux : une hermine dort dans une boule à neige, près d’un chardon de cristal, d’une mèche dorée et d’une lanterne verrouillée.",
+    "de": "Winterglass, Level zwei: Ein schlafendes Hermelin in einer Schneekugel neben Kristalldistel, goldenem Docht und verschlossener Laterne.",
+    "ja": "Winterglassの第2面：雪の市場で、眠るオコジョのスノードームと水晶のアザミ、金色の灯芯、鍵のかかったランタン。",
+    "ko": "Winterglass 2단계: 눈 덮인 시장에서 잠든 흰담비가 든 스노글로브, 수정 엉겅퀴, 금빛 심지, 잠긴 등불이 보인다.",
+    "ar": "المستوى الثاني من Winterglass: قاقم نائم داخل كرة ثلج قرب شوكة بلورية وفتيل ذهبي وفانوس مقفل في سوق ثلجي.",
+    "hi": "Winterglass की दूसरी पहेली: बर्फीले बाज़ार में हिमगोले के अंदर सोता एर्मिन, क्रिस्टल का काँटा, सुनहरी बाती और बंद लालटेन।",
+    "id": "Winterglass tingkat dua: cerpelai tidur dalam bola salju, di dekat duri kristal, sumbu emas, dan lentera terkunci di pasar bersalju.",
+    "ru": "Winterglass, второй уровень: спящий горностай в снежном шаре возле хрустального чертополоха, золотого фитиля и запертого фонаря.",
+    "it": "Winterglass, livello due: un ermellino dorme in una sfera di neve, vicino a un cardo di cristallo, uno stoppino dorato e una lanterna chiusa.",
+    "tr": "Winterglass ikinci bölüm: karlı pazarda kar küresinde uyuyan bir kakım, kristal diken, altın fitil ve kilitli fener görülüyor."
+  }
+}
