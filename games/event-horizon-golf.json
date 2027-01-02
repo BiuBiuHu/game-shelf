@@ -1,0 +1,49 @@
+{
+  "slug": "event-horizon-golf",
+  "title": "Event Horizon Golf",
+  "description": "Play nine orbital golf holes around black holes. Aim wide and curve your shot with gravity, avoiding hazards on floating fairways. PC solo verified: drag and release sent the ball flying, strokes 0→1. Mobile and live multiplayer untested.",
+  "url": "https://labs.ghuntley.com/games/event-horizon-golf/",
+  "creator": "Geoffrey Huntley",
+  "creator_url": "https://github.com/ghuntley",
+  "creator_github": "ghuntley",
+  "genre": "simulation",
+  "models": [
+    "grok-5"
+  ],
+  "coding_agent": "Cursor",
+  "evidence_url": "https://aigamelib.com/models/grok-5",
+  "guide_url": "https://github.com/ghuntley/labs/commit/0cde152c19e898bf98a69187220ad26cfdbce3ff",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Mini Golf",
+    "Space",
+    "Physics",
+    "Sports"
+  ],
+  "controls": [
+    [
+      "Drag and release",
+      "Aim and swing"
+    ],
+    [
+      "Arrow keys / Space",
+      "Aim and swing with keyboard"
+    ],
+    [
+      "Space during flight",
+      "Drop the ball early"
+    ],
+    [
+      "Q",
+      "Switch club"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://labs.ghuntley.com/games/event-horizon-golf/",
+  "language_note": "English UI. AIGameLib reports Grok 5; creator commit confirms Cursor Agent on Jan 1. PC solo shot verified; mobile and multiplayer untested."
+}
