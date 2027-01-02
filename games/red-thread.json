@@ -1,0 +1,41 @@
+{
+  "slug": "red-thread",
+  "title": "RED THREAD: Wedding Dress Up Game",
+  "description": "Use a red thread to design wedding outfits inspired by Japanese, Korean and Chinese dress, then choose colors and decorations. PC mouse verified: dragging transformed a plain white dress into a red-and-white gown and opened the wardrobe. Touch and later story untested.",
+  "url": "https://www.aigameshare.com/games/red-thread-wedding-dress-up-game",
+  "creator": "nilni (Nil Ni)",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/red-thread-wedding-dress-up-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Dress Up",
+    "Fashion",
+    "Wedding",
+    "Creative",
+    "Story"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Drag the red thread across the dress; click to choose a gown or color"
+    ],
+    [
+      "Touch",
+      "Drag or tap (creator-documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/red-thread-wedding-dress-up-game",
+  "language_note": "English and Simplified Chinese UI. PC mouse verified: thread transformed the dress and opened wardrobe choices. Touch and later story untested."
+}
