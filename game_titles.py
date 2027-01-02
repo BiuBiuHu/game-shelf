@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+hard-graft|艰辛矿工：黑谷煤矿|艱辛礦工：黑谷煤礦
 orbital-joyride|轨道之旅：太空工厂|軌道之旅：太空工廠
 eureka-rush|灵感冲击：数理编程竞技场|靈感衝擊：數理程式設計競技場
 event-horizon-golf|事件视界：黑洞高尔夫|事件視界：黑洞高爾夫

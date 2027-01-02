@@ -1,0 +1,58 @@
+{
+  "slug": "hard-graft",
+  "title": "Hard Graft",
+  "description": "A slow-paced 3D coal mining simulator: walk into Blackhollow Colliery, cut coal, pack irregular lumps into a frame and carry them to the weighbridge. PC solo walk verified, distance 21→19 m; mining, touch and co-op untested.",
+  "url": "https://labs.ghuntley.com/games/coal-mine/",
+  "creator": "Geoffrey Huntley",
+  "creator_url": "https://github.com/ghuntley",
+  "creator_github": "ghuntley",
+  "genre": "simulation",
+  "models": [
+    "grok-5"
+  ],
+  "coding_agent": "Cursor",
+  "evidence_url": "https://browsergaming.com/games/hard-graft/",
+  "guide_url": "https://github.com/ghuntley/labs/commit/3cbbd5f430543be877630f7bbfe478770e8cbeab",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Mining",
+    "Simulation",
+    "Inventory",
+    "3D",
+    "Resource Management"
+  ],
+  "controls": [
+    [
+      "W",
+      "Walk forward"
+    ],
+    [
+      "Drag / Left and right arrows",
+      "Look around"
+    ],
+    [
+      "Tab",
+      "Pack frame"
+    ],
+    [
+      "C",
+      "Set frame down"
+    ],
+    [
+      "T",
+      "Tea"
+    ],
+    [
+      "Esc",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://labs.ghuntley.com/games/coal-mine/",
+  "language_note": "English UI. BrowserGaming reports Grok 5 and Cursor; original Jan 1 repository commit confirms Cursor Agent. PC solo walking verified; mining, mobile and co-op untested."
+}
