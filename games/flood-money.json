@@ -1,0 +1,76 @@
+{
+  "slug": "flood-money",
+  "title": "Flood Money",
+  "description": "Explore a fictional Queensland coastal city in a crime adventure. The initial build used GPT-6.3 Astra Max; later models are unverified. PC v9.5.1 free roam tested: walked to a dialogue prompt in the mall car park. Touch untested. Fictional crime and stylized violence.",
+  "url": "https://vividdreamz.itch.io/flood-money",
+  "creator": "ViviD DreamZ Interactive",
+  "creator_url": "https://vividdreamz.itch.io/",
+  "genre": "exploration",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://itch.io/devlog/1929319/chapter-01-can-you-build-an-open-world-game-with-a-single-prompt.amp",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Open World",
+    "Third-person",
+    "Adventure",
+    "Single-player",
+    "Driving"
+  ],
+  "controls": [
+    [
+      "WASD",
+      "Move on foot"
+    ],
+    [
+      "Mouse",
+      "Look around"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "E",
+      "Interact"
+    ],
+    [
+      "M",
+      "Map"
+    ],
+    [
+      "Escape",
+      "Pause"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://vividdreamz.itch.io/flood-money",
+  "language_note": "English. Initial build: GPT-6.3 Astra Max (Codex), per developer log. Tested current v9.5.1 on PC; touch untested. Fictional crime and stylized violence.",
+  "search_description": {
+    "en": "Explore Flood Money, an Australian open-world browser adventure initially built with GPT-6.3 Astra Max. PC free roam tested; fictional crime."
+  },
+  "preview_alt": {
+    "en": "Third-person character in an orange work shirt facing a white pickup with a giant prawn in a sunny shopping-centre car park.",
+    "zh-Hans": "第三人称画面，穿橙色工装的角色面对商场停车场里载着巨型虾雕塑的白色皮卡。",
+    "zh-Hant": "第三人稱畫面，穿橙色工裝的角色面對商場停車場內載著巨型蝦雕塑的白色皮卡。",
+    "es": "Personaje en tercera persona con ropa naranja frente a una camioneta blanca con un camarón gigante en el aparcamiento de un centro comercial.",
+    "pt": "Personagem em terceira pessoa com uniforme laranja diante de uma picape branca com um camarão gigante no estacionamento de um shopping.",
+    "fr": "Personnage en vue à la troisième personne, en tenue orange, face à un pick-up blanc surmonté d'une crevette géante dans un parking commercial.",
+    "de": "Figur in orangefarbener Arbeitskleidung vor einem weißen Pickup mit einer riesigen Garnele auf einem Einkaufsparkplatz in Drittpersonensicht.",
+    "ja": "三人称視点。オレンジの作業着の人物が商業施設の駐車場で巨大なエビの像を載せた白いピックアップに向かう。",
+    "ko": "3인칭 화면에서 주황색 작업복을 입은 캐릭터가 쇼핑센터 주차장의 거대한 새우 조형물이 실린 흰색 픽업을 바라본다.",
+    "ar": "شخصية بمنظور الشخص الثالث ترتدي زي عمل برتقالي أمام شاحنة بيضاء تحمل جمبريًا عملاقًا في موقف مركز تجاري مشمس.",
+    "hi": "तीसरे व्यक्ति के दृश्य में नारंगी कामकाजी पोशाक पहने पात्र शॉपिंग सेंटर की पार्किंग में विशाल झींगे वाली सफेद पिकअप के सामने खड़ा है।",
+    "id": "Karakter sudut pandang orang ketiga berbaju kerja oranye menghadap pikap putih dengan patung udang raksasa di parkiran pusat belanja.",
+    "ru": "Вид от третьего лица: герой в оранжевой рабочей форме смотрит на белый пикап с гигантской креветкой на парковке торгового центра.",
+    "it": "Personaggio in terza persona con abiti da lavoro arancioni davanti a un pick-up bianco con un gambero gigante nel parcheggio di un centro commerciale.",
+    "tr": "Üçüncü şahıs görünümünde turuncu iş kıyafetli karakter alışveriş merkezi otoparkında dev karidesli beyaz pikaba bakıyor."
+  }
+}

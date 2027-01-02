@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+flood-money|洪潮疑案：昆士兰开放世界|洪潮疑案：昆士蘭開放世界
 pebble-and-granite|冰壶俱乐部：北欧赛场|冰壺俱樂部：北歐賽場
 solstice-protocol|至日协议：光之观测室|至日協議：光之觀測室
 winterglass|冬日玻璃球：点亮灯笼|冬日玻璃球：點亮燈籠
