@@ -1,0 +1,42 @@
+{
+  "slug": "farty-bird",
+  "title": "Farty Bird",
+  "description": "Fly a bean-powered bird through a colorful fair, tap to gain altitude and steer through gaps. PC solo verified: clicking caused the bird to rise and release a gas puff. Grok 5 attribution is reported by AIGameLib; touch and multiplayer untested.",
+  "url": "https://labs.ghuntley.com/games/farty-bird/",
+  "creator": "Geoffrey Huntley",
+  "creator_url": "https://github.com/ghuntley",
+  "creator_github": "ghuntley",
+  "genre": "platformer",
+  "models": [
+    "grok-5"
+  ],
+  "coding_agent": "Cursor",
+  "evidence_url": "https://aigamelib.com/models/grok-5",
+  "guide_url": "https://github.com/ghuntley/labs/commit/0480c2d336fd69b85105e355251bd2b51ba6e658",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Arcade",
+    "One-button",
+    "Flying",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "Mouse / Space",
+      "Tap to fly up; hold to keep boosting"
+    ],
+    [
+      "Touch",
+      "Tap or hold (creator-documented, untested)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://labs.ghuntley.com/games/farty-bird/",
+  "language_note": "English UI. AIGameLib attributes Grok 5; GitHub creator commit confirms Cursor and Jan 1. PC flight verified; touch and multiplayer untested."
+}
