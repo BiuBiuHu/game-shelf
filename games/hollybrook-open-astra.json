@@ -1,0 +1,47 @@
+{
+  "slug": "hollybrook-open-astra",
+  "title": "Hollybrook Open — GPT-6.3 Astra",
+  "description": "Coach a pixel-art singles tennis final on a floating island, choose tactics and follow the rally from an elevated view. PC verified: skip ceremony, switch to Rush the net, and watch a five-shot rally. Touch untested.",
+  "url": "https://hollybrook-open.coordinated-handball.workers.dev/",
+  "creator": "Vib3Coded",
+  "creator_url": "https://x.com/vib3coded",
+  "genre": "simulation",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "evidence_url": "https://x.com/vib3coded/status/2138983583339409439",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Tennis",
+    "Sports",
+    "Pixel Art",
+    "Coaching",
+    "Same Brief"
+  ],
+  "controls": [
+    [
+      "Match / Skip",
+      "Skip the opening ceremony and begin the match"
+    ],
+    [
+      "Coach",
+      "Choose coaching tactics"
+    ],
+    [
+      "Match speed",
+      "Adjust simulation speed"
+    ],
+    [
+      "View",
+      "Choose a camera view"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://hollybrook-open.coordinated-handball.workers.dev/",
+  "language_note": "PC browser: ceremony skipped, Rush the net selected and rally advanced to five shots. An initial WebGL interruption recovered; touch untested."
+}

@@ -1,5 +1,7 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+hollybrook-open-astra|冬青溪网球公开赛：GPT-6.3 Astra|冬青溪網球公開賽：GPT-6.3 Astra
+hollybrook-open-sonnet|冬青溪网球公开赛：Claude Sonnet 5.6|冬青溪網球公開賽：Claude Sonnet 5.6
 paper-crane-post|纸鹤邮递：云间送信|紙鶴郵遞：雲間送信
 sheep-spa|绵羊水疗：剪羊毛|綿羊水療：剪羊毛
 turtle-spa|海龟水疗：清洁龟壳|海龜水療：清潔龜殼

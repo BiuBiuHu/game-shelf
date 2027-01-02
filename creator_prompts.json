@@ -1,4 +1,14 @@
 {
+  "hollybrook-open-astra": {
+    "kind": "adapted",
+    "source": "https://x.com/vib3coded/status/2138983691959280074",
+    "text": "Build a browser tennis-final diorama with an original pixel-art floating club. Let the user coach a player, control tactics and serve targets, choose playing surfaces and day or night, and follow a complete AI singles match with a scoreboard and referee review. Use a self-contained Three.js page with code-generated visuals and sounds. Editorial paraphrase of the creator’s shared public challenge, not the full original prompt."
+  },
+  "hollybrook-open-sonnet": {
+    "kind": "adapted",
+    "source": "https://x.com/vib3coded/status/2138983691959280074",
+    "text": "Build a browser tennis-final diorama with an original pixel-art floating club. Let the user coach a player, control tactics and serve targets, choose playing surfaces and day or night, and follow a complete AI singles match with a scoreboard and referee review. Use a self-contained Three.js page with code-generated visuals and sounds. Editorial paraphrase of the creator’s shared public challenge, not the full original prompt."
+  },
   "beat-me": {
     "kind": "adapted",
     "source": "https://github.com/yashpatel-py/beat-me#prompt-1-build-level-1",
