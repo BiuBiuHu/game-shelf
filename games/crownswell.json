@@ -1,0 +1,46 @@
+{
+  "slug": "crownswell",
+  "title": "Crownswell",
+  "description": "Command an army on islands shaped by the tide, gather gold and control spires. PC solo verified: selecting six fighters advanced the tutorial from objective 1 to 2. Grok 5 Beta attribution comes from BrowserGaming's cited creator posts.",
+  "url": "https://labs.ghuntley.com/games/rts-revival/",
+  "creator": "Geoffrey Huntley",
+  "creator_url": "https://github.com/ghuntley",
+  "creator_github": "ghuntley",
+  "genre": "strategy",
+  "models": [
+    "grok-5"
+  ],
+  "coding_agent": "Cursor",
+  "evidence_url": "https://x.com/GeoffreyHuntley/status/2138845934973030455",
+  "guide_url": "https://browsergaming.com/games/crownswell/",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "RTS",
+    "Tidal islands",
+    "Fantasy",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "Q",
+      "Select the army"
+    ],
+    [
+      "Mouse",
+      "Select units; right-click to issue commands"
+    ],
+    [
+      "WASD",
+      "Pan camera"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://labs.ghuntley.com/games/rts-revival/",
+  "language_note": "Model reported from linked creator posts; X posts not directly accessible. Creator repo confirms Cursor. PC objective 1→2; touch and multiplayer not independently tested."
+}

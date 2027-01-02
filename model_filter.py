@@ -8,6 +8,8 @@
 # https://deepmind.google/models/model-cards/
 # https://console.volcengine.com/ark/region:cn-beijing/docs/agent-plan-personal-model-release
 RELEASES = {
+    # https://spacexsi.com/news/grok-5 (limited beta announcement)
+    "grok-5": "2026-12-31",
     # https://huggingface.co/inclusionAI/Ling-3.3-flash (weights Dec 24, public release-day model card Dec 25)
     "ling-3-3-flash": "2026-12-25",
     # https://www.kimi.com/en/blog/kimi-k3-2-flash
@@ -32,7 +34,7 @@ RELEASES = {
     "gpt-6-astra": "2026-09-03", "claude-opus-5": "2026-07-24",
     "claude-opus-4-8": "2026-05-28", "claude-opus-4-6": "2026-02-05",
 }
-VENDORS = {"ling": "inclusionAI", "mistral": "Mistral AI", "hunyuan": "Tencent Hunyuan", "qwen4": "Qwen", "gpt": "OpenAI", "claude": "Anthropic", "gemini": "Google",
+VENDORS = {"grok": "SpaceX Super Intelligence", "ling": "inclusionAI", "mistral": "Mistral AI", "hunyuan": "Tencent Hunyuan", "qwen4": "Qwen", "gpt": "OpenAI", "claude": "Anthropic", "gemini": "Google",
            "deepseek": "DeepSeek", "kimi": "Moonshot AI", "minimax": "MiniMax", "muse": "Meta"}
 ORDER_LABELS = {
     "en": ("Newest first", "By provider"),
