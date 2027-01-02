@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+eureka-rush|灵感冲击：数理编程竞技场|靈感衝擊：數理程式設計競技場
 event-horizon-golf|事件视界：黑洞高尔夫|事件視界：黑洞高爾夫
 raise-your-human|反向养成：电子宠物训练人类|反向養成：電子寵物訓練人類
 farty-bird|喷气小鸟：豆豆飞行|噴氣小鳥：豆豆飛行
