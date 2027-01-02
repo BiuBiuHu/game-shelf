@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+total-fire-ban|夏日消防队：乡镇经营|夏日消防隊：鄉鎮經營
 hard-graft|艰辛矿工：黑谷煤矿|艱辛礦工：黑谷煤礦
 orbital-joyride|轨道之旅：太空工厂|軌道之旅：太空工廠
 eureka-rush|灵感冲击：数理编程竞技场|靈感衝擊：數理程式設計競技場

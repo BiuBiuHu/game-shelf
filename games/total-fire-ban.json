@@ -1,0 +1,54 @@
+{
+  "slug": "total-fire-ban",
+  "title": "Total Fire Ban",
+  "description": "Manage a fictional rural fire brigade through five summer days: plan resources, staff and budgets on a colorful map. PC solo planning verified: resolved a crew dispute, budget $14,000→$13,500. Later shifts, mobile and online play untested.",
+  "url": "https://labs.ghuntley.com/games/fire-season/",
+  "creator": "Geoffrey Huntley",
+  "creator_url": "https://github.com/ghuntley",
+  "creator_github": "ghuntley",
+  "genre": "strategy",
+  "models": [
+    "grok-5"
+  ],
+  "coding_agent": "Cursor",
+  "evidence_url": "https://aigamelib.com/models/grok-5",
+  "guide_url": "https://github.com/ghuntley/labs/commit/7da77942c5dce6c0cdd40f402d6399ef29054233",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser"
+  },
+  "tags": [
+    "Management",
+    "Strategy",
+    "Simulation",
+    "Fire Brigade",
+    "Planning"
+  ],
+  "controls": [
+    [
+      "Click",
+      "Choose planning options"
+    ],
+    [
+      "Plan / Crew / Aircraft",
+      "Switch management tabs"
+    ],
+    [
+      "Plus / minus",
+      "Zoom map"
+    ],
+    [
+      "Z",
+      "Undo"
+    ],
+    [
+      "Esc",
+      "Menu"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://labs.ghuntley.com/games/fire-season/",
+  "language_note": "English UI. AIGameLib reports Grok 5; creator Jan 1 commit confirms Cursor Agent. PC solo planning verified. Fictional game, not real emergency guidance."
+}
