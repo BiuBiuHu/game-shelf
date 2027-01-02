@@ -50,5 +50,25 @@
   ],
   "preview_kind": "gameplay",
   "preview_source": "https://labs.ghuntley.com/games/fire-season/",
-  "language_note": "English UI. AIGameLib reports Grok 5; creator Jan 1 commit confirms Cursor Agent. PC solo planning verified. Fictional game, not real emergency guidance."
+  "language_note": "English UI. AIGameLib reports Grok 5; creator Jan 1 commit confirms Cursor Agent. PC solo planning verified. Fictional game, not real emergency guidance.",
+  "search_description": {
+    "en": "Manage a fictional rural fire brigade in Total Fire Ban, a Grok 5 browser strategy game. Plan crew and resources on PC; mobile play untested."
+  },
+  "preview_alt": {
+    "en": "Total Fire Ban gameplay: a resolved crew dispute in a dialog over the colorful rural map and summer planning checklist.",
+    "zh-Hans": "Total Fire Ban 实玩画面：乡村地图和夏季准备清单上方，弹窗显示队员争执已解决。",
+    "zh-Hant": "Total Fire Ban 實玩畫面：鄉村地圖和夏季準備清單上方，彈窗顯示隊員爭執已解決。",
+    "es": "Total Fire Ban: un diálogo confirma que se resolvió una disputa del equipo, sobre el mapa rural y la lista de preparativos de verano.",
+    "pt": "Total Fire Ban: uma caixa de diálogo confirma que uma disputa da equipe foi resolvida, sobre o mapa rural e a lista de preparativos para o verão.",
+    "fr": "Total Fire Ban : une fenêtre confirme la résolution d’un conflit d’équipe, devant la carte rurale et la liste des préparatifs estivaux.",
+    "de": "Total Fire Ban: Ein Dialog bestätigt einen gelösten Teamstreit über der ländlichen Karte und der Checkliste für die Sommervorbereitung.",
+    "ja": "Total Fire Banのプレイ画面：田舎の地図と夏の準備リストの上に、隊員間の争いが解決したというダイアログが表示される。",
+    "ko": "Total Fire Ban 플레이 화면: 시골 지도와 여름 준비 목록 위에 대원 간 갈등이 해결되었다는 창이 나타난다.",
+    "ar": "لقطة لعب Total Fire Ban: نافذة تؤكد حل خلاف بين أفراد الطاقم، أمام خريطة ريفية وقائمة الاستعداد للصيف.",
+    "hi": "Total Fire Ban का खेल दृश्य: ग्रामीण नक्शे और गर्मियों की तैयारी सूची के ऊपर दल के विवाद के सुलझने की सूचना।",
+    "id": "Total Fire Ban: dialog mengonfirmasi konflik kru telah selesai, di atas peta pedesaan dan daftar persiapan musim panas.",
+    "ru": "Total Fire Ban: окно сообщает о разрешении спора в команде на фоне сельской карты и списка подготовки к лету.",
+    "it": "Total Fire Ban: una finestra conferma la risoluzione di una disputa nella squadra, sopra la mappa rurale e la lista dei preparativi estivi.",
+    "tr": "Total Fire Ban: kırsal harita ve yaz hazırlık listesinin üzerinde ekip anlaşmazlığının çözüldüğünü bildiren pencere."
+  }
 }
