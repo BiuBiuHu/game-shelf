@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+pebble-and-granite|冰壶俱乐部：北欧赛场|冰壺俱樂部：北歐賽場
 solstice-protocol|至日协议：光之观测室|至日協議：光之觀測室
 winterglass|冬日玻璃球：点亮灯笼|冬日玻璃球：點亮燈籠
 hollybrook-open-astra|冬青溪网球公开赛：GPT-6.3 Astra|冬青溪網球公開賽：GPT-6.3 Astra
