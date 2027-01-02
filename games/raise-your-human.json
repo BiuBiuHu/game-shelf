@@ -1,0 +1,46 @@
+{
+  "slug": "raise-your-human",
+  "title": "Raise Your Human",
+  "description": "Play as a virtual pet inside a toy and train your human to feed and entertain you across five days. PC solo verified: D moved the pet right and advanced the tutorial; E produced a visible beep for food. Touch and multiplayer untested.",
+  "url": "https://labs.ghuntley.com/games/you-are-the-pet/",
+  "creator": "Geoffrey Huntley",
+  "creator_url": "https://github.com/ghuntley",
+  "creator_github": "ghuntley",
+  "genre": "simulation",
+  "models": [
+    "grok-5"
+  ],
+  "coding_agent": "Cursor",
+  "evidence_url": "https://aigamelib.com/models/grok-5",
+  "guide_url": "https://github.com/ghuntley/labs/commit/7d9d19937c995f133f36d9568f324db0bcccc5ed",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Virtual Pet",
+    "Cozy",
+    "Simulation",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "A / D",
+      "Move the pet left or right"
+    ],
+    [
+      "E",
+      "Beep at your human"
+    ],
+    [
+      "Touch",
+      "Touch settings documented, not tested"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://labs.ghuntley.com/games/you-are-the-pet/",
+  "language_note": "English UI. AIGameLib reports Grok 5; creator commit confirms Cursor and Jan 1. PC movement and beep verified; touch and multiplayer untested."
+}

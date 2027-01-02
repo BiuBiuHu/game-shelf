@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+raise-your-human|反向养成：电子宠物训练人类|反向養成：電子寵物訓練人類
 farty-bird|喷气小鸟：豆豆飞行|噴氣小鳥：豆豆飛行
 by-candlelight|烛光宫廷：夜半恋曲|燭光宮廷：夜半戀曲
 red-thread|红线织衣：婚服设计|紅線織衣：婚服設計
