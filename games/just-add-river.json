@@ -1,0 +1,40 @@
+{
+  "slug": "just-add-river",
+  "title": "Just Add River: Desert Flood Incremental Game",
+  "description": "Dig channels through a dry valley, release a reservoir and grow plants with flowing water. Use Life to improve seeds, springs and the dam. PC mouse verified: soil trench formed, gate opened and water began flowing. Touch documented; later lands untested.",
+  "url": "https://www.aigameshare.com/games/just-add-river-incremental-game",
+  "creator": "nilni (Nil Ni)",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "simulation",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/just-add-river-incremental-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Incremental",
+    "Nature",
+    "Farming",
+    "Sandbox"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Drag soil to dig a channel; click the dam button to release water"
+    ],
+    [
+      "Space",
+      "Release water (creator-documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/just-add-river-incremental-game",
+  "language_note": "English and Simplified Chinese UI. PC mouse: trench formed and dam released water. Touch and later lands untested; host does not save guest progress."
+}
