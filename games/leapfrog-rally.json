@@ -1,0 +1,47 @@
+{
+  "slug": "leapfrog-rally",
+  "title": "Leapfrog Rally",
+  "description": "Hop a colorful frog across busy roads and race computer rivals. Catch flies and charge leaps. PC solo verified: up-arrow hops advanced from 0 to 4 rows and 65 points. Touch controls are documented; mobile and online play untested.",
+  "url": "https://labs.ghuntley.com/games/frog-crossing/",
+  "creator": "Geoffrey Huntley",
+  "creator_url": "https://github.com/ghuntley",
+  "creator_github": "ghuntley",
+  "genre": "racing",
+  "models": [
+    "grok-5"
+  ],
+  "coding_agent": "Cursor",
+  "evidence_url": "https://aigamelib.com/models/grok-5",
+  "guide_url": "https://github.com/ghuntley/labs/commit/842fc9fde98320a2c5c7d5d03b4ecb9c8e6276d0",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Arcade",
+    "Racing",
+    "Frog",
+    "3D",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "Arrow keys",
+      "Hop and dodge"
+    ],
+    [
+      "Space",
+      "Hold to charge a leap"
+    ],
+    [
+      "E",
+      "Tongue-grab flies"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://labs.ghuntley.com/games/frog-crossing/",
+  "language_note": "English UI. AIGameLib attributes Grok 5; creator Jan 1 rebuild commit documents the game. PC solo hops verified; touch controls documented, mobile and online not tested."
+}
