@@ -1,5 +1,6 @@
 """Editorial Chinese display names. Creator titles are kept for attribution and search."""
 ROWS = """
+catenary|夜猫飞索：字符城市|夜貓飛索：字元城市
 exit-interview|离职面谈：首领连战|離職面談：首領連戰
 just-add-river|沙漠引水：绿洲养成|沙漠引水：綠洲養成
 crownswell|潮冠之战：岛屿即时战略|潮冠之戰：島嶼即時戰略

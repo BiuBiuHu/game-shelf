@@ -1,0 +1,40 @@
+{
+  "slug": "catenary",
+  "title": "CATENARY: ASCII Rope Swing Game",
+  "description": "Swing a night cat across a city drawn from text characters. Hold the mouse or Space to throw a rope, then release to fly between hooks. Time the release for speed and points. PC mouse verified: the cat swung from the first hook and reached 8 m and 8 points. Touch untested.",
+  "url": "https://www.aigameshare.com/games/catenary-rope-swing-game",
+  "creator": "nilni (Nil Ni)",
+  "creator_url": "https://www.aigameshare.com/profile/nil",
+  "genre": "platformer",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "coding_agent": "Claude Code",
+  "evidence_url": "https://www.aigameshare.com/games/catenary-rope-swing-game",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "ASCII",
+    "Cats",
+    "Rope Swing",
+    "Arcade"
+  ],
+  "controls": [
+    [
+      "Mouse",
+      "Hold to attach the rope; release to swing"
+    ],
+    [
+      "Space",
+      "Hold and release (creator-documented)"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://www.aigameshare.com/games/catenary-rope-swing-game",
+  "language_note": "English and Simplified Chinese UI. PC mouse verified: rope swing, 8 m / 8 points. Touch support documented by creator, untested."
+}
