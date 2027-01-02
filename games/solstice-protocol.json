@@ -1,0 +1,68 @@
+{
+  "slug": "solstice-protocol",
+  "title": "Solstice Protocol",
+  "description": "Rotate mirrors and prisms to guide golden light around pillars and into crystal receivers across eight solar observatory chambers. PC solo verified: one mirror turn activated First Light with 1/1 resonance and unlocked The Causeway. Touch controls documented but untested.",
+  "url": "https://markli007.itch.io/solstice-protocol",
+  "creator": "MarkLi007",
+  "creator_url": "https://markli007.itch.io/",
+  "genre": "puzzle",
+  "models": [
+    "gpt-6-3-astra"
+  ],
+  "coding_agent": "Codex",
+  "evidence_url": "https://itch.io/jam/ai-jam-6/rate/5855746",
+  "devices": [
+    "pc"
+  ],
+  "device_verification": {
+    "pc": "verified_browser",
+    "mobile": "creator_documented_unverified"
+  },
+  "tags": [
+    "Puzzle",
+    "Light",
+    "Logic",
+    "Single-player"
+  ],
+  "controls": [
+    [
+      "Click / tap",
+      "Rotate a mirror or prism"
+    ],
+    [
+      "Undo",
+      "Reverse last rotation"
+    ],
+    [
+      "Reset",
+      "Restart chamber"
+    ],
+    [
+      "Hint",
+      "Show guidance"
+    ]
+  ],
+  "preview_kind": "gameplay",
+  "preview_source": "https://markli007.itch.io/solstice-protocol",
+  "language_note": "English. Author credits GPT-6.3 Astra (Codex), Gemini (version unspecified), and Nano Banana cover art. Our image is actual PC gameplay; touch untested.",
+  "search_description": {
+    "en": "Solstice Protocol is a GPT-6.3 Astra browser puzzle: rotate mirrors to guide light into crystals. PC tested: first chamber solved in one move."
+  },
+  "preview_alt": {
+    "en": "First Light chamber after one move: a golden beam reflects from a mirror into a glowing crystal beneath a dark solar disc, with resonance 1/1.",
+    "zh-Hans": "第一观测室中，金色光束经镜面反射至发光水晶，背景是暗色太阳圆盘，共鸣 1/1。",
+    "zh-Hant": "第一觀測室中，金色光束經鏡面反射至發光水晶，背景是暗色太陽圓盤，共鳴 1/1。",
+    "es": "Primera cámara: un rayo dorado se refleja en un espejo hacia un cristal iluminado bajo un disco solar oscuro, resonancia 1/1.",
+    "pt": "Primeira câmara: um feixe dourado reflete num espelho até um cristal luminoso sob um disco solar escuro, ressonância 1/1.",
+    "fr": "Première chambre : un rayon doré se réfléchit sur un miroir vers un cristal lumineux sous un disque solaire sombre, résonance 1/1.",
+    "de": "Erste Kammer: Ein goldener Strahl trifft über einen Spiegel einen leuchtenden Kristall unter einer dunklen Sonnenscheibe, Resonanz 1/1.",
+    "ja": "第1室：暗い太陽の円盤の下、鏡で反射した金色の光が水晶を照らす。共鳴1/1。",
+    "ko": "첫 관측실: 어두운 태양 원반 아래 거울에 반사된 황금빛이 빛나는 크리스털에 닿는다. 공명 1/1.",
+    "ar": "الغرفة الأولى: شعاع ذهبي ينعكس من مرآة إلى بلورة مضيئة أسفل قرص شمسي مظلم، الرنين 1/1.",
+    "hi": "पहला कक्ष: अँधेरे सौर चक्र के नीचे सुनहरी किरण दर्पण से परावर्तित होकर चमकते क्रिस्टल तक जाती है, अनुनाद 1/1।",
+    "id": "Ruang pertama: sinar emas terpantul dari cermin ke kristal bercahaya di bawah cakram surya gelap, resonansi 1/1.",
+    "ru": "Первый зал: золотой луч отражается от зеркала к светящемуся кристаллу под тёмным солнечным диском, резонанс 1/1.",
+    "it": "Prima camera: un raggio dorato si riflette nello specchio verso un cristallo luminoso sotto il disco solare scuro, risonanza 1/1.",
+    "tr": "İlk oda: koyu güneş diskinin altında altın ışın aynadan parlayan kristale yansıyor, rezonans 1/1."
+  }
+}
